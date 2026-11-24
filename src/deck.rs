@@ -130,6 +130,7 @@ struct Verb {
     infinitive: String,
     conjugations: Conjugations,
     examples: Examples,
+    pronominal_gerunds: Option<BTreeMap<String, String>>,
 }
 
 impl Verb {
@@ -158,16 +159,37 @@ impl Verb {
                 } else {
                     (&self.conjugations.participle, &self.examples.participle)
                 };
-                cards.push(Card {
-                    id: format!("{verb}/{label}/nonfinite"),
-                    verb: verb.clone(),
-                    form,
-                    exercise: Exercise::Nonfinite,
-                    prompt: format!("{label}({verb}) = ____"),
-                    answer: answer.clone(),
-                    sentence: None,
-                    subject: None,
-                });
+                if let Some(gerunds) = self
+                    .pronominal_gerunds
+                    .as_ref()
+                    .filter(|_| form == Form::Gerund)
+                {
+                    for (subject, answer) in gerunds {
+                        cards.push(Card {
+                            id: format!("{verb}/{label}/nonfinite/{subject}"),
+                            verb: verb.clone(),
+                            form,
+                            exercise: Exercise::Nonfinite,
+                            prompt: format!(
+                                "{label}({verb}) + {subject} (pronoun attached) = ____"
+                            ),
+                            answer: answer.clone(),
+                            sentence: None,
+                            subject: None,
+                        });
+                    }
+                } else {
+                    cards.push(Card {
+                        id: format!("{verb}/{label}/nonfinite"),
+                        verb: verb.clone(),
+                        form,
+                        exercise: Exercise::Nonfinite,
+                        prompt: format!("{label}({verb}) = ____"),
+                        answer: answer.clone(),
+                        sentence: None,
+                        subject: None,
+                    });
+                }
                 examples
             };
             for example in examples {

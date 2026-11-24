@@ -233,7 +233,13 @@ impl App {
 }
 
 fn normalized(answer: &str) -> String {
-    answer.trim().to_lowercase().nfc().collect()
+    answer
+        .split_whitespace()
+        .collect::<Vec<_>>()
+        .join(" ")
+        .to_lowercase()
+        .nfc()
+        .collect()
 }
 
 fn main() -> Result<()> {

@@ -58,6 +58,45 @@ def main(source, schema_path, infinitive):
     validate(value, schema, schema["$defs"])
     if value["infinitive"] != infinitive:
         raise ValueError(f"infinitive must match the filename stem {infinitive!r}")
+    if value.get("kind") == "pronominal":
+        validate_pronominal(value)
+
+
+def validate_pronominal(verb):
+    conjugations = verb["conjugations"]
+    examples = verb["examples"]
+    gerunds = verb["pronominal_gerunds"]
+    pronouns = {"yo": "me", "tú": "te", "él": "se", "nosotros": "nos", "Uds.": "se"}
+    subjects = {"ella": "él", "Ud": "él", "ellos": "Uds.", "ellas": "Uds."}
+
+    def check_examples(group, forms, label):
+        for index, example in enumerate(group, 1):
+            subject = example["subject"]
+            expected = forms[subjects.get(subject, subject)]
+            parts = example["blanked"].split("____")
+            full = example["full"]
+            if (
+                len(parts) != 2
+                or not full.startswith(parts[0])
+                or not full.endswith(parts[1])
+                or full[len(parts[0]):len(full) - len(parts[1])].casefold() != expected.casefold()
+            ):
+                raise ValueError(f"{label} example {index} must blank {expected!r} for {subject}")
+
+    for subject, gerund in gerunds.items():
+        if not gerund.endswith(pronouns[subject]) or len(gerund.split()) != 1:
+            raise ValueError(f"gerund for {subject} must include an attached {pronouns[subject]!r}")
+
+    check_examples(examples["gerundo"], gerunds, "gerund")
+    participles = dict.fromkeys(pronouns, conjugations["participle"])
+    check_examples(examples["participle"], participles, "participle")
+
+    for mood in ("indicative", "subjunctive"):
+        for tense, forms in conjugations[mood].items():
+            for subject, form in forms.items():
+                if len(form.split()) != 2 or not form.startswith(pronouns[subject] + " "):
+                    raise ValueError(f"{mood} {tense} for {subject} must start with {pronouns[subject]!r}")
+            check_examples(examples[mood][tense], forms, f"{mood} {tense}")
 
 
 if __name__ == "__main__":
