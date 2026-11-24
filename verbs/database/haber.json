@@ -1,0 +1,129 @@
+{
+  "infinitive": "haber",
+  "conjugations": {
+    "gerund": "habiendo",
+    "participle": "habido",
+    "indicative": {
+      "present": {
+        "yo": "he",
+        "tú": "has",
+        "él": "ha",
+        "nosotros": "hemos",
+        "Uds.": "han"
+      },
+      "preterite": {
+        "yo": "hube",
+        "tú": "hubiste",
+        "él": "hubo",
+        "nosotros": "hubimos",
+        "Uds.": "hubieron"
+      },
+      "imperfect": {
+        "yo": "había",
+        "tú": "habías",
+        "él": "había",
+        "nosotros": "habíamos",
+        "Uds.": "habían"
+      },
+      "future": {
+        "yo": "habré",
+        "tú": "habrás",
+        "él": "habrá",
+        "nosotros": "habremos",
+        "Uds.": "habrán"
+      },
+      "conditional": {
+        "yo": "habría",
+        "tú": "habrías",
+        "él": "habría",
+        "nosotros": "habríamos",
+        "Uds.": "habrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "haya",
+        "tú": "hayas",
+        "él": "haya",
+        "nosotros": "hayamos",
+        "Uds.": "hayan"
+      },
+      "imperfect": {
+        "yo": "hubiera",
+        "tú": "hubieras",
+        "él": "hubiera",
+        "nosotros": "hubiéramos",
+        "Uds.": "hubieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      "Habiendo reservado mesa, nos fuimos con calma al restaurante.",
+      "Sigue habiendo mucho tráfico por las obras.",
+      "A esta hora todavía debe de estar habiendo gente en la plaza.",
+      "Aun habiendo salido temprano, llegamos tarde a la cita.",
+      "Va a seguir habiendo clases mientras arreglan el salón."
+    ],
+    "participle": [
+      "Ha habido varias fugas de agua en la colonia.",
+      "Nunca había habido tanta gente en la feria.",
+      "¿Ha habido cambios en el horario del Metro?",
+      "Si hubiera habido lugar en el estacionamiento, nos habríamos quedado.",
+      "Para fin de mes ya habrá habido tres reuniones con los vecinos."
+    ],
+    "indicative": {
+      "present": [
+        "Nunca he probado los tacos de ese puesto.",
+        "¿Has visto mis llaves?",
+        "Mi hermana ya ha ido varias veces a esa fonda.",
+        "Hemos batallado para conseguir boletos.",
+        "¿Ya han decidido dónde van a cenar?"
+      ],
+      "preterite": [
+        "Anoche hubo un apagón en la colonia.",
+        "Ayer hubo un choque en la avenida.",
+        "El domingo hubo música en vivo en el mercado.",
+        "Hubo varios retrasos por la lluvia.",
+        "¿Hubo clases el viernes?"
+      ],
+      "imperfect": [
+        "Cuando me llamaste, ya había llegado a la casa.",
+        "¿Tú ya habías probado el mole de mi abuela?",
+        "Mi papá había dejado las llaves en la cocina.",
+        "Ya habíamos comprado los boletos cuando cambiaron la fecha.",
+        "Ustedes ya habían pasado por aquí, ¿verdad?"
+      ],
+      "future": [
+        "Para las seis ya habré terminado de trabajar.",
+        "Para cuando lleguemos, tú ya habrás montado las mesas.",
+        "Mañana habrá tamales en la junta.",
+        "Para el viernes ya habremos empacado todo.",
+        "Para cuando abra la taquilla, ustedes ya habrán llegado."
+      ],
+      "conditional": [
+        "Habría ido contigo, pero salí tarde del trabajo.",
+        "Te habrías ahorrado la fila si hubieras comprado el boleto en línea.",
+        "Habría más espacio si moviéramos esa mesa.",
+        "Si nos hubieran avisado, habríamos llevado más sillas.",
+        "Con un mapa, ustedes habrían encontrado la entrada más rápido."
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        "Puede que haya dejado mi cartera en el coche.",
+        "Qué bueno que hayas encontrado estacionamiento.",
+        "Ojalá haya lugar en la fonda.",
+        "Qué bueno que hayamos traído suéteres.",
+        "Espero que hayan llegado bien a su casa."
+      ],
+      "imperfect": [
+        "Si hubiera sabido que venías, te habría guardado un tamal.",
+        "Si hubieras pedido la salsa aparte, podrías probarla de a poquito.",
+        "Si hubiera más sombra, podríamos sentarnos afuera.",
+        "Si hubiéramos salido antes, habríamos alcanzado el camión.",
+        "Si ustedes me hubieran avisado, habría puesto más platos."
+      ]
+    }
+  }
+}

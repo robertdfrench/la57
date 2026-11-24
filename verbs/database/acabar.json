@@ -1,0 +1,129 @@
+{
+  "infinitive": "acabar",
+  "conjugations": {
+    "gerund": "acabando",
+    "participle": "acabado",
+    "indicative": {
+      "present": {
+        "yo": "acabo",
+        "tú": "acabas",
+        "él": "acaba",
+        "nosotros": "acabamos",
+        "Uds.": "acaban"
+      },
+      "preterite": {
+        "yo": "acabé",
+        "tú": "acabaste",
+        "él": "acabó",
+        "nosotros": "acabamos",
+        "Uds.": "acabaron"
+      },
+      "imperfect": {
+        "yo": "acababa",
+        "tú": "acababas",
+        "él": "acababa",
+        "nosotros": "acabábamos",
+        "Uds.": "acababan"
+      },
+      "future": {
+        "yo": "acabaré",
+        "tú": "acabarás",
+        "él": "acabará",
+        "nosotros": "acabaremos",
+        "Uds.": "acabarán"
+      },
+      "conditional": {
+        "yo": "acabaría",
+        "tú": "acabarías",
+        "él": "acabaría",
+        "nosotros": "acabaríamos",
+        "Uds.": "acabarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "acabe",
+        "tú": "acabes",
+        "él": "acabe",
+        "nosotros": "acabemos",
+        "Uds.": "acaben"
+      },
+      "imperfect": {
+        "yo": "acabara",
+        "tú": "acabaras",
+        "él": "acabara",
+        "nosotros": "acabáramos",
+        "Uds.": "acabaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      "Estoy acabando la tarea y ahorita bajo.",
+      "Mi mamá está acabando de hacer los tamales.",
+      "Ya estamos acabando de pintar la sala.",
+      "Los del puesto están acabando de recoger.",
+      "Me estoy acabando el café. Pídeme la cuenta, porfa."
+    ],
+    "participle": [
+      "Todavía no he acabado de lavar los trastes.",
+      "¿Ya has acabado de leer el libro que te presté?",
+      "Para cuando llegamos al mercado, ya se había acabado la barbacoa.",
+      "Apenas hemos acabado de acomodar las sillas.",
+      "Creí que ustedes ya habían acabado el trabajo."
+    ],
+    "indicative": {
+      "present": [
+        "Acabo de llegar a la casa.",
+        "¿A qué hora acabas de trabajar los viernes?",
+        "El partido acaba a las nueve.",
+        "Siempre acabamos cenando en la taquería de la esquina.",
+        "¿Ustedes acaban temprano los sábados?"
+      ],
+      "preterite": [
+        "Ayer acabé la tarea antes de cenar.",
+        "¿Acabaste de pagar la moto?",
+        "Se acabó el agua justo cuando iba a bañarme.",
+        "El domingo acabamos de pintar la cocina.",
+        "¿A qué hora acabaron de recoger después de la posada?"
+      ],
+      "imperfect": [
+        "De niño, siempre me acababa la sopa antes que mis hermanos.",
+        "Antes acababas la tarea en el camión de regreso a casa.",
+        "La fonda cerraba cuando se acababa el guisado del día.",
+        "En vacaciones, siempre acabábamos jugando lotería con mi abuela.",
+        "Antes ustedes acababan el turno a las seis, ¿verdad?"
+      ],
+      "future": [
+        "Acabaré el trabajo antes del viernes.",
+        "¿Acabarás de arreglar la bici para el domingo?",
+        "La función acabará después de las diez.",
+        "Si todos ayudamos, acabaremos de limpiar antes de comer.",
+        "¿A qué hora acabarán ustedes de instalar las ventanas?"
+      ],
+      "conditional": [
+        "Acabaría más rápido si alguien me echara la mano.",
+        "Con otra olla, acabarías de cocer los tamales más temprano.",
+        "A este paso, la película acabaría a medianoche si pusieran todos los cortos.",
+        "Acabaríamos antes de las seis si empezáramos ahorita.",
+        "Ustedes acabarían el mural hoy si dejara de llover."
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        "Mi mamá quiere que acabe la tarea antes de salir.",
+        "Avísame cuando acabes de lavar los trastes.",
+        "Ojalá no se acabe el gas mientras se cuecen los frijoles.",
+        "En cuanto acabemos de comer, nos vamos al mercado.",
+        "Les guardo unos tacos para cuando acaben el turno."
+      ],
+      "imperfect": [
+        "Mi mamá me pidió que acabara de tender la ropa antes de salir.",
+        "Te llamé para que acabaras el trabajo antes de que cerrara la oficina.",
+        "Llegamos temprano al mercado antes de que se acabara la barbacoa.",
+        "Mi papá quería que acabáramos de comer antes de ir a la feria.",
+        "Les dejé la llave para que cerraran cuando acabaran de limpiar."
+      ]
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "infinitive": "comer",
+  "conjugations": {
+    "gerund": "comiendo",
+    "participle": "comido",
+    "indicative": {
+      "present": {
+        "yo": "como",
+        "tú": "comes",
+        "él": "come",
+        "nosotros": "comemos",
+        "Uds.": "comen"
+      },
+      "preterite": {
+        "yo": "comí",
+        "tú": "comiste",
+        "él": "comió",
+        "nosotros": "comimos",
+        "Uds.": "comieron"
+      },
+      "imperfect": {
+        "yo": "comía",
+        "tú": "comías",
+        "él": "comía",
+        "nosotros": "comíamos",
+        "Uds.": "comían"
+      },
+      "future": {
+        "yo": "comeré",
+        "tú": "comerás",
+        "él": "comerá",
+        "nosotros": "comeremos",
+        "Uds.": "comerán"
+      },
+      "conditional": {
+        "yo": "comería",
+        "tú": "comerías",
+        "él": "comería",
+        "nosotros": "comeríamos",
+        "Uds.": "comerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "coma",
+        "tú": "comas",
+        "él": "coma",
+        "nosotros": "comamos",
+        "Uds.": "coman"
+      },
+      "imperfect": {
+        "yo": "comiera",
+        "tú": "comieras",
+        "él": "comiera",
+        "nosotros": "comiéramos",
+        "Uds.": "comieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      "Estoy comiendo una torta de milanesa.",
+      "¿Qué estás comiendo que huele tan rico?",
+      "Mi hermano está comiendo en la fonda de la esquina.",
+      "Estamos comiendo elotes en la plaza.",
+      "¿Todavía están comiendo o ya les traigo la cuenta?"
+    ],
+    "participle": [
+      "Nunca he comido tacos de canasta.",
+      "¿Ya has comido aquí alguna vez?",
+      "Mi papá ya había comido cuando le llevé el pozole.",
+      "Hemos comido muy rico en este mercado.",
+      "¿Ustedes ya habían comido cuando empezó la fiesta?"
+    ],
+    "indicative": {
+      "present": [
+        "Casi siempre como en casa.",
+        "¿Comes los tacos con toda la salsa?",
+        "Mi papá come chilaquiles los sábados.",
+        "Los domingos comemos con mi abuela.",
+        "¿Ustedes comen en el mercado los sábados?"
+      ],
+      "preterite": [
+        "Ayer comí una quesadilla de flor de calabaza.",
+        "¿Comiste pozole en la posada?",
+        "Luis comió dos tacos de suadero.",
+        "El domingo comimos barbacoa en el mercado.",
+        "¿Qué comieron ustedes después del partido?"
+      ],
+      "imperfect": [
+        "De niña, comía en casa de mi abuela después de la escuela.",
+        "¿También comías tamales en las posadas cuando eras chico?",
+        "Mi abuelo siempre comía frijoles de la olla con tortillas calientes.",
+        "Antes comíamos en esa fonda cada viernes.",
+        "¿Dónde comían ustedes cuando trabajaban en el centro?"
+      ],
+      "future": [
+        "Mañana comeré en casa porque salgo temprano del trabajo.",
+        "¿Comerás con nosotros después del partido?",
+        "Diego comerá con su abuela este domingo.",
+        "Comeremos en el mercado cuando lleguemos a Puebla.",
+        "¿A qué hora comerán ustedes el domingo?"
+      ],
+      "conditional": [
+        "Comería aquí todos los días si me quedara más cerca.",
+        "¿Comerías chapulines si te diera a probar unos?",
+        "Mi hermano comería enchiladas todos los días si pudiera.",
+        "Comeríamos en el patio si dejara de llover.",
+        "¿Qué comerían ustedes si se acabara el pozole?"
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        "Mi mamá quiere que yo coma algo antes de salir.",
+        "Te guardé un tamal para que comas algo en el camino.",
+        "Ojalá Luis coma con nosotros hoy.",
+        "¿Qué tal si comemos en la fonda de la esquina?",
+        "Dejé unas tortas en el refri para que ustedes coman cuando lleguen."
+      ],
+      "imperfect": [
+        "Mi abuela siempre quería que yo comiera un poquito más.",
+        "Te traje una torta para que comieras algo antes del partido.",
+        "La maestra esperaba que Luis comiera su fruta durante el recreo.",
+        "Si comiéramos más temprano, nos daría tiempo de ir al cine.",
+        "Les preparé unos tacos para que ustedes comieran antes de salir."
+      ]
+    }
+  }
+}

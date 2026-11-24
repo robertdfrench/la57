@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "infinitive": {
+      "$ref": "#/$defs/nonemptyString"
+    },
+    "conjugations": {
+      "type": "object",
+      "properties": {
+        "gerund": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "participle": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "indicative": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "$ref": "#/$defs/persons"
+            },
+            "preterite": {
+              "$ref": "#/$defs/persons"
+            },
+            "imperfect": {
+              "$ref": "#/$defs/persons"
+            },
+            "future": {
+              "$ref": "#/$defs/persons"
+            },
+            "conditional": {
+              "$ref": "#/$defs/persons"
+            }
+          },
+          "required": [
+            "present",
+            "preterite",
+            "imperfect",
+            "future",
+            "conditional"
+          ],
+          "additionalProperties": false
+        },
+        "subjunctive": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "$ref": "#/$defs/persons"
+            },
+            "imperfect": {
+              "$ref": "#/$defs/persons"
+            }
+          },
+          "required": [
+            "present",
+            "imperfect"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "gerund",
+        "participle",
+        "indicative",
+        "subjunctive"
+      ],
+      "additionalProperties": false
+    },
+    "examples": {
+      "type": "object",
+      "properties": {
+        "gerundo": {
+          "$ref": "#/$defs/examples"
+        },
+        "participle": {
+          "$ref": "#/$defs/examples"
+        },
+        "indicative": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "$ref": "#/$defs/examples"
+            },
+            "preterite": {
+              "$ref": "#/$defs/examples"
+            },
+            "imperfect": {
+              "$ref": "#/$defs/examples"
+            },
+            "future": {
+              "$ref": "#/$defs/examples"
+            },
+            "conditional": {
+              "$ref": "#/$defs/examples"
+            }
+          },
+          "required": [
+            "present",
+            "preterite",
+            "imperfect",
+            "future",
+            "conditional"
+          ],
+          "additionalProperties": false
+        },
+        "subjunctive": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "$ref": "#/$defs/examples"
+            },
+            "imperfect": {
+              "$ref": "#/$defs/examples"
+            }
+          },
+          "required": [
+            "present",
+            "imperfect"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "gerundo",
+        "participle",
+        "indicative",
+        "subjunctive"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "infinitive",
+    "conjugations",
+    "examples"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "nonemptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "persons": {
+      "type": "object",
+      "properties": {
+        "yo": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "tú": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "él": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "nosotros": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "Uds.": {
+          "$ref": "#/$defs/nonemptyString"
+        }
+      },
+      "required": [
+        "yo",
+        "tú",
+        "él",
+        "nosotros",
+        "Uds."
+      ],
+      "additionalProperties": false
+    },
+    "examples": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonemptyString"
+      },
+      "minItems": 5,
+      "maxItems": 5
+    }
+  }
+}

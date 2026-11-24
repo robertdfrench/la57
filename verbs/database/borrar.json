@@ -1,0 +1,129 @@
+{
+  "infinitive": "borrar",
+  "conjugations": {
+    "gerund": "borrando",
+    "participle": "borrado",
+    "indicative": {
+      "present": {
+        "yo": "borro",
+        "tú": "borras",
+        "él": "borra",
+        "nosotros": "borramos",
+        "Uds.": "borran"
+      },
+      "preterite": {
+        "yo": "borré",
+        "tú": "borraste",
+        "él": "borró",
+        "nosotros": "borramos",
+        "Uds.": "borraron"
+      },
+      "imperfect": {
+        "yo": "borraba",
+        "tú": "borrabas",
+        "él": "borraba",
+        "nosotros": "borrábamos",
+        "Uds.": "borraban"
+      },
+      "future": {
+        "yo": "borraré",
+        "tú": "borrarás",
+        "él": "borrará",
+        "nosotros": "borraremos",
+        "Uds.": "borrarán"
+      },
+      "conditional": {
+        "yo": "borraría",
+        "tú": "borrarías",
+        "él": "borraría",
+        "nosotros": "borraríamos",
+        "Uds.": "borrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "borre",
+        "tú": "borres",
+        "él": "borre",
+        "nosotros": "borremos",
+        "Uds.": "borren"
+      },
+      "imperfect": {
+        "yo": "borrara",
+        "tú": "borraras",
+        "él": "borrara",
+        "nosotros": "borráramos",
+        "Uds.": "borraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      "Estoy borrando las fotos repetidas del celular.",
+      "Mi sobrino está borrando las rayas de lápiz de su cuaderno.",
+      "Seguimos borrando nombres duplicados de la lista de invitados.",
+      "La maestra estaba borrando el pizarrón cuando sonó el timbre.",
+      "Mis papás andan borrando aplicaciones que ya no usan."
+    ],
+    "participle": [
+      "Ya he borrado todas las fotos borrosas del viaje.",
+      "¿Has borrado el mensaje que mandaste al grupo equivocado?",
+      "Para cuando empezó la junta, Ana ya había borrado los apuntes del pizarrón.",
+      "Hemos borrado los números que estaban repetidos en la lista.",
+      "Espero que no hayan borrado el video de la posada."
+    ],
+    "indicative": {
+      "present": [
+        "Siempre borro los correos de publicidad.",
+        "¿Cada cuándo borras las fotos que te mandan por WhatsApp?",
+        "Mi hermano borra los mensajes de voz después de escucharlos.",
+        "En el taller borramos las marcas de lápiz antes de barnizar la madera.",
+        "¿Ustedes borran el pizarrón al terminar la clase?"
+      ],
+      "preterite": [
+        "Ayer borré sin querer la foto del recibo.",
+        "¿Borraste la dirección que te mandé por WhatsApp?",
+        "Mi hermana borró la publicación cuando se dio cuenta del error.",
+        "Anoche borramos las fotos repetidas de la fiesta.",
+        "¿Ustedes borraron los nombres del pizarrón?"
+      ],
+      "imperfect": [
+        "De niña, borraba tanto que a veces rompía la hoja.",
+        "Antes borrabas los mensajes de voz en cuanto los escuchabas.",
+        "El profe borraba el pizarrón mientras copiábamos el último ejercicio.",
+        "Cada viernes borrábamos el menú del pizarrón de la fonda.",
+        "En la primaria, ustedes siempre borraban el pizarrón antes del recreo."
+      ],
+      "future": [
+        "Mañana borraré las fotos repetidas del celular.",
+        "¿Borrarás mi número anterior cuando guardes el nuevo?",
+        "El sistema borrará los archivos temporales esta noche.",
+        "Borraremos los datos de la tableta antes de venderla.",
+        "¿Ustedes borrarán el anuncio cuando se agoten los boletos?"
+      ],
+      "conditional": [
+        "Yo borraría esa publicación si saliera mi dirección.",
+        "¿Borrarías esa foto si te lo pidiera tu hermana?",
+        "Mi papá borraría la aplicación si supiera cómo hacerlo.",
+        "Borraríamos los archivos viejos si nos hiciera falta espacio.",
+        "¿Ustedes borrarían todos los mensajes si cambiaran de celular?"
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        "Mi jefa quiere que borre esa fila de la hoja de cálculo.",
+        "Te pido que borres la foto donde sale mi credencial.",
+        "La maestra quiere que Diego borre el pizarrón antes del recreo.",
+        "Conviene que borremos los archivos duplicados antes de hacer el respaldo.",
+        "Les pido que borren de la lista los nombres que aparecen dos veces."
+      ],
+      "imperfect": [
+        "Mi hermana me pidió que borrara la foto donde salía con los ojos cerrados.",
+        "Esperaba que borraras mi número anterior de tus contactos.",
+        "El maestro le pidió a Diego que borrara el pizarrón.",
+        "Si borráramos las fotos repetidas, habría espacio para grabar el festival.",
+        "Les pedí que borraran el anuncio cuando se acabaran los boletos."
+      ]
+    }
+  }
+}
