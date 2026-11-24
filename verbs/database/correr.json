@@ -1,5 +1,6 @@
 {
   "infinitive": "correr",
+  "english": ["to run", "to race", "to fire or kick someone out", "to move something aside"],
   "conjugations": {
     "gerund": "corriendo",
     "participle": "corrido",
@@ -17,70 +18,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Estoy corriendo en la caminadora porque afuera está lloviendo.", "blanked": "Estoy ____ en la caminadora porque afuera está lloviendo.", "subject": "yo"},
-      {"full": "¿Por qué vienes corriendo?", "blanked": "¿Por qué vienes ____?", "subject": "tú"},
-      {"full": "Mi hermana salió corriendo para alcanzar el camión.", "blanked": "Mi hermana salió ____ para alcanzar el camión.", "subject": "ella"},
-      {"full": "Llegamos corriendo a la taquilla justo antes de que cerrara.", "blanked": "Llegamos ____ a la taquilla justo antes de que cerrara.", "subject": "nosotros"},
-      {"full": "Los niños siguen corriendo por el patio.", "blanked": "Los niños siguen ____ por el patio.", "subject": "ellos"}
+      {"full": "Estoy corriendo en la caminadora porque afuera está lloviendo.", "english": "I'm running on the treadmill because it's raining outside.", "blanked": "Estoy ____ en la caminadora porque afuera está lloviendo.", "subject": "yo"},
+      {"full": "¿Por qué vienes corriendo?", "english": "Why are you running?", "blanked": "¿Por qué vienes ____?", "subject": "tú"},
+      {"full": "Mi hermana salió corriendo para alcanzar el camión.", "english": "My sister ran out to catch the bus.", "blanked": "Mi hermana salió ____ para alcanzar el camión.", "subject": "ella"},
+      {"full": "Llegamos corriendo a la taquilla justo antes de que cerrara.", "english": "We ran to the ticket booth just before it closed.", "blanked": "Llegamos ____ a la taquilla justo antes de que cerrara.", "subject": "nosotros"},
+      {"full": "Los niños siguen corriendo por el patio.", "english": "The children are still running around the yard.", "blanked": "Los niños siguen ____ por el patio.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Nunca he corrido un maratón.", "blanked": "Nunca he ____ un maratón.", "subject": "yo"},
-      {"full": "¿Ya has corrido en esa pista?", "blanked": "¿Ya has ____ en esa pista?", "subject": "tú"},
-      {"full": "Mi papá ya había corrido cinco kilómetros cuando empezó a llover.", "blanked": "Mi papá ya había ____ cinco kilómetros cuando empezó a llover.", "subject": "él"},
-      {"full": "Este mes hemos corrido juntos tres veces.", "blanked": "Este mes hemos ____ juntos tres veces.", "subject": "nosotros"},
-      {"full": "Mis primas han corrido esa carrera todos los años desde 2019.", "blanked": "Mis primas han ____ esa carrera todos los años desde 2019.", "subject": "ellas"}
+      {"full": "Nunca he corrido un maratón.", "english": "I've never run a marathon.", "blanked": "Nunca he ____ un maratón.", "subject": "yo"},
+      {"full": "¿Ya has corrido en esa pista?", "english": "Have you run on that track yet?", "blanked": "¿Ya has ____ en esa pista?", "subject": "tú"},
+      {"full": "Mi papá ya había corrido cinco kilómetros cuando empezó a llover.", "english": "My dad had already run five kilometers when it started raining.", "blanked": "Mi papá ya había ____ cinco kilómetros cuando empezó a llover.", "subject": "él"},
+      {"full": "Este mes hemos corrido juntos tres veces.", "english": "This month we ran together three times.", "blanked": "Este mes hemos ____ juntos tres veces.", "subject": "nosotros"},
+      {"full": "Mis primas han corrido esa carrera todos los años desde 2019.", "english": "My cousins have run that race every year since 2019.", "blanked": "Mis primas han ____ esa carrera todos los años desde 2019.", "subject": "ellas"}
     ],
     "indicative": {
       "present": [
-        {"full": "Los martes corro en el parque antes de entrar a trabajar.", "blanked": "Los martes ____ en el parque antes de entrar a trabajar.", "subject": "yo"},
-        {"full": "¿Todavía corres con tu vecino los sábados?", "blanked": "¿Todavía ____ con tu vecino los sábados?", "subject": "tú"},
-        {"full": "Mi prima corre por el malecón al atardecer.", "blanked": "Mi prima ____ por el malecón al atardecer.", "subject": "ella"},
-        {"full": "Cuando hace calor, corremos temprano.", "blanked": "Cuando hace calor, ____ temprano.", "subject": "nosotros"},
-        {"full": "¿Ustedes corren aquí todos los domingos?", "blanked": "¿Ustedes ____ aquí todos los domingos?", "subject": "Uds."}
+        {"full": "Los martes corro en el parque antes de entrar a trabajar.", "english": "I run in the park on Tuesdays before I go to work.", "blanked": "Los martes ____ en el parque antes de entrar a trabajar.", "subject": "yo"},
+        {"full": "¿Todavía corres con tu vecino los sábados?", "english": "Do you still run with your neighbor on Saturdays?", "blanked": "¿Todavía ____ con tu vecino los sábados?", "subject": "tú"},
+        {"full": "Mi prima corre por el malecón al atardecer.", "english": "My cousin runs along the waterfront at sunset.", "blanked": "Mi prima ____ por el malecón al atardecer.", "subject": "ella"},
+        {"full": "Cuando hace calor, corremos temprano.", "english": "When it's hot, we run early.", "blanked": "Cuando hace calor, ____ temprano.", "subject": "nosotros"},
+        {"full": "¿Ustedes corren aquí todos los domingos?", "english": "You guys run here every Sunday?", "blanked": "¿Ustedes ____ aquí todos los domingos?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer corrí hasta la farmacia y llegué justo antes de que cerrara.", "blanked": "Ayer ____ hasta la farmacia y llegué justo antes de que cerrara.", "subject": "yo"},
-        {"full": "¿Cuántos kilómetros corriste el domingo?", "blanked": "¿Cuántos kilómetros ____ el domingo?", "subject": "tú"},
-        {"full": "Mi sobrino corrió detrás del balón hasta la otra portería.", "blanked": "Mi sobrino ____ detrás del balón hasta la otra portería.", "subject": "él"},
-        {"full": "Cuando empezó el aguacero, corrimos a refugiarnos en la tienda.", "blanked": "Cuando empezó el aguacero, ____ a refugiarnos en la tienda.", "subject": "nosotros"},
-        {"full": "Mis hermanas corrieron su primera carrera el mes pasado.", "blanked": "Mis hermanas ____ su primera carrera el mes pasado.", "subject": "ellas"}
+        {"full": "Ayer corrí hasta la farmacia y llegué justo antes de que cerrara.", "english": "I ran to the pharmacy yesterday and arrived just before it closed.", "blanked": "Ayer ____ hasta la farmacia y llegué justo antes de que cerrara.", "subject": "yo"},
+        {"full": "¿Cuántos kilómetros corriste el domingo?", "english": "How many kilometers did you run on Sunday?", "blanked": "¿Cuántos kilómetros ____ el domingo?", "subject": "tú"},
+        {"full": "Mi sobrino corrió detrás del balón hasta la otra portería.", "english": "My nephew ran after the ball to the other goal.", "blanked": "Mi sobrino ____ detrás del balón hasta la otra portería.", "subject": "él"},
+        {"full": "Cuando empezó el aguacero, corrimos a refugiarnos en la tienda.", "english": "When the downpour started, we ran to take refuge in the store.", "blanked": "Cuando empezó el aguacero, ____ a refugiarnos en la tienda.", "subject": "nosotros"},
+        {"full": "Mis hermanas corrieron su primera carrera el mes pasado.", "english": "My sisters ran their first race last month.", "blanked": "Mis hermanas ____ su primera carrera el mes pasado.", "subject": "ellas"}
       ],
       "imperfect": [
-        {"full": "De niño, corría descalzo por el patio de mi abuela.", "blanked": "De niño, ____ descalzo por el patio de mi abuela.", "subject": "yo"},
-        {"full": "¿Por dónde corrías cuando vivías en Puebla?", "blanked": "¿Por dónde ____ cuando vivías en Puebla?", "subject": "tú"},
-        {"full": "Mi mamá corría todas las mañanas antes de abrir su puesto.", "blanked": "Mi mamá ____ todas las mañanas antes de abrir su puesto.", "subject": "ella"},
-        {"full": "En la secundaria, corríamos alrededor de la cancha para calentar.", "blanked": "En la secundaria, ____ alrededor de la cancha para calentar.", "subject": "nosotros"},
-        {"full": "Mis primos corrían a la banqueta cada vez que oían al paletero.", "blanked": "Mis primos ____ a la banqueta cada vez que oían al paletero.", "subject": "ellos"}
+        {"full": "De niño, corría descalzo por el patio de mi abuela.", "english": "As a child, I ran barefoot through my grandmother's yard.", "blanked": "De niño, ____ descalzo por el patio de mi abuela.", "subject": "yo"},
+        {"full": "¿Por dónde corrías cuando vivías en Puebla?", "english": "Where did you use to run when you lived in Puebla?", "blanked": "¿Por dónde ____ cuando vivías en Puebla?", "subject": "tú"},
+        {"full": "Mi mamá corría todas las mañanas antes de abrir su puesto.", "english": "My mom used to run every morning before opening her stand.", "blanked": "Mi mamá ____ todas las mañanas antes de abrir su puesto.", "subject": "ella"},
+        {"full": "En la secundaria, corríamos alrededor de la cancha para calentar.", "english": "In middle school, we used to run around the court to warm up.", "blanked": "En la secundaria, ____ alrededor de la cancha para calentar.", "subject": "nosotros"},
+        {"full": "Mis primos corrían a la banqueta cada vez que oían al paletero.", "english": "My cousins would run to the sidewalk whenever they heard the ice pop vendor.", "blanked": "Mis primos ____ a la banqueta cada vez que oían al paletero.", "subject": "ellos"}
       ],
       "future": [
-        {"full": "Mañana correré cinco kilómetros antes del desayuno.", "blanked": "Mañana ____ cinco kilómetros antes del desayuno.", "subject": "yo"},
-        {"full": "¿Con quién correrás el próximo domingo?", "blanked": "¿Con quién ____ el próximo domingo?", "subject": "tú"},
-        {"full": "Mi hermano correrá el medio maratón de Guadalajara en febrero.", "blanked": "Mi hermano ____ el medio maratón de Guadalajara en febrero.", "subject": "él"},
-        {"full": "El sábado correremos por el bosque de Chapultepec.", "blanked": "El sábado ____ por el bosque de Chapultepec.", "subject": "nosotros"},
-        {"full": "Ustedes correrán en el primer grupo y saldrán a las siete.", "blanked": "Ustedes ____ en el primer grupo y saldrán a las siete.", "subject": "Uds."}
+        {"full": "Mañana correré cinco kilómetros antes del desayuno.", "english": "I'll run five kilometers before breakfast tomorrow.", "blanked": "Mañana ____ cinco kilómetros antes del desayuno.", "subject": "yo"},
+        {"full": "¿Con quién correrás el próximo domingo?", "english": "Who are you running with next Sunday?", "blanked": "¿Con quién ____ el próximo domingo?", "subject": "tú"},
+        {"full": "Mi hermano correrá el medio maratón de Guadalajara en febrero.", "english": "My brother will run the half marathon in Guadalajara in February.", "blanked": "Mi hermano ____ el medio maratón de Guadalajara en febrero.", "subject": "él"},
+        {"full": "El sábado correremos por el bosque de Chapultepec.", "english": "On Saturday we'll run through Chapultepec Park.", "blanked": "El sábado ____ por el bosque de Chapultepec.", "subject": "nosotros"},
+        {"full": "Ustedes correrán en el primer grupo y saldrán a las siete.", "english": "You'll run in the first group and leave at seven.", "blanked": "Ustedes ____ en el primer grupo y saldrán a las siete.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Yo correría más seguido si hubiera un parque cerca de mi casa.", "blanked": "Yo ____ más seguido si hubiera un parque cerca de mi casa.", "subject": "yo"},
-        {"full": "¿Tú correrías conmigo si me inscribiera a la carrera?", "blanked": "¿Tú ____ conmigo si me inscribiera a la carrera?", "subject": "tú"},
-        {"full": "Ana correría mañana si ya no le doliera la rodilla.", "blanked": "Ana ____ mañana si ya no le doliera la rodilla.", "subject": "ella"},
-        {"full": "Con un poco más de tiempo, correríamos otra vuelta.", "blanked": "Con un poco más de tiempo, ____ otra vuelta.", "subject": "nosotros"},
-        {"full": "Mis amigos correrían el maratón si pudieran entrenar juntos.", "blanked": "Mis amigos ____ el maratón si pudieran entrenar juntos.", "subject": "ellos"}
+        {"full": "Yo correría más seguido si hubiera un parque cerca de mi casa.", "english": "I'd run more often if there was a park near my house.", "blanked": "Yo ____ más seguido si hubiera un parque cerca de mi casa.", "subject": "yo"},
+        {"full": "¿Tú correrías conmigo si me inscribiera a la carrera?", "english": "Would you run with me if I signed up for the race?", "blanked": "¿Tú ____ conmigo si me inscribiera a la carrera?", "subject": "tú"},
+        {"full": "Ana correría mañana si ya no le doliera la rodilla.", "english": "Ana would run tomorrow if her knee stopped hurting.", "blanked": "Ana ____ mañana si ya no le doliera la rodilla.", "subject": "ella"},
+        {"full": "Con un poco más de tiempo, correríamos otra vuelta.", "english": "With a little more time, we'd run another lap.", "blanked": "Con un poco más de tiempo, ____ otra vuelta.", "subject": "nosotros"},
+        {"full": "Mis amigos correrían el maratón si pudieran entrenar juntos.", "english": "My friends would run the marathon if they could train together.", "blanked": "Mis amigos ____ el maratón si pudieran entrenar juntos.", "subject": "ellos"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi entrenador quiere que corra más despacio para que no me canse tan rápido.", "blanked": "Mi entrenador quiere que ____ más despacio para que no me canse tan rápido.", "subject": "yo"},
-        {"full": "Ojalá que corras conmigo el domingo.", "blanked": "Ojalá que ____ conmigo el domingo.", "subject": "tú"},
-        {"full": "Dudo que mi hermano corra hoy con este calor.", "blanked": "Dudo que mi hermano ____ hoy con este calor.", "subject": "él"},
-        {"full": "¿Te parece bien que corramos por la ciclopista mañana?", "blanked": "¿Te parece bien que ____ por la ciclopista mañana?", "subject": "nosotros"},
-        {"full": "Les pido que corran por el carril de la derecha, por favor.", "blanked": "Les pido que ____ por el carril de la derecha, por favor.", "subject": "Uds."}
+        {"full": "Mi entrenador quiere que corra más despacio para que no me canse tan rápido.", "english": "My coach wants me to run slower so I don't get tired so fast.", "blanked": "Mi entrenador quiere que ____ más despacio para que no me canse tan rápido.", "subject": "yo"},
+        {"full": "Ojalá que corras conmigo el domingo.", "english": "I hope you run with me on Sunday.", "blanked": "Ojalá que ____ conmigo el domingo.", "subject": "tú"},
+        {"full": "Dudo que mi hermano corra hoy con este calor.", "english": "I doubt my brother will run in this heat today.", "blanked": "Dudo que mi hermano ____ hoy con este calor.", "subject": "él"},
+        {"full": "¿Te parece bien que corramos por la ciclopista mañana?", "english": "Is it okay with you if we run along the bike path tomorrow?", "blanked": "¿Te parece bien que ____ por la ciclopista mañana?", "subject": "nosotros"},
+        {"full": "Les pido que corran por el carril de la derecha, por favor.", "english": "I ask you to run down the right lane, please.", "blanked": "Les pido que ____ por el carril de la derecha, por favor.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi fisioterapeuta me pidió que corriera en terreno plano durante las primeras semanas.", "blanked": "Mi fisioterapeuta me pidió que ____ en terreno plano durante las primeras semanas.", "subject": "yo"},
-        {"full": "Si corrieras conmigo, se me haría más fácil levantarme temprano.", "blanked": "Si ____ conmigo, se me haría más fácil levantarme temprano.", "subject": "tú"},
-        {"full": "A Laura le daba miedo que su hija corriera cerca de la alberca.", "blanked": "A Laura le daba miedo que su hija ____ cerca de la alberca.", "subject": "ella"},
-        {"full": "El profe nos pidió que corriéramos dos vueltas antes del partido.", "blanked": "El profe nos pidió que ____ dos vueltas antes del partido.", "subject": "nosotros"},
-        {"full": "La entrenadora esperaba que mis primas corrieran juntas hasta la meta.", "blanked": "La entrenadora esperaba que mis primas ____ juntas hasta la meta.", "subject": "ellas"}
+        {"full": "Mi fisioterapeuta me pidió que corriera en terreno plano durante las primeras semanas.", "english": "My physical therapist asked me to run on flat ground for the first few weeks.", "blanked": "Mi fisioterapeuta me pidió que ____ en terreno plano durante las primeras semanas.", "subject": "yo"},
+        {"full": "Si corrieras conmigo, se me haría más fácil levantarme temprano.", "english": "If you ran with me, it would make it easier for me to get up early.", "blanked": "Si ____ conmigo, se me haría más fácil levantarme temprano.", "subject": "tú"},
+        {"full": "A Laura le daba miedo que su hija corriera cerca de la alberca.", "english": "Laura was afraid her daughter would run near the pool.", "blanked": "A Laura le daba miedo que su hija ____ cerca de la alberca.", "subject": "ella"},
+        {"full": "El profe nos pidió que corriéramos dos vueltas antes del partido.", "english": "The teacher asked us to run two laps before the game.", "blanked": "El profe nos pidió que ____ dos vueltas antes del partido.", "subject": "nosotros"},
+        {"full": "La entrenadora esperaba que mis primas corrieran juntas hasta la meta.", "english": "The coach hoped my cousins would run together to the finish line.", "blanked": "La entrenadora esperaba que mis primas ____ juntas hasta la meta.", "subject": "ellas"}
       ]
     }
   }

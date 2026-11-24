@@ -1,5 +1,6 @@
 {
   "infinitive": "descansar",
+  "english": ["to rest", "to take a break", "to have a day off"],
   "conjugations": {
     "gerund": "descansando",
     "participle": "descansado",
@@ -61,26 +62,31 @@
     "gerundo": [
       {
         "full": "Estoy descansando tantito antes de hacer la cena.",
+        "english": "I'm taking a little break before making dinner.",
         "blanked": "Estoy ____ tantito antes de hacer la cena.",
         "subject": "yo"
       },
       {
         "full": "¿Sigues descansando en tu cuarto?",
+        "english": "Are you still resting in your room?",
         "blanked": "¿Sigues ____ en tu cuarto?",
         "subject": "tú"
       },
       {
         "full": "Mi abuelo está descansando en el patio.",
+        "english": "My grandfather is resting in the yard.",
         "blanked": "Mi abuelo está ____ en el patio.",
         "subject": "él"
       },
       {
         "full": "Estamos descansando a la sombra de un mezquite.",
+        "english": "We're resting in the shade of a mesquite tree.",
         "blanked": "Estamos ____ a la sombra de un mezquite.",
         "subject": "nosotros"
       },
       {
         "full": "Mis primas siguen descansando después del viaje.",
+        "english": "My cousins are still resting after the trip.",
         "blanked": "Mis primas siguen ____ después del viaje.",
         "subject": "ellas"
       }
@@ -88,26 +94,31 @@
     "participle": [
       {
         "full": "Esta semana no he descansado bien.",
+        "english": "I haven't had a good rest this week.",
         "blanked": "Esta semana no he ____ bien.",
         "subject": "yo"
       },
       {
         "full": "¿Has descansado algo desde que llegaste?",
+        "english": "Have you had any rest since you got here?",
         "blanked": "¿Has ____ algo desde que llegaste?",
         "subject": "tú"
       },
       {
         "full": "Mi hermana ya había descansado un rato cuando pasé por ella.",
+        "english": "My sister had already rested for a while when I picked her up.",
         "blanked": "Mi hermana ya había ____ un rato cuando pasé por ella.",
         "subject": "ella"
       },
       {
         "full": "Por fin hemos descansado después de la mudanza.",
+        "english": "We finally rested after the move.",
         "blanked": "Por fin hemos ____ después de la mudanza.",
         "subject": "nosotros"
       },
       {
         "full": "¿Ustedes han descansado lo suficiente para seguir manejando?",
+        "english": "Have you guys rested long enough to keep driving?",
         "blanked": "¿Ustedes han ____ lo suficiente para seguir manejando?",
         "subject": "Uds."
       }
@@ -116,26 +127,31 @@
       "present": [
         {
           "full": "Los lunes descanso porque trabajo todo el fin de semana.",
+          "english": "Mondays I rest because I work all weekend.",
           "blanked": "Los lunes ____ porque trabajo todo el fin de semana.",
           "subject": "yo"
         },
         {
           "full": "¿Descansas un rato cuando llegas de la chamba?",
+          "english": "Do you take a little break when you get home from work?",
           "blanked": "¿____ un rato cuando llegas de la chamba?",
           "subject": "tú"
         },
         {
           "full": "Mi papá siempre descansa después de comer.",
+          "english": "My dad always rests after lunch.",
           "blanked": "Mi papá siempre ____ después de comer.",
           "subject": "él"
         },
         {
           "full": "Los domingos descansamos en casa.",
+          "english": "On Sundays we rest at home.",
           "blanked": "Los domingos ____ en casa.",
           "subject": "nosotros"
         },
         {
           "full": "¿Ustedes descansan los domingos o les toca abrir el local?",
+          "english": "Do you all get Sundays off, or do you have to open the shop?",
           "blanked": "¿Ustedes ____ los domingos o les toca abrir el local?",
           "subject": "Uds."
         }
@@ -143,26 +159,31 @@
       "preterite": [
         {
           "full": "Ayer descansé un rato antes de salir al mandado.",
+          "english": "Yesterday I rested a while before I went out on the errand.",
           "blanked": "Ayer ____ un rato antes de salir al mandado.",
           "subject": "yo"
         },
         {
           "full": "¿Descansaste bien anoche con tanto ruido?",
+          "english": "Did you rest well last night with all that noise?",
           "blanked": "¿____ bien anoche con tanto ruido?",
           "subject": "tú"
         },
         {
           "full": "Mi hermana descansó toda la tarde después del turno de la mañana.",
+          "english": "My sister rested all afternoon after the morning shift.",
           "blanked": "Mi hermana ____ toda la tarde después del turno de la mañana.",
           "subject": "ella"
         },
         {
           "full": "Durante la caminata, descansamos diez minutos junto al arroyo.",
+          "english": "During the walk, we rested ten minutes by the stream.",
           "blanked": "Durante la caminata, ____ diez minutos junto al arroyo.",
           "subject": "nosotros"
         },
         {
           "full": "Los muchachos descansaron un rato antes del segundo partido.",
+          "english": "The boys rested a while before the second game.",
           "blanked": "Los muchachos ____ un rato antes del segundo partido.",
           "subject": "ellos"
         }
@@ -170,26 +191,31 @@
       "imperfect": [
         {
           "full": "Cuando trabajaba en el mercado, descansaba los martes.",
+          "english": "When I worked at the market, I used to take Tuesdays off.",
           "blanked": "Cuando trabajaba en el mercado, ____ los martes.",
           "subject": "yo"
         },
         {
           "full": "¿Dónde descansabas cuando te tocaba el turno de noche?",
+          "english": "Where did you rest when you had the night shift?",
           "blanked": "¿Dónde ____ cuando te tocaba el turno de noche?",
           "subject": "tú"
         },
         {
           "full": "Mi abuela descansaba en su mecedora todas las tardes.",
+          "english": "My grandma used to rest in her rocking chair every afternoon.",
           "blanked": "Mi abuela ____ en su mecedora todas las tardes.",
           "subject": "ella"
         },
         {
           "full": "Cuando íbamos al cerro, siempre descansábamos al llegar al mirador.",
+          "english": "When we went to the hill, we always rested when we arrived at the viewpoint.",
           "blanked": "Cuando íbamos al cerro, siempre ____ al llegar al mirador.",
           "subject": "nosotros"
         },
         {
           "full": "Mis vecinos descansaban en el patio cuando bajaba el sol.",
+          "english": "My neighbors used to rest in the yard as the sun went down.",
           "blanked": "Mis vecinos ____ en el patio cuando bajaba el sol.",
           "subject": "ellos"
         }
@@ -197,26 +223,31 @@
       "future": [
         {
           "full": "Esta noche descansaré en cuanto llegue a casa.",
+          "english": "Tonight I'll rest as soon as I get home.",
           "blanked": "Esta noche ____ en cuanto llegue a casa.",
           "subject": "yo"
         },
         {
           "full": "¿Qué día descansarás esta semana?",
+          "english": "What day will you rest this week?",
           "blanked": "¿Qué día ____ esta semana?",
           "subject": "tú"
         },
         {
           "full": "Mi hermano descansará mañana porque hoy le toca doblar turno.",
+          "english": "My brother will rest tomorrow because he's working a double shift today.",
           "blanked": "Mi hermano ____ mañana porque hoy le toca doblar turno.",
           "subject": "él"
         },
         {
           "full": "Después de la mudanza, descansaremos todo el domingo.",
+          "english": "After the move, we'll rest all Sunday.",
           "blanked": "Después de la mudanza, ____ todo el domingo.",
           "subject": "nosotros"
         },
         {
           "full": "Las jugadoras descansarán el lunes y volverán a entrenar el martes.",
+          "english": "The players will rest on Monday and return to training on Tuesday.",
           "blanked": "Las jugadoras ____ el lunes y volverán a entrenar el martes.",
           "subject": "ellas"
         }
@@ -224,26 +255,31 @@
       "conditional": [
         {
           "full": "Yo descansaría un rato si no tuviera que ir por los niños.",
+          "english": "I'd rest for a while if I didn't have to go pick up the kids.",
           "blanked": "Yo ____ un rato si no tuviera que ir por los niños.",
           "subject": "yo"
         },
         {
           "full": "¿Descansarías mejor si apagaras el celular antes de acostarte?",
+          "english": "Would you rest better if you turned off your cell phone before bedtime?",
           "blanked": "¿____ mejor si apagaras el celular antes de acostarte?",
           "subject": "tú"
         },
         {
           "full": "Mi mamá descansaría más si cerrara temprano la tienda.",
+          "english": "My mom would get more rest if she closed the store early.",
           "blanked": "Mi mamá ____ más si cerrara temprano la tienda.",
           "subject": "ella"
         },
         {
           "full": "Descansaríamos en la plaza si hubiera sombra.",
+          "english": "We'd rest in the plaza if there were any shade.",
           "blanked": "____ en la plaza si hubiera sombra.",
           "subject": "nosotros"
         },
         {
           "full": "Si el partido fuera mañana, los jugadores descansarían hoy.",
+          "english": "If the game were tomorrow, the players would rest today.",
           "blanked": "Si el partido fuera mañana, los jugadores ____ hoy.",
           "subject": "ellos"
         }
@@ -253,26 +289,31 @@
       "present": [
         {
           "full": "Mi mamá quiere que descanse antes de que vuelva al trabajo.",
+          "english": "My mom wants me to rest before I get back to work.",
           "blanked": "Mi mamá quiere que ____ antes de que vuelva al trabajo.",
           "subject": "yo"
         },
         {
           "full": "Ojalá descanses bien esta noche.",
+          "english": "I hope you get some rest tonight.",
           "blanked": "Ojalá ____ bien esta noche.",
           "subject": "tú"
         },
         {
           "full": "Es mejor que mi papá descanse un rato antes de manejar.",
+          "english": "It's best my dad rest a while before he drives.",
           "blanked": "Es mejor que mi papá ____ un rato antes de manejar.",
           "subject": "él"
         },
         {
           "full": "Conviene que descansemos aquí antes de seguir subiendo.",
+          "english": "We should rest here before we keep climbing.",
           "blanked": "Conviene que ____ aquí antes de seguir subiendo.",
           "subject": "nosotros"
         },
         {
           "full": "Dejé listo el cuarto para que ustedes descansen después del viaje.",
+          "english": "I got the room ready so you all can rest after the trip.",
           "blanked": "Dejé listo el cuarto para que ustedes ____ después del viaje.",
           "subject": "Uds."
         }
@@ -280,26 +321,31 @@
       "imperfect": [
         {
           "full": "Mi hermana quería que yo descansara mientras ella hacía la cena.",
+          "english": "My sister wanted me to rest while she was making dinner.",
           "blanked": "Mi hermana quería que yo ____ mientras ella hacía la cena.",
           "subject": "yo"
         },
         {
           "full": "Bajé el volumen de la tele para que descansaras.",
+          "english": "I turned down the TV so you could get some rest.",
           "blanked": "Bajé el volumen de la tele para que ____.",
           "subject": "tú"
         },
         {
           "full": "El entrenador le pidió a Laura que descansara el resto de la semana.",
+          "english": "Coach asked Laura to rest the rest of the week.",
           "blanked": "El entrenador le pidió a Laura que ____ el resto de la semana.",
           "subject": "ella"
         },
         {
           "full": "Si descansáramos un rato, podríamos terminar de pintar hoy.",
+          "english": "If we took a short break, we could finish painting today.",
           "blanked": "Si ____ un rato, podríamos terminar de pintar hoy.",
           "subject": "nosotros"
         },
         {
           "full": "Apagamos la música para que los vecinos descansaran.",
+          "english": "We turned off the music so the neighbors could rest.",
           "blanked": "Apagamos la música para que los vecinos ____.",
           "subject": "ellos"
         }

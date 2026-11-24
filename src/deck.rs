@@ -1,4 +1,4 @@
-use std::collections::BTreeMap;
+use std::{collections::BTreeMap, rc::Rc};
 
 use anyhow::{Context, Result, ensure};
 use clap::ValueEnum;
@@ -69,6 +69,8 @@ pub struct Card {
     pub answer: String,
     pub sentence: Option<String>,
     pub subject: Option<String>,
+    pub english: Rc<[String]>,
+    pub english_sentence: Option<String>,
 }
 
 #[derive(Deserialize)]
@@ -103,6 +105,7 @@ struct Example {
     full: String,
     blanked: String,
     subject: Option<String>,
+    english: String,
 }
 
 impl Example {
@@ -128,6 +131,7 @@ struct Examples {
 #[derive(Deserialize)]
 struct Verb {
     infinitive: String,
+    english: Vec<String>,
     conjugations: Conjugations,
     examples: Examples,
     pronominal_gerunds: Option<BTreeMap<String, String>>,
@@ -136,6 +140,7 @@ struct Verb {
 impl Verb {
     fn cards(&self) -> Result<Vec<Card>> {
         let mut cards = Vec::new();
+        let english: Rc<[String]> = self.english.clone().into();
         for form in FORMS {
             let verb = &self.infinitive;
             let label = form.label();
@@ -150,6 +155,8 @@ impl Verb {
                         answer: answer.clone(),
                         sentence: None,
                         subject: None,
+                        english: Rc::clone(&english),
+                        english_sentence: None,
                     });
                 }
                 self.examples.moods.get(mood, tense)?
@@ -176,6 +183,8 @@ impl Verb {
                             answer: answer.clone(),
                             sentence: None,
                             subject: None,
+                            english: Rc::clone(&english),
+                            english_sentence: None,
                         });
                     }
                 } else {
@@ -188,6 +197,8 @@ impl Verb {
                         answer: answer.clone(),
                         sentence: None,
                         subject: None,
+                        english: Rc::clone(&english),
+                        english_sentence: None,
                     });
                 }
                 examples
@@ -208,6 +219,8 @@ impl Verb {
                     answer: answer.to_owned(),
                     sentence: Some(example.full.clone()),
                     subject: example.subject.clone(),
+                    english: Rc::clone(&english),
+                    english_sentence: Some(example.english.clone()),
                 });
             }
         }

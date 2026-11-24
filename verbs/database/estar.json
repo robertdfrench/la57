@@ -1,5 +1,6 @@
 {
   "infinitive": "estar",
+  "english": ["to be (location, condition, or state)", "to be doing something (with a gerund)"],
   "conjugations": {
     "gerund": "estando",
     "participle": "estado",
@@ -61,26 +62,31 @@
     "gerundo": [
       {
         "full": "Aun estando de vacaciones, revisé el correo del trabajo.",
+        "english": "Even on vacation, I checked the work mail.",
         "blanked": "Aun ____ de vacaciones, revisé el correo del trabajo.",
         "subject": "yo"
       },
       {
         "full": "¿Cómo te enteraste del apagón estando fuera de la ciudad?",
+        "english": "How did you find out about the power outage while you were out of town?",
         "blanked": "¿Cómo te enteraste del apagón ____ fuera de la ciudad?",
         "subject": "tú"
       },
       {
         "full": "Mi hermana aprendió a hacer mole estando en Oaxaca.",
+        "english": "My sister learned to make mole while in Oaxaca.",
         "blanked": "Mi hermana aprendió a hacer mole ____ en Oaxaca.",
         "subject": "ella"
       },
       {
         "full": "Ya estando en el mercado, aprovechamos para comprar tortillas.",
+        "english": "While we were at the market, we went ahead and bought tortillas.",
         "blanked": "Ya ____ en el mercado, aprovechamos para comprar tortillas.",
         "subject": "nosotros"
       },
       {
         "full": "Mis vecinos se enteraron de la noticia estando en la fila de las tortillas.",
+        "english": "My neighbors heard the news while they were in line for tortillas.",
         "blanked": "Mis vecinos se enteraron de la noticia ____ en la fila de las tortillas.",
         "subject": "ellos"
       }
@@ -88,26 +94,31 @@
     "participle": [
       {
         "full": "Ultimamente he estado muy ocupado con la mudanza.",
+        "english": "I've been very busy with the move lately.",
         "blanked": "Ultimamente he ____ muy ocupado con la mudanza.",
         "subject": "yo"
       },
       {
         "full": "¿Has estado alguna vez en la Feria de San Marcos?",
+        "english": "Have you ever been to the San Marcos Fair?",
         "blanked": "¿Has ____ alguna vez en la Feria de San Marcos?",
         "subject": "tú"
       },
       {
         "full": "Mi abuelo ha estado de buen humor toda la semana.",
+        "english": "My grandfather's been in a good mood all week.",
         "blanked": "Mi abuelo ha ____ de buen humor toda la semana.",
         "subject": "él"
       },
       {
         "full": "Ya habíamos estado en ese balneario cuando éramos niños.",
+        "english": "We'd been to that swimming resort when we were kids.",
         "blanked": "Ya habíamos ____ en ese balneario cuando éramos niños.",
         "subject": "nosotros"
       },
       {
         "full": "¿Cuánto tiempo han estado ustedes aquí?",
+        "english": "How long have you been here?",
         "blanked": "¿Cuánto tiempo han ____ ustedes aquí?",
         "subject": "Uds."
       }
@@ -116,26 +127,31 @@
       "present": [
         {
           "full": "Ya estoy en la parada del camión.",
+          "english": "I'm already at the bus stop.",
           "blanked": "Ya ____ en la parada del camión.",
           "subject": "yo"
         },
         {
           "full": "¿A qué hora estás libre hoy?",
+          "english": "What time are you free today?",
           "blanked": "¿A qué hora ____ libre hoy?",
           "subject": "tú"
         },
         {
           "full": "Mi mamá está en el tianguis comprando fruta.",
+          "english": "My mom is buying fruit at the street market.",
           "blanked": "Mi mamá ____ en el tianguis comprando fruta.",
           "subject": "ella"
         },
         {
           "full": "Todavía estamos a tiempo de alcanzar la función.",
+          "english": "We still have time to catch the show.",
           "blanked": "Todavía ____ a tiempo de alcanzar la función.",
           "subject": "nosotros"
         },
         {
           "full": "¿Ustedes están listos para pedir?",
+          "english": "Are you ready to order?",
           "blanked": "¿Ustedes ____ listos para pedir?",
           "subject": "Uds."
         }
@@ -143,26 +159,31 @@
       "preterite": [
         {
           "full": "Ayer estuve en el taller toda la mañana.",
+          "english": "Yesterday I was in the workshop all morning.",
           "blanked": "Ayer ____ en el taller toda la mañana.",
           "subject": "yo"
         },
         {
           "full": "¿Cuánto tiempo estuviste en la fila?",
+          "english": "How long were you in line?",
           "blanked": "¿Cuánto tiempo ____ en la fila?",
           "subject": "tú"
         },
         {
           "full": "Mi hermano estuvo enfermo toda la semana pasada.",
+          "english": "My brother was sick all last week.",
           "blanked": "Mi hermano ____ enfermo toda la semana pasada.",
           "subject": "él"
         },
         {
           "full": "El domingo estuvimos en casa de mis abuelos.",
+          "english": "We were at my grandparents' house on Sunday.",
           "blanked": "El domingo ____ en casa de mis abuelos.",
           "subject": "nosotros"
         },
         {
           "full": "Mis primas estuvieron en Mérida durante las vacaciones.",
+          "english": "My cousins were in Mérida on vacation.",
           "blanked": "Mis primas ____ en Mérida durante las vacaciones.",
           "subject": "ellas"
         }
@@ -170,26 +191,31 @@
       "imperfect": [
         {
           "full": "Yo estaba en el camión cuando me llamaste.",
+          "english": "I was on the bus when you called me.",
           "blanked": "Yo ____ en el camión cuando me llamaste.",
           "subject": "yo"
         },
         {
           "full": "¿Dónde estabas cuando empezó a llover?",
+          "english": "Where were you when it started raining?",
           "blanked": "¿Dónde ____ cuando empezó a llover?",
           "subject": "tú"
         },
         {
           "full": "Mi tía estaba en la cocina preparando el desayuno.",
+          "english": "My aunt was in the kitchen making breakfast.",
           "blanked": "Mi tía ____ en la cocina preparando el desayuno.",
           "subject": "ella"
         },
         {
           "full": "Todavía estábamos en la sobremesa cuando llegaron.",
+          "english": "We were still at the table when they arrived.",
           "blanked": "Todavía ____ en la sobremesa cuando llegaron.",
           "subject": "nosotros"
         },
         {
           "full": "Los niños estaban en el patio jugando a las escondidas.",
+          "english": "The kids were in the yard playing hide-and-seek.",
           "blanked": "Los niños ____ en el patio jugando a las escondidas.",
           "subject": "ellos"
         }
@@ -197,26 +223,31 @@
       "future": [
         {
           "full": "Mañana estaré en casa después de las seis.",
+          "english": "I'll be home after six tomorrow.",
           "blanked": "Mañana ____ en casa después de las seis.",
           "subject": "yo"
         },
         {
           "full": "¿A qué hora estarás en la terminal?",
+          "english": "What time will you be at the terminal?",
           "blanked": "¿A qué hora ____ en la terminal?",
           "subject": "tú"
         },
         {
           "full": "Mi papá estará de guardia el sábado.",
+          "english": "My dad's on duty Saturday.",
           "blanked": "Mi papá ____ de guardia el sábado.",
           "subject": "él"
         },
         {
           "full": "Para las ocho ya estaremos en Guadalajara.",
+          "english": "By eight o'clock we'll be in Guadalajara.",
           "blanked": "Para las ocho ya ____ en Guadalajara.",
           "subject": "nosotros"
         },
         {
           "full": "¿Hasta qué día estarán ustedes en Puebla?",
+          "english": "What day are you all staying in Puebla until?",
           "blanked": "¿Hasta qué día ____ ustedes en Puebla?",
           "subject": "Uds."
         }
@@ -224,26 +255,31 @@
       "conditional": [
         {
           "full": "Yo estaría más tranquilo si me avisaras al llegar.",
+          "english": "I'd be more relaxed if you'd let me know when you got there.",
           "blanked": "Yo ____ más tranquilo si me avisaras al llegar.",
           "subject": "yo"
         },
         {
           "full": "¿Estarías dispuesto a cambiar tu turno conmigo?",
+          "english": "Would you be willing to swap shifts with me?",
           "blanked": "¿____ dispuesto a cambiar tu turno conmigo?",
           "subject": "tú"
         },
         {
           "full": "Mi hermana estaría aquí si no le tocara trabajar.",
+          "english": "My sister would be here if she didn't have to work.",
           "blanked": "Mi hermana ____ aquí si no le tocara trabajar.",
           "subject": "ella"
         },
         {
           "full": "Con menos tráfico, ya estaríamos en casa.",
+          "english": "With less traffic, we'd be home by now.",
           "blanked": "Con menos tráfico, ya ____ en casa.",
           "subject": "nosotros"
         },
         {
           "full": "Mis papás estarían de acuerdo si les explicaras el plan.",
+          "english": "My parents would agree if you explained the plan.",
           "blanked": "Mis papás ____ de acuerdo si les explicaras el plan.",
           "subject": "ellos"
         }
@@ -253,26 +289,31 @@
       "present": [
         {
           "full": "Mi mamá quiere que esté en casa antes de que anochezca.",
+          "english": "My mom wants me to be home before dark.",
           "blanked": "Mi mamá quiere que ____ en casa antes de que anochezca.",
           "subject": "yo"
         },
         {
           "full": "Avísame cuando estés en la entrada del metro.",
+          "english": "Let me know when you're at the subway entrance.",
           "blanked": "Avísame cuando ____ en la entrada del metro.",
           "subject": "tú"
         },
         {
           "full": "Ojalá que mi primo esté libre el domingo.",
+          "english": "I hope my cousin is free on Sunday.",
           "blanked": "Ojalá que mi primo ____ libre el domingo.",
           "subject": "él"
         },
         {
           "full": "Salgamos temprano para que estemos allá antes del mediodía.",
+          "english": "Let's leave early so we're there before noon.",
           "blanked": "Salgamos temprano para que ____ allá antes del mediodía.",
           "subject": "nosotros"
         },
         {
           "full": "Les pido que estén en la entrada a las siete, por favor.",
+          "english": "Please be at the entrance at seven.",
           "blanked": "Les pido que ____ en la entrada a las siete, por favor.",
           "subject": "Uds."
         }
@@ -280,26 +321,31 @@
       "imperfect": [
         {
           "full": "Mi hermana me pidió que estuviera pendiente del teléfono.",
+          "english": "My sister asked me to keep an eye on the phone.",
           "blanked": "Mi hermana me pidió que ____ pendiente del teléfono.",
           "subject": "yo"
         },
         {
           "full": "Si estuvieras aquí, podríamos ir por unos tacos.",
+          "english": "If you were here, we could go get some tacos.",
           "blanked": "Si ____ aquí, podríamos ir por unos tacos.",
           "subject": "tú"
         },
         {
           "full": "Me sorprendió que mi abuela estuviera despierta tan tarde.",
+          "english": "I was surprised my grandmother was up so late.",
           "blanked": "Me sorprendió que mi abuela ____ despierta tan tarde.",
           "subject": "ella"
         },
         {
           "full": "Nos pidieron que estuviéramos en la terminal media hora antes.",
+          "english": "We were asked to be in the terminal half an hour earlier.",
           "blanked": "Nos pidieron que ____ en la terminal media hora antes.",
           "subject": "nosotros"
         },
         {
           "full": "La directora pidió que los maestros estuvieran en el patio a las ocho.",
+          "english": "The principal asked the teachers to be in the yard at eight.",
           "blanked": "La directora pidió que los maestros ____ en el patio a las ocho.",
           "subject": "ellos"
         }

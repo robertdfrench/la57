@@ -133,6 +133,33 @@ impl App {
             Constraint::Length(1),
         ])
         .areas(frame.area());
+        let practice_area = if let Some(index) = self.current {
+            let columns = [Constraint::Percentage(60), Constraint::Percentage(40)];
+            let [practice, english] = if body.width >= 60 {
+                Layout::horizontal(columns).areas(body)
+            } else {
+                Layout::vertical(columns).areas(body)
+            };
+            let card = &self.deck[index];
+            let mut lines: Vec<_> = card
+                .english
+                .iter()
+                .map(|translation| Line::from(format!("• {translation}")))
+                .collect();
+            if let Some(sentence) = &card.english_sentence {
+                lines.push(Line::default());
+                lines.push(Line::from(sentence.as_str()));
+            }
+            frame.render_widget(
+                Paragraph::new(lines)
+                    .wrap(Wrap { trim: true })
+                    .block(Block::bordered().title(" English ")),
+                english,
+            );
+            practice
+        } else {
+            body
+        };
         let time = now();
         let mut due = 0;
         let mut correct = 0;
@@ -169,13 +196,20 @@ impl App {
                 Exercise::Nonfinite => "Gerund or participle",
                 Exercise::Sentence => "Fill in the blank",
             };
-            let mut lines = vec![Line::from(card.prompt.as_str()).bold(), Line::default()];
+            let mut letters = card.verb.chars();
+            let infinitive: String = letters
+                .next()
+                .into_iter()
+                .flat_map(char::to_uppercase)
+                .chain(letters)
+                .collect();
+            let mut lines = vec![
+                Line::styled(infinitive, Style::default().fg(Color::LightGreen).bold()),
+                Line::from(card.prompt.as_str()).bold(),
+                Line::default(),
+            ];
             if card.exercise == Exercise::Sentence {
-                let mut hint = format!(
-                    "Infinitive: {}   ·   Expected form: {}",
-                    card.verb,
-                    card.form.label().replace('-', " ")
-                );
+                let mut hint = format!("Expected form: {}", card.form.label().replace('-', " "));
                 if let Some(subject) = &card.subject {
                     hint.push_str(&format!("   ·   Subject: {subject}"));
                 }
@@ -226,7 +260,7 @@ impl App {
             Paragraph::new(lines)
                 .wrap(Wrap { trim: false })
                 .block(Block::bordered().title(format!(" {title} "))),
-            body,
+            practice_area,
         );
         frame.render_widget(Paragraph::new(controls).dim(), footer);
     }

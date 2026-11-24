@@ -1,5 +1,6 @@
 {
   "infinitive": "irse",
+  "english": ["to leave", "to go away", "to head out"],
   "conjugations": {
     "gerund": "yendo",
     "participle": "ido",
@@ -61,26 +62,31 @@
     "gerundo": [
       {
         "full": "Estoy yéndome a la oficina; nos vemos al rato.",
+        "english": "I'm heading out to the office. I'll see you later.",
         "blanked": "Estoy ____ a la oficina; nos vemos al rato.",
         "subject": "yo"
       },
       {
         "full": "¿Estás yéndote ya de la fiesta?",
+        "english": "Are you leaving the party already?",
         "blanked": "¿Estás ____ ya de la fiesta?",
         "subject": "tú"
       },
       {
         "full": "Mi hermano está yéndose temprano del trabajo.",
+        "english": "My brother's leaving work early.",
         "blanked": "Mi hermano está ____ temprano del trabajo.",
         "subject": "él"
       },
       {
         "full": "Estamos yéndonos en cuanto termine la película.",
+        "english": "We're leaving as soon as the movie is over.",
         "blanked": "Estamos ____ en cuanto termine la película.",
         "subject": "nosotros"
       },
       {
         "full": "Ustedes siguen yéndose antes de que acabe la reunión.",
+        "english": "You guys are still leaving before the meeting is over.",
         "blanked": "Ustedes siguen ____ antes de que acabe la reunión.",
         "subject": "Uds."
       }
@@ -88,26 +94,31 @@
     "participle": [
       {
         "full": "Me he ido de esa oficina porque encontré otro trabajo.",
+        "english": "I left that office because I found another job.",
         "blanked": "Me he ____ de esa oficina porque encontré otro trabajo.",
         "subject": "yo"
       },
       {
         "full": "¿Ya te has ido del mercado?",
+        "english": "Have you left the market yet?",
         "blanked": "¿Ya te has ____ del mercado?",
         "subject": "tú"
       },
       {
         "full": "Se ha ido a vivir a Guadalajara.",
+        "english": "He's gone to live in Guadalajara.",
         "blanked": "Se ha ____ a vivir a Guadalajara.",
         "subject": "él"
       },
       {
         "full": "Nos hemos ido temprano para evitar el tráfico.",
+        "english": "We've been leaving early to avoid traffic.",
         "blanked": "Nos hemos ____ temprano para evitar el tráfico.",
         "subject": "nosotros"
       },
       {
         "full": "Ustedes se han ido antes de la comida.",
+        "english": "You all have left before lunch.",
         "blanked": "Ustedes se han ____ antes de la comida.",
         "subject": "Uds."
       }
@@ -116,26 +127,31 @@
       "present": [
         {
           "full": "Yo me voy en camión al centro todos los días.",
+          "english": "I take the bus downtown every day.",
           "blanked": "Yo ____ en camión al centro todos los días.",
           "subject": "yo"
         },
         {
           "full": "¿Te vas a quedar a cenar con nosotros?",
+          "english": "Are you staying for dinner with us?",
           "blanked": "¿____ a quedar a cenar con nosotros?",
           "subject": "tú"
         },
         {
           "full": "Mi papá se va temprano al trabajo.",
+          "english": "My dad leaves early for work.",
           "blanked": "Mi papá ____ temprano al trabajo.",
           "subject": "él"
         },
         {
           "full": "Nos vamos a la playa el fin de semana.",
+          "english": "We're going to the beach for the weekend.",
           "blanked": "____ a la playa el fin de semana.",
           "subject": "nosotros"
         },
         {
           "full": "¿Ustedes se van después del partido?",
+          "english": "Are you all leaving after the game?",
           "blanked": "¿Ustedes ____ después del partido?",
           "subject": "Uds."
         }
@@ -143,26 +159,31 @@
       "preterite": [
         {
           "full": "Ayer me fui de la oficina a las seis.",
+          "english": "I left the office yesterday at six.",
           "blanked": "Ayer ____ de la oficina a las seis.",
           "subject": "yo"
         },
         {
           "full": "¿Te fuiste sin despedirte de tus amigos?",
+          "english": "Did you leave without saying goodbye to your friends?",
           "blanked": "¿____ sin despedirte de tus amigos?",
           "subject": "tú"
         },
         {
           "full": "Mi hermana se fue a Querétaro el lunes.",
+          "english": "My sister went to Querétaro on Monday.",
           "blanked": "Mi hermana ____ a Querétaro el lunes.",
           "subject": "ella"
         },
         {
           "full": "Nos fuimos antes de que empezara a llover.",
+          "english": "We left before it started raining.",
           "blanked": "____ antes de que empezara a llover.",
           "subject": "nosotros"
         },
         {
           "full": "Ustedes se fueron después de la comida.",
+          "english": "You guys left after lunch.",
           "blanked": "Ustedes ____ después de la comida.",
           "subject": "Uds."
         }
@@ -170,26 +191,31 @@
       "imperfect": [
         {
           "full": "De niño, me iba caminando a la escuela.",
+          "english": "As a kid, I used to walk to school.",
           "blanked": "De niño, ____ caminando a la escuela.",
           "subject": "yo"
         },
         {
           "full": "¿Te ibas de vacaciones con tus primos cada verano?",
+          "english": "Did you use to go on vacation with your cousins every summer?",
           "blanked": "¿____ de vacaciones con tus primos cada verano?",
           "subject": "tú"
         },
         {
           "full": "Mi abuelo se iba al mercado muy temprano.",
+          "english": "My grandpa used to head to the market very early.",
           "blanked": "Mi abuelo ____ al mercado muy temprano.",
           "subject": "él"
         },
         {
           "full": "Nos íbamos a casa cuando cerraba el parque.",
+          "english": "We used to head home when the park closed.",
           "blanked": "____ a casa cuando cerraba el parque.",
           "subject": "nosotros"
         },
         {
           "full": "Ustedes se iban juntos en el mismo coche.",
+          "english": "You all used to leave together in the same car.",
           "blanked": "Ustedes ____ juntos en el mismo coche.",
           "subject": "Uds."
         }
@@ -197,26 +223,31 @@
       "future": [
         {
           "full": "Mañana me iré temprano para alcanzar el primer camión.",
+          "english": "I'll leave early tomorrow to catch the first bus.",
           "blanked": "Mañana ____ temprano para alcanzar el primer camión.",
           "subject": "yo"
         },
         {
           "full": "¿Te irás a vivir a Monterrey el próximo año?",
+          "english": "Are you moving to Monterrey next year?",
           "blanked": "¿____ a vivir a Monterrey el próximo año?",
           "subject": "tú"
         },
         {
           "full": "Mi primo se irá de viaje en diciembre.",
+          "english": "My cousin is going on a trip in December.",
           "blanked": "Mi primo ____ de viaje en diciembre.",
           "subject": "él"
         },
         {
           "full": "Nos iremos en cuanto termine la junta.",
+          "english": "We'll leave as soon as the meeting is over.",
           "blanked": "____ en cuanto termine la junta.",
           "subject": "nosotros"
         },
         {
           "full": "Ustedes se irán por la carretera libre.",
+          "english": "You'll all take the toll-free highway.",
           "blanked": "Ustedes ____ por la carretera libre.",
           "subject": "Uds."
         }
@@ -224,26 +255,31 @@
       "conditional": [
         {
           "full": "Yo me iría contigo si tuviera tiempo.",
+          "english": "I'd go with you if I had time.",
           "blanked": "Yo ____ contigo si tuviera tiempo.",
           "subject": "yo"
         },
         {
           "full": "¿Te irías a vivir a otro estado por trabajo?",
+          "english": "Would you move to another state for work?",
           "blanked": "¿____ a vivir a otro estado por trabajo?",
           "subject": "tú"
         },
         {
           "full": "Mi hermana se iría de viaje si pudiera pedir vacaciones.",
+          "english": "My sister would go on a trip if she could take a vacation.",
           "blanked": "Mi hermana ____ de viaje si pudiera pedir vacaciones.",
           "subject": "ella"
         },
         {
           "full": "Nos iríamos en taxi si no pasara el último camión.",
+          "english": "We'd leave in a cab if the last bus didn't come.",
           "blanked": "____ en taxi si no pasara el último camión.",
           "subject": "nosotros"
         },
         {
           "full": "Ustedes se irían más temprano si no hubiera tanto tráfico.",
+          "english": "You guys would leave earlier if there wasn't so much traffic.",
           "blanked": "Ustedes ____ más temprano si no hubiera tanto tráfico.",
           "subject": "Uds."
         }
@@ -253,26 +289,31 @@
       "present": [
         {
           "full": "Espero que me vaya bien en la entrevista.",
+          "english": "I hope my interview goes well.",
           "blanked": "Espero que ____ bien en la entrevista.",
           "subject": "yo"
         },
         {
           "full": "Mi mamá quiere que te vayas antes de que anochezca.",
+          "english": "My mom wants you to leave before dark.",
           "blanked": "Mi mamá quiere que ____ antes de que anochezca.",
           "subject": "tú"
         },
         {
           "full": "Es mejor que mi hermano se vaya en taxi.",
+          "english": "My brother should take a cab.",
           "blanked": "Es mejor que mi hermano ____ en taxi.",
           "subject": "él"
         },
         {
           "full": "La maestra recomienda que nos vayamos por la entrada principal.",
+          "english": "The teacher recommends we leave through the main entrance.",
           "blanked": "La maestra recomienda que ____ por la entrada principal.",
           "subject": "nosotros"
         },
         {
           "full": "Les pido que se vayan con cuidado por la lluvia.",
+          "english": "Please be careful on your way out because of the rain.",
           "blanked": "Les pido que ____ con cuidado por la lluvia.",
           "subject": "Uds."
         }
@@ -280,26 +321,31 @@
       "imperfect": [
         {
           "full": "Mi papá quería que me fuera a dormir temprano.",
+          "english": "My dad wanted me to go to sleep early.",
           "blanked": "Mi papá quería que ____ a dormir temprano.",
           "subject": "yo"
         },
         {
           "full": "Te pedí que te fueras antes de que llegara el jefe.",
+          "english": "I asked you to leave before the boss came.",
           "blanked": "Te pedí que ____ antes de que llegara el jefe.",
           "subject": "tú"
         },
         {
           "full": "Mi mamá prefería que mi hermano se fuera en autobús.",
+          "english": "My mom preferred that my brother take the bus.",
           "blanked": "Mi mamá prefería que mi hermano ____ en autobús.",
           "subject": "él"
         },
         {
           "full": "Nos sugirieron que nos fuéramos por la salida de atrás.",
+          "english": "They suggested we go out the back way.",
           "blanked": "Nos sugirieron que ____ por la salida de atrás.",
           "subject": "nosotros"
         },
         {
           "full": "El entrenador pidió que ustedes se fueran directo a casa.",
+          "english": "The coach asked you all to go straight home.",
           "blanked": "El entrenador pidió que ustedes ____ directo a casa.",
           "subject": "Uds."
         }

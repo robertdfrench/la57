@@ -39,15 +39,17 @@ def validate(value, schema, definitions, field="root"):
     elif kind == "array":
         if not isinstance(value, list):
             raise ValueError(f"{field} must be an array")
-        minimum, maximum = schema["minItems"], schema["maxItems"]
-        if not minimum <= len(value) <= maximum:
-            raise ValueError(f"{field} must have between {minimum} and {maximum} items")
+        minimum, maximum = schema.get("minItems", 0), schema.get("maxItems")
+        if len(value) < minimum:
+            raise ValueError(f"{field} must have at least {minimum} items")
+        if maximum is not None and len(value) > maximum:
+            raise ValueError(f"{field} must have at most {maximum} items")
         for index, item in enumerate(value):
             validate(item, schema["items"], definitions, f"{field}[{index}]")
     elif kind == "string":
         minimum = schema.get("minLength", 0)
-        if not isinstance(value, str) or len(value) < minimum:
-            raise ValueError(f"{field} must be a string of at least {minimum} characters")
+        if not isinstance(value, str) or len(value.strip()) < minimum:
+            raise ValueError(f"{field} must be a string with at least {minimum} characters after trimming")
     else:
         raise ValueError(f"unsupported schema type {kind!r}")
 

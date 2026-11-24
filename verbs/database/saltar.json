@@ -1,5 +1,6 @@
 {
   "infinitive": "saltar",
+  "english": ["to jump", "to leap", "to skip or jump over"],
   "conjugations": {
     "gerund": "saltando",
     "participle": "saltado",
@@ -17,70 +18,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Estoy saltando la cuerda en el patio.", "blanked": "Estoy ____ la cuerda en el patio.", "subject": "yo"},
-      {"full": "¿Por qué estás saltando en la cama?", "blanked": "¿Por qué estás ____ en la cama?", "subject": "tú"},
-      {"full": "Mi sobrina sigue saltando en el brincolín.", "blanked": "Mi sobrina sigue ____ en el brincolín.", "subject": "ella"},
-      {"full": "Estamos saltando de una piedra a otra para cruzar el arroyo.", "blanked": "Estamos ____ de una piedra a otra para cruzar el arroyo.", "subject": "nosotros"},
-      {"full": "Mis primos andan saltando los charcos de la banqueta.", "blanked": "Mis primos andan ____ los charcos de la banqueta.", "subject": "ellos"}
+      {"full": "Estoy saltando la cuerda en el patio.", "english": "I'm jumping rope in the yard.", "blanked": "Estoy ____ la cuerda en el patio.", "subject": "yo"},
+      {"full": "¿Por qué estás saltando en la cama?", "english": "Why are you jumping on the bed?", "blanked": "¿Por qué estás ____ en la cama?", "subject": "tú"},
+      {"full": "Mi sobrina sigue saltando en el brincolín.", "english": "My niece is still jumping on the trampoline.", "blanked": "Mi sobrina sigue ____ en el brincolín.", "subject": "ella"},
+      {"full": "Estamos saltando de una piedra a otra para cruzar el arroyo.", "english": "We're jumping from one stone to another to cross the stream.", "blanked": "Estamos ____ de una piedra a otra para cruzar el arroyo.", "subject": "nosotros"},
+      {"full": "Mis primos andan saltando los charcos de la banqueta.", "english": "My cousins are jumping over puddles on the sidewalk.", "blanked": "Mis primos andan ____ los charcos de la banqueta.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Nunca he saltado desde un trampolín tan alto.", "blanked": "Nunca he ____ desde un trampolín tan alto.", "subject": "yo"},
-      {"full": "¿Alguna vez has saltado en paracaídas?", "blanked": "¿Alguna vez has ____ en paracaídas?", "subject": "tú"},
-      {"full": "El perro ya había saltado la reja cuando salí al patio.", "blanked": "El perro ya había ____ la reja cuando salí al patio.", "subject": "él"},
-      {"full": "Ya hemos saltado la cuerda diez minutos seguidos.", "blanked": "Ya hemos ____ la cuerda diez minutos seguidos.", "subject": "nosotros"},
-      {"full": "Las gimnastas ya habían saltado todos los obstáculos antes del descanso.", "blanked": "Las gimnastas ya habían ____ todos los obstáculos antes del descanso.", "subject": "ellas"}
+      {"full": "Nunca he saltado desde un trampolín tan alto.", "english": "I've never jumped from a diving board that high.", "blanked": "Nunca he ____ desde un trampolín tan alto.", "subject": "yo"},
+      {"full": "¿Alguna vez has saltado en paracaídas?", "english": "Have you ever parachuted?", "blanked": "¿Alguna vez has ____ en paracaídas?", "subject": "tú"},
+      {"full": "El perro ya había saltado la reja cuando salí al patio.", "english": "The dog had already jumped over the gate by the time I went out into the yard.", "blanked": "El perro ya había ____ la reja cuando salí al patio.", "subject": "él"},
+      {"full": "Ya hemos saltado la cuerda diez minutos seguidos.", "english": "We've already jumped rope for ten minutes straight.", "blanked": "Ya hemos ____ la cuerda diez minutos seguidos.", "subject": "nosotros"},
+      {"full": "Las gimnastas ya habían saltado todos los obstáculos antes del descanso.", "english": "The gymnasts had already jumped all the obstacles before the break.", "blanked": "Las gimnastas ya habían ____ todos los obstáculos antes del descanso.", "subject": "ellas"}
     ],
     "indicative": {
       "present": [
-        {"full": "Siempre salto la cuerda antes de entrenar.", "blanked": "Siempre ____ la cuerda antes de entrenar.", "subject": "yo"},
-        {"full": "¿Por qué saltas de ese lado de la alberca?", "blanked": "¿Por qué ____ de ese lado de la alberca?", "subject": "tú"},
-        {"full": "Mi gato salta al sillón en cuanto me siento.", "blanked": "Mi gato ____ al sillón en cuanto me siento.", "subject": "él"},
-        {"full": "En el calentamiento saltamos con los pies juntos.", "blanked": "En el calentamiento ____ con los pies juntos.", "subject": "nosotros"},
-        {"full": "¿Ustedes saltan la cuerda durante el recreo?", "blanked": "¿Ustedes ____ la cuerda durante el recreo?", "subject": "Uds."}
+        {"full": "Siempre salto la cuerda antes de entrenar.", "english": "I always jump rope before training.", "blanked": "Siempre ____ la cuerda antes de entrenar.", "subject": "yo"},
+        {"full": "¿Por qué saltas de ese lado de la alberca?", "english": "Why do you jump into the pool from that side?", "blanked": "¿Por qué ____ de ese lado de la alberca?", "subject": "tú"},
+        {"full": "Mi gato salta al sillón en cuanto me siento.", "english": "My cat jumps onto the armchair as soon as I sit down.", "blanked": "Mi gato ____ al sillón en cuanto me siento.", "subject": "él"},
+        {"full": "En el calentamiento saltamos con los pies juntos.", "english": "In the warm-up we jump with our feet together.", "blanked": "En el calentamiento ____ con los pies juntos.", "subject": "nosotros"},
+        {"full": "¿Ustedes saltan la cuerda durante el recreo?", "english": "Do you all jump rope at recess?", "blanked": "¿Ustedes ____ la cuerda durante el recreo?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer salté un charco y terminé con los tenis empapados.", "blanked": "Ayer ____ un charco y terminé con los tenis empapados.", "subject": "yo"},
-        {"full": "¿Desde dónde saltaste al agua?", "blanked": "¿Desde dónde ____ al agua?", "subject": "tú"},
-        {"full": "Mi hermana saltó de gusto cuando le dieron la noticia.", "blanked": "Mi hermana ____ de gusto cuando le dieron la noticia.", "subject": "ella"},
-        {"full": "En la clase de ayer saltamos con un pie.", "blanked": "En la clase de ayer ____ con un pie.", "subject": "nosotros"},
-        {"full": "Los niños saltaron al agua en cuanto abrió la alberca.", "blanked": "Los niños ____ al agua en cuanto abrió la alberca.", "subject": "ellos"}
+        {"full": "Ayer salté un charco y terminé con los tenis empapados.", "english": "I jumped over a puddle yesterday and ended up with soaked sneakers.", "blanked": "Ayer ____ un charco y terminé con los tenis empapados.", "subject": "yo"},
+        {"full": "¿Desde dónde saltaste al agua?", "english": "Where did you jump into the water?", "blanked": "¿Desde dónde ____ al agua?", "subject": "tú"},
+        {"full": "Mi hermana saltó de gusto cuando le dieron la noticia.", "english": "My sister jumped for joy when she heard the news.", "blanked": "Mi hermana ____ de gusto cuando le dieron la noticia.", "subject": "ella"},
+        {"full": "En la clase de ayer saltamos con un pie.", "english": "Yesterday in class we hopped on one foot.", "blanked": "En la clase de ayer ____ con un pie.", "subject": "nosotros"},
+        {"full": "Los niños saltaron al agua en cuanto abrió la alberca.", "english": "The kids jumped into the water as soon as the pool opened.", "blanked": "Los niños ____ al agua en cuanto abrió la alberca.", "subject": "ellos"}
       ],
       "imperfect": [
-        {"full": "De niña, saltaba la cuerda con mis vecinas.", "blanked": "De niña, ____ la cuerda con mis vecinas.", "subject": "yo"},
-        {"full": "Cuando eras chico, ¿también saltabas sobre los charcos?", "blanked": "Cuando eras chico, ¿también ____ sobre los charcos?", "subject": "tú"},
-        {"full": "Mi perro saltaba de gusto cada vez que me veía llegar.", "blanked": "Mi perro ____ de gusto cada vez que me veía llegar.", "subject": "él"},
-        {"full": "Antes saltábamos en el brincolín hasta que nos llamaban a comer.", "blanked": "Antes ____ en el brincolín hasta que nos llamaban a comer.", "subject": "nosotros"},
-        {"full": "Mis primas saltaban la cuerda después de la escuela.", "blanked": "Mis primas ____ la cuerda después de la escuela.", "subject": "ellas"}
+        {"full": "De niña, saltaba la cuerda con mis vecinas.", "english": "As a girl, I used to jump rope with my neighbors.", "blanked": "De niña, ____ la cuerda con mis vecinas.", "subject": "yo"},
+        {"full": "Cuando eras chico, ¿también saltabas sobre los charcos?", "english": "When you were a kid, did you jump over puddles, too?", "blanked": "Cuando eras chico, ¿también ____ sobre los charcos?", "subject": "tú"},
+        {"full": "Mi perro saltaba de gusto cada vez que me veía llegar.", "english": "My dog would jump for joy every time he saw me come home.", "blanked": "Mi perro ____ de gusto cada vez que me veía llegar.", "subject": "él"},
+        {"full": "Antes saltábamos en el brincolín hasta que nos llamaban a comer.", "english": "We used to jump on the trampoline until we were called in to eat.", "blanked": "Antes ____ en el brincolín hasta que nos llamaban a comer.", "subject": "nosotros"},
+        {"full": "Mis primas saltaban la cuerda después de la escuela.", "english": "My cousins used to jump rope after school.", "blanked": "Mis primas ____ la cuerda después de la escuela.", "subject": "ellas"}
       ],
       "future": [
-        {"full": "En mi próximo intento saltaré desde el trampolín bajo.", "blanked": "En mi próximo intento ____ desde el trampolín bajo.", "subject": "yo"},
-        {"full": "¿Saltarás primero o esperarás a que salte Ana?", "blanked": "¿____ primero o esperarás a que salte Ana?", "subject": "tú"},
-        {"full": "En la final, Mariana saltará después de su compañera.", "blanked": "En la final, Mariana ____ después de su compañera.", "subject": "ella"},
-        {"full": "Para la foto, saltaremos cuando el fotógrafo cuente hasta tres.", "blanked": "Para la foto, ____ cuando el fotógrafo cuente hasta tres.", "subject": "nosotros"},
-        {"full": "Ustedes saltarán por turnos cuando el entrenador les dé la señal.", "blanked": "Ustedes ____ por turnos cuando el entrenador les dé la señal.", "subject": "Uds."}
+        {"full": "En mi próximo intento saltaré desde el trampolín bajo.", "english": "On my next try I'll jump from the low diving board.", "blanked": "En mi próximo intento ____ desde el trampolín bajo.", "subject": "yo"},
+        {"full": "¿Saltarás primero o esperarás a que salte Ana?", "english": "Will you jump first or wait for Ana to jump?", "blanked": "¿____ primero o esperarás a que salte Ana?", "subject": "tú"},
+        {"full": "En la final, Mariana saltará después de su compañera.", "english": "In the final, Mariana will jump after her teammate.", "blanked": "En la final, Mariana ____ después de su compañera.", "subject": "ella"},
+        {"full": "Para la foto, saltaremos cuando el fotógrafo cuente hasta tres.", "english": "For the picture, we'll jump when the photographer counts to three.", "blanked": "Para la foto, ____ cuando el fotógrafo cuente hasta tres.", "subject": "nosotros"},
+        {"full": "Ustedes saltarán por turnos cuando el entrenador les dé la señal.", "english": "You all will take turns jumping when the coach gives you the signal.", "blanked": "Ustedes ____ por turnos cuando el entrenador les dé la señal.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Yo saltaría al agua si estuviera más calientita.", "blanked": "Yo ____ al agua si estuviera más calientita.", "subject": "yo"},
-        {"full": "¿Saltarías en paracaídas si te regalaran el boleto?", "blanked": "¿____ en paracaídas si te regalaran el boleto?", "subject": "tú"},
-        {"full": "Mi hermano saltaría más alto si practicara seguido.", "blanked": "Mi hermano ____ más alto si practicara seguido.", "subject": "él"},
-        {"full": "Nosotros saltaríamos la cuerda en el patio si dejara de llover.", "blanked": "Nosotros ____ la cuerda en el patio si dejara de llover.", "subject": "nosotros"},
-        {"full": "Mis sobrinas saltarían toda la tarde en el brincolín si las dejáramos.", "blanked": "Mis sobrinas ____ toda la tarde en el brincolín si las dejáramos.", "subject": "ellas"}
+        {"full": "Yo saltaría al agua si estuviera más calientita.", "english": "I'd jump into the water if it were a little warmer.", "blanked": "Yo ____ al agua si estuviera más calientita.", "subject": "yo"},
+        {"full": "¿Saltarías en paracaídas si te regalaran el boleto?", "english": "Would you go skydiving if someone gave you a ticket?", "blanked": "¿____ en paracaídas si te regalaran el boleto?", "subject": "tú"},
+        {"full": "Mi hermano saltaría más alto si practicara seguido.", "english": "My brother would jump higher if he practiced often.", "blanked": "Mi hermano ____ más alto si practicara seguido.", "subject": "él"},
+        {"full": "Nosotros saltaríamos la cuerda en el patio si dejara de llover.", "english": "We'd jump rope in the yard if it stopped raining.", "blanked": "Nosotros ____ la cuerda en el patio si dejara de llover.", "subject": "nosotros"},
+        {"full": "Mis sobrinas saltarían toda la tarde en el brincolín si las dejáramos.", "english": "My nieces would jump on the trampoline all afternoon if we let them.", "blanked": "Mis sobrinas ____ toda la tarde en el brincolín si las dejáramos.", "subject": "ellas"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "El entrenador quiere que yo salte con los pies juntos.", "blanked": "El entrenador quiere que yo ____ con los pies juntos.", "subject": "yo"},
-        {"full": "Prefiero que saltes cuando te toque.", "blanked": "Prefiero que ____ cuando te toque.", "subject": "tú"},
-        {"full": "Dudo que mi gato salte hasta ese estante.", "blanked": "Dudo que mi gato ____ hasta ese estante.", "subject": "él"},
-        {"full": "La maestra quiere que saltemos al ritmo de la música.", "blanked": "La maestra quiere que ____ al ritmo de la música.", "subject": "nosotros"},
-        {"full": "Antes de que ustedes salten al agua, voy a revisar la profundidad.", "blanked": "Antes de que ustedes ____ al agua, voy a revisar la profundidad.", "subject": "Uds."}
+        {"full": "El entrenador quiere que yo salte con los pies juntos.", "english": "Coach wants me to jump with my feet together.", "blanked": "El entrenador quiere que yo ____ con los pies juntos.", "subject": "yo"},
+        {"full": "Prefiero que saltes cuando te toque.", "english": "I'd rather you jump when it's your turn.", "blanked": "Prefiero que ____ cuando te toque.", "subject": "tú"},
+        {"full": "Dudo que mi gato salte hasta ese estante.", "english": "I doubt my cat will jump to that shelf.", "blanked": "Dudo que mi gato ____ hasta ese estante.", "subject": "él"},
+        {"full": "La maestra quiere que saltemos al ritmo de la música.", "english": "The teacher wants us to jump to the rhythm of music.", "blanked": "La maestra quiere que ____ al ritmo de la música.", "subject": "nosotros"},
+        {"full": "Antes de que ustedes salten al agua, voy a revisar la profundidad.", "english": "Before you guys jump in the water, I'm gonna check the depth.", "blanked": "Antes de que ustedes ____ al agua, voy a revisar la profundidad.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi papá quería que yo saltara la cuerda con mis primos.", "blanked": "Mi papá quería que yo ____ la cuerda con mis primos.", "subject": "yo"},
-        {"full": "Te pedí que saltaras cuando sonara el silbato.", "blanked": "Te pedí que ____ cuando sonara el silbato.", "subject": "tú"},
-        {"full": "A Lucía le daba miedo que su hija saltara desde el trampolín.", "blanked": "A Lucía le daba miedo que su hija ____ desde el trampolín.", "subject": "ella"},
-        {"full": "El fotógrafo nos pidió que saltáramos al mismo tiempo.", "blanked": "El fotógrafo nos pidió que ____ al mismo tiempo.", "subject": "nosotros"},
-        {"full": "La maestra les pidió a las niñas que saltaran de una en una.", "blanked": "La maestra les pidió a las niñas que ____ de una en una.", "subject": "ellas"}
+        {"full": "Mi papá quería que yo saltara la cuerda con mis primos.", "english": "My dad wanted me to jump rope with my cousins.", "blanked": "Mi papá quería que yo ____ la cuerda con mis primos.", "subject": "yo"},
+        {"full": "Te pedí que saltaras cuando sonara el silbato.", "english": "I asked you to jump when the whistle sounded.", "blanked": "Te pedí que ____ cuando sonara el silbato.", "subject": "tú"},
+        {"full": "A Lucía le daba miedo que su hija saltara desde el trampolín.", "english": "Lucía was afraid her daughter would jump from the diving board.", "blanked": "A Lucía le daba miedo que su hija ____ desde el trampolín.", "subject": "ella"},
+        {"full": "El fotógrafo nos pidió que saltáramos al mismo tiempo.", "english": "The photographer asked us to jump at the same time.", "blanked": "El fotógrafo nos pidió que ____ al mismo tiempo.", "subject": "nosotros"},
+        {"full": "La maestra les pidió a las niñas que saltaran de una en una.", "english": "The teacher asked the girls to jump one by one.", "blanked": "La maestra les pidió a las niñas que ____ de una en una.", "subject": "ellas"}
       ]
     }
   }

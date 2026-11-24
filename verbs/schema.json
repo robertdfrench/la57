@@ -5,6 +5,13 @@
     "infinitive": {
       "$ref": "#/$defs/nonemptyString"
     },
+    "english": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/nonemptyString"
+      },
+      "minItems": 1
+    },
     "conjugations": {
       "type": "object",
       "properties": {
@@ -132,6 +139,7 @@
   },
   "required": [
     "infinitive",
+    "english",
     "conjugations",
     "examples"
   ],
@@ -189,12 +197,16 @@
         "subject": {
           "type": "string",
           "enum": ["yo", "tú", "él", "ella", "Ud", "nosotros", "Uds.", "ellos", "ellas"]
+        },
+        "english": {
+          "$ref": "#/$defs/nonemptyString"
         }
       },
       "required": [
         "full",
         "blanked",
-        "subject"
+        "subject",
+        "english"
       ],
       "additionalProperties": false
     }

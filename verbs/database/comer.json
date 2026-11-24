@@ -1,5 +1,6 @@
 {
   "infinitive": "comer",
+  "english": ["to eat", "to have a meal", "to have lunch"],
   "conjugations": {
     "gerund": "comiendo",
     "participle": "comido",
@@ -17,70 +18,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full":"Estoy comiendo una tostada de tinga.","blanked":"Estoy ____ una tostada de tinga.","subject":"yo"},
-      {"full":"¿Sigues comiendo en el patio?","blanked":"¿Sigues ____ en el patio?","subject":"tú"},
-      {"full":"Mi prima está comiendo un elote en la plaza.","blanked":"Mi prima está ____ un elote en la plaza.","subject":"ella"},
-      {"full":"Estamos comiendo tacos al pastor en la esquina.","blanked":"Estamos ____ tacos al pastor en la esquina.","subject":"nosotros"},
-      {"full":"Mis hermanos estaban comiendo cuando se fue la luz.","blanked":"Mis hermanos estaban ____ cuando se fue la luz.","subject":"ellos"}
+      {"full":"Estoy comiendo una tostada de tinga.", "english": "I'm eating a chicken tinga tostada.","blanked":"Estoy ____ una tostada de tinga.","subject":"yo"},
+      {"full":"¿Sigues comiendo en el patio?", "english": "Are you still eating in the yard?","blanked":"¿Sigues ____ en el patio?","subject":"tú"},
+      {"full":"Mi prima está comiendo un elote en la plaza.", "english": "My cousin is eating corn on the cob in the plaza.","blanked":"Mi prima está ____ un elote en la plaza.","subject":"ella"},
+      {"full":"Estamos comiendo tacos al pastor en la esquina.", "english": "We're eating tacos al pastor on the corner.","blanked":"Estamos ____ tacos al pastor en la esquina.","subject":"nosotros"},
+      {"full":"Mis hermanos estaban comiendo cuando se fue la luz.", "english": "My brothers were eating when the power went out.","blanked":"Mis hermanos estaban ____ cuando se fue la luz.","subject":"ellos"}
     ],
     "participle": [
-      {"full":"Nunca he comido tamales de acelga.","blanked":"Nunca he ____ tamales de acelga.","subject":"yo"},
-      {"full":"¿Ya has comido en la fonda nueva?","blanked":"¿Ya has ____ en la fonda nueva?","subject":"tú"},
-      {"full":"Don Luis ya había comido cuando llegamos.","blanked":"Don Luis ya había ____ cuando llegamos.","subject":"él"},
-      {"full":"Hemos comido ahí varias veces desde que abrió.","blanked":"Hemos ____ ahí varias veces desde que abrió.","subject":"nosotros"},
-      {"full":"¿Ustedes ya habían comido antes de la junta?","blanked":"¿Ustedes ya habían ____ antes de la junta?","subject":"Uds."}
+      {"full":"Nunca he comido tamales de acelga.", "english": "I've never eaten chard tamales.","blanked":"Nunca he ____ tamales de acelga.","subject":"yo"},
+      {"full":"¿Ya has comido en la fonda nueva?", "english": "Have you eaten at the new little restaurant yet?","blanked":"¿Ya has ____ en la fonda nueva?","subject":"tú"},
+      {"full":"Don Luis ya había comido cuando llegamos.", "english": "Don Luis had already eaten when we arrived.","blanked":"Don Luis ya había ____ cuando llegamos.","subject":"él"},
+      {"full":"Hemos comido ahí varias veces desde que abrió.", "english": "We've eaten there several times since it opened.","blanked":"Hemos ____ ahí varias veces desde que abrió.","subject":"nosotros"},
+      {"full":"¿Ustedes ya habían comido antes de la junta?", "english": "Had you all eaten before the meeting?","blanked":"¿Ustedes ya habían ____ antes de la junta?","subject":"Uds."}
     ],
     "indicative": {
       "present": [
-        {"full":"Casi siempre como en casa entre semana.","blanked":"Casi siempre ____ en casa entre semana.","subject":"yo"},
-        {"full":"¿Con qué salsa comes tus quesadillas?","blanked":"¿Con qué salsa ____ tus quesadillas?","subject":"tú"},
-        {"full":"Mi abuelo come papaya todas las mañanas.","blanked":"Mi abuelo ____ papaya todas las mañanas.","subject":"él"},
-        {"full":"Los viernes comemos en el mercado.","blanked":"Los viernes ____ en el mercado.","subject":"nosotros"},
-        {"full":"¿A qué hora comen ustedes los domingos?","blanked":"¿A qué hora ____ ustedes los domingos?","subject":"Uds."}
+        {"full":"Casi siempre como en casa entre semana.", "english": "I almost always eat at home on weekdays.","blanked":"Casi siempre ____ en casa entre semana.","subject":"yo"},
+        {"full":"¿Con qué salsa comes tus quesadillas?", "english": "What salsa do you eat with your quesadillas?","blanked":"¿Con qué salsa ____ tus quesadillas?","subject":"tú"},
+        {"full":"Mi abuelo come papaya todas las mañanas.", "english": "My grandfather eats papaya every morning.","blanked":"Mi abuelo ____ papaya todas las mañanas.","subject":"él"},
+        {"full":"Los viernes comemos en el mercado.", "english": "Fridays we eat at the market.","blanked":"Los viernes ____ en el mercado.","subject":"nosotros"},
+        {"full":"¿A qué hora comen ustedes los domingos?", "english": "What time do you eat on Sundays?","blanked":"¿A qué hora ____ ustedes los domingos?","subject":"Uds."}
       ],
       "preterite": [
-        {"full":"Ayer comí un sope de frijoles en el mercado.","blanked":"Ayer ____ un sope de frijoles en el mercado.","subject":"yo"},
-        {"full":"¿Qué comiste después del partido?","blanked":"¿Qué ____ después del partido?","subject":"tú"},
-        {"full":"Mi hermana comió pozole en casa de su suegra.","blanked":"Mi hermana ____ pozole en casa de su suegra.","subject":"ella"},
-        {"full":"El sábado comimos birria con mis tíos.","blanked":"El sábado ____ birria con mis tíos.","subject":"nosotros"},
-        {"full":"¿Dónde comieron ustedes cuando fueron a Oaxaca?","blanked":"¿Dónde ____ ustedes cuando fueron a Oaxaca?","subject":"Uds."}
+        {"full":"Ayer comí un sope de frijoles en el mercado.", "english": "I had a bean sope at the market yesterday.","blanked":"Ayer ____ un sope de frijoles en el mercado.","subject":"yo"},
+        {"full":"¿Qué comiste después del partido?", "english": "What did you eat after the game?","blanked":"¿Qué ____ después del partido?","subject":"tú"},
+        {"full":"Mi hermana comió pozole en casa de su suegra.", "english": "My sister had pozole at her mother-in-law's house.","blanked":"Mi hermana ____ pozole en casa de su suegra.","subject":"ella"},
+        {"full":"El sábado comimos birria con mis tíos.", "english": "On Saturday we had birria with my aunt and uncle.","blanked":"El sábado ____ birria con mis tíos.","subject":"nosotros"},
+        {"full":"¿Dónde comieron ustedes cuando fueron a Oaxaca?", "english": "Where did you eat when you went to Oaxaca?","blanked":"¿Dónde ____ ustedes cuando fueron a Oaxaca?","subject":"Uds."}
       ],
       "imperfect": [
-        {"full":"De niña, yo comía arroz con leche en casa de mi abuela.","blanked":"De niña, yo ____ arroz con leche en casa de mi abuela.","subject":"yo"},
-        {"full":"¿También comías esquites al salir de la escuela?","blanked":"¿También ____ esquites al salir de la escuela?","subject":"tú"},
-        {"full":"Mi papá comía en esa fonda cuando trabajaba por aquí.","blanked":"Mi papá ____ en esa fonda cuando trabajaba por aquí.","subject":"él"},
-        {"full":"Antes comíamos en el patio cuando hacía calor.","blanked":"Antes ____ en el patio cuando hacía calor.","subject":"nosotros"},
-        {"full":"¿Ustedes comían en el comedor cuando trabajaban aquí?","blanked":"¿Ustedes ____ en el comedor cuando trabajaban aquí?","subject":"Uds."}
+        {"full":"De niña, yo comía arroz con leche en casa de mi abuela.", "english": "As a girl, I used to eat rice pudding at my grandma's.","blanked":"De niña, yo ____ arroz con leche en casa de mi abuela.","subject":"yo"},
+        {"full":"¿También comías esquites al salir de la escuela?", "english": "Did you also eat street corn in a cup after school?","blanked":"¿También ____ esquites al salir de la escuela?","subject":"tú"},
+        {"full":"Mi papá comía en esa fonda cuando trabajaba por aquí.", "english": "My dad used to eat at that little restaurant when he worked around here.","blanked":"Mi papá ____ en esa fonda cuando trabajaba por aquí.","subject":"él"},
+        {"full":"Antes comíamos en el patio cuando hacía calor.", "english": "We used to eat in the yard when it was hot.","blanked":"Antes ____ en el patio cuando hacía calor.","subject":"nosotros"},
+        {"full":"¿Ustedes comían en el comedor cuando trabajaban aquí?", "english": "Did you all eat in the cafeteria when you worked here?","blanked":"¿Ustedes ____ en el comedor cuando trabajaban aquí?","subject":"Uds."}
       ],
       "future": [
-        {"full":"Mañana comeré en casa de mi mamá.","blanked":"Mañana ____ en casa de mi mamá.","subject":"yo"},
-        {"full":"¿A qué hora comerás mañana?","blanked":"¿A qué hora ____ mañana?","subject":"tú"},
-        {"full":"Ana comerá con sus compañeras después del ensayo.","blanked":"Ana ____ con sus compañeras después del ensayo.","subject":"ella"},
-        {"full":"El domingo comeremos mole en casa de mi tía.","blanked":"El domingo ____ mole en casa de mi tía.","subject":"nosotros"},
-        {"full":"¿Ustedes comerán aquí después de la ceremonia?","blanked":"¿Ustedes ____ aquí después de la ceremonia?","subject":"Uds."}
+        {"full":"Mañana comeré en casa de mi mamá.", "english": "Tomorrow I'll eat at my mom's.","blanked":"Mañana ____ en casa de mi mamá.","subject":"yo"},
+        {"full":"¿A qué hora comerás mañana?", "english": "What time will you eat tomorrow?","blanked":"¿A qué hora ____ mañana?","subject":"tú"},
+        {"full":"Ana comerá con sus compañeras después del ensayo.", "english": "Ana will eat with her classmates after rehearsal.","blanked":"Ana ____ con sus compañeras después del ensayo.","subject":"ella"},
+        {"full":"El domingo comeremos mole en casa de mi tía.", "english": "Sunday we'll eat mole at my aunt's.","blanked":"El domingo ____ mole en casa de mi tía.","subject":"nosotros"},
+        {"full":"¿Ustedes comerán aquí después de la ceremonia?", "english": "Will you eat here after the ceremony?","blanked":"¿Ustedes ____ aquí después de la ceremonia?","subject":"Uds."}
       ],
       "conditional": [
-        {"full":"Yo comería nopales más seguido si supiera prepararlos.","blanked":"Yo ____ nopales más seguido si supiera prepararlos.","subject":"yo"},
-        {"full":"¿Tú comerías tacos de tripa si estuvieran bien doraditos?","blanked":"¿Tú ____ tacos de tripa si estuvieran bien doraditos?","subject":"tú"},
-        {"full":"Mi hermano comería aquí si hubiera tortillas recién hechas.","blanked":"Mi hermano ____ aquí si hubiera tortillas recién hechas.","subject":"él"},
-        {"full":"Con más tiempo, comeríamos en el mercado antes de salir.","blanked":"Con más tiempo, ____ en el mercado antes de salir.","subject":"nosotros"},
-        {"full":"¿Ustedes comerían en el patio si dejara de llover?","blanked":"¿Ustedes ____ en el patio si dejara de llover?","subject":"Uds."}
+        {"full":"Yo comería nopales más seguido si supiera prepararlos.", "english": "I'd eat cactus paddles more often if I knew how to prepare them.","blanked":"Yo ____ nopales más seguido si supiera prepararlos.","subject":"yo"},
+        {"full":"¿Tú comerías tacos de tripa si estuvieran bien doraditos?", "english": "Would you eat tripe tacos if they were nice and crispy?","blanked":"¿Tú ____ tacos de tripa si estuvieran bien doraditos?","subject":"tú"},
+        {"full":"Mi hermano comería aquí si hubiera tortillas recién hechas.", "english": "My brother would eat here if there were fresh tortillas.","blanked":"Mi hermano ____ aquí si hubiera tortillas recién hechas.","subject":"él"},
+        {"full":"Con más tiempo, comeríamos en el mercado antes de salir.", "english": "With more time, we'd eat at the market before we left.","blanked":"Con más tiempo, ____ en el mercado antes de salir.","subject":"nosotros"},
+        {"full":"¿Ustedes comerían en el patio si dejara de llover?", "english": "Would you eat in the yard if it stopped raining?","blanked":"¿Ustedes ____ en el patio si dejara de llover?","subject":"Uds."}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full":"Me guardaron una torta para que coma algo cuando llegue.","blanked":"Me guardaron una torta para que ____ algo cuando llegue.","subject":"yo"},
-        {"full":"Te dejé un plato para que comas antes de irte.","blanked":"Te dejé un plato para que ____ antes de irte.","subject":"tú"},
-        {"full":"Ojalá que Ana coma con nosotros el domingo.","blanked":"Ojalá que Ana ____ con nosotros el domingo.","subject":"ella"},
-        {"full":"Mi tía propone que comamos en su casa.","blanked":"Mi tía propone que ____ en su casa.","subject":"nosotros"},
-        {"full":"Les traje unas tortas para que ustedes coman en el camino.","blanked":"Les traje unas tortas para que ustedes ____ en el camino.","subject":"Uds."}
+        {"full":"Me guardaron una torta para que coma algo cuando llegue.", "english": "They saved me a sandwich so I'd have something to eat when I get there.","blanked":"Me guardaron una torta para que ____ algo cuando llegue.","subject":"yo"},
+        {"full":"Te dejé un plato para que comas antes de irte.", "english": "I left you a plate of food so you could eat before leaving.","blanked":"Te dejé un plato para que ____ antes de irte.","subject":"tú"},
+        {"full":"Ojalá que Ana coma con nosotros el domingo.", "english": "I hope Ana eats with us on Sunday.","blanked":"Ojalá que Ana ____ con nosotros el domingo.","subject":"ella"},
+        {"full":"Mi tía propone que comamos en su casa.", "english": "My aunt proposes we eat at her house.","blanked":"Mi tía propone que ____ en su casa.","subject":"nosotros"},
+        {"full":"Les traje unas tortas para que ustedes coman en el camino.", "english": "I brought you all some sandwiches to eat on the way.","blanked":"Les traje unas tortas para que ustedes ____ en el camino.","subject":"Uds."}
       ],
       "imperfect": [
-        {"full":"Mi abuela insistía en que yo comiera un poco más.","blanked":"Mi abuela insistía en que yo ____ un poco más.","subject":"yo"},
-        {"full":"Te dejé unos tamales para que comieras antes de salir.","blanked":"Te dejé unos tamales para que ____ antes de salir.","subject":"tú"},
-        {"full":"Mi papá quería que Luis comiera con nosotros.","blanked":"Mi papá quería que Luis ____ con nosotros.","subject":"él"},
-        {"full":"Si comiéramos más temprano, nos daría tiempo de ir al cine.","blanked":"Si ____ más temprano, nos daría tiempo de ir al cine.","subject":"nosotros"},
-        {"full":"Les aparté una mesa para que ustedes comieran juntos.","blanked":"Les aparté una mesa para que ustedes ____ juntos.","subject":"Uds."}
+        {"full":"Mi abuela insistía en que yo comiera un poco más.", "english": "My grandma insisted that I eat a little more.","blanked":"Mi abuela insistía en que yo ____ un poco más.","subject":"yo"},
+        {"full":"Te dejé unos tamales para que comieras antes de salir.", "english": "I left you some tamales to eat before you left.","blanked":"Te dejé unos tamales para que ____ antes de salir.","subject":"tú"},
+        {"full":"Mi papá quería que Luis comiera con nosotros.", "english": "My dad wanted Luis to eat with us.","blanked":"Mi papá quería que Luis ____ con nosotros.","subject":"él"},
+        {"full":"Si comiéramos más temprano, nos daría tiempo de ir al cine.", "english": "If we ate earlier, it would give us time to go to the movies.","blanked":"Si ____ más temprano, nos daría tiempo de ir al cine.","subject":"nosotros"},
+        {"full":"Les aparté una mesa para que ustedes comieran juntos.", "english": "I reserved a table so you all could eat together.","blanked":"Les aparté una mesa para que ustedes ____ juntos.","subject":"Uds."}
       ]
     }
   }

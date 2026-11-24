@@ -1,5 +1,6 @@
 {
   "infinitive": "acabar",
+  "english": ["to finish", "to end", "to use up", "to have just done something (acabar de)"],
   "conjugations": {
     "gerund": "acabando",
     "participle": "acabado",
@@ -59,70 +60,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Estoy acabando de lavar los trastes.", "blanked": "Estoy ____ de lavar los trastes.", "subject": "yo"},
-      {"full": "¿Ya estás acabando la tarea?", "blanked": "¿Ya estás ____ la tarea?", "subject": "tú"},
-      {"full": "Mi mamá está acabando de preparar el mole.", "blanked": "Mi mamá está ____ de preparar el mole.", "subject": "ella"},
-      {"full": "Todavía estamos acabando de pintar la sala.", "blanked": "Todavía estamos ____ de pintar la sala.", "subject": "nosotros"},
-      {"full": "Los muchachos están acabando de bajar las cajas de la camioneta.", "blanked": "Los muchachos están ____ de bajar las cajas de la camioneta.", "subject": "ellos"}
+      {"full": "Estoy acabando de lavar los trastes.", "english": "I'm finishing up the dishes.", "blanked": "Estoy ____ de lavar los trastes.", "subject": "yo"},
+      {"full": "¿Ya estás acabando la tarea?", "english": "Are you finishing your homework yet?", "blanked": "¿Ya estás ____ la tarea?", "subject": "tú"},
+      {"full": "Mi mamá está acabando de preparar el mole.", "english": "My mom's just finishing up the mole.", "blanked": "Mi mamá está ____ de preparar el mole.", "subject": "ella"},
+      {"full": "Todavía estamos acabando de pintar la sala.", "english": "We're still finishing up painting the room.", "blanked": "Todavía estamos ____ de pintar la sala.", "subject": "nosotros"},
+      {"full": "Los muchachos están acabando de bajar las cajas de la camioneta.", "english": "The guys are finishing unloading the boxes from the truck.", "blanked": "Los muchachos están ____ de bajar las cajas de la camioneta.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Todavía no he acabado de hacer la maleta.", "blanked": "Todavía no he ____ de hacer la maleta.", "subject": "yo"},
-      {"full": "Avísame cuando hayas acabado de usar la compu.", "blanked": "Avísame cuando hayas ____ de usar la compu.", "subject": "tú"},
-      {"full": "Mi hermano ya había acabado de desayunar cuando llegué.", "blanked": "Mi hermano ya había ____ de desayunar cuando llegué.", "subject": "él"},
-      {"full": "Para el viernes ya habremos acabado la mudanza.", "blanked": "Para el viernes ya habremos ____ la mudanza.", "subject": "nosotros"},
-      {"full": "¿Ustedes ya habían acabado de cenar cuando se fue la luz?", "blanked": "¿Ustedes ya habían ____ de cenar cuando se fue la luz?", "subject": "Uds."}
+      {"full": "Todavía no he acabado de hacer la maleta.", "english": "I'm not done packing yet.", "blanked": "Todavía no he ____ de hacer la maleta.", "subject": "yo"},
+      {"full": "Avísame cuando hayas acabado de usar la compu.", "english": "Let me know when you're done using the computer.", "blanked": "Avísame cuando hayas ____ de usar la compu.", "subject": "tú"},
+      {"full": "Mi hermano ya había acabado de desayunar cuando llegué.", "english": "My brother was done having breakfast when I got here.", "blanked": "Mi hermano ya había ____ de desayunar cuando llegué.", "subject": "él"},
+      {"full": "Para el viernes ya habremos acabado la mudanza.", "english": "By Friday we'll be done moving.", "blanked": "Para el viernes ya habremos ____ la mudanza.", "subject": "nosotros"},
+      {"full": "¿Ustedes ya habían acabado de cenar cuando se fue la luz?", "english": "Had you all already finished dinner when the power went out?", "blanked": "¿Ustedes ya habían ____ de cenar cuando se fue la luz?", "subject": "Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Te marco al rato, que acabo de llegar a la oficina.", "blanked": "Te marco al rato, que ____ de llegar a la oficina.", "subject": "yo"},
-        {"full": "¿A qué hora acabas de trabajar los viernes?", "blanked": "¿A qué hora ____ de trabajar los viernes?", "subject": "tú"},
-        {"full": "Mi papá siempre acaba el crucigrama antes del desayuno.", "blanked": "Mi papá siempre ____ el crucigrama antes del desayuno.", "subject": "él"},
-        {"full": "Los domingos acabamos de comer como a las cuatro.", "blanked": "Los domingos ____ de comer como a las cuatro.", "subject": "nosotros"},
-        {"full": "¿Ustedes acaban de llegar de Puebla?", "blanked": "¿Ustedes ____ de llegar de Puebla?", "subject": "Uds."}
+        {"full": "Te marco al rato, que acabo de llegar a la oficina.", "english": "I'll call you in a bit. I just got to the office.", "blanked": "Te marco al rato, que ____ de llegar a la oficina.", "subject": "yo"},
+        {"full": "¿A qué hora acabas de trabajar los viernes?", "english": "What time do you get off work on Fridays?", "blanked": "¿A qué hora ____ de trabajar los viernes?", "subject": "tú"},
+        {"full": "Mi papá siempre acaba el crucigrama antes del desayuno.", "english": "My dad always finishes the crossword before breakfast.", "blanked": "Mi papá siempre ____ el crucigrama antes del desayuno.", "subject": "él"},
+        {"full": "Los domingos acabamos de comer como a las cuatro.", "english": "On Sundays we finish eating around four.", "blanked": "Los domingos ____ de comer como a las cuatro.", "subject": "nosotros"},
+        {"full": "¿Ustedes acaban de llegar de Puebla?", "english": "You guys just got here from Puebla?", "blanked": "¿Ustedes ____ de llegar de Puebla?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Anoche acabé el libro que me prestaste.", "blanked": "Anoche ____ el libro que me prestaste.", "subject": "yo"},
-        {"full": "¿Ya acabaste de barrer el patio?", "blanked": "¿Ya ____ de barrer el patio?", "subject": "tú"},
-        {"full": "Mi hermana acabó la carrera en junio.", "blanked": "Mi hermana ____ la carrera en junio.", "subject": "ella"},
-        {"full": "Ayer acabamos de armar el librero.", "blanked": "Ayer ____ de armar el librero.", "subject": "nosotros"},
-        {"full": "Mis primos acabaron empapados por la lluvia.", "blanked": "Mis primos ____ empapados por la lluvia.", "subject": "ellos"}
+        {"full": "Anoche acabé el libro que me prestaste.", "english": "Last night I finished the book you lent me.", "blanked": "Anoche ____ el libro que me prestaste.", "subject": "yo"},
+        {"full": "¿Ya acabaste de barrer el patio?", "english": "Have you finished sweeping the patio yet?", "blanked": "¿Ya ____ de barrer el patio?", "subject": "tú"},
+        {"full": "Mi hermana acabó la carrera en junio.", "english": "My sister finished her degree in June.", "blanked": "Mi hermana ____ la carrera en junio.", "subject": "ella"},
+        {"full": "Ayer acabamos de armar el librero.", "english": "We finished putting the bookcase together yesterday.", "blanked": "Ayer ____ de armar el librero.", "subject": "nosotros"},
+        {"full": "Mis primos acabaron empapados por la lluvia.", "english": "My cousins ended up soaked in rain.", "blanked": "Mis primos ____ empapados por la lluvia.", "subject": "ellos"}
       ],
       "imperfect": [
-        {"full": "Cuando trabajaba en la fonda, acababa muerta de cansancio.", "blanked": "Cuando trabajaba en la fonda, ____ muerta de cansancio.", "subject": "yo"},
-        {"full": "Antes acababas la tarea en cuanto llegabas de la escuela.", "blanked": "Antes ____ la tarea en cuanto llegabas de la escuela.", "subject": "tú"},
-        {"full": "Mi abuela acababa de hacer las tortillas cuando llegábamos a comer.", "blanked": "Mi abuela ____ de hacer las tortillas cuando llegábamos a comer.", "subject": "ella"},
-        {"full": "En época de exámenes, acabábamos de estudiar a medianoche.", "blanked": "En época de exámenes, ____ de estudiar a medianoche.", "subject": "nosotros"},
-        {"full": "Mis tías siempre acababan platicando en la cocina.", "blanked": "Mis tías siempre ____ platicando en la cocina.", "subject": "ellas"}
+        {"full": "Cuando trabajaba en la fonda, acababa muerta de cansancio.", "english": "When I worked at the little restaurant, I ended up exhausted.", "blanked": "Cuando trabajaba en la fonda, ____ muerta de cansancio.", "subject": "yo"},
+        {"full": "Antes acababas la tarea en cuanto llegabas de la escuela.", "english": "You were done with the homework as soon as you got home from school.", "blanked": "Antes ____ la tarea en cuanto llegabas de la escuela.", "subject": "tú"},
+        {"full": "Mi abuela acababa de hacer las tortillas cuando llegábamos a comer.", "english": "My grandmother had just made the tortillas when we arrived to eat.", "blanked": "Mi abuela ____ de hacer las tortillas cuando llegábamos a comer.", "subject": "ella"},
+        {"full": "En época de exámenes, acabábamos de estudiar a medianoche.", "english": "During exams, we'd finish studying at midnight.", "blanked": "En época de exámenes, ____ de estudiar a medianoche.", "subject": "nosotros"},
+        {"full": "Mis tías siempre acababan platicando en la cocina.", "english": "My aunts always ended up talking in the kitchen.", "blanked": "Mis tías siempre ____ platicando en la cocina.", "subject": "ellas"}
       ],
       "future": [
-        {"full": "Mañana acabaré de coser el vestido.", "blanked": "Mañana ____ de coser el vestido.", "subject": "yo"},
-        {"full": "¿A qué hora acabarás de empacar?", "blanked": "¿A qué hora ____ de empacar?", "subject": "tú"},
-        {"full": "El plomero acabará de instalar el lavabo mañana.", "blanked": "El plomero ____ de instalar el lavabo mañana.", "subject": "él"},
-        {"full": "Con tu ayuda, acabaremos la mudanza antes del mediodía.", "blanked": "Con tu ayuda, ____ la mudanza antes del mediodía.", "subject": "nosotros"},
-        {"full": "Mis vecinas acabarán de pintar la barda el sábado.", "blanked": "Mis vecinas ____ de pintar la barda el sábado.", "subject": "ellas"}
+        {"full": "Mañana acabaré de coser el vestido.", "english": "Tomorrow I'll finish sewing the dress.", "blanked": "Mañana ____ de coser el vestido.", "subject": "yo"},
+        {"full": "¿A qué hora acabarás de empacar?", "english": "What time will you finish packing?", "blanked": "¿A qué hora ____ de empacar?", "subject": "tú"},
+        {"full": "El plomero acabará de instalar el lavabo mañana.", "english": "The plumber will finish installing the sink tomorrow.", "blanked": "El plomero ____ de instalar el lavabo mañana.", "subject": "él"},
+        {"full": "Con tu ayuda, acabaremos la mudanza antes del mediodía.", "english": "With your help, we'll finish the move by noon.", "blanked": "Con tu ayuda, ____ la mudanza antes del mediodía.", "subject": "nosotros"},
+        {"full": "Mis vecinas acabarán de pintar la barda el sábado.", "english": "My neighbors will finish painting the wall on Saturday.", "blanked": "Mis vecinas ____ de pintar la barda el sábado.", "subject": "ellas"}
       ],
       "conditional": [
-        {"full": "Con mejor luz, acabaría de bordar esto hoy mismo.", "blanked": "Con mejor luz, ____ de bordar esto hoy mismo.", "subject": "yo"},
-        {"full": "Si apagaras el celular, acabarías la tarea más rápido.", "blanked": "Si apagaras el celular, ____ la tarea más rápido.", "subject": "tú"},
-        {"full": "Ana dijo que acabaría el reporte antes de la junta.", "blanked": "Ana dijo que ____ el reporte antes de la junta.", "subject": "ella"},
-        {"full": "Si todos echaran la mano, acabaríamos antes de que oscureciera.", "blanked": "Si todos echaran la mano, ____ antes de que oscureciera.", "subject": "nosotros"},
-        {"full": "Ustedes acabarían más rápido si se repartieran el trabajo.", "blanked": "Ustedes ____ más rápido si se repartieran el trabajo.", "subject": "Uds."}
+        {"full": "Con mejor luz, acabaría de bordar esto hoy mismo.", "english": "With better light, I'd finish embroidering this today.", "blanked": "Con mejor luz, ____ de bordar esto hoy mismo.", "subject": "yo"},
+        {"full": "Si apagaras el celular, acabarías la tarea más rápido.", "english": "If you turned off your cell phone, you'd finish the task faster.", "blanked": "Si apagaras el celular, ____ la tarea más rápido.", "subject": "tú"},
+        {"full": "Ana dijo que acabaría el reporte antes de la junta.", "english": "Ana said she'd finish the report before the meeting.", "blanked": "Ana dijo que ____ el reporte antes de la junta.", "subject": "ella"},
+        {"full": "Si todos echaran la mano, acabaríamos antes de que oscureciera.", "english": "If everyone pitched in, we'd finish before dark.", "blanked": "Si todos echaran la mano, ____ antes de que oscureciera.", "subject": "nosotros"},
+        {"full": "Ustedes acabarían más rápido si se repartieran el trabajo.", "english": "You guys would finish faster if you shared the job.", "blanked": "Ustedes ____ más rápido si se repartieran el trabajo.", "subject": "Uds."}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "En cuanto acabe de lavar mi coche, te marco.", "blanked": "En cuanto ____ de lavar mi coche, te marco.", "subject": "yo"},
-        {"full": "Cuando acabes de comer, deja tu plato en el fregadero.", "blanked": "Cuando ____ de comer, deja tu plato en el fregadero.", "subject": "tú"},
-        {"full": "Ojalá que el mecánico acabe hoy con la reparación.", "blanked": "Ojalá que el mecánico ____ hoy con la reparación.", "subject": "él"},
-        {"full": "Vámonos por unos tacos cuando acabemos de limpiar.", "blanked": "Vámonos por unos tacos cuando ____ de limpiar.", "subject": "nosotros"},
-        {"full": "Cuando ustedes acaben de llenar el formato, entréguenlo en la ventanilla.", "blanked": "Cuando ustedes ____ de llenar el formato, entréguenlo en la ventanilla.", "subject": "Uds."}
+        {"full": "En cuanto acabe de lavar mi coche, te marco.", "english": "As soon as I finish washing my car, I'll call you.", "blanked": "En cuanto ____ de lavar mi coche, te marco.", "subject": "yo"},
+        {"full": "Cuando acabes de comer, deja tu plato en el fregadero.", "english": "When you're done eating, leave your plate in the sink.", "blanked": "Cuando ____ de comer, deja tu plato en el fregadero.", "subject": "tú"},
+        {"full": "Ojalá que el mecánico acabe hoy con la reparación.", "english": "I hope the mechanic finishes the repair today.", "blanked": "Ojalá que el mecánico ____ hoy con la reparación.", "subject": "él"},
+        {"full": "Vámonos por unos tacos cuando acabemos de limpiar.", "english": "Let's go get some tacos when we're done cleaning.", "blanked": "Vámonos por unos tacos cuando ____ de limpiar.", "subject": "nosotros"},
+        {"full": "Cuando ustedes acaben de llenar el formato, entréguenlo en la ventanilla.", "english": "When you all finish filling out the form, hand it in at the window.", "blanked": "Cuando ustedes ____ de llenar el formato, entréguenlo en la ventanilla.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi mamá me pidió que acabara de arreglar mi cuarto antes de salir.", "blanked": "Mi mamá me pidió que ____ de arreglar mi cuarto antes de salir.", "subject": "yo"},
-        {"full": "Te presté mi laptop para que acabaras el trabajo.", "blanked": "Te presté mi laptop para que ____ el trabajo.", "subject": "tú"},
-        {"full": "Esperamos a que Lupe acabara de atender a la clienta.", "blanked": "Esperamos a que Lupe ____ de atender a la clienta.", "subject": "ella"},
-        {"full": "Si acabáramos de comer ahorita, todavía alcanzaríamos la función de las seis.", "blanked": "Si ____ de comer ahorita, todavía alcanzaríamos la función de las seis.", "subject": "nosotros"},
-        {"full": "La maestra les dio cinco minutos más a los alumnos para que acabaran el examen.", "blanked": "La maestra les dio cinco minutos más a los alumnos para que ____ el examen.", "subject": "ellos"}
+        {"full": "Mi mamá me pidió que acabara de arreglar mi cuarto antes de salir.", "english": "My mom asked me to finish tidying my room before I went out.", "blanked": "Mi mamá me pidió que ____ de arreglar mi cuarto antes de salir.", "subject": "yo"},
+        {"full": "Te presté mi laptop para que acabaras el trabajo.", "english": "I lent you my laptop so you could finish the job.", "blanked": "Te presté mi laptop para que ____ el trabajo.", "subject": "tú"},
+        {"full": "Esperamos a que Lupe acabara de atender a la clienta.", "english": "We waited until Lupe finished helping the customer.", "blanked": "Esperamos a que Lupe ____ de atender a la clienta.", "subject": "ella"},
+        {"full": "Si acabáramos de comer ahorita, todavía alcanzaríamos la función de las seis.", "english": "If we finished eating right now, we'd still make the six o'clock show.", "blanked": "Si ____ de comer ahorita, todavía alcanzaríamos la función de las seis.", "subject": "nosotros"},
+        {"full": "La maestra les dio cinco minutos más a los alumnos para que acabaran el examen.", "english": "The teacher gave the students five more minutes to finish the exam.", "blanked": "La maestra les dio cinco minutos más a los alumnos para que ____ el examen.", "subject": "ellos"}
       ]
     }
   }
