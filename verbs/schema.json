@@ -172,10 +172,26 @@
     "examples": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/nonemptyString"
+        "$ref": "#/$defs/example"
       },
       "minItems": 5,
       "maxItems": 5
+    },
+    "example": {
+      "type": "object",
+      "properties": {
+        "full": {
+          "$ref": "#/$defs/nonemptyString"
+        },
+        "blanked": {
+          "$ref": "#/$defs/nonemptyString"
+        }
+      },
+      "required": [
+        "full",
+        "blanked"
+      ],
+      "additionalProperties": false
     }
   }
 }

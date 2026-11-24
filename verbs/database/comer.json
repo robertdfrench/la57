@@ -4,125 +4,83 @@
     "gerund": "comiendo",
     "participle": "comido",
     "indicative": {
-      "present": {
-        "yo": "como",
-        "tú": "comes",
-        "él": "come",
-        "nosotros": "comemos",
-        "Uds.": "comen"
-      },
-      "preterite": {
-        "yo": "comí",
-        "tú": "comiste",
-        "él": "comió",
-        "nosotros": "comimos",
-        "Uds.": "comieron"
-      },
-      "imperfect": {
-        "yo": "comía",
-        "tú": "comías",
-        "él": "comía",
-        "nosotros": "comíamos",
-        "Uds.": "comían"
-      },
-      "future": {
-        "yo": "comeré",
-        "tú": "comerás",
-        "él": "comerá",
-        "nosotros": "comeremos",
-        "Uds.": "comerán"
-      },
-      "conditional": {
-        "yo": "comería",
-        "tú": "comerías",
-        "él": "comería",
-        "nosotros": "comeríamos",
-        "Uds.": "comerían"
-      }
+      "present": {"yo": "como", "tú": "comes", "él": "come", "nosotros": "comemos", "Uds.": "comen"},
+      "preterite": {"yo": "comí", "tú": "comiste", "él": "comió", "nosotros": "comimos", "Uds.": "comieron"},
+      "imperfect": {"yo": "comía", "tú": "comías", "él": "comía", "nosotros": "comíamos", "Uds.": "comían"},
+      "future": {"yo": "comeré", "tú": "comerás", "él": "comerá", "nosotros": "comeremos", "Uds.": "comerán"},
+      "conditional": {"yo": "comería", "tú": "comerías", "él": "comería", "nosotros": "comeríamos", "Uds.": "comerían"}
     },
     "subjunctive": {
-      "present": {
-        "yo": "coma",
-        "tú": "comas",
-        "él": "coma",
-        "nosotros": "comamos",
-        "Uds.": "coman"
-      },
-      "imperfect": {
-        "yo": "comiera",
-        "tú": "comieras",
-        "él": "comiera",
-        "nosotros": "comiéramos",
-        "Uds.": "comieran"
-      }
+      "present": {"yo": "coma", "tú": "comas", "él": "coma", "nosotros": "comamos", "Uds.": "coman"},
+      "imperfect": {"yo": "comiera", "tú": "comieras", "él": "comiera", "nosotros": "comiéramos", "Uds.": "comieran"}
     }
   },
   "examples": {
     "gerundo": [
-      "Estoy comiendo una torta de milanesa.",
-      "¿Qué estás comiendo que huele tan rico?",
-      "Mi hermano está comiendo en la fonda de la esquina.",
-      "Estamos comiendo elotes en la plaza.",
-      "¿Todavía están comiendo o ya les traigo la cuenta?"
+      {"full": "Estoy comiendo una torta de milanesa.", "blanked": "Estoy ____ una torta de milanesa."},
+      {"full": "¿Estás comiendo o todavía no te sirven?", "blanked": "¿Estás ____ o todavía no te sirven?"},
+      {"full": "Mi papá sigue comiendo en el patio.", "blanked": "Mi papá sigue ____ en el patio."},
+      {"full": "Estamos comiendo tacos en el mercado.", "blanked": "Estamos ____ tacos en el mercado."},
+      {"full": "Los niños están comiendo mango con chile.", "blanked": "Los niños están ____ mango con chile."}
     ],
     "participle": [
-      "Nunca he comido tacos de canasta.",
-      "¿Ya has comido aquí alguna vez?",
-      "Mi papá ya había comido cuando le llevé el pozole.",
-      "Hemos comido muy rico en este mercado.",
-      "¿Ustedes ya habían comido cuando empezó la fiesta?"
+      {"full": "Nunca he comido huitlacoche.", "blanked": "Nunca he ____ huitlacoche."},
+      {"full": "¿Alguna vez has comido pescado a la talla?", "blanked": "¿Alguna vez has ____ pescado a la talla?"},
+      {"full": "Mi hermana ya había comido cuando llegué.", "blanked": "Mi hermana ya había ____ cuando llegué."},
+      {"full": "Hemos comido en esa fonda varias veces.", "blanked": "Hemos ____ en esa fonda varias veces."},
+      {"full": "¿Ustedes ya habían comido cuando empezó la fiesta?", "blanked": "¿Ustedes ya habían ____ cuando empezó la fiesta?"}
     ],
     "indicative": {
       "present": [
-        "Casi siempre como en casa.",
-        "¿Comes los tacos con toda la salsa?",
-        "Mi papá come chilaquiles los sábados.",
-        "Los domingos comemos con mi abuela.",
-        "¿Ustedes comen en el mercado los sábados?"
+        {"full": "Casi siempre como en casa.", "blanked": "Casi siempre ____ en casa."},
+        {"full": "¿Tú comes los tacos con cebolla?", "blanked": "¿Tú ____ los tacos con cebolla?"},
+        {"full": "Mi hermano come en la escuela.", "blanked": "Mi hermano ____ en la escuela."},
+        {"full": "Los domingos comemos en casa de mi abuela.", "blanked": "Los domingos ____ en casa de mi abuela."},
+        {"full": "¿A qué hora comen ustedes los sábados?", "blanked": "¿A qué hora ____ ustedes los sábados?"}
       ],
       "preterite": [
-        "Ayer comí una quesadilla de flor de calabaza.",
-        "¿Comiste pozole en la posada?",
-        "Luis comió dos tacos de suadero.",
-        "El domingo comimos barbacoa en el mercado.",
-        "¿Qué comieron ustedes después del partido?"
+        {"full": "Ayer comí un tamal de rajas.", "blanked": "Ayer ____ un tamal de rajas."},
+        {"full": "¿Qué comiste en el mercado?", "blanked": "¿Qué ____ en el mercado?"},
+        {"full": "Mi primo comió dos platos de pozole.", "blanked": "Mi primo ____ dos platos de pozole."},
+        {"full": "El sábado comimos barbacoa con mis tíos.", "blanked": "El sábado ____ barbacoa con mis tíos."},
+        {"full": "¿Ustedes comieron antes de salir?", "blanked": "¿Ustedes ____ antes de salir?"}
       ],
       "imperfect": [
-        "De niña, comía en casa de mi abuela después de la escuela.",
-        "¿También comías tamales en las posadas cuando eras chico?",
-        "Mi abuelo siempre comía frijoles de la olla con tortillas calientes.",
-        "Antes comíamos en esa fonda cada viernes.",
-        "¿Dónde comían ustedes cuando trabajaban en el centro?"
+        {"full": "De niño, comía sopa de fideo en casa de mi abuela.", "blanked": "De niño, ____ sopa de fideo en casa de mi abuela."},
+        {"full": "¿Con quién comías cuando trabajabas en el centro?", "blanked": "¿Con quién ____ cuando trabajabas en el centro?"},
+        {"full": "Mi papá siempre comía tortillas recién hechas.", "blanked": "Mi papá siempre ____ tortillas recién hechas."},
+        {"full": "Cuando vivíamos cerca, comíamos juntos los viernes.", "blanked": "Cuando vivíamos cerca, ____ juntos los viernes."},
+        {"full": "Mis primas comían esquites al salir de la escuela.", "blanked": "Mis primas ____ esquites al salir de la escuela."}
       ],
       "future": [
-        "Mañana comeré en casa porque salgo temprano del trabajo.",
-        "¿Comerás con nosotros después del partido?",
-        "Diego comerá con su abuela este domingo.",
-        "Comeremos en el mercado cuando lleguemos a Puebla.",
-        "¿A qué hora comerán ustedes el domingo?"
+        {"full": "Mañana comeré con mi mamá.", "blanked": "Mañana ____ con mi mamá."},
+        {"full": "¿Comerás aquí o te guardo algo para más tarde?", "blanked": "¿____ aquí o te guardo algo para más tarde?"},
+        {"full": "Ana comerá en la fonda después de su cita.", "blanked": "Ana ____ en la fonda después de su cita."},
+        {"full": "Si encontramos mesa, comeremos en el mercado.", "blanked": "Si encontramos mesa, ____ en el mercado."},
+        {"full": "Los invitados comerán mole después de la ceremonia.", "blanked": "Los invitados ____ mole después de la ceremonia."}
       ],
       "conditional": [
-        "Comería aquí todos los días si me quedara más cerca.",
-        "¿Comerías chapulines si te diera a probar unos?",
-        "Mi hermano comería enchiladas todos los días si pudiera.",
-        "Comeríamos en el patio si dejara de llover.",
-        "¿Qué comerían ustedes si se acabara el pozole?"
+        {"full": "Yo comería otro taco si todavía tuviera hambre.", "blanked": "Yo ____ otro taco si todavía tuviera hambre."},
+        {"full": "¿Comerías en ese puesto si te lo recomendara tu hermana?", "blanked": "¿____ en ese puesto si te lo recomendara tu hermana?"},
+        {"full": "Luis comería chilaquiles todos los días si pudiera.", "blanked": "Luis ____ chilaquiles todos los días si pudiera."},
+        {"full": "Si hubiera sombra, comeríamos en el patio.", "blanked": "Si hubiera sombra, ____ en el patio."},
+        {"full": "¿Ustedes comerían aquí si hubiera una mesa libre?", "blanked": "¿Ustedes ____ aquí si hubiera una mesa libre?"}
       ]
     },
     "subjunctive": {
       "present": [
-        "Mi mamá quiere que yo coma algo antes de salir.",
-        "Te guardé un tamal para que comas algo en el camino.",
-        "Ojalá Luis coma con nosotros hoy.",
-        "¿Qué tal si comemos en la fonda de la esquina?",
-        "Dejé unas tortas en el refri para que ustedes coman cuando lleguen."
+        {"full": "Mi mamá quiere que yo coma antes de salir.", "blanked": "Mi mamá quiere que yo ____ antes de salir."},
+        {"full": "Te traje fruta para que comas algo en el camino.", "blanked": "Te traje fruta para que ____ algo en el camino."},
+        {"full": "Ojalá que Mateo coma con nosotros hoy.", "blanked": "Ojalá que Mateo ____ con nosotros hoy."},
+        {"full": "Mi abuela prefiere que comamos en el patio.", "blanked": "Mi abuela prefiere que ____ en el patio."},
+        {"full": "Les guardé tamales para que coman cuando lleguen.", "blanked": "Les guardé tamales para que ____ cuando lleguen."}
       ],
       "imperfect": [
-        "Mi abuela siempre quería que yo comiera un poquito más.",
-        "Te traje una torta para que comieras algo antes del partido.",
-        "La maestra esperaba que Luis comiera su fruta durante el recreo.",
-        "Si comiéramos más temprano, nos daría tiempo de ir al cine.",
-        "Les preparé unos tacos para que ustedes comieran antes de salir."
+        {"full": "Mi tía quería que yo comiera con ella el domingo.", "blanked": "Mi tía quería que yo ____ con ella el domingo."},
+        {"full": "Te dejé una torta para que comieras antes del partido.", "blanked": "Te dejé una torta para que ____ antes del partido."},
+        {"full": "A Elena le sorprendió que su hijo comiera nopales.", "blanked": "A Elena le sorprendió que su hijo ____ nopales."},
+        {"full": "Si comiéramos más temprano, nos daría tiempo de ir al cine.", "blanked": "Si ____ más temprano, nos daría tiempo de ir al cine."},
+        {"full": "Mi abuela hizo quesadillas para que ustedes comieran algo antes del viaje.", "blanked": "Mi abuela hizo quesadillas para que ustedes ____ algo antes del viaje."}
       ]
     }
   }

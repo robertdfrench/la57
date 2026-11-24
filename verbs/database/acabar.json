@@ -4,125 +4,83 @@
     "gerund": "acabando",
     "participle": "acabado",
     "indicative": {
-      "present": {
-        "yo": "acabo",
-        "tú": "acabas",
-        "él": "acaba",
-        "nosotros": "acabamos",
-        "Uds.": "acaban"
-      },
-      "preterite": {
-        "yo": "acabé",
-        "tú": "acabaste",
-        "él": "acabó",
-        "nosotros": "acabamos",
-        "Uds.": "acabaron"
-      },
-      "imperfect": {
-        "yo": "acababa",
-        "tú": "acababas",
-        "él": "acababa",
-        "nosotros": "acabábamos",
-        "Uds.": "acababan"
-      },
-      "future": {
-        "yo": "acabaré",
-        "tú": "acabarás",
-        "él": "acabará",
-        "nosotros": "acabaremos",
-        "Uds.": "acabarán"
-      },
-      "conditional": {
-        "yo": "acabaría",
-        "tú": "acabarías",
-        "él": "acabaría",
-        "nosotros": "acabaríamos",
-        "Uds.": "acabarían"
-      }
+      "present": {"yo": "acabo", "tú": "acabas", "él": "acaba", "nosotros": "acabamos", "Uds.": "acaban"},
+      "preterite": {"yo": "acabé", "tú": "acabaste", "él": "acabó", "nosotros": "acabamos", "Uds.": "acabaron"},
+      "imperfect": {"yo": "acababa", "tú": "acababas", "él": "acababa", "nosotros": "acabábamos", "Uds.": "acababan"},
+      "future": {"yo": "acabaré", "tú": "acabarás", "él": "acabará", "nosotros": "acabaremos", "Uds.": "acabarán"},
+      "conditional": {"yo": "acabaría", "tú": "acabarías", "él": "acabaría", "nosotros": "acabaríamos", "Uds.": "acabarían"}
     },
     "subjunctive": {
-      "present": {
-        "yo": "acabe",
-        "tú": "acabes",
-        "él": "acabe",
-        "nosotros": "acabemos",
-        "Uds.": "acaben"
-      },
-      "imperfect": {
-        "yo": "acabara",
-        "tú": "acabaras",
-        "él": "acabara",
-        "nosotros": "acabáramos",
-        "Uds.": "acabaran"
-      }
+      "present": {"yo": "acabe", "tú": "acabes", "él": "acabe", "nosotros": "acabemos", "Uds.": "acaben"},
+      "imperfect": {"yo": "acabara", "tú": "acabaras", "él": "acabara", "nosotros": "acabáramos", "Uds.": "acabaran"}
     }
   },
   "examples": {
     "gerundo": [
-      "Estoy acabando la tarea y ahorita bajo.",
-      "Mi mamá está acabando de hacer los tamales.",
-      "Ya estamos acabando de pintar la sala.",
-      "Los del puesto están acabando de recoger.",
-      "Me estoy acabando el café. Pídeme la cuenta, porfa."
+      {"full": "Estoy acabando de hacer la tarea.", "blanked": "Estoy ____ de hacer la tarea."},
+      {"full": "¿Sigues acabando el dibujo para la clase?", "blanked": "¿Sigues ____ el dibujo para la clase?"},
+      {"full": "Mi papá está acabando de lavar los trastes.", "blanked": "Mi papá está ____ de lavar los trastes."},
+      {"full": "Ya estamos acabando de envolver los regalos.", "blanked": "Ya estamos ____ de envolver los regalos."},
+      {"full": "Los albañiles están acabando de pintar la fachada.", "blanked": "Los albañiles están ____ de pintar la fachada."}
     ],
     "participle": [
-      "Todavía no he acabado de lavar los trastes.",
-      "¿Ya has acabado de leer el libro que te presté?",
-      "Para cuando llegamos al mercado, ya se había acabado la barbacoa.",
-      "Apenas hemos acabado de acomodar las sillas.",
-      "Creí que ustedes ya habían acabado el trabajo."
+      {"full": "Todavía no he acabado de leer el libro.", "blanked": "Todavía no he ____ de leer el libro."},
+      {"full": "¿Ya has acabado de empacar?", "blanked": "¿Ya has ____ de empacar?"},
+      {"full": "Cuando llegué, el partido ya había acabado.", "blanked": "Cuando llegué, el partido ya había ____."},
+      {"full": "Aún no hemos acabado de armar el mueble.", "blanked": "Aún no hemos ____ de armar el mueble."},
+      {"full": "Avísenme cuando hayan acabado de copiar la receta.", "blanked": "Avísenme cuando hayan ____ de copiar la receta."}
     ],
     "indicative": {
       "present": [
-        "Acabo de llegar a la casa.",
-        "¿A qué hora acabas de trabajar los viernes?",
-        "El partido acaba a las nueve.",
-        "Siempre acabamos cenando en la taquería de la esquina.",
-        "¿Ustedes acaban temprano los sábados?"
+        {"full": "Acabo de llegar al mercado.", "blanked": "____ de llegar al mercado."},
+        {"full": "¿A qué hora acabas de trabajar los viernes?", "blanked": "¿A qué hora ____ de trabajar los viernes?"},
+        {"full": "La película acaba a las nueve.", "blanked": "La película ____ a las nueve."},
+        {"full": "Los domingos siempre acabamos cenando en casa de mi abuela.", "blanked": "Los domingos siempre ____ cenando en casa de mi abuela."},
+        {"full": "¿Ustedes a qué hora acaban de ensayar?", "blanked": "¿Ustedes a qué hora ____ de ensayar?"}
       ],
       "preterite": [
-        "Ayer acabé la tarea antes de cenar.",
-        "¿Acabaste de pagar la moto?",
-        "Se acabó el agua justo cuando iba a bañarme.",
-        "El domingo acabamos de pintar la cocina.",
-        "¿A qué hora acabaron de recoger después de la posada?"
+        {"full": "Ayer acabé el reporte antes de la comida.", "blanked": "Ayer ____ el reporte antes de la comida."},
+        {"full": "¿Ya acabaste de barrer el patio?", "blanked": "¿Ya ____ de barrer el patio?"},
+        {"full": "El concierto acabó casi a medianoche.", "blanked": "El concierto ____ casi a medianoche."},
+        {"full": "Anoche acabamos de armar la piñata.", "blanked": "Anoche ____ de armar la piñata."},
+        {"full": "Mis primos acabaron todos los tamales en la posada.", "blanked": "Mis primos ____ todos los tamales en la posada."}
       ],
       "imperfect": [
-        "De niño, siempre me acababa la sopa antes que mis hermanos.",
-        "Antes acababas la tarea en el camión de regreso a casa.",
-        "La fonda cerraba cuando se acababa el guisado del día.",
-        "En vacaciones, siempre acabábamos jugando lotería con mi abuela.",
-        "Antes ustedes acababan el turno a las seis, ¿verdad?"
+        {"full": "En la prepa, siempre acababa la tarea antes de cenar.", "blanked": "En la prepa, siempre ____ la tarea antes de cenar."},
+        {"full": "Antes acababas de trabajar a las seis.", "blanked": "Antes ____ de trabajar a las seis."},
+        {"full": "Mi abuela siempre acababa de hacer las tortillas antes de que llegáramos.", "blanked": "Mi abuela siempre ____ de hacer las tortillas antes de que llegáramos."},
+        {"full": "De niños, siempre acabábamos jugando futbol en la calle.", "blanked": "De niños, siempre ____ jugando futbol en la calle."},
+        {"full": "Las juntas de los lunes acababan después de las ocho.", "blanked": "Las juntas de los lunes ____ después de las ocho."}
       ],
       "future": [
-        "Acabaré el trabajo antes del viernes.",
-        "¿Acabarás de arreglar la bici para el domingo?",
-        "La función acabará después de las diez.",
-        "Si todos ayudamos, acabaremos de limpiar antes de comer.",
-        "¿A qué hora acabarán ustedes de instalar las ventanas?"
+        {"full": "Acabaré el trabajo antes del viernes.", "blanked": "____ el trabajo antes del viernes."},
+        {"full": "Con ese ritmo, acabarás el rompecabezas hoy mismo.", "blanked": "Con ese ritmo, ____ el rompecabezas hoy mismo."},
+        {"full": "La obra acabará a finales de mes.", "blanked": "La obra ____ a finales de mes."},
+        {"full": "Mañana acabaremos de pintar la cocina.", "blanked": "Mañana ____ de pintar la cocina."},
+        {"full": "Si siguen así, acabarán de llenar las cajas antes de comer.", "blanked": "Si siguen así, ____ de llenar las cajas antes de comer."}
       ],
       "conditional": [
-        "Acabaría más rápido si alguien me echara la mano.",
-        "Con otra olla, acabarías de cocer los tamales más temprano.",
-        "A este paso, la película acabaría a medianoche si pusieran todos los cortos.",
-        "Acabaríamos antes de las seis si empezáramos ahorita.",
-        "Ustedes acabarían el mural hoy si dejara de llover."
+        {"full": "Acabaría el bordado hoy si tuviera más hilo.", "blanked": "____ el bordado hoy si tuviera más hilo."},
+        {"full": "¿Acabarías el pedido hoy si te echara la mano?", "blanked": "¿____ el pedido hoy si te echara la mano?"},
+        {"full": "El partido acabaría antes de las diez si empezara a tiempo.", "blanked": "El partido ____ antes de las diez si empezara a tiempo."},
+        {"full": "Con otra brocha, acabaríamos de pintar el cuarto más rápido.", "blanked": "Con otra brocha, ____ de pintar el cuarto más rápido."},
+        {"full": "Si tuvieran una licuadora más grande, acabarían de preparar la salsa en la mitad del tiempo.", "blanked": "Si tuvieran una licuadora más grande, ____ de preparar la salsa en la mitad del tiempo."}
       ]
     },
     "subjunctive": {
       "present": [
-        "Mi mamá quiere que acabe la tarea antes de salir.",
-        "Avísame cuando acabes de lavar los trastes.",
-        "Ojalá no se acabe el gas mientras se cuecen los frijoles.",
-        "En cuanto acabemos de comer, nos vamos al mercado.",
-        "Les guardo unos tacos para cuando acaben el turno."
+        {"full": "Mi jefa quiere que acabe el informe antes de irme.", "blanked": "Mi jefa quiere que ____ el informe antes de irme."},
+        {"full": "Avísame cuando acabes de lavar los trastes.", "blanked": "Avísame cuando ____ de lavar los trastes."},
+        {"full": "Ojalá que la junta acabe temprano.", "blanked": "Ojalá que la junta ____ temprano."},
+        {"full": "En cuanto acabemos de comer, nos vamos al tianguis.", "blanked": "En cuanto ____ de comer, nos vamos al tianguis."},
+        {"full": "Quédense en el salón hasta que acaben el examen.", "blanked": "Quédense en el salón hasta que ____ el examen."}
       ],
       "imperfect": [
-        "Mi mamá me pidió que acabara de tender la ropa antes de salir.",
-        "Te llamé para que acabaras el trabajo antes de que cerrara la oficina.",
-        "Llegamos temprano al mercado antes de que se acabara la barbacoa.",
-        "Mi papá quería que acabáramos de comer antes de ir a la feria.",
-        "Les dejé la llave para que cerraran cuando acabaran de limpiar."
+        {"full": "Mi mamá quería que acabara la tarea antes de salir a jugar.", "blanked": "Mi mamá quería que ____ la tarea antes de salir a jugar."},
+        {"full": "Te traje otra brocha para que acabaras de pintar la puerta.", "blanked": "Te traje otra brocha para que ____ de pintar la puerta."},
+        {"full": "Nos fuimos antes de que acabara la película.", "blanked": "Nos fuimos antes de que ____ la película."},
+        {"full": "Si acabáramos el trabajo hoy, mañana podríamos descansar.", "blanked": "Si ____ el trabajo hoy, mañana podríamos descansar."},
+        {"full": "La maestra les dio diez minutos más para que acabaran el examen.", "blanked": "La maestra les dio diez minutos más para que ____ el examen."}
       ]
     }
   }

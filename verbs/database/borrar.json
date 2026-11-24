@@ -59,70 +59,205 @@
   },
   "examples": {
     "gerundo": [
-      "Estoy borrando las fotos repetidas del celular.",
-      "Mi sobrino está borrando las rayas de lápiz de su cuaderno.",
-      "Seguimos borrando nombres duplicados de la lista de invitados.",
-      "La maestra estaba borrando el pizarrón cuando sonó el timbre.",
-      "Mis papás andan borrando aplicaciones que ya no usan."
+      {
+        "full": "Estoy borrando las capturas de pantalla que ya no necesito.",
+        "blanked": "Estoy ____ las capturas de pantalla que ya no necesito."
+      },
+      {
+        "full": "¿Sigues borrando fotos para liberar espacio en tu cel?",
+        "blanked": "¿Sigues ____ fotos para liberar espacio en tu cel?"
+      },
+      {
+        "full": "La maestra está borrando el pizarrón para que pasemos a resolver el siguiente ejercicio.",
+        "blanked": "La maestra está ____ el pizarrón para que pasemos a resolver el siguiente ejercicio."
+      },
+      {
+        "full": "Estamos borrando del menú los platillos que ya no vendemos.",
+        "blanked": "Estamos ____ del menú los platillos que ya no vendemos."
+      },
+      {
+        "full": "Mis sobrinos se quedaron borrando las marcas de lápiz de la mesa.",
+        "blanked": "Mis sobrinos se quedaron ____ las marcas de lápiz de la mesa."
+      }
     ],
     "participle": [
-      "Ya he borrado todas las fotos borrosas del viaje.",
-      "¿Has borrado el mensaje que mandaste al grupo equivocado?",
-      "Para cuando empezó la junta, Ana ya había borrado los apuntes del pizarrón.",
-      "Hemos borrado los números que estaban repetidos en la lista.",
-      "Espero que no hayan borrado el video de la posada."
+      {
+        "full": "Nunca he borrado los audios que me mandó mi abuela.",
+        "blanked": "Nunca he ____ los audios que me mandó mi abuela."
+      },
+      {
+        "full": "¿Ya has borrado las fotos que salieron movidas?",
+        "blanked": "¿Ya has ____ las fotos que salieron movidas?"
+      },
+      {
+        "full": "Para cuando llegó el profe, alguien ya había borrado la fecha del pizarrón.",
+        "blanked": "Para cuando llegó el profe, alguien ya había ____ la fecha del pizarrón."
+      },
+      {
+        "full": "Ya hemos borrado los contactos duplicados.",
+        "blanked": "Ya hemos ____ los contactos duplicados."
+      },
+      {
+        "full": "Ojalá no hayan borrado el mensaje con la dirección de la posada.",
+        "blanked": "Ojalá no hayan ____ el mensaje con la dirección de la posada."
+      }
     ],
     "indicative": {
       "present": [
-        "Siempre borro los correos de publicidad.",
-        "¿Cada cuándo borras las fotos que te mandan por WhatsApp?",
-        "Mi hermano borra los mensajes de voz después de escucharlos.",
-        "En el taller borramos las marcas de lápiz antes de barnizar la madera.",
-        "¿Ustedes borran el pizarrón al terminar la clase?"
+        {
+          "full": "Cada domingo borro los archivos que se acumulan en mi escritorio.",
+          "blanked": "Cada domingo ____ los archivos que se acumulan en mi escritorio."
+        },
+        {
+          "full": "¿Por qué borras los mensajes antes de que los lea?",
+          "blanked": "¿Por qué ____ los mensajes antes de que los lea?"
+        },
+        {
+          "full": "Mi papá borra de la lista lo que ya compró en el tianguis.",
+          "blanked": "Mi papá ____ de la lista lo que ya compró en el tianguis."
+        },
+        {
+          "full": "En la fonda borramos el menú del pizarrón al cerrar.",
+          "blanked": "En la fonda ____ el menú del pizarrón al cerrar."
+        },
+        {
+          "full": "¿Ustedes borran los videos del ensayo después de revisarlos?",
+          "blanked": "¿Ustedes ____ los videos del ensayo después de revisarlos?"
+        }
       ],
       "preterite": [
-        "Ayer borré sin querer la foto del recibo.",
-        "¿Borraste la dirección que te mandé por WhatsApp?",
-        "Mi hermana borró la publicación cuando se dio cuenta del error.",
-        "Anoche borramos las fotos repetidas de la fiesta.",
-        "¿Ustedes borraron los nombres del pizarrón?"
+        {
+          "full": "Ayer borré sin querer el número del plomero.",
+          "blanked": "Ayer ____ sin querer el número del plomero."
+        },
+        {
+          "full": "¿Ya borraste la foto que subiste por error?",
+          "blanked": "¿Ya ____ la foto que subiste por error?"
+        },
+        {
+          "full": "El profe borró la fórmula antes de que pudiera copiarla.",
+          "blanked": "El profe ____ la fórmula antes de que pudiera copiarla."
+        },
+        {
+          "full": "Anoche borramos los videos repetidos del festival.",
+          "blanked": "Anoche ____ los videos repetidos del festival."
+        },
+        {
+          "full": "Los organizadores borraron el anuncio cuando se agotaron los boletos.",
+          "blanked": "Los organizadores ____ el anuncio cuando se agotaron los boletos."
+        }
       ],
       "imperfect": [
-        "De niña, borraba tanto que a veces rompía la hoja.",
-        "Antes borrabas los mensajes de voz en cuanto los escuchabas.",
-        "El profe borraba el pizarrón mientras copiábamos el último ejercicio.",
-        "Cada viernes borrábamos el menú del pizarrón de la fonda.",
-        "En la primaria, ustedes siempre borraban el pizarrón antes del recreo."
+        {
+          "full": "De niño borraba tantas veces la misma palabra que se me rompía la hoja.",
+          "blanked": "De niño ____ tantas veces la misma palabra que se me rompía la hoja."
+        },
+        {
+          "full": "Antes borrabas los audios en cuanto los escuchabas.",
+          "blanked": "Antes ____ los audios en cuanto los escuchabas."
+        },
+        {
+          "full": "Mi abuela borraba su nombre de los sobres antes de volver a usarlos.",
+          "blanked": "Mi abuela ____ su nombre de los sobres antes de volver a usarlos."
+        },
+        {
+          "full": "En la primaria borrábamos el pizarrón al final de cada clase.",
+          "blanked": "En la primaria ____ el pizarrón al final de cada clase."
+        },
+        {
+          "full": "Los encargados borraban los precios del pizarrón cada vez que llegaba mercancía nueva.",
+          "blanked": "Los encargados ____ los precios del pizarrón cada vez que llegaba mercancía nueva."
+        }
       ],
       "future": [
-        "Mañana borraré las fotos repetidas del celular.",
-        "¿Borrarás mi número anterior cuando guardes el nuevo?",
-        "El sistema borrará los archivos temporales esta noche.",
-        "Borraremos los datos de la tableta antes de venderla.",
-        "¿Ustedes borrarán el anuncio cuando se agoten los boletos?"
+        {
+          "full": "Mañana borraré las fotos que ya guardé en la compu.",
+          "blanked": "Mañana ____ las fotos que ya guardé en la compu."
+        },
+        {
+          "full": "¿Cuándo borrarás el anuncio de la bici que ya vendiste?",
+          "blanked": "¿Cuándo ____ el anuncio de la bici que ya vendiste?"
+        },
+        {
+          "full": "El encargado borrará mi nombre de la lista cuando reciba mi aviso.",
+          "blanked": "El encargado ____ mi nombre de la lista cuando reciba mi aviso."
+        },
+        {
+          "full": "Al terminar el curso, borraremos los archivos de práctica.",
+          "blanked": "Al terminar el curso, ____ los archivos de práctica."
+        },
+        {
+          "full": "Mis primos borrarán del álbum las fotos que quedaron oscuras.",
+          "blanked": "Mis primos ____ del álbum las fotos que quedaron oscuras."
+        }
       ],
       "conditional": [
-        "Yo borraría esa publicación si saliera mi dirección.",
-        "¿Borrarías esa foto si te lo pidiera tu hermana?",
-        "Mi papá borraría la aplicación si supiera cómo hacerlo.",
-        "Borraríamos los archivos viejos si nos hiciera falta espacio.",
-        "¿Ustedes borrarían todos los mensajes si cambiaran de celular?"
+        {
+          "full": "Yo borraría esa app si no la necesitara para la chamba.",
+          "blanked": "Yo ____ esa app si no la necesitara para la chamba."
+        },
+        {
+          "full": "¿Borrarías esa foto si alguien que sale en ella te lo pidiera?",
+          "blanked": "¿____ esa foto si alguien que sale en ella te lo pidiera?"
+        },
+        {
+          "full": "Mi hermana borraría su cuenta si pudiera guardar todas sus fotos primero.",
+          "blanked": "Mi hermana ____ su cuenta si pudiera guardar todas sus fotos primero."
+        },
+        {
+          "full": "Con tu permiso, borraríamos del directorio el número anterior.",
+          "blanked": "Con tu permiso, ____ del directorio el número anterior."
+        },
+        {
+          "full": "Los vecinos borrarían sus nombres de la lista si la junta cambiara de horario.",
+          "blanked": "Los vecinos ____ sus nombres de la lista si la junta cambiara de horario."
+        }
       ]
     },
     "subjunctive": {
       "present": [
-        "Mi jefa quiere que borre esa fila de la hoja de cálculo.",
-        "Te pido que borres la foto donde sale mi credencial.",
-        "La maestra quiere que Diego borre el pizarrón antes del recreo.",
-        "Conviene que borremos los archivos duplicados antes de hacer el respaldo.",
-        "Les pido que borren de la lista los nombres que aparecen dos veces."
+        {
+          "full": "Mi hermano quiere que borre la foto en la que salió con los ojos cerrados.",
+          "blanked": "Mi hermano quiere que ____ la foto en la que salió con los ojos cerrados."
+        },
+        {
+          "full": "Avísame antes de que borres el archivo.",
+          "blanked": "Avísame antes de que ____ el archivo."
+        },
+        {
+          "full": "La directora pidió que el conserje borre los avisos viejos del pizarrón.",
+          "blanked": "La directora pidió que el conserje ____ los avisos viejos del pizarrón."
+        },
+        {
+          "full": "Conviene que borremos las direcciones que ya no usamos.",
+          "blanked": "Conviene que ____ las direcciones que ya no usamos."
+        },
+        {
+          "full": "Guarden el video en otra carpeta antes de que borren este respaldo.",
+          "blanked": "Guarden el video en otra carpeta antes de que ____ este respaldo."
+        }
       ],
       "imperfect": [
-        "Mi hermana me pidió que borrara la foto donde salía con los ojos cerrados.",
-        "Esperaba que borraras mi número anterior de tus contactos.",
-        "El maestro le pidió a Diego que borrara el pizarrón.",
-        "Si borráramos las fotos repetidas, habría espacio para grabar el festival.",
-        "Les pedí que borraran el anuncio cuando se acabaran los boletos."
+        {
+          "full": "Mi primo me pidió que borrara el video del grupo familiar.",
+          "blanked": "Mi primo me pidió que ____ el video del grupo familiar."
+        },
+        {
+          "full": "Te presté una goma para que borraras las marcas de lápiz.",
+          "blanked": "Te presté una goma para que ____ las marcas de lápiz."
+        },
+        {
+          "full": "La maestra esperó a que Diego borrara el pizarrón antes de dictar la tarea.",
+          "blanked": "La maestra esperó a que Diego ____ el pizarrón antes de dictar la tarea."
+        },
+        {
+          "full": "Si borráramos todos esos videos, tendríamos espacio para grabar el partido.",
+          "blanked": "Si ____ todos esos videos, tendríamos espacio para grabar el partido."
+        },
+        {
+          "full": "Les pedí que borraran mi número del anuncio.",
+          "blanked": "Les pedí que ____ mi número del anuncio."
+        }
       ]
     }
   }

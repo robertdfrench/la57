@@ -6,6 +6,13 @@ sentences in Mexican Spanish for each array. Return this object as your final
 JSON response. It must comply with verbs/schema.json. If the verb you are given
 is not a valid verb in Mexican Spanish, stop immediately and return an error.
 
+Each example must contain two strings: `full` is the complete sentence and
+`blanked` is the same sentence with exactly one occurrence of the target verb
+form replaced by four underscores (`____`). Keep every other character the
+same, including punctuation and accents. For gerund and participle examples,
+blank the gerund or participle and leave any auxiliary verb visible. In the
+other arrays, blank the form corresponding to that array's mood and tense.
+
 Here is an example:
 
 ```json
@@ -70,70 +77,205 @@ Here is an example:
 	},
 	"examples": {
 		"gerundo": [
-			"Yo estoy comiendo con mis amigos",
-			"El perro está comiendo su cena",
-			"Estamos comiendo tacos de suadero en el puesto de la esquina",
-			"Mi hermana está comiendo una quesadilla de flor de calabaza",
-			"Los niños siguen comiendo elotes en la plaza"
+			{
+				"full": "Yo estoy comiendo con mis amigos",
+				"blanked": "Yo estoy ____ con mis amigos"
+			},
+			{
+				"full": "El perro está comiendo su cena",
+				"blanked": "El perro está ____ su cena"
+			},
+			{
+				"full": "Estamos comiendo tacos de suadero en el puesto de la esquina",
+				"blanked": "Estamos ____ tacos de suadero en el puesto de la esquina"
+			},
+			{
+				"full": "Mi hermana está comiendo una quesadilla de flor de calabaza",
+				"blanked": "Mi hermana está ____ una quesadilla de flor de calabaza"
+			},
+			{
+				"full": "Los niños siguen comiendo elotes en la plaza",
+				"blanked": "Los niños siguen ____ elotes en la plaza"
+			}
 		],
 		"participle": [
-			"Nunca he comido chapulines",
-			"Espero que ya hayas comido",
-			"Ya hemos comido en esa fonda varias veces",
-			"Cuando llegamos a la fiesta, los niños ya habían comido",
-			"¿Alguna vez has comido una torta ahogada?"
+			{
+				"full": "Nunca he comido chapulines",
+				"blanked": "Nunca he ____ chapulines"
+			},
+			{
+				"full": "Espero que ya hayas comido",
+				"blanked": "Espero que ya hayas ____"
+			},
+			{
+				"full": "Ya hemos comido en esa fonda varias veces",
+				"blanked": "Ya hemos ____ en esa fonda varias veces"
+			},
+			{
+				"full": "Cuando llegamos a la fiesta, los niños ya habían comido",
+				"blanked": "Cuando llegamos a la fiesta, los niños ya habían ____"
+			},
+			{
+				"full": "¿Alguna vez has comido una torta ahogada?",
+				"blanked": "¿Alguna vez has ____ una torta ahogada?"
+			}
 		],
 		"indicative": {
 			"present": [
-				"Yo como fruta todos los días",
-				"Nosotros comemos juntos los domingos",
-				"¿Comes tus tacos con salsa verde?",
-				"Mi papá come chilaquiles los sábados",
-				"¿Ustedes comen en la fonda de la esquina?"
+				{
+					"full": "Yo como fruta todos los días",
+					"blanked": "Yo ____ fruta todos los días"
+				},
+				{
+					"full": "Nosotros comemos juntos los domingos",
+					"blanked": "Nosotros ____ juntos los domingos"
+				},
+				{
+					"full": "¿Comes tus tacos con salsa verde?",
+					"blanked": "¿____ tus tacos con salsa verde?"
+				},
+				{
+					"full": "Mi papá come chilaquiles los sábados",
+					"blanked": "Mi papá ____ chilaquiles los sábados"
+				},
+				{
+					"full": "¿Ustedes comen en la fonda de la esquina?",
+					"blanked": "¿Ustedes ____ en la fonda de la esquina?"
+				}
 			],
 			"preterite": [
-				"Ayer comí con mis amigos",
-				"Ellos comieron antes de salir",
-				"¿Comiste pozole en la fiesta?",
-				"Mi hermana comió una torta de milanesa",
-				"El domingo comimos barbacoa en el mercado"
+				{
+					"full": "Ayer comí con mis amigos",
+					"blanked": "Ayer ____ con mis amigos"
+				},
+				{
+					"full": "Ellos comieron antes de salir",
+					"blanked": "Ellos ____ antes de salir"
+				},
+				{
+					"full": "¿Comiste pozole en la fiesta?",
+					"blanked": "¿____ pozole en la fiesta?"
+				},
+				{
+					"full": "Mi hermana comió una torta de milanesa",
+					"blanked": "Mi hermana ____ una torta de milanesa"
+				},
+				{
+					"full": "El domingo comimos barbacoa en el mercado",
+					"blanked": "El domingo ____ barbacoa en el mercado"
+				}
 			],
 			"imperfect": [
-				"De niño, comía en casa de mis abuelos",
-				"Antes comíamos juntos todos los días",
-				"De chico, ¿comías tamales en las posadas?",
-				"Mi abuelo siempre comía frijoles de la olla con tortillas calientes",
-				"Mis primos comían esquites al salir de la escuela"
+				{
+					"full": "De niño, comía en casa de mis abuelos",
+					"blanked": "De niño, ____ en casa de mis abuelos"
+				},
+				{
+					"full": "Antes comíamos juntos todos los días",
+					"blanked": "Antes ____ juntos todos los días"
+				},
+				{
+					"full": "De chico, ¿comías tamales en las posadas?",
+					"blanked": "De chico, ¿____ tamales en las posadas?"
+				},
+				{
+					"full": "Mi abuelo siempre comía frijoles de la olla con tortillas calientes",
+					"blanked": "Mi abuelo siempre ____ frijoles de la olla con tortillas calientes"
+				},
+				{
+					"full": "Mis primos comían esquites al salir de la escuela",
+					"blanked": "Mis primos ____ esquites al salir de la escuela"
+				}
 			],
 			"future": [
-				"Mañana comeré en casa",
-				"El domingo comeremos con la familia",
-				"¿Comerás con nosotros después del partido?",
-				"Mi hermana comerá en la fonda durante su hora de comida",
-				"Los invitados comerán mole después de la ceremonia"
+				{
+					"full": "Mañana comeré en casa",
+					"blanked": "Mañana ____ en casa"
+				},
+				{
+					"full": "El domingo comeremos con la familia",
+					"blanked": "El domingo ____ con la familia"
+				},
+				{
+					"full": "¿Comerás con nosotros después del partido?",
+					"blanked": "¿____ con nosotros después del partido?"
+				},
+				{
+					"full": "Mi hermana comerá en la fonda durante su hora de comida",
+					"blanked": "Mi hermana ____ en la fonda durante su hora de comida"
+				},
+				{
+					"full": "Los invitados comerán mole después de la ceremonia",
+					"blanked": "Los invitados ____ mole después de la ceremonia"
+				}
 			],
 			"conditional": [
-				"Yo comería más verduras si supiera prepararlas",
-				"Nosotros comeríamos afuera si hiciera buen tiempo",
-				"¿Comerías tacos de lengua si te invitara?",
-				"Mi hermano comería pozole todos los días si pudiera",
-				"Mis primos comerían en el mercado si tuvieran tiempo"
+				{
+					"full": "Yo comería más verduras si supiera prepararlas",
+					"blanked": "Yo ____ más verduras si supiera prepararlas"
+				},
+				{
+					"full": "Nosotros comeríamos afuera si hiciera buen tiempo",
+					"blanked": "Nosotros ____ afuera si hiciera buen tiempo"
+				},
+				{
+					"full": "¿Comerías tacos de lengua si te invitara?",
+					"blanked": "¿____ tacos de lengua si te invitara?"
+				},
+				{
+					"full": "Mi hermano comería pozole todos los días si pudiera",
+					"blanked": "Mi hermano ____ pozole todos los días si pudiera"
+				},
+				{
+					"full": "Mis primos comerían en el mercado si tuvieran tiempo",
+					"blanked": "Mis primos ____ en el mercado si tuvieran tiempo"
+				}
 			]
 		},
 		"subjunctive": {
 			"present": [
-				"Espero que comas bien durante el viaje",
-				"Es importante que comamos antes de salir",
-				"Mi mamá quiere que coma antes de irme",
-				"Mi tía prefiere que su hijo coma en casa",
-				"Les traje unas tortas para que coman en el camino"
+				{
+					"full": "Espero que comas bien durante el viaje",
+					"blanked": "Espero que ____ bien durante el viaje"
+				},
+				{
+					"full": "Es importante que comamos antes de salir",
+					"blanked": "Es importante que ____ antes de salir"
+				},
+				{
+					"full": "Mi mamá quiere que coma antes de irme",
+					"blanked": "Mi mamá quiere que ____ antes de irme"
+				},
+				{
+					"full": "Mi tía prefiere que su hijo coma en casa",
+					"blanked": "Mi tía prefiere que su hijo ____ en casa"
+				},
+				{
+					"full": "Les traje unas tortas para que coman en el camino",
+					"blanked": "Les traje unas tortas para que ____ en el camino"
+				}
 			],
 			"imperfect": [
-				"Mi abuela quería que comiera un poco más",
-				"Si comiéramos más temprano, tendríamos tiempo para pasear",
-				"Te traje una torta para que comieras algo antes del partido",
-				"Mi tía quería que su hijo comiera antes de ir a la escuela",
-				"Les servimos el pozole temprano para que comieran antes de la posada"
+				{
+					"full": "Mi abuela quería que comiera un poco más",
+					"blanked": "Mi abuela quería que ____ un poco más"
+				},
+				{
+					"full": "Si comiéramos más temprano, tendríamos tiempo para pasear",
+					"blanked": "Si ____ más temprano, tendríamos tiempo para pasear"
+				},
+				{
+					"full": "Te traje una torta para que comieras algo antes del partido",
+					"blanked": "Te traje una torta para que ____ algo antes del partido"
+				},
+				{
+					"full": "Mi tía quería que su hijo comiera antes de ir a la escuela",
+					"blanked": "Mi tía quería que su hijo ____ antes de ir a la escuela"
+				},
+				{
+					"full": "Les servimos el pozole temprano para que comieran antes de la posada",
+					"blanked": "Les servimos el pozole temprano para que ____ antes de la posada"
+				}
 			]
 		}
 	}
