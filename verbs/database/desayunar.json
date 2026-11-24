@@ -60,203 +60,248 @@
   "examples": {
     "gerundo": [
       {
-        "full": "Estoy desayunando en la cocina.",
-        "blanked": "Estoy ____ en la cocina."
+        "full": "Estoy desayunando en la cocina. Ahorita te marco.",
+        "blanked": "Estoy ____ en la cocina. Ahorita te marco.",
+        "subject": "yo"
       },
       {
-        "full": "¿Todavía estás desayunando?",
-        "blanked": "¿Todavía estás ____?"
+        "full": "¿Todavía estás desayunando o ya saliste de la casa?",
+        "blanked": "¿Todavía estás ____ o ya saliste de la casa?",
+        "subject": "tú"
       },
       {
-        "full": "Mi hermana estaba desayunando cuando sonó el timbre.",
-        "blanked": "Mi hermana estaba ____ cuando sonó el timbre."
+        "full": "Mi hermana está desayunando en el puesto de la esquina.",
+        "blanked": "Mi hermana está ____ en el puesto de la esquina.",
+        "subject": "ella"
       },
       {
-        "full": "Estamos desayunando unos molletes en el mercado.",
-        "blanked": "Estamos ____ unos molletes en el mercado."
+        "full": "Estábamos desayunando cuando se fue la luz.",
+        "blanked": "Estábamos ____ cuando se fue la luz.",
+        "subject": "nosotros"
       },
       {
-        "full": "Los niños siguen desayunando en el comedor.",
-        "blanked": "Los niños siguen ____ en el comedor."
+        "full": "Mis primos siguen desayunando en el patio.",
+        "blanked": "Mis primos siguen ____ en el patio.",
+        "subject": "ellos"
       }
     ],
     "participle": [
       {
-        "full": "Todavía no he desayunado.",
-        "blanked": "Todavía no he ____."
+        "full": "Todavía no he desayunado y ya son las once.",
+        "blanked": "Todavía no he ____ y ya son las once.",
+        "subject": "yo"
       },
       {
-        "full": "¿Ya has desayunado en la fonda de la esquina?",
-        "blanked": "¿Ya has ____ en la fonda de la esquina?"
+        "full": "¿Ya has desayunado en la fonda que está junto al mercado?",
+        "blanked": "¿Ya has ____ en la fonda que está junto al mercado?",
+        "subject": "tú"
       },
       {
-        "full": "Mi papá ya había desayunado cuando llegué.",
-        "blanked": "Mi papá ya había ____ cuando llegué."
+        "full": "Mi papá ya había desayunado cuando pasé por él.",
+        "blanked": "Mi papá ya había ____ cuando pasé por él.",
+        "subject": "él"
       },
       {
-        "full": "Hemos desayunado ahí varias veces.",
-        "blanked": "Hemos ____ ahí varias veces."
+        "full": "Nunca hemos desayunado juntos en esa panadería.",
+        "blanked": "Nunca hemos ____ juntos en esa panadería.",
+        "subject": "nosotros"
       },
       {
-        "full": "Espero que ya hayan desayunado antes de salir a carretera.",
-        "blanked": "Espero que ya hayan ____ antes de salir a carretera."
+        "full": "Si ustedes ya han desayunado, podemos salir de una vez.",
+        "blanked": "Si ustedes ya han ____, podemos salir de una vez.",
+        "subject": "Uds."
       }
     ],
     "indicative": {
       "present": [
         {
-          "full": "Casi siempre desayuno avena con plátano.",
-          "blanked": "Casi siempre ____ avena con plátano."
+          "full": "Entre semana desayuno avena con plátano.",
+          "blanked": "Entre semana ____ avena con plátano.",
+          "subject": "yo"
         },
         {
-          "full": "¿A qué hora desayunas los sábados?",
-          "blanked": "¿A qué hora ____ los sábados?"
+          "full": "¿Siempre desayunas antes de irte a trabajar?",
+          "blanked": "¿Siempre ____ antes de irte a trabajar?",
+          "subject": "tú"
         },
         {
-          "full": "Mi mamá desayuna huevos con frijoles antes de ir al trabajo.",
-          "blanked": "Mi mamá ____ huevos con frijoles antes de ir al trabajo."
+          "full": "Mi papá desayuna huevos a la mexicana los domingos.",
+          "blanked": "Mi papá ____ huevos a la mexicana los domingos.",
+          "subject": "él"
         },
         {
-          "full": "Los domingos desayunamos en casa de mi abuela.",
-          "blanked": "Los domingos ____ en casa de mi abuela."
+          "full": "Los sábados desayunamos en casa de mi abuela.",
+          "blanked": "Los sábados ____ en casa de mi abuela.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes desayunan antes de ir al gimnasio?",
-          "blanked": "¿Ustedes ____ antes de ir al gimnasio?"
+          "full": "¿Ustedes desayunan en casa o compran algo en el camino?",
+          "blanked": "¿Ustedes ____ en casa o compran algo en el camino?",
+          "subject": "Uds."
         }
       ],
       "preterite": [
         {
-          "full": "Hoy desayuné un tamal de rajas.",
-          "blanked": "Hoy ____ un tamal de rajas."
+          "full": "Hoy desayuné un tamal verde y un atole.",
+          "blanked": "Hoy ____ un tamal verde y un atole.",
+          "subject": "yo"
         },
         {
-          "full": "¿Qué desayunaste antes del examen?",
-          "blanked": "¿Qué ____ antes del examen?"
+          "full": "¿Con quién desayunaste ayer en el mercado?",
+          "blanked": "¿Con quién ____ ayer en el mercado?",
+          "subject": "tú"
         },
         {
-          "full": "Mi primo desayunó en la central de autobuses.",
-          "blanked": "Mi primo ____ en la central de autobuses."
+          "full": "Mi hermana desayunó fruta antes de salir a correr.",
+          "blanked": "Mi hermana ____ fruta antes de salir a correr.",
+          "subject": "ella"
         },
         {
-          "full": "Ayer desayunamos chilaquiles verdes en el mercado.",
-          "blanked": "Ayer ____ chilaquiles verdes en el mercado."
+          "full": "Ayer desayunamos barbacoa después de ir al tianguis.",
+          "blanked": "Ayer ____ barbacoa después de ir al tianguis.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes desayunaron en el hotel esta mañana?",
-          "blanked": "¿Ustedes ____ en el hotel esta mañana?"
+          "full": "Mis vecinos desayunaron en la fonda que acaban de abrir.",
+          "blanked": "Mis vecinos ____ en la fonda que acaban de abrir.",
+          "subject": "ellos"
         }
       ],
       "imperfect": [
         {
-          "full": "De niña, desayunaba pan dulce con leche.",
-          "blanked": "De niña, ____ pan dulce con leche."
+          "full": "De niño, desayunaba con mi abuelo antes de ir a la escuela.",
+          "blanked": "De niño, ____ con mi abuelo antes de ir a la escuela.",
+          "subject": "yo"
         },
         {
-          "full": "Cuando ibas en la primaria, ¿dónde desayunabas?",
-          "blanked": "Cuando ibas en la primaria, ¿dónde ____?"
+          "full": "Cuando vivías en Puebla, ¿dónde desayunabas los domingos?",
+          "blanked": "Cuando vivías en Puebla, ¿dónde ____ los domingos?",
+          "subject": "tú"
         },
         {
-          "full": "Mi abuelo desayunaba a las seis todos los días.",
-          "blanked": "Mi abuelo ____ a las seis todos los días."
+          "full": "Mi abuela desayunaba café de olla con pan dulce.",
+          "blanked": "Mi abuela ____ café de olla con pan dulce.",
+          "subject": "ella"
         },
         {
-          "full": "Antes desayunábamos juntos los domingos.",
-          "blanked": "Antes ____ juntos los domingos."
+          "full": "Antes desayunábamos juntos en el patio los sábados.",
+          "blanked": "Antes ____ juntos en el patio los sábados.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes desayunaban ahí cuando trabajaban en el centro?",
-          "blanked": "¿Ustedes ____ ahí cuando trabajaban en el centro?"
+          "full": "Mis primas desayunaban molletes cuando se quedaban en mi casa.",
+          "blanked": "Mis primas ____ molletes cuando se quedaban en mi casa.",
+          "subject": "ellas"
         }
       ],
       "future": [
         {
-          "full": "Mañana desayunaré temprano para alcanzar el autobús.",
-          "blanked": "Mañana ____ temprano para alcanzar el autobús."
+          "full": "Mañana desayunaré temprano para alcanzar el primer camión.",
+          "blanked": "Mañana ____ temprano para alcanzar el primer camión.",
+          "subject": "yo"
         },
         {
-          "full": "¿Dónde desayunarás el día de tu cumpleaños?",
-          "blanked": "¿Dónde ____ el día de tu cumpleaños?"
+          "full": "¿Con quién desayunarás el domingo?",
+          "blanked": "¿Con quién ____ el domingo?",
+          "subject": "tú"
         },
         {
-          "full": "Mi hermana desayunará en el aeropuerto antes de abordar.",
-          "blanked": "Mi hermana ____ en el aeropuerto antes de abordar."
+          "full": "Mi hermano desayunará en el aeropuerto antes de abordar.",
+          "blanked": "Mi hermano ____ en el aeropuerto antes de abordar.",
+          "subject": "él"
         },
         {
-          "full": "El domingo desayunaremos barbacoa con mis tíos.",
-          "blanked": "El domingo ____ barbacoa con mis tíos."
+          "full": "El sábado desayunaremos en casa de mis papás y de ahí nos iremos al mercado.",
+          "blanked": "El sábado ____ en casa de mis papás y de ahí nos iremos al mercado.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿A qué hora desayunarán ustedes mañana?",
-          "blanked": "¿A qué hora ____ ustedes mañana?"
+          "full": "Ustedes desayunarán en el hotel antes de la excursión.",
+          "blanked": "Ustedes ____ en el hotel antes de la excursión.",
+          "subject": "Uds."
         }
       ],
       "conditional": [
         {
-          "full": "Yo desayunaría en casa si tuviera tiempo de cocinar.",
-          "blanked": "Yo ____ en casa si tuviera tiempo de cocinar."
+          "full": "Yo desayunaría en casa si me diera tiempo.",
+          "blanked": "Yo ____ en casa si me diera tiempo.",
+          "subject": "yo"
         },
         {
-          "full": "¿Desayunarías con nosotros si te guardáramos un lugar?",
-          "blanked": "¿____ con nosotros si te guardáramos un lugar?"
+          "full": "¿Desayunarías chilaquiles conmigo si pasaras por aquí?",
+          "blanked": "¿____ chilaquiles conmigo si pasaras por aquí?",
+          "subject": "tú"
         },
         {
-          "full": "Mi hermana desayunaría chilaquiles todos los días si pudiera.",
-          "blanked": "Mi hermana ____ chilaquiles todos los días si pudiera."
+          "full": "Mi papá desayunaría menudo todos los domingos si pudiera.",
+          "blanked": "Mi papá ____ menudo todos los domingos si pudiera.",
+          "subject": "él"
         },
         {
-          "full": "Si hiciera menos frío, desayunaríamos en el patio.",
-          "blanked": "Si hiciera menos frío, ____ en el patio."
+          "full": "Desayunaríamos en el patio si no hiciera tanto frío.",
+          "blanked": "____ en el patio si no hiciera tanto frío.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes desayunarían en el mercado si abriera más temprano?",
-          "blanked": "¿Ustedes ____ en el mercado si abriera más temprano?"
+          "full": "Mis primas desayunarían con nosotros si vivieran más cerca.",
+          "blanked": "Mis primas ____ con nosotros si vivieran más cerca.",
+          "subject": "ellas"
         }
       ]
     },
     "subjunctive": {
       "present": [
         {
-          "full": "Mi mamá quiere que desayune antes de salir.",
-          "blanked": "Mi mamá quiere que ____ antes de salir."
+          "full": "Mi mamá quiere que yo desayune antes de salir.",
+          "blanked": "Mi mamá quiere que yo ____ antes de salir.",
+          "subject": "yo"
         },
         {
-          "full": "Ojalá desayunes bien antes del partido.",
-          "blanked": "Ojalá ____ bien antes del partido."
+          "full": "Te dejé unos molletes para que desayunes antes de irte.",
+          "blanked": "Te dejé unos molletes para que ____ antes de irte.",
+          "subject": "tú"
         },
         {
-          "full": "A Luis le guardé unos tamales para que desayune cuando llegue.",
-          "blanked": "A Luis le guardé unos tamales para que ____ cuando llegue."
+          "full": "Mi tía prefiere que su hijo desayune en casa.",
+          "blanked": "Mi tía prefiere que su hijo ____ en casa.",
+          "subject": "él"
         },
         {
-          "full": "¿Qué tal si esperamos a que abra el mercado para que desayunemos ahí?",
-          "blanked": "¿Qué tal si esperamos a que abra el mercado para que ____ ahí?"
+          "full": "Podemos salir en cuanto desayunemos.",
+          "blanked": "Podemos salir en cuanto ____.",
+          "subject": "nosotros"
         },
         {
-          "full": "Les dejé fruta picada para que desayunen antes de la excursión.",
-          "blanked": "Les dejé fruta picada para que ____ antes de la excursión."
+          "full": "Si quieren llegar temprano, conviene que ustedes desayunen antes de salir.",
+          "blanked": "Si quieren llegar temprano, conviene que ustedes ____ antes de salir.",
+          "subject": "Uds."
         }
       ],
       "imperfect": [
         {
-          "full": "Mi papá me preparó unos huevos para que desayunara antes de irme.",
-          "blanked": "Mi papá me preparó unos huevos para que ____ antes de irme."
+          "full": "Mi abuela insistía en que yo desayunara antes de irme a la escuela.",
+          "blanked": "Mi abuela insistía en que yo ____ antes de irme a la escuela.",
+          "subject": "yo"
         },
         {
-          "full": "Te guardé unos molletes para que desayunaras antes de salir.",
-          "blanked": "Te guardé unos molletes para que ____ antes de salir."
+          "full": "Te dejé unos tamales para que desayunaras antes del viaje.",
+          "blanked": "Te dejé unos tamales para que ____ antes del viaje.",
+          "subject": "tú"
         },
         {
-          "full": "A Pedro le pidieron que desayunara antes de salir de casa.",
-          "blanked": "A Pedro le pidieron que ____ antes de salir de casa."
+          "full": "Mi mamá quería que mi hermana desayunara con nosotros.",
+          "blanked": "Mi mamá quería que mi hermana ____ con nosotros.",
+          "subject": "ella"
         },
         {
-          "full": "Si desayunáramos más temprano, llegaríamos a tiempo al partido.",
-          "blanked": "Si ____ más temprano, llegaríamos a tiempo al partido."
+          "full": "Si desayunáramos más temprano, alcanzaríamos el primer camión.",
+          "blanked": "Si ____ más temprano, alcanzaríamos el primer camión.",
+          "subject": "nosotros"
         },
         {
-          "full": "Les dejé pan y fruta en la mesa para que desayunaran antes del viaje.",
-          "blanked": "Les dejé pan y fruta en la mesa para que ____ antes del viaje."
+          "full": "La maestra pidió que los niños desayunaran antes de la excursión.",
+          "blanked": "La maestra pidió que los niños ____ antes de la excursión.",
+          "subject": "ellos"
         }
       ]
     }

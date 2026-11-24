@@ -17,70 +17,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Mi hija ya está andando en bici sin rueditas.", "blanked": "Mi hija ya está ____ en bici sin rueditas."},
-      {"full": "Llegamos al mercado andando desde la casa.", "blanked": "Llegamos al mercado ____ desde la casa."},
-      {"full": "Se nos fue la tarde andando por el centro de Puebla.", "blanked": "Se nos fue la tarde ____ por el centro de Puebla."},
-      {"full": "Aunque empezó a lloviznar, seguimos andando por el malecón.", "blanked": "Aunque empezó a lloviznar, seguimos ____ por el malecón."},
-      {"full": "Me encontré a mi vecina andando por el parque con su perro.", "blanked": "Me encontré a mi vecina ____ por el parque con su perro."}
+      {"full": "Yo estoy andando en bici para ahorrar en pasajes.", "blanked": "Yo estoy ____ en bici para ahorrar en pasajes.", "subject": "yo"},
+      {"full": "¿Sigues andando con Ana?", "blanked": "¿Sigues ____ con Ana?", "subject": "tú"},
+      {"full": "Mi hermano sigue andando con muletas desde que se lastimó el tobillo.", "blanked": "Mi hermano sigue ____ con muletas desde que se lastimó el tobillo.", "subject": "él"},
+      {"full": "Nosotros ya llevamos una hora andando por el cerro.", "blanked": "Nosotros ya llevamos una hora ____ por el cerro.", "subject": "nosotros"},
+      {"full": "Mis sobrinas aprendieron a orientarse andando por el barrio con su abuela.", "blanked": "Mis sobrinas aprendieron a orientarse ____ por el barrio con su abuela.", "subject": "ellas"}
     ],
     "participle": [
-      {"full": "Esta semana he andado con mucho trabajo.", "blanked": "Esta semana he ____ con mucho trabajo."},
-      {"full": "¿Alguna vez has andado a caballo?", "blanked": "¿Alguna vez has ____ a caballo?"},
-      {"full": "Mi hermana ha andado buscando depa cerca del metro.", "blanked": "Mi hermana ha ____ buscando depa cerca del metro."},
-      {"full": "Ya hemos andado por esta calle dos veces.", "blanked": "Ya hemos ____ por esta calle dos veces."},
-      {"full": "Mis papás me contaron que nunca habían andado en moto.", "blanked": "Mis papás me contaron que nunca habían ____ en moto."}
+      {"full": "Últimamente he andado muy ocupado con la mudanza.", "blanked": "Últimamente he ____ muy ocupado con la mudanza.", "subject": "yo"},
+      {"full": "¿Has andado en bici por el Paseo de la Reforma?", "blanked": "¿Has ____ en bici por el Paseo de la Reforma?", "subject": "tú"},
+      {"full": "Mi hermana ha andado de un lado a otro preparando la posada.", "blanked": "Mi hermana ha ____ de un lado a otro preparando la posada.", "subject": "ella"},
+      {"full": "Esta semana hemos andado a pie porque el carro está en el taller.", "blanked": "Esta semana hemos ____ a pie porque el carro está en el taller.", "subject": "nosotros"},
+      {"full": "¿Ustedes han andado por el centro desde que cerraron esa calle?", "blanked": "¿Ustedes han ____ por el centro desde que cerraron esa calle?", "subject": "Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Hoy ando buscando un regalo para mi mamá.", "blanked": "Hoy ____ buscando un regalo para mi mamá."},
-        {"full": "¿Todavía andas en el tianguis?", "blanked": "¿Todavía ____ en el tianguis?"},
-        {"full": "Mi hermano anda de malas porque perdió su equipo.", "blanked": "Mi hermano ____ de malas porque perdió su equipo."},
-        {"full": "Por ahí de las seis ya andamos por tu rumbo.", "blanked": "Por ahí de las seis ya ____ por tu rumbo."},
-        {"full": "¿Ustedes andan buscando dónde comer?", "blanked": "¿Ustedes ____ buscando dónde comer?"}
+        {"full": "Hoy ando con prisa porque ya se me hizo tarde.", "blanked": "Hoy ____ con prisa porque ya se me hizo tarde.", "subject": "yo"},
+        {"full": "¿Todavía andas buscando depa?", "blanked": "¿Todavía ____ buscando depa?", "subject": "tú"},
+        {"full": "Mi papá anda en bici todos los domingos.", "blanked": "Mi papá ____ en bici todos los domingos.", "subject": "él"},
+        {"full": "Nosotros andamos juntando dinero para el viaje.", "blanked": "Nosotros ____ juntando dinero para el viaje.", "subject": "nosotros"},
+        {"full": "¿Ustedes andan por el mercado? Se me olvidó comprar limones.", "blanked": "¿Ustedes ____ por el mercado? Se me olvidó comprar limones.", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer anduve de un lado a otro haciendo mandados.", "blanked": "Ayer ____ de un lado a otro haciendo mandados."},
-        {"full": "¿Por dónde anduviste el domingo?", "blanked": "¿Por dónde ____ el domingo?"},
-        {"full": "Mi papá anduvo en bici por la ciclovía el sábado.", "blanked": "Mi papá ____ en bici por la ciclovía el sábado."},
-        {"full": "El domingo anduvimos por el centro buscando un lugar para desayunar.", "blanked": "El domingo ____ por el centro buscando un lugar para desayunar."},
-        {"full": "¿Ustedes anduvieron por Coyoacán después de comer?", "blanked": "¿Ustedes ____ por Coyoacán después de comer?"}
+        {"full": "Ayer anduve buscando mis llaves por toda la casa.", "blanked": "Ayer ____ buscando mis llaves por toda la casa.", "subject": "yo"},
+        {"full": "¿Por dónde anduviste ayer en la tarde?", "blanked": "¿Por dónde ____ ayer en la tarde?", "subject": "tú"},
+        {"full": "Mi tía anduvo de visita por acá el fin de semana.", "blanked": "Mi tía ____ de visita por acá el fin de semana.", "subject": "ella"},
+        {"full": "El sábado anduvimos por el tianguis buscando una mesa usada.", "blanked": "El sábado ____ por el tianguis buscando una mesa usada.", "subject": "nosotros"},
+        {"full": "Los muchachos anduvieron en bici toda la tarde.", "blanked": "Los muchachos ____ en bici toda la tarde.", "subject": "ellos"}
       ],
       "imperfect": [
-        {"full": "De niño andaba descalzo por el patio de mi abuela.", "blanked": "De niño ____ descalzo por el patio de mi abuela."},
-        {"full": "¿Tú andabas en patineta cuando ibas en la secundaria?", "blanked": "¿Tú ____ en patineta cuando ibas en la secundaria?"},
-        {"full": "Mi abuelo andaba en bici por el pueblo todas las mañanas.", "blanked": "Mi abuelo ____ en bici por el pueblo todas las mañanas."},
-        {"full": "En vacaciones andábamos por toda la colonia jugando a las escondidas.", "blanked": "En vacaciones ____ por toda la colonia jugando a las escondidas."},
-        {"full": "En esa época, ustedes siempre andaban juntos.", "blanked": "En esa época, ustedes siempre ____ juntos."}
+        {"full": "De niño, andaba descalzo por el patio de mi abuela.", "blanked": "De niño, ____ descalzo por el patio de mi abuela.", "subject": "yo"},
+        {"full": "Cuando vivías en Puebla, ¿andabas en bici para ir al trabajo?", "blanked": "Cuando vivías en Puebla, ¿____ en bici para ir al trabajo?", "subject": "tú"},
+        {"full": "Mi abuelo siempre andaba con un sombrero de palma.", "blanked": "Mi abuelo siempre ____ con un sombrero de palma.", "subject": "él"},
+        {"full": "Antes andábamos a pie porque el camión tardaba mucho en pasar.", "blanked": "Antes ____ a pie porque el camión tardaba mucho en pasar.", "subject": "nosotros"},
+        {"full": "Mis primas andaban juntas por el barrio después de la escuela.", "blanked": "Mis primas ____ juntas por el barrio después de la escuela.", "subject": "ellas"}
       ],
       "future": [
-        {"full": "Mañana andaré por tu rumbo, por si quieres que nos veamos.", "blanked": "Mañana ____ por tu rumbo, por si quieres que nos veamos."},
-        {"full": "¿Andarás cerca del mercado al mediodía?", "blanked": "¿____ cerca del mercado al mediodía?"},
-        {"full": "Mi hermano andará por Querétaro toda la semana por trabajo.", "blanked": "Mi hermano ____ por Querétaro toda la semana por trabajo."},
-        {"full": "El sábado andaremos por el centro comprando lo de la posada.", "blanked": "El sábado ____ por el centro comprando lo de la posada."},
-        {"full": "¿Hasta qué hora andarán ustedes por acá mañana?", "blanked": "¿Hasta qué hora ____ ustedes por acá mañana?"}
+        {"full": "Mañana andaré por el centro por si quieres que nos veamos.", "blanked": "Mañana ____ por el centro por si quieres que nos veamos.", "subject": "yo"},
+        {"full": "¿Mañana andarás por Coyoacán o te veo en tu casa?", "blanked": "¿Mañana ____ por Coyoacán o te veo en tu casa?", "subject": "tú"},
+        {"full": "Mi hermano andará de viaje toda la semana.", "blanked": "Mi hermano ____ de viaje toda la semana.", "subject": "él"},
+        {"full": "El domingo andaremos por el Ajusco desde temprano.", "blanked": "El domingo ____ por el Ajusco desde temprano.", "subject": "nosotros"},
+        {"full": "¿Ustedes andarán por aquí durante el puente?", "blanked": "¿Ustedes ____ por aquí durante el puente?", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Yo andaría en bici más seguido si hubiera una ciclovía cerca de mi casa.", "blanked": "Yo ____ en bici más seguido si hubiera una ciclovía cerca de mi casa."},
-        {"full": "¿Tú andarías en moto con este calor?", "blanked": "¿Tú ____ en moto con este calor?"},
-        {"full": "Mi papá andaría de mejor humor si durmiera más.", "blanked": "Mi papá ____ de mejor humor si durmiera más."},
-        {"full": "Sin el mapa, todavía andaríamos buscando la entrada.", "blanked": "Sin el mapa, todavía ____ buscando la entrada."},
-        {"full": "¿Ustedes andarían a caballo si alguien les enseñara?", "blanked": "¿Ustedes ____ a caballo si alguien les enseñara?"}
+        {"full": "Yo andaría en bici más seguido si hubiera una ciclovía cerca.", "blanked": "Yo ____ en bici más seguido si hubiera una ciclovía cerca.", "subject": "yo"},
+        {"full": "¿Andarías en moto por la ciudad si supieras manejarla?", "blanked": "¿____ en moto por la ciudad si supieras manejarla?", "subject": "tú"},
+        {"full": "Mi hermana andaría más tranquila si ya le hubieran pagado.", "blanked": "Mi hermana ____ más tranquila si ya le hubieran pagado.", "subject": "ella"},
+        {"full": "Nosotros andaríamos a pie si el mercado quedara más cerca.", "blanked": "Nosotros ____ a pie si el mercado quedara más cerca.", "subject": "nosotros"},
+        {"full": "Mis primos andarían por todo el país si tuvieran más vacaciones.", "blanked": "Mis primos ____ por todo el país si tuvieran más vacaciones.", "subject": "ellos"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi mamá prefiere que yo no ande sola por ahí de noche.", "blanked": "Mi mamá prefiere que yo no ____ sola por ahí de noche."},
-        {"full": "Avísame cuando andes por mi colonia.", "blanked": "Avísame cuando ____ por mi colonia."},
-        {"full": "A mi abuela le da gusto que mi sobrino ya ande en bici.", "blanked": "A mi abuela le da gusto que mi sobrino ya ____ en bici."},
-        {"full": "Lleva agua para cuando andemos por el cerro.", "blanked": "Lleva agua para cuando ____ por el cerro."},
-        {"full": "Cuando anden por Guadalajara, dense una vuelta por el mercado de San Juan de Dios.", "blanked": "Cuando ____ por Guadalajara, dense una vuelta por el mercado de San Juan de Dios."}
+        {"full": "Mi mamá prefiere que yo no ande solo por el centro de noche.", "blanked": "Mi mamá prefiere que yo no ____ solo por el centro de noche.", "subject": "yo"},
+        {"full": "Cuando andes por el mercado, ¿me traes un kilo de tortillas?", "blanked": "Cuando ____ por el mercado, ¿me traes un kilo de tortillas?", "subject": "tú"},
+        {"full": "Qué bueno que tu hermana ya ande sin muletas.", "blanked": "Qué bueno que tu hermana ya ____ sin muletas.", "subject": "ella"},
+        {"full": "Ojalá que el sábado andemos con más calma.", "blanked": "Ojalá que el sábado ____ con más calma.", "subject": "nosotros"},
+        {"full": "Cuando ustedes anden por Guadalajara, avísenme.", "blanked": "Cuando ustedes ____ por Guadalajara, avísenme.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi abuela no quería que yo anduviera descalzo por el patio.", "blanked": "Mi abuela no quería que yo ____ descalzo por el patio."},
-        {"full": "Si anduvieras por el centro, podríamos vernos para comer.", "blanked": "Si ____ por el centro, podríamos vernos para comer."},
-        {"full": "No sabía que tu hermano anduviera buscando trabajo.", "blanked": "No sabía que tu hermano ____ buscando trabajo."},
-        {"full": "Si anduviéramos en bici, llegaríamos más rápido al mercado.", "blanked": "Si ____ en bici, llegaríamos más rápido al mercado."},
-        {"full": "Les presté una sombrilla para que no anduvieran bajo el sol.", "blanked": "Les presté una sombrilla para que no ____ bajo el sol."}
+        {"full": "Mi abuelo no quería que yo anduviera descalzo en el patio.", "blanked": "Mi abuelo no quería que yo ____ descalzo en el patio.", "subject": "yo"},
+        {"full": "Si anduvieras en bici al trabajo, te ahorrarías el pasaje.", "blanked": "Si ____ en bici al trabajo, te ahorrarías el pasaje.", "subject": "tú"},
+        {"full": "Me sorprendió que mi hermano todavía anduviera despierto a esa hora.", "blanked": "Me sorprendió que mi hermano todavía ____ despierto a esa hora.", "subject": "él"},
+        {"full": "Si anduviéramos por el centro, pasaríamos por unos tacos.", "blanked": "Si ____ por el centro, pasaríamos por unos tacos.", "subject": "nosotros"},
+        {"full": "Mi tía no quería que mis primas anduvieran solas por el cerro.", "blanked": "Mi tía no quería que mis primas ____ solas por el cerro.", "subject": "ellas"}
       ]
     }
   }

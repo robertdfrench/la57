@@ -8,6 +8,8 @@ all: $(TARGETS)
 
 drafts/%.json: instructions.md schema.json | drafts/.dir logs/.dir
 	codex exec \
+		--model gpt-6-luna \
+		-c 'model_reasoning_effort="low"' \
 		--sandbox read-only \
 		--ephemeral \
 		--json \

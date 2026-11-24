@@ -4,125 +4,83 @@
     "gerund": "habiendo",
     "participle": "habido",
     "indicative": {
-      "present": {
-        "yo": "he",
-        "tú": "has",
-        "él": "ha",
-        "nosotros": "hemos",
-        "Uds.": "han"
-      },
-      "preterite": {
-        "yo": "hube",
-        "tú": "hubiste",
-        "él": "hubo",
-        "nosotros": "hubimos",
-        "Uds.": "hubieron"
-      },
-      "imperfect": {
-        "yo": "había",
-        "tú": "habías",
-        "él": "había",
-        "nosotros": "habíamos",
-        "Uds.": "habían"
-      },
-      "future": {
-        "yo": "habré",
-        "tú": "habrás",
-        "él": "habrá",
-        "nosotros": "habremos",
-        "Uds.": "habrán"
-      },
-      "conditional": {
-        "yo": "habría",
-        "tú": "habrías",
-        "él": "habría",
-        "nosotros": "habríamos",
-        "Uds.": "habrían"
-      }
+      "present": {"yo":"he","tú":"has","él":"ha","nosotros":"hemos","Uds.":"han"},
+      "preterite": {"yo":"hube","tú":"hubiste","él":"hubo","nosotros":"hubimos","Uds.":"hubieron"},
+      "imperfect": {"yo":"había","tú":"habías","él":"había","nosotros":"habíamos","Uds.":"habían"},
+      "future": {"yo":"habré","tú":"habrás","él":"habrá","nosotros":"habremos","Uds.":"habrán"},
+      "conditional": {"yo":"habría","tú":"habrías","él":"habría","nosotros":"habríamos","Uds.":"habrían"}
     },
     "subjunctive": {
-      "present": {
-        "yo": "haya",
-        "tú": "hayas",
-        "él": "haya",
-        "nosotros": "hayamos",
-        "Uds.": "hayan"
-      },
-      "imperfect": {
-        "yo": "hubiera",
-        "tú": "hubieras",
-        "él": "hubiera",
-        "nosotros": "hubiéramos",
-        "Uds.": "hubieran"
-      }
+      "present": {"yo":"haya","tú":"hayas","él":"haya","nosotros":"hayamos","Uds.":"hayan"},
+      "imperfect": {"yo":"hubiera","tú":"hubieras","él":"hubiera","nosotros":"hubiéramos","Uds.":"hubieran"}
     }
   },
   "examples": {
     "gerundo": [
-      {"full": "Sigue habiendo lugares para el taller del sábado.", "blanked": "Sigue ____ lugares para el taller del sábado."},
-      {"full": "Últimamente está habiendo muchos apagones en la colonia.", "blanked": "Últimamente está ____ muchos apagones en la colonia."},
-      {"full": "Aun habiendo tanta gente en el tianguis, encontramos a mi tía.", "blanked": "Aun ____ tanta gente en el tianguis, encontramos a mi tía."},
-      {"full": "Ya habiendo pagado la cuenta, nos quedamos un rato más platicando.", "blanked": "Ya ____ pagado la cuenta, nos quedamos un rato más platicando."},
-      {"full": "Ni habiendo salido temprano alcanzamos el primer camión.", "blanked": "Ni ____ salido temprano alcanzamos el primer camión."}
+      {"full":"Aun habiendo dormido poco, me levanté temprano para ir al tianguis.","blanked":"Aun ____ dormido poco, me levanté temprano para ir al tianguis.","subject":"yo"},
+      {"full":"Aun habiendo revisado dos veces la dirección, te bajaste en la parada equivocada.","blanked":"Aun ____ revisado dos veces la dirección, te bajaste en la parada equivocada.","subject":"tú"},
+      {"full":"Habiendo crecido en Mérida, Ana estaba acostumbrada al calor.","blanked":"____ crecido en Mérida, Ana estaba acostumbrada al calor.","subject":"ella"},
+      {"full":"Aun habiendo reservado con tiempo, tuvimos que esperar afuera.","blanked":"Aun ____ reservado con tiempo, tuvimos que esperar afuera.","subject":"nosotros"},
+      {"full":"Aun habiendo ensayado toda la semana, los músicos se pusieron nerviosos.","blanked":"Aun ____ ensayado toda la semana, los músicos se pusieron nerviosos.","subject":"ellos"}
     ],
     "participle": [
-      {"full": "Ha habido varios cortes de agua en la colonia este mes.", "blanked": "Ha ____ varios cortes de agua en la colonia este mes."},
-      {"full": "Antes de este año nunca había habido una feria del libro en el pueblo.", "blanked": "Antes de este año nunca había ____ una feria del libro en el pueblo."},
-      {"full": "Puede que haya habido un error al cobrarte.", "blanked": "Puede que haya ____ un error al cobrarte."},
-      {"full": "Con otro camión habría habido espacio para todos.", "blanked": "Con otro camión habría ____ espacio para todos."},
-      {"full": "Nos habrían avisado si hubiera habido algún cambio de horario.", "blanked": "Nos habrían avisado si hubiera ____ algún cambio de horario."}
+      {"full":"Para terminar el mural a tiempo, he habido de trabajar también los domingos.","blanked":"Para terminar el mural a tiempo, he ____ de trabajar también los domingos.","subject":"yo"},
+      {"full":"Para sacar adelante el negocio, has habido de aprender a llevar las cuentas.","blanked":"Para sacar adelante el negocio, has ____ de aprender a llevar las cuentas.","subject":"tú"},
+      {"full":"Desde que cerró el puente, mi hermana ha habido de tomar dos camiones para ir al trabajo.","blanked":"Desde que cerró el puente, mi hermana ha ____ de tomar dos camiones para ir al trabajo.","subject":"ella"},
+      {"full":"Con estas lluvias, hemos habido de aplazar la reparación del techo.","blanked":"Con estas lluvias, hemos ____ de aplazar la reparación del techo.","subject":"nosotros"},
+      {"full":"Para entregar el pedido a tiempo, ustedes han habido de abrir el taller más temprano.","blanked":"Para entregar el pedido a tiempo, ustedes han ____ de abrir el taller más temprano.","subject":"Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Nunca he probado las tortas ahogadas de ese puesto.", "blanked": "Nunca ____ probado las tortas ahogadas de ese puesto."},
-        {"full": "¿Ya has ido al tianguis de los domingos?", "blanked": "¿Ya ____ ido al tianguis de los domingos?"},
-        {"full": "Mi hermana todavía no ha recogido su paquete.", "blanked": "Mi hermana todavía no ____ recogido su paquete."},
-        {"full": "Todavía no hemos decidido qué llevar a la posada.", "blanked": "Todavía no ____ decidido qué llevar a la posada."},
-        {"full": "¿Ustedes ya han visto cómo quedó la plaza?", "blanked": "¿Ustedes ya ____ visto cómo quedó la plaza?"}
+        {"full":"Nunca he probado las tortas de ese puesto.","blanked":"Nunca ____ probado las tortas de ese puesto.","subject":"yo"},
+        {"full":"¿Ya has visto cómo quedó la banqueta?","blanked":"¿Ya ____ visto cómo quedó la banqueta?","subject":"tú"},
+        {"full":"Mi hermano ha estado arreglando su bici toda la mañana.","blanked":"Mi hermano ____ estado arreglando su bici toda la mañana.","subject":"él"},
+        {"full":"Esta semana hemos ido dos veces al mercado.","blanked":"Esta semana ____ ido dos veces al mercado.","subject":"nosotros"},
+        {"full":"¿Ustedes ya han decidido qué llevar a la posada?","blanked":"¿Ustedes ya ____ decidido qué llevar a la posada?","subject":"Uds."}
       ],
       "preterite": [
-        {"full": "Anoche hubo un apagón en la colonia.", "blanked": "Anoche ____ un apagón en la colonia."},
-        {"full": "El domingo hubo música en vivo en la plaza.", "blanked": "El domingo ____ música en vivo en la plaza."},
-        {"full": "¿Hubo mucha fila para comprar los boletos?", "blanked": "¿____ mucha fila para comprar los boletos?"},
-        {"full": "Por suerte, no hubo retrasos en el vuelo.", "blanked": "Por suerte, no ____ retrasos en el vuelo."},
-        {"full": "En la kermés hubo tamales de rajas y de mole.", "blanked": "En la kermés ____ tamales de rajas y de mole."}
+        {"full":"Apenas hube cerrado la tienda, empezó a llover.","blanked":"Apenas ____ cerrado la tienda, empezó a llover.","subject":"yo"},
+        {"full":"Apenas hubiste colgado, sonó otra vez el teléfono.","blanked":"Apenas ____ colgado, sonó otra vez el teléfono.","subject":"tú"},
+        {"full":"En cuanto la cocinera hubo servido el mole, los invitados se sentaron a la mesa.","blanked":"En cuanto la cocinera ____ servido el mole, los invitados se sentaron a la mesa.","subject":"ella"},
+        {"full":"Apenas hubimos cruzado el puente, se apagaron las luces del pueblo.","blanked":"Apenas ____ cruzado el puente, se apagaron las luces del pueblo.","subject":"nosotros"},
+        {"full":"En cuanto los músicos hubieron guardado sus instrumentos, cerraron el salón.","blanked":"En cuanto los músicos ____ guardado sus instrumentos, cerraron el salón.","subject":"ellos"}
       ],
       "imperfect": [
-        {"full": "Yo ya había comprado los boletos cuando anunciaron el cambio de fecha.", "blanked": "Yo ya ____ comprado los boletos cuando anunciaron el cambio de fecha."},
-        {"full": "¿Tú ya habías probado el pozole verde antes de venir?", "blanked": "¿Tú ya ____ probado el pozole verde antes de venir?"},
-        {"full": "Mi mamá ya había hecho el café cuando me levanté.", "blanked": "Mi mamá ya ____ hecho el café cuando me levanté."},
-        {"full": "Cuando empezó a llover, ya habíamos guardado las sillas.", "blanked": "Cuando empezó a llover, ya ____ guardado las sillas."},
-        {"full": "¿Ustedes ya habían apartado la mesa cuando les marqué?", "blanked": "¿Ustedes ya ____ apartado la mesa cuando les marqué?"}
+        {"full":"Yo ya había pagado la luz cuando llegó el aviso.","blanked":"Yo ya ____ pagado la luz cuando llegó el aviso.","subject":"yo"},
+        {"full":"¿Tú ya habías visitado Puebla antes de ese viaje?","blanked":"¿Tú ya ____ visitado Puebla antes de ese viaje?","subject":"tú"},
+        {"full":"Mi abuela ya había hecho el atole cuando llegamos.","blanked":"Mi abuela ya ____ hecho el atole cuando llegamos.","subject":"ella"},
+        {"full":"Nunca habíamos visto el río tan crecido.","blanked":"Nunca ____ visto el río tan crecido.","subject":"nosotros"},
+        {"full":"Mis primos ya habían apartado una mesa en la fonda.","blanked":"Mis primos ya ____ apartado una mesa en la fonda.","subject":"ellos"}
       ],
       "future": [
-        {"full": "Para cuando llegues, ya habré recogido los tamales.", "blanked": "Para cuando llegues, ya ____ recogido los tamales."},
-        {"full": "¿Para el viernes ya habrás terminado el trámite?", "blanked": "¿Para el viernes ya ____ terminado el trámite?"},
-        {"full": "Mañana habrá desfile en el centro.", "blanked": "Mañana ____ desfile en el centro."},
-        {"full": "Para el domingo ya habremos pintado todo el local.", "blanked": "Para el domingo ya ____ pintado todo el local."},
-        {"full": "¿Ustedes ya habrán llegado a Puebla para las seis?", "blanked": "¿Ustedes ya ____ llegado a Puebla para las seis?"}
+        {"full":"Para el viernes ya habré terminado de pintar el cuarto.","blanked":"Para el viernes ya ____ terminado de pintar el cuarto.","subject":"yo"},
+        {"full":"¿Ya habrás salido de la oficina cuando pase por ti?","blanked":"¿Ya ____ salido de la oficina cuando pase por ti?","subject":"tú"},
+        {"full":"Para cuando lleguemos, mi papá ya habrá prendido el asador.","blanked":"Para cuando lleguemos, mi papá ya ____ prendido el asador.","subject":"él"},
+        {"full":"Para las dos ya habremos entregado todos los pedidos.","blanked":"Para las dos ya ____ entregado todos los pedidos.","subject":"nosotros"},
+        {"full":"A esa hora ustedes ya habrán llegado al hotel.","blanked":"A esa hora ustedes ya ____ llegado al hotel.","subject":"Uds."}
       ],
       "conditional": [
-        {"full": "Yo habría llevado más tortillas si me hubieras avisado.", "blanked": "Yo ____ llevado más tortillas si me hubieras avisado."},
-        {"full": "¿Tú qué habrías hecho si el camión no hubiera pasado?", "blanked": "¿Tú qué ____ hecho si el camión no hubiera pasado?"},
-        {"full": "Con un salón más grande habría espacio para todos.", "blanked": "Con un salón más grande ____ espacio para todos."},
-        {"full": "Sin el tráfico, habríamos llegado a tiempo a la función.", "blanked": "Sin el tráfico, ____ llegado a tiempo a la función."},
-        {"full": "¿Ustedes habrían aceptado el cambio de horario?", "blanked": "¿Ustedes ____ aceptado el cambio de horario?"}
+        {"full":"Yo habría ido al tianguis si no me hubiera tocado trabajar.","blanked":"Yo ____ ido al tianguis si no me hubiera tocado trabajar.","subject":"yo"},
+        {"full":"Si hubieras salido cinco minutos antes, habrías alcanzado el camión.","blanked":"Si hubieras salido cinco minutos antes, ____ alcanzado el camión.","subject":"tú"},
+        {"full":"Mi hermana habría traído más tortillas si le hubiéramos avisado.","blanked":"Mi hermana ____ traído más tortillas si le hubiéramos avisado.","subject":"ella"},
+        {"full":"Sin tu ayuda, no habríamos encontrado el local.","blanked":"Sin tu ayuda, no ____ encontrado el local.","subject":"nosotros"},
+        {"full":"Ustedes habrían pagado menos si hubieran comprado los boletos en la taquilla.","blanked":"Ustedes ____ pagado menos si hubieran comprado los boletos en la taquilla.","subject":"Uds."}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Ojalá haya tortillas recién hechas cuando lleguemos.", "blanked": "Ojalá ____ tortillas recién hechas cuando lleguemos."},
-        {"full": "Qué bueno que hayas alcanzado el último camión.", "blanked": "Qué bueno que ____ alcanzado el último camión."},
-        {"full": "A mi hermana le extraña que yo no haya probado el mole de mi tía.", "blanked": "A mi hermana le extraña que yo no ____ probado el mole de mi tía."},
-        {"full": "Me da gusto que hayamos encontrado lugar cerca de la entrada.", "blanked": "Me da gusto que ____ encontrado lugar cerca de la entrada."},
-        {"full": "Espero que hayan llegado bien a su casa.", "blanked": "Espero que ____ llegado bien a su casa."}
+        {"full":"No creo que yo haya dejado las llaves en el carro.","blanked":"No creo que yo ____ dejado las llaves en el carro.","subject":"yo"},
+        {"full":"Espero que hayas llegado bien a tu casa.","blanked":"Espero que ____ llegado bien a tu casa.","subject":"tú"},
+        {"full":"Qué bueno que tu mamá haya encontrado la receta del mole.","blanked":"Qué bueno que tu mamá ____ encontrado la receta del mole.","subject":"ella"},
+        {"full":"Ojalá hayamos comprado suficiente hielo para la fiesta.","blanked":"Ojalá ____ comprado suficiente hielo para la fiesta.","subject":"nosotros"},
+        {"full":"Espero que ustedes hayan disfrutado la visita al museo.","blanked":"Espero que ustedes ____ disfrutado la visita al museo.","subject":"Uds."}
       ],
       "imperfect": [
-        {"full": "Si hubiera más sombra en la plaza, nos quedaríamos otro rato.", "blanked": "Si ____ más sombra en la plaza, nos quedaríamos otro rato."},
-        {"full": "Si me hubieras marcado, habría pasado por ti.", "blanked": "Si me ____ marcado, habría pasado por ti."},
-        {"full": "A mi papá le sorprendió que yo ya hubiera preparado el desayuno.", "blanked": "A mi papá le sorprendió que yo ya ____ preparado el desayuno."},
-        {"full": "Si hubiéramos salido más temprano, habríamos evitado el tráfico.", "blanked": "Si ____ salido más temprano, habríamos evitado el tráfico."},
-        {"full": "Me dio gusto que ustedes hubieran podido venir a la posada.", "blanked": "Me dio gusto que ustedes ____ podido venir a la posada."}
+        {"full":"Si hubiera sabido que ibas a venir, te habría guardado un tamal.","blanked":"Si ____ sabido que ibas a venir, te habría guardado un tamal.","subject":"yo"},
+        {"full":"Si hubieras traído suéter, no tendrías tanto frío.","blanked":"Si ____ traído suéter, no tendrías tanto frío.","subject":"tú"},
+        {"full":"Dudábamos que mi tío hubiera recibido la invitación.","blanked":"Dudábamos que mi tío ____ recibido la invitación.","subject":"él"},
+        {"full":"Si hubiéramos salido más temprano, no nos habría tocado tanto tráfico.","blanked":"Si ____ salido más temprano, no nos habría tocado tanto tráfico.","subject":"nosotros"},
+        {"full":"Me sorprendió que ustedes no hubieran probado el pozole verde.","blanked":"Me sorprendió que ustedes no ____ probado el pozole verde.","subject":"Uds."}
       ]
     }
   }

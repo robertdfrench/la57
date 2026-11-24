@@ -59,205 +59,70 @@
   },
   "examples": {
     "gerundo": [
-      {
-        "full": "Estoy avisando en el grupo que la junta se pasó al viernes.",
-        "blanked": "Estoy ____ en el grupo que la junta se pasó al viernes."
-      },
-      {
-        "full": "¿Estás avisando a tus primos que ya empezó la posada?",
-        "blanked": "¿Estás ____ a tus primos que ya empezó la posada?"
-      },
-      {
-        "full": "La directora está avisando a las familias que mañana no habrá clases.",
-        "blanked": "La directora está ____ a las familias que mañana no habrá clases."
-      },
-      {
-        "full": "Estamos avisando a los vecinos que mañana cortarán el agua.",
-        "blanked": "Estamos ____ a los vecinos que mañana cortarán el agua."
-      },
-      {
-        "full": "En la radio siguen avisando que hay un choque en Periférico.",
-        "blanked": "En la radio siguen ____ que hay un choque en Periférico."
-      }
+      {"full":"Ya les estoy avisando a mis primos que la posada empieza a las siete.","blanked":"Ya les estoy ____ a mis primos que la posada empieza a las siete.","subject":"yo"},
+      {"full":"¿Le estás avisando a tu mamá que vamos a llegar tarde?","blanked":"¿Le estás ____ a tu mamá que vamos a llegar tarde?","subject":"tú"},
+      {"full":"La encargada está avisando a los vecinos que mañana van a cortar el agua.","blanked":"La encargada está ____ a los vecinos que mañana van a cortar el agua.","subject":"ella"},
+      {"full":"Estamos avisando en el grupo que el partido se cambió al domingo.","blanked":"Estamos ____ en el grupo que el partido se cambió al domingo.","subject":"nosotros"},
+      {"full":"Los organizadores siguen avisando a los expositores del cambio de sede.","blanked":"Los organizadores siguen ____ a los expositores del cambio de sede.","subject":"ellos"}
     ],
     "participle": [
-      {
-        "full": "Ya le he avisado a mi mamá que voy a llegar tarde.",
-        "blanked": "Ya le he ____ a mi mamá que voy a llegar tarde."
-      },
-      {
-        "full": "¿Ya les has avisado a tus amigos del cambio de planes?",
-        "blanked": "¿Ya les has ____ a tus amigos del cambio de planes?"
-      },
-      {
-        "full": "La maestra ya había avisado que el examen sería el lunes.",
-        "blanked": "La maestra ya había ____ que el examen sería el lunes."
-      },
-      {
-        "full": "Todavía no les hemos avisado a mis tíos dónde va a ser la comida.",
-        "blanked": "Todavía no les hemos ____ a mis tíos dónde va a ser la comida."
-      },
-      {
-        "full": "Nos habrían avisado si se hubiera cancelado el partido.",
-        "blanked": "Nos habrían ____ si se hubiera cancelado el partido."
-      }
+      {"full":"Todavía no le he avisado a mi papá que ya llegué.","blanked":"Todavía no le he ____ a mi papá que ya llegué.","subject":"yo"},
+      {"full":"¿Ya le habías avisado a tu hermana que la comida era en casa de la abuela?","blanked":"¿Ya le habías ____ a tu hermana que la comida era en casa de la abuela?","subject":"tú"},
+      {"full":"El entrenador ya les había avisado a los jugadores que llevaran agua.","blanked":"El entrenador ya les había ____ a los jugadores que llevaran agua.","subject":"él"},
+      {"full":"Ya les hemos avisado a todos que el local cierra temprano los sábados.","blanked":"Ya les hemos ____ a todos que el local cierra temprano los sábados.","subject":"nosotros"},
+      {"full":"¿Ustedes ya les habían avisado a los vecinos del corte de luz?","blanked":"¿Ustedes ya les habían ____ a los vecinos del corte de luz?","subject":"Uds."}
     ],
     "indicative": {
       "present": [
-        {
-          "full": "Siempre te aviso cuando salgo del trabajo.",
-          "blanked": "Siempre te ____ cuando salgo del trabajo."
-        },
-        {
-          "full": "¿Tú le avisas a tu papá cuando llegas a casa?",
-          "blanked": "¿Tú le ____ a tu papá cuando llegas a casa?"
-        },
-        {
-          "full": "El conserje nos avisa cuando llega un paquete.",
-          "blanked": "El conserje nos ____ cuando llega un paquete."
-        },
-        {
-          "full": "Cada viernes avisamos en el grupo qué cancha nos tocó.",
-          "blanked": "Cada viernes ____ en el grupo qué cancha nos tocó."
-        },
-        {
-          "full": "¿Ustedes avisan por mensaje cuando el pedido está listo?",
-          "blanked": "¿Ustedes ____ por mensaje cuando el pedido está listo?"
-        }
+        {"full":"Siempre le aviso a mi mamá cuando salgo del trabajo.","blanked":"Siempre le ____ a mi mamá cuando salgo del trabajo.","subject":"yo"},
+        {"full":"¿Me avisas por WhatsApp cuando llegues al metro?","blanked":"¿Me ____ por WhatsApp cuando llegues al metro?","subject":"tú"},
+        {"full":"Mi tía nos avisa cuando ya está listo el pozole.","blanked":"Mi tía nos ____ cuando ya está listo el pozole.","subject":"ella"},
+        {"full":"Cada viernes avisamos en el grupo cuántos lugares quedan.","blanked":"Cada viernes ____ en el grupo cuántos lugares quedan.","subject":"nosotros"},
+        {"full":"¿Ustedes avisan por teléfono cuando el pedido está listo?","blanked":"¿Ustedes ____ por teléfono cuando el pedido está listo?","subject":"Uds."}
       ],
       "preterite": [
-        {
-          "full": "Ayer le avisé a mi hermana que ya tenía los boletos.",
-          "blanked": "Ayer le ____ a mi hermana que ya tenía los boletos."
-        },
-        {
-          "full": "¿Le avisaste a tu abuela que la comida es a las dos?",
-          "blanked": "¿Le ____ a tu abuela que la comida es a las dos?"
-        },
-        {
-          "full": "El chofer nos avisó que la siguiente parada era la nuestra.",
-          "blanked": "El chofer nos ____ que la siguiente parada era la nuestra."
-        },
-        {
-          "full": "Esta mañana avisamos a los vecinos que habían dejado prendidas las luces del coche.",
-          "blanked": "Esta mañana ____ a los vecinos que habían dejado prendidas las luces del coche."
-        },
-        {
-          "full": "Antier nos avisaron que se había agotado el cupo para el taller.",
-          "blanked": "Antier nos ____ que se había agotado el cupo para el taller."
-        }
+        {"full":"Anoche le avisé a mi hermano que hoy no podía recogerlo.","blanked":"Anoche le ____ a mi hermano que hoy no podía recogerlo.","subject":"yo"},
+        {"full":"¿Les avisaste a tus amigos que la carne asada es el sábado?","blanked":"¿Les ____ a tus amigos que la carne asada es el sábado?","subject":"tú"},
+        {"full":"La maestra nos avisó ayer que se suspendían las clases.","blanked":"La maestra nos ____ ayer que se suspendían las clases.","subject":"ella"},
+        {"full":"En cuanto cerraron la calle, les avisamos a los repartidores.","blanked":"En cuanto cerraron la calle, les ____ a los repartidores.","subject":"nosotros"},
+        {"full":"Mis primas avisaron en el grupo que ya iban de regreso.","blanked":"Mis primas ____ en el grupo que ya iban de regreso.","subject":"ellas"}
       ],
       "imperfect": [
-        {
-          "full": "Cuando vivía en Puebla, le avisaba a mi mamá cada vez que llegaba a casa.",
-          "blanked": "Cuando vivía en Puebla, le ____ a mi mamá cada vez que llegaba a casa."
-        },
-        {
-          "full": "Antes me avisabas cuando ibas al tianguis.",
-          "blanked": "Antes me ____ cuando ibas al tianguis."
-        },
-        {
-          "full": "Mi abuelo nos avisaba cuando ya estaban las tortillas.",
-          "blanked": "Mi abuelo nos ____ cuando ya estaban las tortillas."
-        },
-        {
-          "full": "En la prepa, avisábamos en el grupo cada vez que cambiaba el horario.",
-          "blanked": "En la prepa, ____ en el grupo cada vez que cambiaba el horario."
-        },
-        {
-          "full": "Los del taller siempre avisaban por teléfono cuando el coche quedaba listo.",
-          "blanked": "Los del taller siempre ____ por teléfono cuando el coche quedaba listo."
-        }
+        {"full":"Cuando trabajaba de noche, siempre avisaba en casa antes de salir.","blanked":"Cuando trabajaba de noche, siempre ____ en casa antes de salir.","subject":"yo"},
+        {"full":"Antes me avisabas cada vez que pasabas por la colonia.","blanked":"Antes me ____ cada vez que pasabas por la colonia.","subject":"tú"},
+        {"full":"Mi abuelo nos avisaba desde el patio cuando servían la cena.","blanked":"Mi abuelo nos ____ desde el patio cuando servían la cena.","subject":"él"},
+        {"full":"Cuando organizábamos la kermés, avisábamos a los vecinos con una semana de anticipación.","blanked":"Cuando organizábamos la kermés, ____ a los vecinos con una semana de anticipación.","subject":"nosotros"},
+        {"full":"Las maestras avisaban por escrito cuando había junta de padres.","blanked":"Las maestras ____ por escrito cuando había junta de padres.","subject":"ellas"}
       ],
       "future": [
-        {
-          "full": "Te avisaré en cuanto sepa a qué hora sale el camión.",
-          "blanked": "Te ____ en cuanto sepa a qué hora sale el camión."
-        },
-        {
-          "full": "¿Me avisarás cuando estés afuera de la farmacia?",
-          "blanked": "¿Me ____ cuando estés afuera de la farmacia?"
-        },
-        {
-          "full": "La escuela avisará por correo cuándo empiezan las inscripciones.",
-          "blanked": "La escuela ____ por correo cuándo empiezan las inscripciones."
-        },
-        {
-          "full": "Les avisaremos cuando tengamos la fecha de la próxima junta.",
-          "blanked": "Les ____ cuando tengamos la fecha de la próxima junta."
-        },
-        {
-          "full": "En la clínica te avisarán cuando estén listos tus resultados.",
-          "blanked": "En la clínica te ____ cuando estén listos tus resultados."
-        }
+        {"full":"Te avisaré en cuanto tenga la dirección exacta.","blanked":"Te ____ en cuanto tenga la dirección exacta.","subject":"yo"},
+        {"full":"¿Tú le avisarás a tu hermano o le mando un mensaje yo?","blanked":"¿Tú le ____ a tu hermano o le mando un mensaje yo?","subject":"tú"},
+        {"full":"La directora avisará mañana a qué hora empieza el festival.","blanked":"La directora ____ mañana a qué hora empieza el festival.","subject":"ella"},
+        {"full":"Les avisaremos por correo cuando se abra el registro.","blanked":"Les ____ por correo cuando se abra el registro.","subject":"nosotros"},
+        {"full":"¿Ustedes nos avisarán si se cancela la visita?","blanked":"¿Ustedes nos ____ si se cancela la visita?","subject":"Uds."}
       ],
       "conditional": [
-        {
-          "full": "Yo te avisaría si supiera a qué hora cierra el mercado.",
-          "blanked": "Yo te ____ si supiera a qué hora cierra el mercado."
-        },
-        {
-          "full": "¿Me avisarías si vieras mi cartera en la sala?",
-          "blanked": "¿Me ____ si vieras mi cartera en la sala?"
-        },
-        {
-          "full": "Mi hermano dijo que nos avisaría cuando llegara a Oaxaca.",
-          "blanked": "Mi hermano dijo que nos ____ cuando llegara a Oaxaca."
-        },
-        {
-          "full": "Si cambiáramos el lugar de la fiesta, les avisaríamos a todos por mensaje.",
-          "blanked": "Si cambiáramos el lugar de la fiesta, les ____ a todos por mensaje."
-        },
-        {
-          "full": "Me dijeron en la tienda que me avisarían cuando llegara mi pedido.",
-          "blanked": "Me dijeron en la tienda que me ____ cuando llegara mi pedido."
-        }
+        {"full":"Yo te avisaría de cualquier cambio, aunque fuera tarde.","blanked":"Yo te ____ de cualquier cambio, aunque fuera tarde.","subject":"yo"},
+        {"full":"¿Me avisarías si ves que ya salió el camión?","blanked":"¿Me ____ si ves que ya salió el camión?","subject":"tú"},
+        {"full":"El encargado dijo que nos avisaría cuando llegara el pedido.","blanked":"El encargado dijo que nos ____ cuando llegara el pedido.","subject":"él"},
+        {"full":"Si hubiera lugares disponibles, les avisaríamos a las personas de la lista de espera.","blanked":"Si hubiera lugares disponibles, les ____ a las personas de la lista de espera.","subject":"nosotros"},
+        {"full":"Mis hermanas nos avisarían si decidieran quedarse otra noche en Puebla.","blanked":"Mis hermanas nos ____ si decidieran quedarse otra noche en Puebla.","subject":"ellas"}
       ]
     },
     "subjunctive": {
       "present": [
-        {
-          "full": "¿Quieres que te avise cuando salga del trabajo?",
-          "blanked": "¿Quieres que te ____ cuando salga del trabajo?"
-        },
-        {
-          "full": "Te encargo que me avises si van a cerrar la calle.",
-          "blanked": "Te encargo que me ____ si van a cerrar la calle."
-        },
-        {
-          "full": "Ojalá la entrenadora nos avise hoy dónde será el partido.",
-          "blanked": "Ojalá la entrenadora nos ____ hoy dónde será el partido."
-        },
-        {
-          "full": "Mi mamá quiere que le avisemos antes de pasar por ella.",
-          "blanked": "Mi mamá quiere que le ____ antes de pasar por ella."
-        },
-        {
-          "full": "Les pido que me avisen si ya no van a venir a la comida.",
-          "blanked": "Les pido que me ____ si ya no van a venir a la comida."
-        }
+        {"full":"Mi mamá quiere que le avise cuando llegue a la central.","blanked":"Mi mamá quiere que le ____ cuando llegue a la central.","subject":"yo"},
+        {"full":"Te pido que me avises si vas a usar el coche mañana.","blanked":"Te pido que me ____ si vas a usar el coche mañana.","subject":"tú"},
+        {"full":"Ojalá que la vecina nos avise cuando regrese el agua.","blanked":"Ojalá que la vecina nos ____ cuando regrese el agua.","subject":"ella"},
+        {"full":"Conviene que avisemos en la oficina antes de cambiar la fecha.","blanked":"Conviene que ____ en la oficina antes de cambiar la fecha.","subject":"nosotros"},
+        {"full":"Les pido que ustedes me avisen si falta alguna silla.","blanked":"Les pido que ustedes me ____ si falta alguna silla.","subject":"Uds."}
       ],
       "imperfect": [
-        {
-          "full": "Mi vecina me pidió que le avisara si llegaba el de la paquetería.",
-          "blanked": "Mi vecina me pidió que le ____ si llegaba el de la paquetería."
-        },
-        {
-          "full": "Te pasé mi número para que me avisaras cuando llegaras a la central.",
-          "blanked": "Te pasé mi número para que me ____ cuando llegaras a la central."
-        },
-        {
-          "full": "La directora quería que el conserje avisara a los papás del cambio de salón.",
-          "blanked": "La directora quería que el conserje ____ a los papás del cambio de salón."
-        },
-        {
-          "full": "Si avisáramos con más tiempo, todos podrían organizarse.",
-          "blanked": "Si ____ con más tiempo, todos podrían organizarse."
-        },
-        {
-          "full": "Les pedí que me avisaran si encontraban mis llaves.",
-          "blanked": "Les pedí que me ____ si encontraban mis llaves."
-        }
+        {"full":"Mi papá me pidió que le avisara al llegar al hotel.","blanked":"Mi papá me pidió que le ____ al llegar al hotel.","subject":"yo"},
+        {"full":"Te mandé la dirección para que les avisaras a tus primos dónde era la fiesta.","blanked":"Te mandé la dirección para que les ____ a tus primos dónde era la fiesta.","subject":"tú"},
+        {"full":"La directora esperaba que el conserje le avisara si fallaba el portón.","blanked":"La directora esperaba que el conserje le ____ si fallaba el portón.","subject":"él"},
+        {"full":"Nos pidieron que avisáramos en recepción antes de subir.","blanked":"Nos pidieron que ____ en recepción antes de subir.","subject":"nosotros"},
+        {"full":"El entrenador quería que las jugadoras le avisaran si iban a faltar.","blanked":"El entrenador quería que las jugadoras le ____ si iban a faltar.","subject":"ellas"}
       ]
     }
   }

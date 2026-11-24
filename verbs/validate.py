@@ -20,6 +20,9 @@ def validate(value, schema, definitions, field="root"):
         validate(value, definitions[reference], definitions, field)
         return
 
+    if "enum" in schema and value not in schema["enum"]:
+        raise ValueError(f"{field} must be one of {schema['enum']}")
+
     kind = schema["type"]
     if kind == "object":
         if not isinstance(value, dict):
@@ -42,7 +45,7 @@ def validate(value, schema, definitions, field="root"):
         for index, item in enumerate(value):
             validate(item, schema["items"], definitions, f"{field}[{index}]")
     elif kind == "string":
-        minimum = schema["minLength"]
+        minimum = schema.get("minLength", 0)
         if not isinstance(value, str) or len(value) < minimum:
             raise ValueError(f"{field} must be a string of at least {minimum} characters")
     else:

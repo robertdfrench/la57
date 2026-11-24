@@ -60,203 +60,248 @@
   "examples": {
     "gerundo": [
       {
-        "full": "Estoy borrando las capturas de pantalla que ya no necesito.",
-        "blanked": "Estoy ____ las capturas de pantalla que ya no necesito."
+        "full": "Estoy borrando las fotos que salieron movidas.",
+        "blanked": "Estoy ____ las fotos que salieron movidas.",
+        "subject": "yo"
       },
       {
-        "full": "¿Sigues borrando fotos para liberar espacio en tu cel?",
-        "blanked": "¿Sigues ____ fotos para liberar espacio en tu cel?"
+        "full": "¿Sigues borrando mensajes del grupo?",
+        "blanked": "¿Sigues ____ mensajes del grupo?",
+        "subject": "tú"
       },
       {
-        "full": "La maestra está borrando el pizarrón para que pasemos a resolver el siguiente ejercicio.",
-        "blanked": "La maestra está ____ el pizarrón para que pasemos a resolver el siguiente ejercicio."
+        "full": "La maestra está borrando la fecha del pizarrón.",
+        "blanked": "La maestra está ____ la fecha del pizarrón.",
+        "subject": "ella"
       },
       {
-        "full": "Estamos borrando del menú los platillos que ya no vendemos.",
-        "blanked": "Estamos ____ del menú los platillos que ya no vendemos."
+        "full": "Estamos borrando los archivos duplicados.",
+        "blanked": "Estamos ____ los archivos duplicados.",
+        "subject": "nosotros"
       },
       {
-        "full": "Mis sobrinos se quedaron borrando las marcas de lápiz de la mesa.",
-        "blanked": "Mis sobrinos se quedaron ____ las marcas de lápiz de la mesa."
+        "full": "Mis primos están borrando los dibujos de la banqueta con agua.",
+        "blanked": "Mis primos están ____ los dibujos de la banqueta con agua.",
+        "subject": "ellos"
       }
     ],
     "participle": [
       {
-        "full": "Nunca he borrado los audios que me mandó mi abuela.",
-        "blanked": "Nunca he ____ los audios que me mandó mi abuela."
+        "full": "Todavía no he borrado tu número.",
+        "blanked": "Todavía no he ____ tu número.",
+        "subject": "yo"
       },
       {
-        "full": "¿Ya has borrado las fotos que salieron movidas?",
-        "blanked": "¿Ya has ____ las fotos que salieron movidas?"
+        "full": "¿Ya habías borrado la aplicación cuando te escribí?",
+        "blanked": "¿Ya habías ____ la aplicación cuando te escribí?",
+        "subject": "tú"
       },
       {
-        "full": "Para cuando llegó el profe, alguien ya había borrado la fecha del pizarrón.",
-        "blanked": "Para cuando llegó el profe, alguien ya había ____ la fecha del pizarrón."
+        "full": "Mi hermano ya había borrado el video cuando se lo pedí.",
+        "blanked": "Mi hermano ya había ____ el video cuando se lo pedí.",
+        "subject": "él"
       },
       {
-        "full": "Ya hemos borrado los contactos duplicados.",
-        "blanked": "Ya hemos ____ los contactos duplicados."
+        "full": "Ya hemos borrado las versiones anteriores del documento.",
+        "blanked": "Ya hemos ____ las versiones anteriores del documento.",
+        "subject": "nosotros"
       },
       {
-        "full": "Ojalá no hayan borrado el mensaje con la dirección de la posada.",
-        "blanked": "Ojalá no hayan ____ el mensaje con la dirección de la posada."
+        "full": "¿Ustedes han borrado alguna vez un archivo por error?",
+        "blanked": "¿Ustedes han ____ alguna vez un archivo por error?",
+        "subject": "Uds."
       }
     ],
     "indicative": {
       "present": [
         {
-          "full": "Cada domingo borro los archivos que se acumulan en mi escritorio.",
-          "blanked": "Cada domingo ____ los archivos que se acumulan en mi escritorio."
+          "full": "Siempre borro los mensajes de publicidad.",
+          "blanked": "Siempre ____ los mensajes de publicidad.",
+          "subject": "yo"
         },
         {
-          "full": "¿Por qué borras los mensajes antes de que los lea?",
-          "blanked": "¿Por qué ____ los mensajes antes de que los lea?"
+          "full": "¿Por qué borras todas las fotos que te mando?",
+          "blanked": "¿Por qué ____ todas las fotos que te mando?",
+          "subject": "tú"
         },
         {
-          "full": "Mi papá borra de la lista lo que ya compró en el tianguis.",
-          "blanked": "Mi papá ____ de la lista lo que ya compró en el tianguis."
+          "full": "La maestra borra el pizarrón al final de cada clase.",
+          "blanked": "La maestra ____ el pizarrón al final de cada clase.",
+          "subject": "ella"
         },
         {
-          "full": "En la fonda borramos el menú del pizarrón al cerrar.",
-          "blanked": "En la fonda ____ el menú del pizarrón al cerrar."
+          "full": "Cada viernes borramos los archivos que ya no usamos.",
+          "blanked": "Cada viernes ____ los archivos que ya no usamos.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes borran los videos del ensayo después de revisarlos?",
-          "blanked": "¿Ustedes ____ los videos del ensayo después de revisarlos?"
+          "full": "¿Ustedes borran los audios después de escucharlos?",
+          "blanked": "¿Ustedes ____ los audios después de escucharlos?",
+          "subject": "Uds."
         }
       ],
       "preterite": [
         {
-          "full": "Ayer borré sin querer el número del plomero.",
-          "blanked": "Ayer ____ sin querer el número del plomero."
+          "full": "Ayer borré sin querer el mensaje con la dirección.",
+          "blanked": "Ayer ____ sin querer el mensaje con la dirección.",
+          "subject": "yo"
         },
         {
-          "full": "¿Ya borraste la foto que subiste por error?",
-          "blanked": "¿Ya ____ la foto que subiste por error?"
+          "full": "¿Borraste la foto que subiste anoche?",
+          "blanked": "¿____ la foto que subiste anoche?",
+          "subject": "tú"
         },
         {
-          "full": "El profe borró la fórmula antes de que pudiera copiarla.",
-          "blanked": "El profe ____ la fórmula antes de que pudiera copiarla."
+          "full": "Mi hermano borró el historial de la computadora.",
+          "blanked": "Mi hermano ____ el historial de la computadora.",
+          "subject": "él"
         },
         {
-          "full": "Anoche borramos los videos repetidos del festival.",
-          "blanked": "Anoche ____ los videos repetidos del festival."
+          "full": "Esta mañana borramos los precios viejos del pizarrón.",
+          "blanked": "Esta mañana ____ los precios viejos del pizarrón.",
+          "subject": "nosotros"
         },
         {
-          "full": "Los organizadores borraron el anuncio cuando se agotaron los boletos.",
-          "blanked": "Los organizadores ____ el anuncio cuando se agotaron los boletos."
+          "full": "Mis compañeras borraron el anuncio cuando se llenó el cupo.",
+          "blanked": "Mis compañeras ____ el anuncio cuando se llenó el cupo.",
+          "subject": "ellas"
         }
       ],
       "imperfect": [
         {
-          "full": "De niño borraba tantas veces la misma palabra que se me rompía la hoja.",
-          "blanked": "De niño ____ tantas veces la misma palabra que se me rompía la hoja."
+          "full": "De niño, borraba tantas veces la tarea que acababa rompiendo la hoja.",
+          "blanked": "De niño, ____ tantas veces la tarea que acababa rompiendo la hoja.",
+          "subject": "yo"
         },
         {
-          "full": "Antes borrabas los audios en cuanto los escuchabas.",
-          "blanked": "Antes ____ los audios en cuanto los escuchabas."
+          "full": "¿Antes borrabas los correos en cuanto los leías?",
+          "blanked": "¿Antes ____ los correos en cuanto los leías?",
+          "subject": "tú"
         },
         {
-          "full": "Mi abuela borraba su nombre de los sobres antes de volver a usarlos.",
-          "blanked": "Mi abuela ____ su nombre de los sobres antes de volver a usarlos."
+          "full": "Mi papá borraba los precios del pizarrón cada vez que cambiaba el menú.",
+          "blanked": "Mi papá ____ los precios del pizarrón cada vez que cambiaba el menú.",
+          "subject": "él"
         },
         {
-          "full": "En la primaria borrábamos el pizarrón al final de cada clase.",
-          "blanked": "En la primaria ____ el pizarrón al final de cada clase."
+          "full": "En la primaria, borrábamos el pizarrón por turnos.",
+          "blanked": "En la primaria, ____ el pizarrón por turnos.",
+          "subject": "nosotros"
         },
         {
-          "full": "Los encargados borraban los precios del pizarrón cada vez que llegaba mercancía nueva.",
-          "blanked": "Los encargados ____ los precios del pizarrón cada vez que llegaba mercancía nueva."
+          "full": "Mis hermanas borraban fotos cuando se quedaban sin espacio en el celular.",
+          "blanked": "Mis hermanas ____ fotos cuando se quedaban sin espacio en el celular.",
+          "subject": "ellas"
         }
       ],
       "future": [
         {
-          "full": "Mañana borraré las fotos que ya guardé en la compu.",
-          "blanked": "Mañana ____ las fotos que ya guardé en la compu."
+          "full": "Mañana borraré las fotos repetidas del celular.",
+          "blanked": "Mañana ____ las fotos repetidas del celular.",
+          "subject": "yo"
         },
         {
-          "full": "¿Cuándo borrarás el anuncio de la bici que ya vendiste?",
-          "blanked": "¿Cuándo ____ el anuncio de la bici que ya vendiste?"
+          "full": "¿Borrarás tu cuenta cuando termine la prueba gratis?",
+          "blanked": "¿____ tu cuenta cuando termine la prueba gratis?",
+          "subject": "tú"
         },
         {
-          "full": "El encargado borrará mi nombre de la lista cuando reciba mi aviso.",
-          "blanked": "El encargado ____ mi nombre de la lista cuando reciba mi aviso."
+          "full": "Mi hermana borrará el anuncio en cuanto venda la bici.",
+          "blanked": "Mi hermana ____ el anuncio en cuanto venda la bici.",
+          "subject": "ella"
         },
         {
-          "full": "Al terminar el curso, borraremos los archivos de práctica.",
-          "blanked": "Al terminar el curso, ____ los archivos de práctica."
+          "full": "Borraremos los archivos viejos después de hacer una copia de seguridad.",
+          "blanked": "____ los archivos viejos después de hacer una copia de seguridad.",
+          "subject": "nosotros"
         },
         {
-          "full": "Mis primos borrarán del álbum las fotos que quedaron oscuras.",
-          "blanked": "Mis primos ____ del álbum las fotos que quedaron oscuras."
+          "full": "Los administradores borrarán los comentarios ofensivos.",
+          "blanked": "Los administradores ____ los comentarios ofensivos.",
+          "subject": "ellos"
         }
       ],
       "conditional": [
         {
-          "full": "Yo borraría esa app si no la necesitara para la chamba.",
-          "blanked": "Yo ____ esa app si no la necesitara para la chamba."
+          "full": "Yo borraría esa foto si saliera mi dirección.",
+          "blanked": "Yo ____ esa foto si saliera mi dirección.",
+          "subject": "yo"
         },
         {
-          "full": "¿Borrarías esa foto si alguien que sale en ella te lo pidiera?",
-          "blanked": "¿____ esa foto si alguien que sale en ella te lo pidiera?"
+          "full": "¿Borrarías la aplicación si empezara a cobrarte?",
+          "blanked": "¿____ la aplicación si empezara a cobrarte?",
+          "subject": "tú"
         },
         {
-          "full": "Mi hermana borraría su cuenta si pudiera guardar todas sus fotos primero.",
-          "blanked": "Mi hermana ____ su cuenta si pudiera guardar todas sus fotos primero."
+          "full": "Mi hermano borraría el video si se lo pidieras.",
+          "blanked": "Mi hermano ____ el video si se lo pidieras.",
+          "subject": "él"
         },
         {
-          "full": "Con tu permiso, borraríamos del directorio el número anterior.",
-          "blanked": "Con tu permiso, ____ del directorio el número anterior."
+          "full": "Borraríamos los archivos viejos si tuviéramos una copia.",
+          "blanked": "____ los archivos viejos si tuviéramos una copia.",
+          "subject": "nosotros"
         },
         {
-          "full": "Los vecinos borrarían sus nombres de la lista si la junta cambiara de horario.",
-          "blanked": "Los vecinos ____ sus nombres de la lista si la junta cambiara de horario."
+          "full": "¿Ustedes borrarían todos sus chats para liberar espacio?",
+          "blanked": "¿Ustedes ____ todos sus chats para liberar espacio?",
+          "subject": "Uds."
         }
       ]
     },
     "subjunctive": {
       "present": [
         {
-          "full": "Mi hermano quiere que borre la foto en la que salió con los ojos cerrados.",
-          "blanked": "Mi hermano quiere que ____ la foto en la que salió con los ojos cerrados."
+          "full": "Mi hermana quiere que yo borre la foto que subí ayer.",
+          "blanked": "Mi hermana quiere que yo ____ la foto que subí ayer.",
+          "subject": "yo"
         },
         {
-          "full": "Avísame antes de que borres el archivo.",
-          "blanked": "Avísame antes de que ____ el archivo."
+          "full": "Espero que borres mi número del grupo.",
+          "blanked": "Espero que ____ mi número del grupo.",
+          "subject": "tú"
         },
         {
-          "full": "La directora pidió que el conserje borre los avisos viejos del pizarrón.",
-          "blanked": "La directora pidió que el conserje ____ los avisos viejos del pizarrón."
+          "full": "La maestra quiere que Luis borre el pizarrón antes del recreo.",
+          "blanked": "La maestra quiere que Luis ____ el pizarrón antes del recreo.",
+          "subject": "él"
         },
         {
-          "full": "Conviene que borremos las direcciones que ya no usamos.",
-          "blanked": "Conviene que ____ las direcciones que ya no usamos."
+          "full": "Es mejor que borremos los archivos duplicados antes de hacer la copia.",
+          "blanked": "Es mejor que ____ los archivos duplicados antes de hacer la copia.",
+          "subject": "nosotros"
         },
         {
-          "full": "Guarden el video en otra carpeta antes de que borren este respaldo.",
-          "blanked": "Guarden el video en otra carpeta antes de que ____ este respaldo."
+          "full": "Les pido que ustedes borren el enlace cuando termine la junta.",
+          "blanked": "Les pido que ustedes ____ el enlace cuando termine la junta.",
+          "subject": "Uds."
         }
       ],
       "imperfect": [
         {
-          "full": "Mi primo me pidió que borrara el video del grupo familiar.",
-          "blanked": "Mi primo me pidió que ____ el video del grupo familiar."
+          "full": "Mi hermano me pidió que borrara el mensaje del grupo.",
+          "blanked": "Mi hermano me pidió que ____ el mensaje del grupo.",
+          "subject": "yo"
         },
         {
-          "full": "Te presté una goma para que borraras las marcas de lápiz.",
-          "blanked": "Te presté una goma para que ____ las marcas de lápiz."
+          "full": "Te presté una goma para que borraras la respuesta.",
+          "blanked": "Te presté una goma para que ____ la respuesta.",
+          "subject": "tú"
         },
         {
-          "full": "La maestra esperó a que Diego borrara el pizarrón antes de dictar la tarea.",
-          "blanked": "La maestra esperó a que Diego ____ el pizarrón antes de dictar la tarea."
+          "full": "El entrenador quería que Sofía borrara el video del entrenamiento.",
+          "blanked": "El entrenador quería que Sofía ____ el video del entrenamiento.",
+          "subject": "ella"
         },
         {
-          "full": "Si borráramos todos esos videos, tendríamos espacio para grabar el partido.",
-          "blanked": "Si ____ todos esos videos, tendríamos espacio para grabar el partido."
+          "full": "Si borráramos esas fotos, tendríamos más espacio en el celular.",
+          "blanked": "Si ____ esas fotos, tendríamos más espacio en el celular.",
+          "subject": "nosotros"
         },
         {
-          "full": "Les pedí que borraran mi número del anuncio.",
-          "blanked": "Les pedí que ____ mi número del anuncio."
+          "full": "La maestra les pidió a los alumnos que borraran sus nombres del pizarrón.",
+          "blanked": "La maestra les pidió a los alumnos que ____ sus nombres del pizarrón.",
+          "subject": "ellos"
         }
       ]
     }

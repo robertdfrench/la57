@@ -60,203 +60,248 @@
   "examples": {
     "gerundo": [
       {
-        "full": "Mi abuela me está enseñando a preparar tamales.",
-        "blanked": "Mi abuela me está ____ a preparar tamales."
+        "full": "Le estoy enseñando a mi sobrino a andar en bici.",
+        "blanked": "Le estoy ____ a mi sobrino a andar en bici.",
+        "subject": "yo"
       },
       {
-        "full": "Estamos enseñando a los niños a nadar.",
-        "blanked": "Estamos ____ a los niños a nadar."
+        "full": "¿Todavía estás enseñando inglés en la secundaria?",
+        "blanked": "¿Todavía estás ____ inglés en la secundaria?",
+        "subject": "tú"
       },
       {
-        "full": "Mi hermana les anda enseñando a todos las fotos de su viaje.",
-        "blanked": "Mi hermana les anda ____ a todos las fotos de su viaje."
+        "full": "Mi tía está enseñando a sus vecinas a bordar.",
+        "blanked": "Mi tía está ____ a sus vecinas a bordar.",
+        "subject": "ella"
       },
       {
-        "full": "Mi papá sigue enseñando matemáticas en la prepa.",
-        "blanked": "Mi papá sigue ____ matemáticas en la prepa."
+        "full": "Les estamos enseñando a los niños a separar la basura.",
+        "blanked": "Les estamos ____ a los niños a separar la basura.",
+        "subject": "nosotros"
       },
       {
-        "full": "Este mes estoy enseñando a mi sobrino a andar en bici.",
-        "blanked": "Este mes estoy ____ a mi sobrino a andar en bici."
+        "full": "Las guías del museo están enseñando a los visitantes cómo se hacía el papel amate.",
+        "blanked": "Las guías del museo están ____ a los visitantes cómo se hacía el papel amate.",
+        "subject": "ellas"
       }
     ],
     "participle": [
       {
-        "full": "Mi mamá me ha enseñado a reconocer cuándo están maduras las guayabas.",
-        "blanked": "Mi mamá me ha ____ a reconocer cuándo están maduras las guayabas."
+        "full": "Ya le he enseñado a mi hijo a hacer quesadillas.",
+        "blanked": "Ya le he ____ a mi hijo a hacer quesadillas.",
+        "subject": "yo"
       },
       {
-        "full": "¿Ya le has enseñado a tu hija a amarrarse las agujetas?",
-        "blanked": "¿Ya le has ____ a tu hija a amarrarse las agujetas?"
+        "full": "¿Ya le has enseñado a tu mamá las fotos del viaje?",
+        "blanked": "¿Ya le has ____ a tu mamá las fotos del viaje?",
+        "subject": "tú"
       },
       {
-        "full": "Antes del paseo, ya les habíamos enseñado a los niños la ruta.",
-        "blanked": "Antes del paseo, ya les habíamos ____ a los niños la ruta."
+        "full": "Mi abuelo me ha enseñado mucho sobre cómo cuidar los árboles frutales.",
+        "blanked": "Mi abuelo me ha ____ mucho sobre cómo cuidar los árboles frutales.",
+        "subject": "él"
       },
       {
-        "full": "Nunca había enseñado español a un grupo tan grande.",
-        "blanked": "Nunca había ____ español a un grupo tan grande."
+        "full": "Ya les hemos enseñado a los nuevos cómo cerrar la caja.",
+        "blanked": "Ya les hemos ____ a los nuevos cómo cerrar la caja.",
+        "subject": "nosotros"
       },
       {
-        "full": "Espero que ya les hayan enseñado dónde están las salidas de emergencia.",
-        "blanked": "Espero que ya les hayan ____ dónde están las salidas de emergencia."
+        "full": "¿Ustedes han enseñado alguna vez en una escuela rural?",
+        "blanked": "¿Ustedes han ____ alguna vez en una escuela rural?",
+        "subject": "Uds."
       }
     ],
     "indicative": {
       "present": [
         {
-          "full": "Yo enseño español en una secundaria pública.",
-          "blanked": "Yo ____ español en una secundaria pública."
+          "full": "Los sábados enseño guitarra en la casa de cultura.",
+          "blanked": "Los sábados ____ guitarra en la casa de cultura.",
+          "subject": "yo"
         },
         {
-          "full": "¿Tú enseñas guitarra los sábados?",
-          "blanked": "¿Tú ____ guitarra los sábados?"
+          "full": "¿Tú enseñas matemáticas en la prepa?",
+          "blanked": "¿Tú ____ matemáticas en la prepa?",
+          "subject": "tú"
         },
         {
-          "full": "Mi tía enseña a hacer tortillas a mano en el taller del barrio.",
-          "blanked": "Mi tía ____ a hacer tortillas a mano en el taller del barrio."
+          "full": "Mi hermana enseña a nadar a niños chiquitos.",
+          "blanked": "Mi hermana ____ a nadar a niños chiquitos.",
+          "subject": "ella"
         },
         {
-          "full": "Cada verano enseñamos a los niños a sembrar en el huerto.",
-          "blanked": "Cada verano ____ a los niños a sembrar en el huerto."
+          "full": "En cada taller enseñamos a hacer tortillas a mano.",
+          "blanked": "En cada taller ____ a hacer tortillas a mano.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes enseñan computación para adultos?",
-          "blanked": "¿Ustedes ____ computación para adultos?"
+          "full": "¿Ustedes también enseñan computación los sábados?",
+          "blanked": "¿Ustedes también ____ computación los sábados?",
+          "subject": "Uds."
         }
       ],
       "preterite": [
         {
-          "full": "Ayer le enseñé a mi vecina a usar la aplicación del banco.",
-          "blanked": "Ayer le ____ a mi vecina a usar la aplicación del banco."
+          "full": "Ayer le enseñé a mi papá a mandar audios por WhatsApp.",
+          "blanked": "Ayer le ____ a mi papá a mandar audios por WhatsApp.",
+          "subject": "yo"
         },
         {
-          "full": "¿Ya le enseñaste a tu hermana las fotos de la boda?",
-          "blanked": "¿Ya le ____ a tu hermana las fotos de la boda?"
+          "full": "¿Ya le enseñaste a tu hermana dónde guardamos las llaves?",
+          "blanked": "¿Ya le ____ a tu hermana dónde guardamos las llaves?",
+          "subject": "tú"
         },
         {
-          "full": "Mi abuelo me enseñó a jugar dominó.",
-          "blanked": "Mi abuelo me ____ a jugar dominó."
+          "full": "El señor de la tlapalería me enseñó a cambiar la chapa.",
+          "blanked": "El señor de la tlapalería me ____ a cambiar la chapa.",
+          "subject": "él"
         },
         {
-          "full": "El sábado pasado les enseñamos a los niños a hacer papalotes.",
-          "blanked": "El sábado pasado les ____ a los niños a hacer papalotes."
+          "full": "La semana pasada les enseñamos a los niños a hacer papalotes.",
+          "blanked": "La semana pasada les ____ a los niños a hacer papalotes.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes les enseñaron el salón a los alumnos nuevos?",
-          "blanked": "¿Ustedes les ____ el salón a los alumnos nuevos?"
+          "full": "Mis primas me enseñaron un video de la posada.",
+          "blanked": "Mis primas me ____ un video de la posada.",
+          "subject": "ellas"
         }
       ],
       "imperfect": [
         {
-          "full": "Cuando vivía en Puebla, yo enseñaba inglés por las tardes.",
-          "blanked": "Cuando vivía en Puebla, yo ____ inglés por las tardes."
+          "full": "Cuando vivía en Puebla, yo enseñaba español en una secundaria.",
+          "blanked": "Cuando vivía en Puebla, yo ____ español en una secundaria.",
+          "subject": "yo"
         },
         {
-          "full": "Antes tú enseñabas baile en la casa de cultura, ¿verdad?",
-          "blanked": "Antes tú ____ baile en la casa de cultura, ¿verdad?"
+          "full": "¿Qué materia enseñabas antes de cambiarte de escuela?",
+          "blanked": "¿Qué materia ____ antes de cambiarte de escuela?",
+          "subject": "tú"
         },
         {
-          "full": "Mi abuela nos enseñaba a bordar durante las vacaciones.",
-          "blanked": "Mi abuela nos ____ a bordar durante las vacaciones."
+          "full": "Mi abuela nos enseñaba a hacer buñuelos cada diciembre.",
+          "blanked": "Mi abuela nos ____ a hacer buñuelos cada diciembre.",
+          "subject": "ella"
         },
         {
-          "full": "En aquel taller, enseñábamos a los vecinos a reparar sus bicicletas.",
-          "blanked": "En aquel taller, ____ a los vecinos a reparar sus bicicletas."
+          "full": "Antes enseñábamos a bailar danzón en el kiosco del pueblo.",
+          "blanked": "Antes ____ a bailar danzón en el kiosco del pueblo.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes enseñaban a leer en la biblioteca del barrio?",
-          "blanked": "¿Ustedes ____ a leer en la biblioteca del barrio?"
+          "full": "Mis tíos les enseñaban a los turistas cómo se hacía el queso.",
+          "blanked": "Mis tíos les ____ a los turistas cómo se hacía el queso.",
+          "subject": "ellos"
         }
       ],
       "future": [
         {
-          "full": "Mañana te enseñaré cómo llegar al mercado por aquí.",
-          "blanked": "Mañana te ____ cómo llegar al mercado por aquí."
+          "full": "Cuando llegues, te enseñaré el cuarto donde te vas a quedar.",
+          "blanked": "Cuando llegues, te ____ el cuarto donde te vas a quedar.",
+          "subject": "yo"
         },
         {
-          "full": "¿Me enseñarás a hacer esa salsa cuando vengas?",
-          "blanked": "¿Me ____ a hacer esa salsa cuando vengas?"
+          "full": "¿Me enseñarás a hacer la salsa cuando vengas?",
+          "blanked": "¿Me ____ a hacer la salsa cuando vengas?",
+          "subject": "tú"
         },
         {
-          "full": "La maestra nos enseñará a usar el microscopio en la próxima clase.",
-          "blanked": "La maestra nos ____ a usar el microscopio en la próxima clase."
+          "full": "El maestro les enseñará a los alumnos a usar el microscopio.",
+          "blanked": "El maestro les ____ a los alumnos a usar el microscopio.",
+          "subject": "él"
         },
         {
-          "full": "El sábado les enseñaremos a los niños a hacer piñatas de papel.",
-          "blanked": "El sábado les ____ a los niños a hacer piñatas de papel."
+          "full": "En la próxima clase les enseñaremos a preparar masa para tamales.",
+          "blanked": "En la próxima clase les ____ a preparar masa para tamales.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes enseñarán el departamento mañana por la tarde?",
-          "blanked": "¿Ustedes ____ el departamento mañana por la tarde?"
+          "full": "Las artesanas nos enseñarán cómo se pinta la cerámica.",
+          "blanked": "Las artesanas nos ____ cómo se pinta la cerámica.",
+          "subject": "ellas"
         }
       ],
       "conditional": [
         {
-          "full": "Yo te enseñaría a manejar si tuviera carro.",
-          "blanked": "Yo te ____ a manejar si tuviera carro."
+          "full": "Te enseñaría a tocar esa canción si tuviera aquí mi guitarra.",
+          "blanked": "Te ____ a tocar esa canción si tuviera aquí mi guitarra.",
+          "subject": "yo"
         },
         {
-          "full": "¿Me enseñarías a preparar el mole como lo hace tu mamá?",
-          "blanked": "¿Me ____ a preparar el mole como lo hace tu mamá?"
+          "full": "¿Me enseñarías a hacer el arroz como lo hace tu mamá?",
+          "blanked": "¿Me ____ a hacer el arroz como lo hace tu mamá?",
+          "subject": "tú"
         },
         {
-          "full": "Mi hermano enseñaría ajedrez si tuviera libres los sábados.",
-          "blanked": "Mi hermano ____ ajedrez si tuviera libres los sábados."
+          "full": "Mi vecina enseñaría repostería si tuviera espacio para dar clases.",
+          "blanked": "Mi vecina ____ repostería si tuviera espacio para dar clases.",
+          "subject": "ella"
         },
         {
-          "full": "Nosotros enseñaríamos fotografía si hubiera espacio en la casa de cultura.",
-          "blanked": "Nosotros ____ fotografía si hubiera espacio en la casa de cultura."
+          "full": "Les enseñaríamos a sembrar jitomate si hubiera lugar en el patio.",
+          "blanked": "Les ____ a sembrar jitomate si hubiera lugar en el patio.",
+          "subject": "nosotros"
         },
         {
-          "full": "¿Ustedes les enseñarían a los vecinos a separar la basura si se los pidiéramos?",
-          "blanked": "¿Ustedes les ____ a los vecinos a separar la basura si se los pidiéramos?"
+          "full": "¿Ustedes enseñarían a los niños a jugar ajedrez si la escuela se los pidiera?",
+          "blanked": "¿Ustedes ____ a los niños a jugar ajedrez si la escuela se los pidiera?",
+          "subject": "Uds."
         }
       ]
     },
     "subjunctive": {
       "present": [
         {
-          "full": "Mi sobrino quiere que le enseñe a patinar este fin de semana.",
-          "blanked": "Mi sobrino quiere que le ____ a patinar este fin de semana."
+          "full": "Mi vecino quiere que yo le enseñe a usar la computadora.",
+          "blanked": "Mi vecino quiere que yo le ____ a usar la computadora.",
+          "subject": "yo"
         },
         {
-          "full": "Quiero que me enseñes cómo haces los chiles rellenos.",
-          "blanked": "Quiero que me ____ cómo haces los chiles rellenos."
+          "full": "Quiero que me enseñes cómo preparas el pozole.",
+          "blanked": "Quiero que me ____ cómo preparas el pozole.",
+          "subject": "tú"
         },
         {
-          "full": "Ojalá que la maestra nos enseñe a usar la máquina de coser.",
-          "blanked": "Ojalá que la maestra nos ____ a usar la máquina de coser."
+          "full": "Ojalá que mi tía nos enseñe a hacer su salsa de cacahuate.",
+          "blanked": "Ojalá que mi tía nos ____ a hacer su salsa de cacahuate.",
+          "subject": "ella"
         },
         {
-          "full": "Nos pidieron que les enseñemos el huerto a los alumnos nuevos.",
-          "blanked": "Nos pidieron que les ____ el huerto a los alumnos nuevos."
+          "full": "La directora quiere que les enseñemos a los alumnos a buscar fuentes confiables.",
+          "blanked": "La directora quiere que les ____ a los alumnos a buscar fuentes confiables.",
+          "subject": "nosotros"
         },
         {
-          "full": "Queremos que ustedes les enseñen a los niños a cuidar las plantas del patio.",
-          "blanked": "Queremos que ustedes les ____ a los niños a cuidar las plantas del patio."
+          "full": "Espero que ustedes nos enseñen las fotos de la boda.",
+          "blanked": "Espero que ustedes nos ____ las fotos de la boda.",
+          "subject": "Uds."
         }
       ],
       "imperfect": [
         {
-          "full": "Mi vecina quería que yo le enseñara a pedir un taxi con el celular.",
-          "blanked": "Mi vecina quería que yo le ____ a pedir un taxi con el celular."
+          "full": "Mis primos querían que yo les enseñara a patinar.",
+          "blanked": "Mis primos querían que yo les ____ a patinar.",
+          "subject": "yo"
         },
         {
-          "full": "Te traje unas fotos para que me enseñaras a hacer un collage.",
-          "blanked": "Te traje unas fotos para que me ____ a hacer un collage."
+          "full": "Te traje la blusa para que me enseñaras a pegarle el botón.",
+          "blanked": "Te traje la blusa para que me ____ a pegarle el botón.",
+          "subject": "tú"
         },
         {
-          "full": "Le pedí a mi papá que me enseñara a cambiar una llanta.",
-          "blanked": "Le pedí a mi papá que me ____ a cambiar una llanta."
+          "full": "Le pedí a mi abuelo que me enseñara a hacer una piñata.",
+          "blanked": "Le pedí a mi abuelo que me ____ a hacer una piñata.",
+          "subject": "él"
         },
         {
-          "full": "La directora quería que enseñáramos a los alumnos a usar la biblioteca.",
-          "blanked": "La directora quería que ____ a los alumnos a usar la biblioteca."
+          "full": "La directora propuso que enseñáramos primeros auxilios en el taller.",
+          "blanked": "La directora propuso que ____ primeros auxilios en el taller.",
+          "subject": "nosotros"
         },
         {
-          "full": "Les presté el proyector para que ustedes enseñaran las fotos en la junta.",
-          "blanked": "Les presté el proyector para que ustedes ____ las fotos en la junta."
+          "full": "Invitaron a las cocineras para que enseñaran a preparar mole.",
+          "blanked": "Invitaron a las cocineras para que ____ a preparar mole.",
+          "subject": "ellas"
         }
       ]
     }

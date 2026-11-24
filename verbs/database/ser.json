@@ -4,83 +4,83 @@
     "gerund": "siendo",
     "participle": "sido",
     "indicative": {
-      "present": {"yo":"soy","tú":"eres","él":"es","nosotros":"somos","Uds.":"son"},
-      "preterite": {"yo":"fui","tú":"fuiste","él":"fue","nosotros":"fuimos","Uds.":"fueron"},
-      "imperfect": {"yo":"era","tú":"eras","él":"era","nosotros":"éramos","Uds.":"eran"},
-      "future": {"yo":"seré","tú":"serás","él":"será","nosotros":"seremos","Uds.":"serán"},
-      "conditional": {"yo":"sería","tú":"serías","él":"sería","nosotros":"seríamos","Uds.":"serían"}
+      "present": {"yo": "soy", "tú": "eres", "él": "es", "nosotros": "somos", "Uds.": "son"},
+      "preterite": {"yo": "fui", "tú": "fuiste", "él": "fue", "nosotros": "fuimos", "Uds.": "fueron"},
+      "imperfect": {"yo": "era", "tú": "eras", "él": "era", "nosotros": "éramos", "Uds.": "eran"},
+      "future": {"yo": "seré", "tú": "serás", "él": "será", "nosotros": "seremos", "Uds.": "serán"},
+      "conditional": {"yo": "sería", "tú": "serías", "él": "sería", "nosotros": "seríamos", "Uds.": "serían"}
     },
     "subjunctive": {
-      "present": {"yo":"sea","tú":"seas","él":"sea","nosotros":"seamos","Uds.":"sean"},
-      "imperfect": {"yo":"fuera","tú":"fueras","él":"fuera","nosotros":"fuéramos","Uds.":"fueran"}
+      "present": {"yo": "sea", "tú": "seas", "él": "sea", "nosotros": "seamos", "Uds.": "sean"},
+      "imperfect": {"yo": "fuera", "tú": "fueras", "él": "fuera", "nosotros": "fuéramos", "Uds.": "fueran"}
     }
   },
   "examples": {
     "gerundo": [
-      {"full":"Esa fonda sigue siendo mi favorita.","blanked":"Esa fonda sigue ____ mi favorita."},
-      {"full":"Creo que estás siendo muy duro contigo mismo.","blanked":"Creo que estás ____ muy duro contigo mismo."},
-      {"full":"La bici sigue siendo la forma más rápida de llegar al mercado.","blanked":"La bici sigue ____ la forma más rápida de llegar al mercado."},
-      {"full":"Siendo tan temprano, pensé que la panadería todavía no abría.","blanked":"____ tan temprano, pensé que la panadería todavía no abría."},
-      {"full":"Aunque cambiaron de local, los tacos siguen siendo igual de buenos.","blanked":"Aunque cambiaron de local, los tacos siguen ____ igual de buenos."}
+      {"full": "Sigo siendo el más distraído de mi familia.", "blanked": "Sigo ____ el más distraído de mi familia.", "subject": "yo"},
+      {"full": "Aunque ya vives en Mérida, sigues siendo mi mejor amigo.", "blanked": "Aunque ya vives en Mérida, sigues ____ mi mejor amigo.", "subject": "tú"},
+      {"full": "Mi tía sigue siendo la encargada del puesto de tamales.", "blanked": "Mi tía sigue ____ la encargada del puesto de tamales.", "subject": "ella"},
+      {"full": "Seguimos siendo vecinos aunque ya no vivamos en la misma calle.", "blanked": "Seguimos ____ vecinos aunque ya no vivamos en la misma calle.", "subject": "nosotros"},
+      {"full": "Ustedes siguen siendo bien puntuales para los entrenamientos.", "blanked": "Ustedes siguen ____ bien puntuales para los entrenamientos.", "subject": "Uds."}
     ],
     "participle": [
-      {"full":"Siempre he sido muy puntual.","blanked":"Siempre he ____ muy puntual."},
-      {"full":"Has sido muy paciente conmigo.","blanked":"Has ____ muy paciente conmigo."},
-      {"full":"La venta de tamales ha sido todo un éxito.","blanked":"La venta de tamales ha ____ todo un éxito."},
-      {"full":"Nunca habíamos sido tantos en la cena de Navidad.","blanked":"Nunca habíamos ____ tantos en la cena de Navidad."},
-      {"full":"Gracias por la paciencia que me han tenido. Ustedes han sido muy comprensivos.","blanked":"Gracias por la paciencia que me han tenido. Ustedes han ____ muy comprensivos."}
+      {"full": "Siempre he sido fan de los Pumas.", "blanked": "Siempre he ____ fan de los Pumas.", "subject": "yo"},
+      {"full": "Tú siempre has sido muy bueno para hacer cuentas de cabeza.", "blanked": "Tú siempre has ____ muy bueno para hacer cuentas de cabeza.", "subject": "tú"},
+      {"full": "Mi abuela siempre ha sido muy generosa con sus vecinos.", "blanked": "Mi abuela siempre ha ____ muy generosa con sus vecinos.", "subject": "ella"},
+      {"full": "Hemos sido amigos desde la prepa.", "blanked": "Hemos ____ amigos desde la prepa.", "subject": "nosotros"},
+      {"full": "Sin darse cuenta, ellas habían sido las primeras en llegar al salón.", "blanked": "Sin darse cuenta, ellas habían ____ las primeras en llegar al salón.", "subject": "ellas"}
     ],
     "indicative": {
       "present": [
-        {"full":"Soy de Puebla, pero vivo en Querétaro.","blanked":"____ de Puebla, pero vivo en Querétaro."},
-        {"full":"¿Tú eres la hermana de Mariana?","blanked":"¿Tú ____ la hermana de Mariana?"},
-        {"full":"El agua de jamaica es para la comida.","blanked":"El agua de jamaica ____ para la comida."},
-        {"full":"Somos vecinos desde hace diez años.","blanked":"____ vecinos desde hace diez años."},
-        {"full":"¿Ustedes son los papás de Sofía?","blanked":"¿Ustedes ____ los papás de Sofía?"}
+        {"full": "Yo soy de Puebla, pero vivo en Querétaro.", "blanked": "Yo ____ de Puebla, pero vivo en Querétaro.", "subject": "yo"},
+        {"full": "¿Tú eres el hermano de Toño?", "blanked": "¿Tú ____ el hermano de Toño?", "subject": "tú"},
+        {"full": "Mi mamá es maestra de primaria.", "blanked": "Mi mamá ____ maestra de primaria.", "subject": "ella"},
+        {"full": "Somos vecinos desde hace seis años.", "blanked": "____ vecinos desde hace seis años.", "subject": "nosotros"},
+        {"full": "¿Ustedes son del grupo de los sábados?", "blanked": "¿Ustedes ____ del grupo de los sábados?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full":"El año pasado fui delegado de mi grupo.","blanked":"El año pasado ____ delegado de mi grupo."},
-        {"full":"Tú fuiste la primera persona en llegar a la posada.","blanked":"Tú ____ la primera persona en llegar a la posada."},
-        {"full":"La boda fue en casa de mis tíos.","blanked":"La boda ____ en casa de mis tíos."},
-        {"full":"Mi hermana y yo fuimos las últimas en bajarnos del camión.","blanked":"Mi hermana y yo ____ las últimas en bajarnos del camión."},
-        {"full":"Ustedes fueron los únicos que trajeron paraguas.","blanked":"Ustedes ____ los únicos que trajeron paraguas."}
+        {"full": "En la posada, yo fui el encargado de romper la piñata.", "blanked": "En la posada, yo ____ el encargado de romper la piñata.", "subject": "yo"},
+        {"full": "Tú fuiste el primero en probar la salsa de habanero.", "blanked": "Tú ____ el primero en probar la salsa de habanero.", "subject": "tú"},
+        {"full": "Mi abuela fue la primera de su familia en terminar la primaria.", "blanked": "Mi abuela ____ la primera de su familia en terminar la primaria.", "subject": "ella"},
+        {"full": "El año pasado, fuimos los campeones de la liga del barrio.", "blanked": "El año pasado, ____ los campeones de la liga del barrio.", "subject": "nosotros"},
+        {"full": "Ustedes fueron los únicos que trajeron cobijas para el campamento.", "blanked": "Ustedes ____ los únicos que trajeron cobijas para el campamento.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full":"Cuando era niño, jugaba en la banqueta con mis primos.","blanked":"Cuando ____ niño, jugaba en la banqueta con mis primos."},
-        {"full":"De chiquita, eras la primera en levantarte los domingos.","blanked":"De chiquita, ____ la primera en levantarte los domingos."},
-        {"full":"Mi abuela era maestra de primaria.","blanked":"Mi abuela ____ maestra de primaria."},
-        {"full":"De adolescentes, éramos inseparables.","blanked":"De adolescentes, ____ inseparables."},
-        {"full":"Ustedes eran muy buenos para las matemáticas.","blanked":"Ustedes ____ muy buenos para las matemáticas."}
+        {"full": "En la primaria, yo era el más chaparrito del salón.", "blanked": "En la primaria, yo ____ el más chaparrito del salón.", "subject": "yo"},
+        {"full": "De chiquito, tú eras bien travieso.", "blanked": "De chiquito, tú ____ bien travieso.", "subject": "tú"},
+        {"full": "Mi abuelo era panadero y se levantaba antes del amanecer.", "blanked": "Mi abuelo ____ panadero y se levantaba antes del amanecer.", "subject": "él"},
+        {"full": "Cuando éramos niños, jugábamos lotería en casa de mi tía.", "blanked": "Cuando ____ niños, jugábamos lotería en casa de mi tía.", "subject": "nosotros"},
+        {"full": "Mis primas eran muy tímidas cuando iban a la primaria.", "blanked": "Mis primas ____ muy tímidas cuando iban a la primaria.", "subject": "ellas"}
       ],
       "future": [
-        {"full":"Yo seré la anfitriona de la próxima reunión.","blanked":"Yo ____ la anfitriona de la próxima reunión."},
-        {"full":"Esta vez tú serás quien escoja el postre.","blanked":"Esta vez tú ____ quien escoja el postre."},
-        {"full":"La próxima junta será el martes.","blanked":"La próxima junta ____ el martes."},
-        {"full":"Con los primos de Ana, seremos doce para la comida.","blanked":"Con los primos de Ana, ____ doce para la comida."},
-        {"full":"Ustedes serán los primeros en probar el mole.","blanked":"Ustedes ____ los primeros en probar el mole."}
+        {"full": "Mañana seré el primero en abrir el local.", "blanked": "Mañana ____ el primero en abrir el local.", "subject": "yo"},
+        {"full": "El próximo semestre tú serás el representante del grupo.", "blanked": "El próximo semestre tú ____ el representante del grupo.", "subject": "tú"},
+        {"full": "Mi hermana será la madrina de mi hijo.", "blanked": "Mi hermana ____ la madrina de mi hijo.", "subject": "ella"},
+        {"full": "Este año seremos los anfitriones de la posada.", "blanked": "Este año ____ los anfitriones de la posada.", "subject": "nosotros"},
+        {"full": "Ustedes serán los primeros en subir al escenario.", "blanked": "Ustedes ____ los primeros en subir al escenario.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full":"Yo sería feliz viviendo cerca del mar.","blanked":"Yo ____ feliz viviendo cerca del mar."},
-        {"full":"Tú serías buena entrenadora porque sabes explicar las cosas con calma.","blanked":"Tú ____ buena entrenadora porque sabes explicar las cosas con calma."},
-        {"full":"La mudanza sería más fácil con una camioneta.","blanked":"La mudanza ____ más fácil con una camioneta."},
-        {"full":"Si vinieran tus primos, seríamos quince en total.","blanked":"Si vinieran tus primos, ____ quince en total."},
-        {"full":"Con un poco más de práctica, ustedes serían un gran equipo.","blanked":"Con un poco más de práctica, ustedes ____ un gran equipo."}
+        {"full": "Yo sería más puntual si el camión pasara a tiempo.", "blanked": "Yo ____ más puntual si el camión pasara a tiempo.", "subject": "yo"},
+        {"full": "Con esa paciencia, tú serías un buen maestro.", "blanked": "Con esa paciencia, tú ____ un buen maestro.", "subject": "tú"},
+        {"full": "Mi primo sería feliz si pudiera vivir cerca del mar.", "blanked": "Mi primo ____ feliz si pudiera vivir cerca del mar.", "subject": "él"},
+        {"full": "Con un gol más, seríamos campeones de la liga.", "blanked": "Con un gol más, ____ campeones de la liga.", "subject": "nosotros"},
+        {"full": "Si aceptaran la invitación, ustedes serían nuestros invitados de honor.", "blanked": "Si aceptaran la invitación, ustedes ____ nuestros invitados de honor.", "subject": "Uds."}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full":"Mi hermana quiere que yo sea la madrina de su hijo.","blanked":"Mi hermana quiere que yo ____ la madrina de su hijo."},
-        {"full":"Te pido que seas puntual mañana.","blanked":"Te pido que ____ puntual mañana."},
-        {"full":"Ojalá que la cita sea temprano.","blanked":"Ojalá que la cita ____ temprano."},
-        {"full":"La maestra quiere que seamos más cuidadosos con el material.","blanked":"La maestra quiere que ____ más cuidadosos con el material."},
-        {"full":"Espero que ustedes sean los primeros en enterarse.","blanked":"Espero que ustedes ____ los primeros en enterarse."}
+        {"full": "Mi hermana quiere que yo sea el padrino de su hijo.", "blanked": "Mi hermana quiere que yo ____ el padrino de su hijo.", "subject": "yo"},
+        {"full": "Te pido que seas paciente con mi abuelito.", "blanked": "Te pido que ____ paciente con mi abuelito.", "subject": "tú"},
+        {"full": "Ojalá que Ana sea la próxima capitana del equipo.", "blanked": "Ojalá que Ana ____ la próxima capitana del equipo.", "subject": "ella"},
+        {"full": "La maestra nos pidió que seamos puntuales mañana.", "blanked": "La maestra nos pidió que ____ puntuales mañana.", "subject": "nosotros"},
+        {"full": "Les pido que sean cuidadosos al cargar las cajas.", "blanked": "Les pido que ____ cuidadosos al cargar las cajas.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full":"Mi tía quería que yo fuera su socia en el negocio.","blanked":"Mi tía quería que yo ____ su socia en el negocio."},
-        {"full":"Si fueras más paciente, disfrutarías más las clases.","blanked":"Si ____ más paciente, disfrutarías más las clases."},
-        {"full":"Pensé que querías que la fiesta fuera en tu casa.","blanked":"Pensé que querías que la fiesta ____ en tu casa."},
-        {"full":"La maestra nos pidió que fuéramos más respetuosos con nuestros compañeros.","blanked":"La maestra nos pidió que ____ más respetuosos con nuestros compañeros."},
-        {"full":"Me daría mucho gusto que ustedes fueran los padrinos de mi hija.","blanked":"Me daría mucho gusto que ustedes ____ los padrinos de mi hija."}
+        {"full": "Mi abuelo quería que yo fuera médico.", "blanked": "Mi abuelo quería que yo ____ médico.", "subject": "yo"},
+        {"full": "Si fueras mi vecino, te invitaría a cenar más seguido.", "blanked": "Si ____ mi vecino, te invitaría a cenar más seguido.", "subject": "tú"},
+        {"full": "Me sorprendió que Laura fuera la única que llegó temprano.", "blanked": "Me sorprendió que Laura ____ la única que llegó temprano.", "subject": "ella"},
+        {"full": "Si fuéramos vecinos, podríamos ir juntos al mercado.", "blanked": "Si ____ vecinos, podríamos ir juntos al mercado.", "subject": "nosotros"},
+        {"full": "El entrenador quería que ustedes fueran más constantes con los entrenamientos.", "blanked": "El entrenador quería que ustedes ____ más constantes con los entrenamientos.", "subject": "Uds."}
       ]
     }
   }

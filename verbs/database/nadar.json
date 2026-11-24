@@ -17,70 +17,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Estoy nadando en la alberca de la unidad deportiva.", "blanked": "Estoy ____ en la alberca de la unidad deportiva."},
-      {"full": "Mi prima sigue nadando aunque ya salieron todos sus amigos.", "blanked": "Mi prima sigue ____ aunque ya salieron todos sus amigos."},
-      {"full": "Estábamos nadando cuando empezó a llover.", "blanked": "Estábamos ____ cuando empezó a llover."},
-      {"full": "Los niños llevan media hora nadando.", "blanked": "Los niños llevan media hora ____."},
-      {"full": "Mi hermano cruzó la alberca nadando de espaldas.", "blanked": "Mi hermano cruzó la alberca ____ de espaldas."}
+      {"full": "Estoy nadando en la alberca del deportivo.", "blanked": "Estoy ____ en la alberca del deportivo.", "subject": "yo"},
+      {"full": "¿Sigues nadando los sábados con tu primo?", "blanked": "¿Sigues ____ los sábados con tu primo?", "subject": "tú"},
+      {"full": "Mi hermana está nadando en el carril de la orilla.", "blanked": "Mi hermana está ____ en el carril de la orilla.", "subject": "ella"},
+      {"full": "Llevamos media hora nadando.", "blanked": "Llevamos media hora ____.", "subject": "nosotros"},
+      {"full": "Los niños seguían nadando cuando empezó a llover.", "blanked": "Los niños seguían ____ cuando empezó a llover.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Nunca he nadado en un cenote.", "blanked": "Nunca he ____ en un cenote."},
-      {"full": "¿Alguna vez has nadado en el mar de noche?", "blanked": "¿Alguna vez has ____ en el mar de noche?"},
-      {"full": "Mi hermana ya había nadado en esa alberca antes del torneo.", "blanked": "Mi hermana ya había ____ en esa alberca antes del torneo."},
-      {"full": "Esta semana hemos nadado tres veces.", "blanked": "Esta semana hemos ____ tres veces."},
-      {"full": "Para cuando llegué, mis primos ya habían nadado un buen rato.", "blanked": "Para cuando llegué, mis primos ya habían ____ un buen rato."}
+      {"full": "Nunca he nadado en un cenote.", "blanked": "Nunca he ____ en un cenote.", "subject": "yo"},
+      {"full": "¿Alguna vez has nadado en el mar?", "blanked": "¿Alguna vez has ____ en el mar?", "subject": "tú"},
+      {"full": "Mi papá ya había nadado media hora cuando llegué.", "blanked": "Mi papá ya había ____ media hora cuando llegué.", "subject": "él"},
+      {"full": "Este mes hemos nadado en la alberca del barrio casi a diario.", "blanked": "Este mes hemos ____ en la alberca del barrio casi a diario.", "subject": "nosotros"},
+      {"full": "¿Ustedes ya han nadado en esta laguna?", "blanked": "¿Ustedes ya han ____ en esta laguna?", "subject": "Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Nado antes de entrar a trabajar.", "blanked": "____ antes de entrar a trabajar."},
-        {"full": "¿Tú nadas en la alberca del deportivo?", "blanked": "¿Tú ____ en la alberca del deportivo?"},
-        {"full": "Mi hermana nada mejor de espaldas.", "blanked": "Mi hermana ____ mejor de espaldas."},
-        {"full": "Los viernes nadamos después de clase.", "blanked": "Los viernes ____ después de clase."},
-        {"full": "¿Ustedes nadan todos los sábados?", "blanked": "¿Ustedes ____ todos los sábados?"}
+        {"full": "Yo nado antes de ir al trabajo.", "blanked": "Yo ____ antes de ir al trabajo.", "subject": "yo"},
+        {"full": "¿Tú nadas con goggles?", "blanked": "¿Tú ____ con goggles?", "subject": "tú"},
+        {"full": "Mi prima nada tres veces por semana.", "blanked": "Mi prima ____ tres veces por semana.", "subject": "ella"},
+        {"full": "Los domingos nadamos un rato en el deportivo.", "blanked": "Los domingos ____ un rato en el deportivo.", "subject": "nosotros"},
+        {"full": "¿Ustedes nadan en la misma alberca que Sofía?", "blanked": "¿Ustedes ____ en la misma alberca que Sofía?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer nadé veinte largos sin parar.", "blanked": "Ayer ____ veinte largos sin parar."},
-        {"full": "¿Nadaste en el cenote cuando fuiste a Yucatán?", "blanked": "¿____ en el cenote cuando fuiste a Yucatán?"},
-        {"full": "Mi papá nadó un rato antes de desayunar.", "blanked": "Mi papá ____ un rato antes de desayunar."},
-        {"full": "El domingo pasado nadamos en la alberca de mi tía.", "blanked": "El domingo pasado ____ en la alberca de mi tía."},
-        {"full": "Ustedes nadaron casi una hora ayer.", "blanked": "Ustedes ____ casi una hora ayer."}
+        {"full": "Ayer nadé diez largos sin parar.", "blanked": "Ayer ____ diez largos sin parar.", "subject": "yo"},
+        {"full": "¿Cuánto tiempo nadaste esta mañana?", "blanked": "¿Cuánto tiempo ____ esta mañana?", "subject": "tú"},
+        {"full": "Mi hermano nadó en el mar por primera vez en Mazatlán.", "blanked": "Mi hermano ____ en el mar por primera vez en Mazatlán.", "subject": "él"},
+        {"full": "El sábado nadamos un rato antes de desayunar.", "blanked": "El sábado ____ un rato antes de desayunar.", "subject": "nosotros"},
+        {"full": "Mis primas nadaron hasta que cerraron la alberca.", "blanked": "Mis primas ____ hasta que cerraron la alberca.", "subject": "ellas"}
       ],
       "imperfect": [
-        {"full": "De niña, yo nadaba con mis primas en las vacaciones.", "blanked": "De niña, yo ____ con mis primas en las vacaciones."},
-        {"full": "¿Antes nadabas con el equipo de la escuela?", "blanked": "¿Antes ____ con el equipo de la escuela?"},
-        {"full": "Mi abuelo nadaba todas las mañanas antes de abrir su tienda.", "blanked": "Mi abuelo ____ todas las mañanas antes de abrir su tienda."},
-        {"full": "Cuando vivíamos en Veracruz, nadábamos en el mar los domingos.", "blanked": "Cuando vivíamos en Veracruz, ____ en el mar los domingos."},
-        {"full": "Antes, ustedes nadaban en el carril de al lado.", "blanked": "Antes, ustedes ____ en el carril de al lado."}
+        {"full": "De niño, nadaba en la alberca de mis abuelos.", "blanked": "De niño, ____ en la alberca de mis abuelos.", "subject": "yo"},
+        {"full": "¿En qué alberca nadabas cuando vivías en Puebla?", "blanked": "¿En qué alberca ____ cuando vivías en Puebla?", "subject": "tú"},
+        {"full": "Mi mamá nadaba todas las mañanas antes de abrir su tienda.", "blanked": "Mi mamá ____ todas las mañanas antes de abrir su tienda.", "subject": "ella"},
+        {"full": "Cuando vivíamos cerca del mar, nadábamos cada fin de semana.", "blanked": "Cuando vivíamos cerca del mar, ____ cada fin de semana.", "subject": "nosotros"},
+        {"full": "Mis vecinos nadaban en el deportivo después de clase.", "blanked": "Mis vecinos ____ en el deportivo después de clase.", "subject": "ellos"}
       ],
       "future": [
-        {"full": "Mañana nadaré antes de que se llene la alberca.", "blanked": "Mañana ____ antes de que se llene la alberca."},
-        {"full": "¿Nadarás los cien metros libres en el torneo?", "blanked": "¿____ los cien metros libres en el torneo?"},
-        {"full": "Mi prima nadará en la primera prueba del día.", "blanked": "Mi prima ____ en la primera prueba del día."},
-        {"full": "Si abre la alberca el lunes, nadaremos por la tarde.", "blanked": "Si abre la alberca el lunes, ____ por la tarde."},
-        {"full": "Ustedes nadarán en el carril dos durante la práctica.", "blanked": "Ustedes ____ en el carril dos durante la práctica."}
+        {"full": "Mañana nadaré temprano para evitar el calor.", "blanked": "Mañana ____ temprano para evitar el calor.", "subject": "yo"},
+        {"full": "¿En qué carril nadarás durante la competencia?", "blanked": "¿En qué carril ____ durante la competencia?", "subject": "tú"},
+        {"full": "Mi hermana nadará los cien metros libres el domingo.", "blanked": "Mi hermana ____ los cien metros libres el domingo.", "subject": "ella"},
+        {"full": "Si la alberca está abierta, nadaremos después de comer.", "blanked": "Si la alberca está abierta, ____ después de comer.", "subject": "nosotros"},
+        {"full": "Ustedes nadarán en la siguiente ronda.", "blanked": "Ustedes ____ en la siguiente ronda.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Nadaría más seguido si la alberca me quedara cerca.", "blanked": "____ más seguido si la alberca me quedara cerca."},
-        {"full": "¿Nadarías conmigo si el agua estuviera más calientita?", "blanked": "¿____ conmigo si el agua estuviera más calientita?"},
-        {"full": "Mi hermano nadaría todos los días si saliera más temprano del trabajo.", "blanked": "Mi hermano ____ todos los días si saliera más temprano del trabajo."},
-        {"full": "Con este calor, nadaríamos toda la tarde si pudiéramos.", "blanked": "Con este calor, ____ toda la tarde si pudiéramos."},
-        {"full": "¿Ustedes nadarían en el mar si hubiera menos oleaje?", "blanked": "¿Ustedes ____ en el mar si hubiera menos oleaje?"}
+        {"full": "Yo nadaría más seguido si la alberca me quedara cerca.", "blanked": "Yo ____ más seguido si la alberca me quedara cerca.", "subject": "yo"},
+        {"full": "¿Tú nadarías en el mar con el agua tan fría?", "blanked": "¿Tú ____ en el mar con el agua tan fría?", "subject": "tú"},
+        {"full": "Mi papá nadaría con nosotros si saliera temprano del trabajo.", "blanked": "Mi papá ____ con nosotros si saliera temprano del trabajo.", "subject": "él"},
+        {"full": "Con un carril libre, nadaríamos más a gusto.", "blanked": "Con un carril libre, ____ más a gusto.", "subject": "nosotros"},
+        {"full": "Mis hermanas nadarían todo el día si las dejaran.", "blanked": "Mis hermanas ____ todo el día si las dejaran.", "subject": "ellas"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi entrenadora quiere que yo nade un poco más rápido.", "blanked": "Mi entrenadora quiere que yo ____ un poco más rápido."},
-        {"full": "Prefiero que nades cerca de la orilla.", "blanked": "Prefiero que ____ cerca de la orilla."},
-        {"full": "Ojalá que mi hija nade con más confianza esta vez.", "blanked": "Ojalá que mi hija ____ con más confianza esta vez."},
-        {"full": "El entrenador pidió que nademos en parejas durante la práctica de mañana.", "blanked": "El entrenador pidió que ____ en parejas durante la práctica de mañana."},
-        {"full": "Les aparté un carril para que ustedes naden juntos.", "blanked": "Les aparté un carril para que ustedes ____ juntos."}
+        {"full": "Mi entrenador quiere que nade un poco más rápido.", "blanked": "Mi entrenador quiere que ____ un poco más rápido.", "subject": "yo"},
+        {"full": "Espero que nades conmigo el sábado.", "blanked": "Espero que ____ conmigo el sábado.", "subject": "tú"},
+        {"full": "Mi tía prefiere que su hijo nade cerca de la orilla.", "blanked": "Mi tía prefiere que su hijo ____ cerca de la orilla.", "subject": "él"},
+        {"full": "La entrenadora sugiere que nademos despacio al principio.", "blanked": "La entrenadora sugiere que ____ despacio al principio.", "subject": "nosotros"},
+        {"full": "Les pido que naden por el carril de la derecha.", "blanked": "Les pido que ____ por el carril de la derecha.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi entrenador quería que yo nadara en el relevo.", "blanked": "Mi entrenador quería que yo ____ en el relevo."},
-        {"full": "Te guardé un lugar para que nadaras conmigo.", "blanked": "Te guardé un lugar para que ____ conmigo."},
-        {"full": "A mi tía le daba miedo que su hijo nadara tan lejos de la orilla.", "blanked": "A mi tía le daba miedo que su hijo ____ tan lejos de la orilla."},
-        {"full": "Si nadáramos más temprano, tendríamos la alberca para nosotros solos.", "blanked": "Si ____ más temprano, tendríamos la alberca para nosotros solos."},
-        {"full": "El salvavidas les pidió que nadaran cerca de la orilla.", "blanked": "El salvavidas les pidió que ____ cerca de la orilla."}
+        {"full": "Mi entrenador me pidió que nadara otros dos largos.", "blanked": "Mi entrenador me pidió que ____ otros dos largos.", "subject": "yo"},
+        {"full": "Si nadaras conmigo los jueves, podríamos regresar juntos a casa.", "blanked": "Si ____ conmigo los jueves, podríamos regresar juntos a casa.", "subject": "tú"},
+        {"full": "La maestra quería que Ana nadara en el primer carril.", "blanked": "La maestra quería que Ana ____ en el primer carril.", "subject": "ella"},
+        {"full": "Mi papá sugirió que nadáramos antes de que llegara más gente.", "blanked": "Mi papá sugirió que ____ antes de que llegara más gente.", "subject": "nosotros"},
+        {"full": "El entrenador les pidió a los muchachos que nadaran de espaldas.", "blanked": "El entrenador les pidió a los muchachos que ____ de espaldas.", "subject": "ellos"}
       ]
     }
   }

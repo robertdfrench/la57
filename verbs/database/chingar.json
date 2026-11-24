@@ -1,0 +1,87 @@
+{
+  "infinitive": "chingar",
+  "conjugations": {
+    "gerund": "chingando",
+    "participle": "chingado",
+    "indicative": {
+      "present": {"yo":"chingo","tú":"chingas","él":"chinga","nosotros":"chingamos","Uds.":"chingan"},
+      "preterite": {"yo":"chingué","tú":"chingaste","él":"chingó","nosotros":"chingamos","Uds.":"chingaron"},
+      "imperfect": {"yo":"chingaba","tú":"chingabas","él":"chingaba","nosotros":"chingábamos","Uds.":"chingaban"},
+      "future": {"yo":"chingaré","tú":"chingarás","él":"chingará","nosotros":"chingaremos","Uds.":"chingarán"},
+      "conditional": {"yo":"chingaría","tú":"chingarías","él":"chingaría","nosotros":"chingaríamos","Uds.":"chingarían"}
+    },
+    "subjunctive": {
+      "present": {"yo":"chingue","tú":"chingues","él":"chingue","nosotros":"chinguemos","Uds.":"chinguen"},
+      "imperfect": {"yo":"chingara","tú":"chingaras","él":"chingara","nosotros":"chingáramos","Uds.":"chingaran"}
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {"full":"Llevo toda la mañana chingando a mi hermano con ese meme.","blanked":"Llevo toda la mañana ____ a mi hermano con ese meme.","subject":"yo"},
+      {"full":"¿Todavía estás chingando con lo del partido?","blanked":"¿Todavía estás ____ con lo del partido?","subject":"tú"},
+      {"full":"Mi prima sigue chingando con que le devuelva su suéter.","blanked":"Mi prima sigue ____ con que le devuelva su suéter.","subject":"ella"},
+      {"full":"Nomás estamos chingando, no te lo tomes tan en serio.","blanked":"Nomás estamos ____, no te lo tomes tan en serio.","subject":"nosotros"},
+      {"full":"Los vecinos llevan toda la noche chingando con su música a todo volumen.","blanked":"Los vecinos llevan toda la noche ____ con su música a todo volumen.","subject":"ellos"}
+    ],
+    "participle": [
+      {"full":"Ya he chingado dos cargadores por jalar el cable.","blanked":"Ya he ____ dos cargadores por jalar el cable.","subject":"yo"},
+      {"full":"¿Cuántas veces has chingado la licuadora por querer moler hielo?","blanked":"¿Cuántas veces has ____ la licuadora por querer moler hielo?","subject":"tú"},
+      {"full":"Mi hermano ya había chingado la sorpresa cuando llegué.","blanked":"Mi hermano ya había ____ la sorpresa cuando llegué.","subject":"él"},
+      {"full":"Ya hemos chingado bastante a Toño con ese apodo.","blanked":"Ya hemos ____ bastante a Toño con ese apodo.","subject":"nosotros"},
+      {"full":"Esos del taller ya me han chingado dos veces con cobros inventados.","blanked":"Esos del taller ya me han ____ dos veces con cobros inventados.","subject":"ellos"}
+    ],
+    "indicative": {
+      "present": [
+        {"full":"Yo chingo mucho a mi hermano con que le va al América.","blanked":"Yo ____ mucho a mi hermano con que le va al América.","subject":"yo"},
+        {"full":"Siempre chingas con lo mismo cuando pierde tu equipo.","blanked":"Siempre ____ con lo mismo cuando pierde tu equipo.","subject":"tú"},
+        {"full":"Mi vecino chinga a todo el edificio con sus fiestas.","blanked":"Mi vecino ____ a todo el edificio con sus fiestas.","subject":"él"},
+        {"full":"Cada vez que pierde el Cruz Azul, chingamos a Beto en el chat.","blanked":"Cada vez que pierde el Cruz Azul, ____ a Beto en el chat.","subject":"nosotros"},
+        {"full":"Ustedes nomás chingan cuando uno quiere echarse una siesta.","blanked":"Ustedes nomás ____ cuando uno quiere echarse una siesta.","subject":"Uds."}
+      ],
+      "preterite": [
+        {"full":"Ayer chingué la pantalla del cel al tirarlo en la banqueta.","blanked":"Ayer ____ la pantalla del cel al tirarlo en la banqueta.","subject":"yo"},
+        {"full":"¿Otra vez chingaste el cierre de la mochila?","blanked":"¿Otra vez ____ el cierre de la mochila?","subject":"tú"},
+        {"full":"Mi hermana chingó la sorpresa cuando subió la foto al grupo.","blanked":"Mi hermana ____ la sorpresa cuando subió la foto al grupo.","subject":"ella"},
+        {"full":"Por andar jugando a las luchitas, chingamos el sillón de mi abuela.","blanked":"Por andar jugando a las luchitas, ____ el sillón de mi abuela.","subject":"nosotros"},
+        {"full":"Esos güeyes me chingaron con la cuenta y ni me di cuenta hasta que llegué a mi casa.","blanked":"Esos güeyes me ____ con la cuenta y ni me di cuenta hasta que llegué a mi casa.","subject":"ellos"}
+      ],
+      "imperfect": [
+        {"full":"De morro, yo chingaba a mis primos escondiéndoles los tenis.","blanked":"De morro, yo ____ a mis primos escondiéndoles los tenis.","subject":"yo"},
+        {"full":"Antes me chingabas por llegar tarde y ahora tú eres quien nunca llega a tiempo.","blanked":"Antes me ____ por llegar tarde y ahora tú eres quien nunca llega a tiempo.","subject":"tú"},
+        {"full":"Mi tía siempre me chingaba con que ya me cortara el pelo.","blanked":"Mi tía siempre me ____ con que ya me cortara el pelo.","subject":"ella"},
+        {"full":"En la prepa, nos la pasábamos en el patio y chingábamos a Rafa por su peinado.","blanked":"En la prepa, nos la pasábamos en el patio y ____ a Rafa por su peinado.","subject":"nosotros"},
+        {"full":"En cada reunión, mis primos me chingaban con la misma historia.","blanked":"En cada reunión, mis primos me ____ con la misma historia.","subject":"ellos"}
+      ],
+      "future": [
+        {"full":"Te prometo que ya no te chingaré con lo de la apuesta.","blanked":"Te prometo que ya no te ____ con lo de la apuesta.","subject":"yo"},
+        {"full":"Si sigues jalando el cable así, chingarás el cargador.","blanked":"Si sigues jalando el cable así, ____ el cargador.","subject":"tú"},
+        {"full":"Si mi hermano manda esa foto al grupo, nos chingará la sorpresa.","blanked":"Si mi hermano manda esa foto al grupo, nos ____ la sorpresa.","subject":"él"},
+        {"full":"Si ponemos la bocina junto a la ventana, chingaremos a los vecinos toda la noche.","blanked":"Si ponemos la bocina junto a la ventana, ____ a los vecinos toda la noche.","subject":"nosotros"},
+        {"full":"Si llegan tarde otra vez, ustedes nos chingarán el plan de alcanzar la primera función.","blanked":"Si llegan tarde otra vez, ustedes nos ____ el plan de alcanzar la primera función.","subject":"Uds."}
+      ],
+      "conditional": [
+        {"full":"Yo te chingaría con eso, pero a mí me pasó lo mismo la semana pasada.","blanked":"Yo te ____ con eso, pero a mí me pasó lo mismo la semana pasada.","subject":"yo"},
+        {"full":"¿Me chingarías tanto por llegar tarde si tú fueras puntual?","blanked":"¿Me ____ tanto por llegar tarde si tú fueras puntual?","subject":"tú"},
+        {"full":"Mi hermano me chingaría todo el año si me viera con esa playera.","blanked":"Mi hermano me ____ todo el año si me viera con esa playera.","subject":"él"},
+        {"full":"Si prendiéramos la bocina ahorita, chingaríamos a todo el edificio.","blanked":"Si prendiéramos la bocina ahorita, ____ a todo el edificio.","subject":"nosotros"},
+        {"full":"Mis primos me chingarían toda la cena si les contara cómo me caí.","blanked":"Mis primos me ____ toda la cena si les contara cómo me caí.","subject":"ellos"}
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {"full":"Mi hermano dice que prefiere que yo no lo chingue con lo de su ex.","blanked":"Mi hermano dice que prefiere que yo no lo ____ con lo de su ex.","subject":"yo"},
+        {"full":"Ya te pedí que no me chingues con eso enfrente de mi mamá.","blanked":"Ya te pedí que no me ____ con eso enfrente de mi mamá.","subject":"tú"},
+        {"full":"Apaga la licuadora antes de que mi papá la chingue con tanto hielo.","blanked":"Apaga la licuadora antes de que mi papá la ____ con tanto hielo.","subject":"él"},
+        {"full":"Mi mamá quiere que ya no chinguemos a mi hermano con su nuevo corte.","blanked":"Mi mamá quiere que ya no ____ a mi hermano con su nuevo corte.","subject":"nosotros"},
+        {"full":"Les pido que no me chinguen con sus mensajes mientras manejo.","blanked":"Les pido que no me ____ con sus mensajes mientras manejo.","subject":"Uds."}
+      ],
+      "imperfect": [
+        {"full":"Mi hermana me pidió que yo no la chingara con lo del examen.","blanked":"Mi hermana me pidió que yo no la ____ con lo del examen.","subject":"yo"},
+        {"full":"Te lo conté para desahogarme, no para que me chingaras con eso todo el día.","blanked":"Te lo conté para desahogarme, no para que me ____ con eso todo el día.","subject":"tú"},
+        {"full":"Guardé el regalo en el clóset para evitar que mi hermano chingara la sorpresa.","blanked":"Guardé el regalo en el clóset para evitar que mi hermano ____ la sorpresa.","subject":"él"},
+        {"full":"El vecino bajó a pedirnos que no lo chingáramos con la música tan tarde.","blanked":"El vecino bajó a pedirnos que no lo ____ con la música tan tarde.","subject":"nosotros"},
+        {"full":"Les pedí que no me chingaran con lo de la apuesta durante la cena.","blanked":"Les pedí que no me ____ con lo de la apuesta durante la cena.","subject":"Uds."}
+      ]
+    }
+  }
+}

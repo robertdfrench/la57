@@ -17,70 +17,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Mi vecina está dando clases de baile en el parque.", "blanked": "Mi vecina está ____ clases de baile en el parque."},
-      {"full": "En el mercado están dando muestras de mole.", "blanked": "En el mercado están ____ muestras de mole."},
-      {"full": "El camión está dando la vuelta en la esquina.", "blanked": "El camión está ____ la vuelta en la esquina."},
-      {"full": "Todavía le estoy dando vueltas a lo que me dijiste.", "blanked": "Todavía le estoy ____ vueltas a lo que me dijiste."},
-      {"full": "Estamos dando agua a los corredores que llegan a la meta.", "blanked": "Estamos ____ agua a los corredores que llegan a la meta."}
+      {"full": "Estoy dando clases de guitarra los sábados.", "blanked": "Estoy ____ clases de guitarra los sábados.", "subject": "yo"},
+      {"full": "¿Todavía estás dando asesorías de mate?", "blanked": "¿Todavía estás ____ asesorías de mate?", "subject": "tú"},
+      {"full": "Mi hermana está dando indicaciones para llegar al salón.", "blanked": "Mi hermana está ____ indicaciones para llegar al salón.", "subject": "ella"},
+      {"full": "Estamos dando una vuelta por el tianguis.", "blanked": "Estamos ____ una vuelta por el tianguis.", "subject": "nosotros"},
+      {"full": "Los vecinos andan dando avisos sobre el corte de agua.", "blanked": "Los vecinos andan ____ avisos sobre el corte de agua.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Ya le he dado de comer al perro.", "blanked": "Ya le he ____ de comer al perro."},
-      {"full": "¿Ya le has dado las llaves a tu hermana?", "blanked": "¿Ya le has ____ las llaves a tu hermana?"},
-      {"full": "El mecánico todavía no me ha dado el presupuesto.", "blanked": "El mecánico todavía no me ha ____ el presupuesto."},
-      {"full": "Ya hemos dado dos vueltas a la cuadra buscando dónde estacionarnos.", "blanked": "Ya hemos ____ dos vueltas a la cuadra buscando dónde estacionarnos."},
-      {"full": "Cuando llegamos, ya les habían dado su aguinaldo a los trabajadores.", "blanked": "Cuando llegamos, ya les habían ____ su aguinaldo a los trabajadores."}
+      {"full": "Ya le he dado tres manos de pintura a la puerta.", "blanked": "Ya le he ____ tres manos de pintura a la puerta.", "subject": "yo"},
+      {"full": "¿Ya le has dado de comer al gato?", "blanked": "¿Ya le has ____ de comer al gato?", "subject": "tú"},
+      {"full": "Mi mamá ya me había dado permiso para ir a la posada.", "blanked": "Mi mamá ya me había ____ permiso para ir a la posada.", "subject": "ella"},
+      {"full": "Ya les hemos dado las llaves a los nuevos inquilinos.", "blanked": "Ya les hemos ____ las llaves a los nuevos inquilinos.", "subject": "nosotros"},
+      {"full": "¿Ustedes ya han dado el anticipo para el salón?", "blanked": "¿Ustedes ya han ____ el anticipo para el salón?", "subject": "Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Yo le doy de desayunar a mi hijo antes de llevarlo a la escuela.", "blanked": "Yo le ____ de desayunar a mi hijo antes de llevarlo a la escuela."},
-        {"full": "¿Tú das clases aquí los sábados?", "blanked": "¿Tú ____ clases aquí los sábados?"},
-        {"full": "Esa jacaranda da mucha sombra por la tarde.", "blanked": "Esa jacaranda ____ mucha sombra por la tarde."},
-        {"full": "Cada domingo damos una vuelta por el tianguis.", "blanked": "Cada domingo ____ una vuelta por el tianguis."},
-        {"full": "¿Ustedes dan descuento a estudiantes?", "blanked": "¿Ustedes ____ descuento a estudiantes?"}
+        {"full": "Les doy de desayunar a mis hijos antes de llevarlos a la escuela.", "blanked": "Les ____ de desayunar a mis hijos antes de llevarlos a la escuela.", "subject": "yo"},
+        {"full": "¿Me das chance de pasar?", "blanked": "¿Me ____ chance de pasar?", "subject": "tú"},
+        {"full": "Mi papá da clases de historia en una prepa.", "blanked": "Mi papá ____ clases de historia en una prepa.", "subject": "él"},
+        {"full": "En diciembre damos aguinaldos a los niños de la colonia.", "blanked": "En diciembre ____ aguinaldos a los niños de la colonia.", "subject": "nosotros"},
+        {"full": "¿Ustedes dan descuento si pago en efectivo?", "blanked": "¿Ustedes ____ descuento si pago en efectivo?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer le di un aventón a mi prima.", "blanked": "Ayer le ____ un aventón a mi prima."},
-        {"full": "¿Le diste mi número a la señora del puesto?", "blanked": "¿Le ____ mi número a la señora del puesto?"},
-        {"full": "Mi tío me dio una bolsa de guayabas de su árbol.", "blanked": "Mi tío me ____ una bolsa de guayabas de su árbol."},
-        {"full": "Al salir del cine, dimos una vuelta por la plaza.", "blanked": "Al salir del cine, ____ una vuelta por la plaza."},
-        {"full": "¿Ustedes le dieron el recado a la maestra?", "blanked": "¿Ustedes le ____ el recado a la maestra?"}
+        {"full": "Ayer le di un aventón a mi prima.", "blanked": "Ayer le ____ un aventón a mi prima.", "subject": "yo"},
+        {"full": "¿Ya le diste las gracias a tu tía por el regalo?", "blanked": "¿Ya le ____ las gracias a tu tía por el regalo?", "subject": "tú"},
+        {"full": "Mi abuela me dio un abrazo al despedirse.", "blanked": "Mi abuela me ____ un abrazo al despedirse.", "subject": "ella"},
+        {"full": "El domingo dimos una vuelta por el centro.", "blanked": "El domingo ____ una vuelta por el centro.", "subject": "nosotros"},
+        {"full": "¿Ustedes dieron el aviso en el grupo de WhatsApp?", "blanked": "¿Ustedes ____ el aviso en el grupo de WhatsApp?", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Antes yo daba clases de inglés en una secundaria.", "blanked": "Antes yo ____ clases de inglés en una secundaria."},
-        {"full": "De niño, tú siempre le dabas la mitad de tu torta a tu hermano.", "blanked": "De niño, tú siempre le ____ la mitad de tu torta a tu hermano."},
-        {"full": "Mi abuela nos daba un peso para comprar dulces al salir de la escuela.", "blanked": "Mi abuela nos ____ un peso para comprar dulces al salir de la escuela."},
-        {"full": "Antes dábamos una vuelta por el parque después de comer.", "blanked": "Antes ____ una vuelta por el parque después de comer."},
-        {"full": "¿Ustedes daban talleres en la biblioteca antes de que la remodelaran?", "blanked": "¿Ustedes ____ talleres en la biblioteca antes de que la remodelaran?"}
+        {"full": "De niño, le daba de comer a las gallinas antes de ir a la escuela.", "blanked": "De niño, le ____ de comer a las gallinas antes de ir a la escuela.", "subject": "yo"},
+        {"full": "En la prepa, siempre me dabas la mitad de tu torta.", "blanked": "En la prepa, siempre me ____ la mitad de tu torta.", "subject": "tú"},
+        {"full": "Mi abuelo nos daba un peso para comprar dulces en la tiendita.", "blanked": "Mi abuelo nos ____ un peso para comprar dulces en la tiendita.", "subject": "él"},
+        {"full": "Antes dábamos una vuelta por la plaza después de cenar.", "blanked": "Antes ____ una vuelta por la plaza después de cenar.", "subject": "nosotros"},
+        {"full": "Mis tías daban clases de cocina los fines de semana.", "blanked": "Mis tías ____ clases de cocina los fines de semana.", "subject": "ellas"}
       ],
       "future": [
-        {"full": "Mañana te daré las llaves cuando salgas del trabajo.", "blanked": "Mañana te ____ las llaves cuando salgas del trabajo."},
-        {"full": "¿Qué le darás a tu mamá por su cumpleaños?", "blanked": "¿Qué le ____ a tu mamá por su cumpleaños?"},
-        {"full": "La directora dará el aviso al final de la junta.", "blanked": "La directora ____ el aviso al final de la junta."},
-        {"full": "Les daremos los resultados el viernes por la tarde.", "blanked": "Les ____ los resultados el viernes por la tarde."},
-        {"full": "¿Ustedes darán clases durante las vacaciones?", "blanked": "¿Ustedes ____ clases durante las vacaciones?"}
+        {"full": "Mañana te daré el cambio cuando pases por la tienda.", "blanked": "Mañana te ____ el cambio cuando pases por la tienda.", "subject": "yo"},
+        {"full": "¿Le darás la noticia a tu mamá cuando llegue?", "blanked": "¿Le ____ la noticia a tu mamá cuando llegue?", "subject": "tú"},
+        {"full": "La directora dará los resultados el viernes.", "blanked": "La directora ____ los resultados el viernes.", "subject": "ella"},
+        {"full": "Les daremos los boletos en la entrada del auditorio.", "blanked": "Les ____ los boletos en la entrada del auditorio.", "subject": "nosotros"},
+        {"full": "¿Ustedes darán servicio el próximo lunes?", "blanked": "¿Ustedes ____ servicio el próximo lunes?", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Te daría un aventón si trajera el carro.", "blanked": "Te ____ un aventón si trajera el carro."},
-        {"full": "¿Me darías chance de pasar por el paquete mañana?", "blanked": "¿Me ____ chance de pasar por el paquete mañana?"},
-        {"full": "Mi hermano daría clases de guitarra si tuviera tiempo.", "blanked": "Mi hermano ____ clases de guitarra si tuviera tiempo."},
-        {"full": "Les daríamos un descuento si compraran por mayoreo.", "blanked": "Les ____ un descuento si compraran por mayoreo."},
-        {"full": "¿Ustedes nos darían permiso de usar el salón el sábado?", "blanked": "¿Ustedes nos ____ permiso de usar el salón el sábado?"}
+        {"full": "Te daría un aventón si saliéramos a la misma hora.", "blanked": "Te ____ un aventón si saliéramos a la misma hora.", "subject": "yo"},
+        {"full": "¿Me darías tu opinión sobre este diseño?", "blanked": "¿Me ____ tu opinión sobre este diseño?", "subject": "tú"},
+        {"full": "Mi tío te daría chance de estacionarte ahí si se lo pidieras.", "blanked": "Mi tío te ____ chance de estacionarte ahí si se lo pidieras.", "subject": "él"},
+        {"full": "Daríamos el taller en la biblioteca si hubiera espacio.", "blanked": "____ el taller en la biblioteca si hubiera espacio.", "subject": "nosotros"},
+        {"full": "¿Ustedes nos darían un mejor precio por doce piezas?", "blanked": "¿Ustedes nos ____ un mejor precio por doce piezas?", "subject": "Uds."}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi mamá quiere que yo le dé la noticia a mi hermano.", "blanked": "Mi mamá quiere que yo le ____ la noticia a mi hermano."},
-        {"full": "Te pido que me des chance de explicarte qué pasó.", "blanked": "Te pido que me ____ chance de explicarte qué pasó."},
-        {"full": "Ojalá la maestra nos dé otro día para entregar el trabajo.", "blanked": "Ojalá la maestra nos ____ otro día para entregar el trabajo."},
-        {"full": "Mi papá quiere que demos una vuelta por el centro antes de regresar.", "blanked": "Mi papá quiere que ____ una vuelta por el centro antes de regresar."},
-        {"full": "Necesito que ustedes me den el número de folio.", "blanked": "Necesito que ustedes me ____ el número de folio."}
+        {"full": "Mi jefa quiere que yo dé el aviso en la junta.", "blanked": "Mi jefa quiere que yo ____ el aviso en la junta.", "subject": "yo"},
+        {"full": "Avísame cuando le des las llaves a tu hermana.", "blanked": "Avísame cuando le ____ las llaves a tu hermana.", "subject": "tú"},
+        {"full": "Ojalá que el maestro nos dé otra oportunidad.", "blanked": "Ojalá que el maestro nos ____ otra oportunidad.", "subject": "él"},
+        {"full": "Quieren que demos el anticipo antes del viernes.", "blanked": "Quieren que ____ el anticipo antes del viernes.", "subject": "nosotros"},
+        {"full": "Necesito que ustedes me den su nombre completo.", "blanked": "Necesito que ustedes me ____ su nombre completo.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi hermana quería que yo le diera un aventón al trabajo.", "blanked": "Mi hermana quería que yo le ____ un aventón al trabajo."},
-        {"full": "Te llamé para que me dieras la dirección del consultorio.", "blanked": "Te llamé para que me ____ la dirección del consultorio."},
-        {"full": "Le pedimos al señor del puesto que nos diera más servilletas.", "blanked": "Le pedimos al señor del puesto que nos ____ más servilletas."},
-        {"full": "Si diéramos clases los sábados, podrían venir más vecinos.", "blanked": "Si ____ clases los sábados, podrían venir más vecinos."},
-        {"full": "Esperaba que ustedes me dieran una copia del recibo.", "blanked": "Esperaba que ustedes me ____ una copia del recibo."}
+        {"full": "Mi hermana me pidió que yo diera el discurso en su boda.", "blanked": "Mi hermana me pidió que yo ____ el discurso en su boda.", "subject": "yo"},
+        {"full": "Pensé que querías que te acompañara para que le dieras el regalo en persona.", "blanked": "Pensé que querías que te acompañara para que le ____ el regalo en persona.", "subject": "tú"},
+        {"full": "Le pedimos a la vecina que nos diera chance de usar su manguera.", "blanked": "Le pedimos a la vecina que nos ____ chance de usar su manguera.", "subject": "ella"},
+        {"full": "Si diéramos el taller en sábado, podría venir más gente.", "blanked": "Si ____ el taller en sábado, podría venir más gente.", "subject": "nosotros"},
+        {"full": "La encargada quería que ustedes le dieran una respuesta ese mismo día.", "blanked": "La encargada quería que ustedes le ____ una respuesta ese mismo día.", "subject": "Uds."}
       ]
     }
   }

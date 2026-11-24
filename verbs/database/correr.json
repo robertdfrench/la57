@@ -17,70 +17,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Mi hermana está corriendo en el parque.", "blanked": "Mi hermana está ____ en el parque."},
-      {"full": "Los niños salieron corriendo al recreo.", "blanked": "Los niños salieron ____ al recreo."},
-      {"full": "Llegué corriendo a la parada, pero el camión ya se había ido.", "blanked": "Llegué ____ a la parada, pero el camión ya se había ido."},
-      {"full": "Aunque empezó a lloviznar, seguimos corriendo.", "blanked": "Aunque empezó a lloviznar, seguimos ____."},
-      {"full": "Vi a tu primo corriendo por el malecón.", "blanked": "Vi a tu primo ____ por el malecón."}
+      {"full": "Estoy corriendo en la caminadora porque afuera está lloviendo.", "blanked": "Estoy ____ en la caminadora porque afuera está lloviendo.", "subject": "yo"},
+      {"full": "¿Por qué vienes corriendo?", "blanked": "¿Por qué vienes ____?", "subject": "tú"},
+      {"full": "Mi hermana salió corriendo para alcanzar el camión.", "blanked": "Mi hermana salió ____ para alcanzar el camión.", "subject": "ella"},
+      {"full": "Llegamos corriendo a la taquilla justo antes de que cerrara.", "blanked": "Llegamos ____ a la taquilla justo antes de que cerrara.", "subject": "nosotros"},
+      {"full": "Los niños siguen corriendo por el patio.", "blanked": "Los niños siguen ____ por el patio.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Nunca he corrido un maratón.", "blanked": "Nunca he ____ un maratón."},
-      {"full": "¿Alguna vez has corrido en Chapultepec?", "blanked": "¿Alguna vez has ____ en Chapultepec?"},
-      {"full": "Para cuando abrió el mercado, mi papá ya había corrido cinco kilómetros.", "blanked": "Para cuando abrió el mercado, mi papá ya había ____ cinco kilómetros."},
-      {"full": "Hemos corrido por esa ciclovía varias veces.", "blanked": "Hemos ____ por esa ciclovía varias veces."},
-      {"full": "No creo que los niños hayan corrido tanto en el recreo.", "blanked": "No creo que los niños hayan ____ tanto en el recreo."}
+      {"full": "Nunca he corrido un maratón.", "blanked": "Nunca he ____ un maratón.", "subject": "yo"},
+      {"full": "¿Ya has corrido en esa pista?", "blanked": "¿Ya has ____ en esa pista?", "subject": "tú"},
+      {"full": "Mi papá ya había corrido cinco kilómetros cuando empezó a llover.", "blanked": "Mi papá ya había ____ cinco kilómetros cuando empezó a llover.", "subject": "él"},
+      {"full": "Este mes hemos corrido juntos tres veces.", "blanked": "Este mes hemos ____ juntos tres veces.", "subject": "nosotros"},
+      {"full": "Mis primas han corrido esa carrera todos los años desde 2019.", "blanked": "Mis primas han ____ esa carrera todos los años desde 2019.", "subject": "ellas"}
     ],
     "indicative": {
       "present": [
-        {"full": "Yo corro antes de que amanezca.", "blanked": "Yo ____ antes de que amanezca."},
-        {"full": "¿Tú corres por las mañanas o después del trabajo?", "blanked": "¿Tú ____ por las mañanas o después del trabajo?"},
-        {"full": "Mi vecina corre con su perro en el parque.", "blanked": "Mi vecina ____ con su perro en el parque."},
-        {"full": "Los sábados corremos por el malecón.", "blanked": "Los sábados ____ por el malecón."},
-        {"full": "¿Ustedes corren juntos todos los domingos?", "blanked": "¿Ustedes ____ juntos todos los domingos?"}
+        {"full": "Los martes corro en el parque antes de entrar a trabajar.", "blanked": "Los martes ____ en el parque antes de entrar a trabajar.", "subject": "yo"},
+        {"full": "¿Todavía corres con tu vecino los sábados?", "blanked": "¿Todavía ____ con tu vecino los sábados?", "subject": "tú"},
+        {"full": "Mi prima corre por el malecón al atardecer.", "blanked": "Mi prima ____ por el malecón al atardecer.", "subject": "ella"},
+        {"full": "Cuando hace calor, corremos temprano.", "blanked": "Cuando hace calor, ____ temprano.", "subject": "nosotros"},
+        {"full": "¿Ustedes corren aquí todos los domingos?", "blanked": "¿Ustedes ____ aquí todos los domingos?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer corrí hasta la parada para alcanzar el camión.", "blanked": "Ayer ____ hasta la parada para alcanzar el camión."},
-        {"full": "¿Cuántos kilómetros corriste el domingo?", "blanked": "¿Cuántos kilómetros ____ el domingo?"},
-        {"full": "Mi sobrino corrió a la puerta cuando oyó el timbre.", "blanked": "Mi sobrino ____ a la puerta cuando oyó el timbre."},
-        {"full": "El sábado corrimos dos vueltas a la unidad deportiva.", "blanked": "El sábado ____ dos vueltas a la unidad deportiva."},
-        {"full": "Mis primas corrieron su primera carrera en Puebla.", "blanked": "Mis primas ____ su primera carrera en Puebla."}
+        {"full": "Ayer corrí hasta la farmacia y llegué justo antes de que cerrara.", "blanked": "Ayer ____ hasta la farmacia y llegué justo antes de que cerrara.", "subject": "yo"},
+        {"full": "¿Cuántos kilómetros corriste el domingo?", "blanked": "¿Cuántos kilómetros ____ el domingo?", "subject": "tú"},
+        {"full": "Mi sobrino corrió detrás del balón hasta la otra portería.", "blanked": "Mi sobrino ____ detrás del balón hasta la otra portería.", "subject": "él"},
+        {"full": "Cuando empezó el aguacero, corrimos a refugiarnos en la tienda.", "blanked": "Cuando empezó el aguacero, ____ a refugiarnos en la tienda.", "subject": "nosotros"},
+        {"full": "Mis hermanas corrieron su primera carrera el mes pasado.", "blanked": "Mis hermanas ____ su primera carrera el mes pasado.", "subject": "ellas"}
       ],
       "imperfect": [
-        {"full": "De niña, yo corría por el patio de mi abuela.", "blanked": "De niña, yo ____ por el patio de mi abuela."},
-        {"full": "¿Tú corrías en el equipo de atletismo de la prepa?", "blanked": "¿Tú ____ en el equipo de atletismo de la prepa?"},
-        {"full": "Antes mi papá corría al salir del trabajo.", "blanked": "Antes mi papá ____ al salir del trabajo."},
-        {"full": "Cuando vivíamos cerca del parque, corríamos ahí todas las tardes.", "blanked": "Cuando vivíamos cerca del parque, ____ ahí todas las tardes."},
-        {"full": "Los niños corrían por la plaza mientras sus papás platicaban.", "blanked": "Los niños ____ por la plaza mientras sus papás platicaban."}
+        {"full": "De niño, corría descalzo por el patio de mi abuela.", "blanked": "De niño, ____ descalzo por el patio de mi abuela.", "subject": "yo"},
+        {"full": "¿Por dónde corrías cuando vivías en Puebla?", "blanked": "¿Por dónde ____ cuando vivías en Puebla?", "subject": "tú"},
+        {"full": "Mi mamá corría todas las mañanas antes de abrir su puesto.", "blanked": "Mi mamá ____ todas las mañanas antes de abrir su puesto.", "subject": "ella"},
+        {"full": "En la secundaria, corríamos alrededor de la cancha para calentar.", "blanked": "En la secundaria, ____ alrededor de la cancha para calentar.", "subject": "nosotros"},
+        {"full": "Mis primos corrían a la banqueta cada vez que oían al paletero.", "blanked": "Mis primos ____ a la banqueta cada vez que oían al paletero.", "subject": "ellos"}
       ],
       "future": [
-        {"full": "Mañana correré temprano para evitar el calor.", "blanked": "Mañana ____ temprano para evitar el calor."},
-        {"full": "¿En qué categoría correrás este año?", "blanked": "¿En qué categoría ____ este año?"},
-        {"full": "Mi hermana correrá el medio maratón de Guadalajara.", "blanked": "Mi hermana ____ el medio maratón de Guadalajara."},
-        {"full": "El domingo correremos por Reforma.", "blanked": "El domingo ____ por Reforma."},
-        {"full": "Los finalistas correrán en la pista nueva.", "blanked": "Los finalistas ____ en la pista nueva."}
+        {"full": "Mañana correré cinco kilómetros antes del desayuno.", "blanked": "Mañana ____ cinco kilómetros antes del desayuno.", "subject": "yo"},
+        {"full": "¿Con quién correrás el próximo domingo?", "blanked": "¿Con quién ____ el próximo domingo?", "subject": "tú"},
+        {"full": "Mi hermano correrá el medio maratón de Guadalajara en febrero.", "blanked": "Mi hermano ____ el medio maratón de Guadalajara en febrero.", "subject": "él"},
+        {"full": "El sábado correremos por el bosque de Chapultepec.", "blanked": "El sábado ____ por el bosque de Chapultepec.", "subject": "nosotros"},
+        {"full": "Ustedes correrán en el primer grupo y saldrán a las siete.", "blanked": "Ustedes ____ en el primer grupo y saldrán a las siete.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Yo correría más seguido si hubiera un parque cerca.", "blanked": "Yo ____ más seguido si hubiera un parque cerca."},
-        {"full": "¿Tú correrías conmigo si nos inscribiéramos en la misma categoría?", "blanked": "¿Tú ____ conmigo si nos inscribiéramos en la misma categoría?"},
-        {"full": "Mi hermano correría la carrera del domingo si no le tocara trabajar.", "blanked": "Mi hermano ____ la carrera del domingo si no le tocara trabajar."},
-        {"full": "Con un poco más de tiempo, correríamos otra vuelta.", "blanked": "Con un poco más de tiempo, ____ otra vuelta."},
-        {"full": "Si dejaran de pasar coches por esa calle, mis vecinos correrían por ahí.", "blanked": "Si dejaran de pasar coches por esa calle, mis vecinos ____ por ahí."}
+        {"full": "Yo correría más seguido si hubiera un parque cerca de mi casa.", "blanked": "Yo ____ más seguido si hubiera un parque cerca de mi casa.", "subject": "yo"},
+        {"full": "¿Tú correrías conmigo si me inscribiera a la carrera?", "blanked": "¿Tú ____ conmigo si me inscribiera a la carrera?", "subject": "tú"},
+        {"full": "Ana correría mañana si ya no le doliera la rodilla.", "blanked": "Ana ____ mañana si ya no le doliera la rodilla.", "subject": "ella"},
+        {"full": "Con un poco más de tiempo, correríamos otra vuelta.", "blanked": "Con un poco más de tiempo, ____ otra vuelta.", "subject": "nosotros"},
+        {"full": "Mis amigos correrían el maratón si pudieran entrenar juntos.", "blanked": "Mis amigos ____ el maratón si pudieran entrenar juntos.", "subject": "ellos"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi entrenador quiere que yo corra a un ritmo más tranquilo.", "blanked": "Mi entrenador quiere que yo ____ a un ritmo más tranquilo."},
-        {"full": "Ojalá corras conmigo el domingo.", "blanked": "Ojalá ____ conmigo el domingo."},
-        {"full": "Mi tía prefiere que su hijo corra en el parque.", "blanked": "Mi tía prefiere que su hijo ____ en el parque."},
-        {"full": "¿Qué tal si esperamos a que baje el sol para que corramos más a gusto?", "blanked": "¿Qué tal si esperamos a que baje el sol para que ____ más a gusto?"},
-        {"full": "La maestra pidió que los niños esperen aquí hasta que les toque el turno y que luego corran hasta el cono.", "blanked": "La maestra pidió que los niños esperen aquí hasta que les toque el turno y que luego ____ hasta el cono."}
+        {"full": "Mi entrenador quiere que corra más despacio para que no me canse tan rápido.", "blanked": "Mi entrenador quiere que ____ más despacio para que no me canse tan rápido.", "subject": "yo"},
+        {"full": "Ojalá que corras conmigo el domingo.", "blanked": "Ojalá que ____ conmigo el domingo.", "subject": "tú"},
+        {"full": "Dudo que mi hermano corra hoy con este calor.", "blanked": "Dudo que mi hermano ____ hoy con este calor.", "subject": "él"},
+        {"full": "¿Te parece bien que corramos por la ciclopista mañana?", "blanked": "¿Te parece bien que ____ por la ciclopista mañana?", "subject": "nosotros"},
+        {"full": "Les pido que corran por el carril de la derecha, por favor.", "blanked": "Les pido que ____ por el carril de la derecha, por favor.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi entrenador quería que yo corriera con el grupo de principiantes.", "blanked": "Mi entrenador quería que yo ____ con el grupo de principiantes."},
-        {"full": "Si corrieras por el parque, te ahorrarías varios semáforos.", "blanked": "Si ____ por el parque, te ahorrarías varios semáforos."},
-        {"full": "Su abuela le pidió que corriera a avisarle a su mamá.", "blanked": "Su abuela le pidió que ____ a avisarle a su mamá."},
-        {"full": "El equipo nos propuso que corriéramos juntos los sábados.", "blanked": "El equipo nos propuso que ____ juntos los sábados."},
-        {"full": "Abrieron la cancha temprano para que los niños corrieran antes del partido.", "blanked": "Abrieron la cancha temprano para que los niños ____ antes del partido."}
+        {"full": "Mi fisioterapeuta me pidió que corriera en terreno plano durante las primeras semanas.", "blanked": "Mi fisioterapeuta me pidió que ____ en terreno plano durante las primeras semanas.", "subject": "yo"},
+        {"full": "Si corrieras conmigo, se me haría más fácil levantarme temprano.", "blanked": "Si ____ conmigo, se me haría más fácil levantarme temprano.", "subject": "tú"},
+        {"full": "A Laura le daba miedo que su hija corriera cerca de la alberca.", "blanked": "A Laura le daba miedo que su hija ____ cerca de la alberca.", "subject": "ella"},
+        {"full": "El profe nos pidió que corriéramos dos vueltas antes del partido.", "blanked": "El profe nos pidió que ____ dos vueltas antes del partido.", "subject": "nosotros"},
+        {"full": "La entrenadora esperaba que mis primas corrieran juntas hasta la meta.", "blanked": "La entrenadora esperaba que mis primas ____ juntas hasta la meta.", "subject": "ellas"}
       ]
     }
   }

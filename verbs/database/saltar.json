@@ -4,260 +4,83 @@
     "gerund": "saltando",
     "participle": "saltado",
     "indicative": {
-      "present": {
-        "yo": "salto",
-        "tú": "saltas",
-        "él": "salta",
-        "nosotros": "saltamos",
-        "Uds.": "saltan"
-      },
-      "preterite": {
-        "yo": "salté",
-        "tú": "saltaste",
-        "él": "saltó",
-        "nosotros": "saltamos",
-        "Uds.": "saltaron"
-      },
-      "imperfect": {
-        "yo": "saltaba",
-        "tú": "saltabas",
-        "él": "saltaba",
-        "nosotros": "saltábamos",
-        "Uds.": "saltaban"
-      },
-      "future": {
-        "yo": "saltaré",
-        "tú": "saltarás",
-        "él": "saltará",
-        "nosotros": "saltaremos",
-        "Uds.": "saltarán"
-      },
-      "conditional": {
-        "yo": "saltaría",
-        "tú": "saltarías",
-        "él": "saltaría",
-        "nosotros": "saltaríamos",
-        "Uds.": "saltarían"
-      }
+      "present": {"yo": "salto", "tú": "saltas", "él": "salta", "nosotros": "saltamos", "Uds.": "saltan"},
+      "preterite": {"yo": "salté", "tú": "saltaste", "él": "saltó", "nosotros": "saltamos", "Uds.": "saltaron"},
+      "imperfect": {"yo": "saltaba", "tú": "saltabas", "él": "saltaba", "nosotros": "saltábamos", "Uds.": "saltaban"},
+      "future": {"yo": "saltaré", "tú": "saltarás", "él": "saltará", "nosotros": "saltaremos", "Uds.": "saltarán"},
+      "conditional": {"yo": "saltaría", "tú": "saltarías", "él": "saltaría", "nosotros": "saltaríamos", "Uds.": "saltarían"}
     },
     "subjunctive": {
-      "present": {
-        "yo": "salte",
-        "tú": "saltes",
-        "él": "salte",
-        "nosotros": "saltemos",
-        "Uds.": "salten"
-      },
-      "imperfect": {
-        "yo": "saltara",
-        "tú": "saltaras",
-        "él": "saltara",
-        "nosotros": "saltáramos",
-        "Uds.": "saltaran"
-      }
+      "present": {"yo": "salte", "tú": "saltes", "él": "salte", "nosotros": "saltemos", "Uds.": "salten"},
+      "imperfect": {"yo": "saltara", "tú": "saltaras", "él": "saltara", "nosotros": "saltáramos", "Uds.": "saltaran"}
     }
   },
   "examples": {
     "gerundo": [
-      {
-        "full": "Los niños siguen saltando en el brincolín.",
-        "blanked": "Los niños siguen ____ en el brincolín."
-      },
-      {
-        "full": "Estoy saltando la cuerda para calentar.",
-        "blanked": "Estoy ____ la cuerda para calentar."
-      },
-      {
-        "full": "Mi perro lleva rato saltando junto a la puerta.",
-        "blanked": "Mi perro lleva rato ____ junto a la puerta."
-      },
-      {
-        "full": "Cruzamos la calle saltando sobre los charcos.",
-        "blanked": "Cruzamos la calle ____ sobre los charcos."
-      },
-      {
-        "full": "Vi a mi sobrina saltando de una piedra a otra en el río.",
-        "blanked": "Vi a mi sobrina ____ de una piedra a otra en el río."
-      }
+      {"full": "Estoy saltando la cuerda en el patio.", "blanked": "Estoy ____ la cuerda en el patio.", "subject": "yo"},
+      {"full": "¿Por qué estás saltando en la cama?", "blanked": "¿Por qué estás ____ en la cama?", "subject": "tú"},
+      {"full": "Mi sobrina sigue saltando en el brincolín.", "blanked": "Mi sobrina sigue ____ en el brincolín.", "subject": "ella"},
+      {"full": "Estamos saltando de una piedra a otra para cruzar el arroyo.", "blanked": "Estamos ____ de una piedra a otra para cruzar el arroyo.", "subject": "nosotros"},
+      {"full": "Mis primos andan saltando los charcos de la banqueta.", "blanked": "Mis primos andan ____ los charcos de la banqueta.", "subject": "ellos"}
     ],
     "participle": [
-      {
-        "full": "Nunca he saltado desde un trampolín tan alto.",
-        "blanked": "Nunca he ____ desde un trampolín tan alto."
-      },
-      {
-        "full": "¿Alguna vez has saltado en paracaídas?",
-        "blanked": "¿Alguna vez has ____ en paracaídas?"
-      },
-      {
-        "full": "El gato ya había saltado a la azotea cuando salí al patio.",
-        "blanked": "El gato ya había ____ a la azotea cuando salí al patio."
-      },
-      {
-        "full": "Ya hemos saltado la cuerda tres veces esta semana.",
-        "blanked": "Ya hemos ____ la cuerda tres veces esta semana."
-      },
-      {
-        "full": "Ustedes ya han saltado esa valla en otros entrenamientos.",
-        "blanked": "Ustedes ya han ____ esa valla en otros entrenamientos."
-      }
+      {"full": "Nunca he saltado desde un trampolín tan alto.", "blanked": "Nunca he ____ desde un trampolín tan alto.", "subject": "yo"},
+      {"full": "¿Alguna vez has saltado en paracaídas?", "blanked": "¿Alguna vez has ____ en paracaídas?", "subject": "tú"},
+      {"full": "El perro ya había saltado la reja cuando salí al patio.", "blanked": "El perro ya había ____ la reja cuando salí al patio.", "subject": "él"},
+      {"full": "Ya hemos saltado la cuerda diez minutos seguidos.", "blanked": "Ya hemos ____ la cuerda diez minutos seguidos.", "subject": "nosotros"},
+      {"full": "Las gimnastas ya habían saltado todos los obstáculos antes del descanso.", "blanked": "Las gimnastas ya habían ____ todos los obstáculos antes del descanso.", "subject": "ellas"}
     ],
     "indicative": {
       "present": [
-        {
-          "full": "Yo salto la cuerda cinco minutos antes de entrenar.",
-          "blanked": "Yo ____ la cuerda cinco minutos antes de entrenar."
-        },
-        {
-          "full": "¿Por qué saltas cada vez que ladra el perro?",
-          "blanked": "¿Por qué ____ cada vez que ladra el perro?"
-        },
-        {
-          "full": "Mi gato salta a la mesa en cuanto saco el atún.",
-          "blanked": "Mi gato ____ a la mesa en cuanto saco el atún."
-        },
-        {
-          "full": "En clase de educación física saltamos con los pies juntos.",
-          "blanked": "En clase de educación física ____ con los pies juntos."
-        },
-        {
-          "full": "¿Ustedes siempre saltan desde la orilla de la alberca?",
-          "blanked": "¿Ustedes siempre ____ desde la orilla de la alberca?"
-        }
+        {"full": "Siempre salto la cuerda antes de entrenar.", "blanked": "Siempre ____ la cuerda antes de entrenar.", "subject": "yo"},
+        {"full": "¿Por qué saltas de ese lado de la alberca?", "blanked": "¿Por qué ____ de ese lado de la alberca?", "subject": "tú"},
+        {"full": "Mi gato salta al sillón en cuanto me siento.", "blanked": "Mi gato ____ al sillón en cuanto me siento.", "subject": "él"},
+        {"full": "En el calentamiento saltamos con los pies juntos.", "blanked": "En el calentamiento ____ con los pies juntos.", "subject": "nosotros"},
+        {"full": "¿Ustedes saltan la cuerda durante el recreo?", "blanked": "¿Ustedes ____ la cuerda durante el recreo?", "subject": "Uds."}
       ],
       "preterite": [
-        {
-          "full": "Ayer salté sobre un charco y de todos modos me mojé los tenis.",
-          "blanked": "Ayer ____ sobre un charco y de todos modos me mojé los tenis."
-        },
-        {
-          "full": "¿Tú saltaste desde esa roca?",
-          "blanked": "¿Tú ____ desde esa roca?"
-        },
-        {
-          "full": "El gato saltó del sillón cuando sonó el timbre.",
-          "blanked": "El gato ____ del sillón cuando sonó el timbre."
-        },
-        {
-          "full": "Anoche saltamos de alegría cuando México metió el gol.",
-          "blanked": "Anoche ____ de alegría cuando México metió el gol."
-        },
-        {
-          "full": "Ustedes saltaron al agua antes de que yo sacara la cámara.",
-          "blanked": "Ustedes ____ al agua antes de que yo sacara la cámara."
-        }
+        {"full": "Ayer salté un charco y terminé con los tenis empapados.", "blanked": "Ayer ____ un charco y terminé con los tenis empapados.", "subject": "yo"},
+        {"full": "¿Desde dónde saltaste al agua?", "blanked": "¿Desde dónde ____ al agua?", "subject": "tú"},
+        {"full": "Mi hermana saltó de gusto cuando le dieron la noticia.", "blanked": "Mi hermana ____ de gusto cuando le dieron la noticia.", "subject": "ella"},
+        {"full": "En la clase de ayer saltamos con un pie.", "blanked": "En la clase de ayer ____ con un pie.", "subject": "nosotros"},
+        {"full": "Los niños saltaron al agua en cuanto abrió la alberca.", "blanked": "Los niños ____ al agua en cuanto abrió la alberca.", "subject": "ellos"}
       ],
       "imperfect": [
-        {
-          "full": "De niña, yo saltaba la cuerda con mis primas en el patio.",
-          "blanked": "De niña, yo ____ la cuerda con mis primas en el patio."
-        },
-        {
-          "full": "Cuando ibas a la primaria, ¿saltabas la cuerda en el recreo?",
-          "blanked": "Cuando ibas a la primaria, ¿____ la cuerda en el recreo?"
-        },
-        {
-          "full": "Mi perro saltaba de gusto cada vez que veía la correa.",
-          "blanked": "Mi perro ____ de gusto cada vez que veía la correa."
-        },
-        {
-          "full": "Cuando llovía, saltábamos sobre los charcos de camino a casa.",
-          "blanked": "Cuando llovía, ____ sobre los charcos de camino a casa."
-        },
-        {
-          "full": "De chicos, ustedes saltaban del sillón al piso cuando nadie los veía.",
-          "blanked": "De chicos, ustedes ____ del sillón al piso cuando nadie los veía."
-        }
+        {"full": "De niña, saltaba la cuerda con mis vecinas.", "blanked": "De niña, ____ la cuerda con mis vecinas.", "subject": "yo"},
+        {"full": "Cuando eras chico, ¿también saltabas sobre los charcos?", "blanked": "Cuando eras chico, ¿también ____ sobre los charcos?", "subject": "tú"},
+        {"full": "Mi perro saltaba de gusto cada vez que me veía llegar.", "blanked": "Mi perro ____ de gusto cada vez que me veía llegar.", "subject": "él"},
+        {"full": "Antes saltábamos en el brincolín hasta que nos llamaban a comer.", "blanked": "Antes ____ en el brincolín hasta que nos llamaban a comer.", "subject": "nosotros"},
+        {"full": "Mis primas saltaban la cuerda después de la escuela.", "blanked": "Mis primas ____ la cuerda después de la escuela.", "subject": "ellas"}
       ],
       "future": [
-        {
-          "full": "En mi siguiente intento saltaré con los pies juntos.",
-          "blanked": "En mi siguiente intento ____ con los pies juntos."
-        },
-        {
-          "full": "En la exhibición del sábado, ¿saltarás antes o después de Dani?",
-          "blanked": "En la exhibición del sábado, ¿____ antes o después de Dani?"
-        },
-        {
-          "full": "El clavadista saltará desde la plataforma de diez metros.",
-          "blanked": "El clavadista ____ desde la plataforma de diez metros."
-        },
-        {
-          "full": "En el próximo ensayo saltaremos al mismo tiempo.",
-          "blanked": "En el próximo ensayo ____ al mismo tiempo."
-        },
-        {
-          "full": "En la segunda ronda, ustedes saltarán desde la línea azul.",
-          "blanked": "En la segunda ronda, ustedes ____ desde la línea azul."
-        }
+        {"full": "En mi próximo intento saltaré desde el trampolín bajo.", "blanked": "En mi próximo intento ____ desde el trampolín bajo.", "subject": "yo"},
+        {"full": "¿Saltarás primero o esperarás a que salte Ana?", "blanked": "¿____ primero o esperarás a que salte Ana?", "subject": "tú"},
+        {"full": "En la final, Mariana saltará después de su compañera.", "blanked": "En la final, Mariana ____ después de su compañera.", "subject": "ella"},
+        {"full": "Para la foto, saltaremos cuando el fotógrafo cuente hasta tres.", "blanked": "Para la foto, ____ cuando el fotógrafo cuente hasta tres.", "subject": "nosotros"},
+        {"full": "Ustedes saltarán por turnos cuando el entrenador les dé la señal.", "blanked": "Ustedes ____ por turnos cuando el entrenador les dé la señal.", "subject": "Uds."}
       ],
       "conditional": [
-        {
-          "full": "Yo saltaría al agua si no estuviera tan fría.",
-          "blanked": "Yo ____ al agua si no estuviera tan fría."
-        },
-        {
-          "full": "¿Tú saltarías en paracaídas si te regalaran el viaje?",
-          "blanked": "¿Tú ____ en paracaídas si te regalaran el viaje?"
-        },
-        {
-          "full": "Mi hermano saltaría la cuerda con nosotros si no le doliera la rodilla.",
-          "blanked": "Mi hermano ____ la cuerda con nosotros si no le doliera la rodilla."
-        },
-        {
-          "full": "Si tuviéramos más espacio en el patio, saltaríamos la cuerda ahí.",
-          "blanked": "Si tuviéramos más espacio en el patio, ____ la cuerda ahí."
-        },
-        {
-          "full": "¿Ustedes saltarían desde ese trampolín si hubiera un instructor?",
-          "blanked": "¿Ustedes ____ desde ese trampolín si hubiera un instructor?"
-        }
+        {"full": "Yo saltaría al agua si estuviera más calientita.", "blanked": "Yo ____ al agua si estuviera más calientita.", "subject": "yo"},
+        {"full": "¿Saltarías en paracaídas si te regalaran el boleto?", "blanked": "¿____ en paracaídas si te regalaran el boleto?", "subject": "tú"},
+        {"full": "Mi hermano saltaría más alto si practicara seguido.", "blanked": "Mi hermano ____ más alto si practicara seguido.", "subject": "él"},
+        {"full": "Nosotros saltaríamos la cuerda en el patio si dejara de llover.", "blanked": "Nosotros ____ la cuerda en el patio si dejara de llover.", "subject": "nosotros"},
+        {"full": "Mis sobrinas saltarían toda la tarde en el brincolín si las dejáramos.", "blanked": "Mis sobrinas ____ toda la tarde en el brincolín si las dejáramos.", "subject": "ellas"}
       ]
     },
     "subjunctive": {
       "present": [
-        {
-          "full": "El entrenador quiere que yo salte primero para mostrarles el ejercicio.",
-          "blanked": "El entrenador quiere que yo ____ primero para mostrarles el ejercicio."
-        },
-        {
-          "full": "Avísame antes de que saltes al agua.",
-          "blanked": "Avísame antes de que ____ al agua."
-        },
-        {
-          "full": "Cierra la puerta para que el perro no salte sobre las visitas.",
-          "blanked": "Cierra la puerta para que el perro no ____ sobre las visitas."
-        },
-        {
-          "full": "Es importante que saltemos al mismo tiempo para que salga bien la foto.",
-          "blanked": "Es importante que ____ al mismo tiempo para que salga bien la foto."
-        },
-        {
-          "full": "Por favor, esperen mi señal antes de que salten a la alberca.",
-          "blanked": "Por favor, esperen mi señal antes de que ____ a la alberca."
-        }
+        {"full": "El entrenador quiere que yo salte con los pies juntos.", "blanked": "El entrenador quiere que yo ____ con los pies juntos.", "subject": "yo"},
+        {"full": "Prefiero que saltes cuando te toque.", "blanked": "Prefiero que ____ cuando te toque.", "subject": "tú"},
+        {"full": "Dudo que mi gato salte hasta ese estante.", "blanked": "Dudo que mi gato ____ hasta ese estante.", "subject": "él"},
+        {"full": "La maestra quiere que saltemos al ritmo de la música.", "blanked": "La maestra quiere que ____ al ritmo de la música.", "subject": "nosotros"},
+        {"full": "Antes de que ustedes salten al agua, voy a revisar la profundidad.", "blanked": "Antes de que ustedes ____ al agua, voy a revisar la profundidad.", "subject": "Uds."}
       ],
       "imperfect": [
-        {
-          "full": "El instructor me pidió que saltara con los pies juntos.",
-          "blanked": "El instructor me pidió que ____ con los pies juntos."
-        },
-        {
-          "full": "Si saltaras desde la orilla, llegarías a la parte del agua que cubre menos.",
-          "blanked": "Si ____ desde la orilla, llegarías a la parte del agua que cubre menos."
-        },
-        {
-          "full": "Me sorprendió que el gato saltara hasta la repisa más alta.",
-          "blanked": "Me sorprendió que el gato ____ hasta la repisa más alta."
-        },
-        {
-          "full": "La fotógrafa quería que saltáramos a la cuenta de tres.",
-          "blanked": "La fotógrafa quería que ____ a la cuenta de tres."
-        },
-        {
-          "full": "El maestro quería que ustedes saltaran por turnos.",
-          "blanked": "El maestro quería que ustedes ____ por turnos."
-        }
+        {"full": "Mi papá quería que yo saltara la cuerda con mis primos.", "blanked": "Mi papá quería que yo ____ la cuerda con mis primos.", "subject": "yo"},
+        {"full": "Te pedí que saltaras cuando sonara el silbato.", "blanked": "Te pedí que ____ cuando sonara el silbato.", "subject": "tú"},
+        {"full": "A Lucía le daba miedo que su hija saltara desde el trampolín.", "blanked": "A Lucía le daba miedo que su hija ____ desde el trampolín.", "subject": "ella"},
+        {"full": "El fotógrafo nos pidió que saltáramos al mismo tiempo.", "blanked": "El fotógrafo nos pidió que ____ al mismo tiempo.", "subject": "nosotros"},
+        {"full": "La maestra les pidió a las niñas que saltaran de una en una.", "blanked": "La maestra les pidió a las niñas que ____ de una en una.", "subject": "ellas"}
       ]
     }
   }

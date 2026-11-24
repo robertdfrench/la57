@@ -185,11 +185,16 @@
         },
         "blanked": {
           "$ref": "#/$defs/nonemptyString"
+        },
+        "subject": {
+          "type": "string",
+          "enum": ["yo", "tú", "él", "ella", "Ud", "nosotros", "Uds.", "ellos", "ellas"]
         }
       },
       "required": [
         "full",
-        "blanked"
+        "blanked",
+        "subject"
       ],
       "additionalProperties": false
     }

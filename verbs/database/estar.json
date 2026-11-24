@@ -4,83 +4,305 @@
     "gerund": "estando",
     "participle": "estado",
     "indicative": {
-      "present": {"yo": "estoy", "tú": "estás", "él": "está", "nosotros": "estamos", "Uds.": "están"},
-      "preterite": {"yo": "estuve", "tú": "estuviste", "él": "estuvo", "nosotros": "estuvimos", "Uds.": "estuvieron"},
-      "imperfect": {"yo": "estaba", "tú": "estabas", "él": "estaba", "nosotros": "estábamos", "Uds.": "estaban"},
-      "future": {"yo": "estaré", "tú": "estarás", "él": "estará", "nosotros": "estaremos", "Uds.": "estarán"},
-      "conditional": {"yo": "estaría", "tú": "estarías", "él": "estaría", "nosotros": "estaríamos", "Uds.": "estarían"}
+      "present": {
+        "yo": "estoy",
+        "tú": "estás",
+        "él": "está",
+        "nosotros": "estamos",
+        "Uds.": "están"
+      },
+      "preterite": {
+        "yo": "estuve",
+        "tú": "estuviste",
+        "él": "estuvo",
+        "nosotros": "estuvimos",
+        "Uds.": "estuvieron"
+      },
+      "imperfect": {
+        "yo": "estaba",
+        "tú": "estabas",
+        "él": "estaba",
+        "nosotros": "estábamos",
+        "Uds.": "estaban"
+      },
+      "future": {
+        "yo": "estaré",
+        "tú": "estarás",
+        "él": "estará",
+        "nosotros": "estaremos",
+        "Uds.": "estarán"
+      },
+      "conditional": {
+        "yo": "estaría",
+        "tú": "estarías",
+        "él": "estaría",
+        "nosotros": "estaríamos",
+        "Uds.": "estarían"
+      }
     },
     "subjunctive": {
-      "present": {"yo": "esté", "tú": "estés", "él": "esté", "nosotros": "estemos", "Uds.": "estén"},
-      "imperfect": {"yo": "estuviera", "tú": "estuvieras", "él": "estuviera", "nosotros": "estuviéramos", "Uds.": "estuvieran"}
+      "present": {
+        "yo": "esté",
+        "tú": "estés",
+        "él": "esté",
+        "nosotros": "estemos",
+        "Uds.": "estén"
+      },
+      "imperfect": {
+        "yo": "estuviera",
+        "tú": "estuvieras",
+        "él": "estuviera",
+        "nosotros": "estuviéramos",
+        "Uds.": "estuvieran"
+      }
     }
   },
   "examples": {
     "gerundo": [
-      {"full": "Aun estando de vacaciones, mi papá se despierta a las seis.", "blanked": "Aun ____ de vacaciones, mi papá se despierta a las seis."},
-      {"full": "Me dio hambre estando en la fila de las tortillas.", "blanked": "Me dio hambre ____ en la fila de las tortillas."},
-      {"full": "Estando en Oaxaca, probamos el tejate por primera vez.", "blanked": "____ en Oaxaca, probamos el tejate por primera vez."},
-      {"full": "Me cuesta concentrarme estando tan cerca de la tele.", "blanked": "Me cuesta concentrarme ____ tan cerca de la tele."},
-      {"full": "Aun estando cansados, nos quedamos a recoger después de la posada.", "blanked": "Aun ____ cansados, nos quedamos a recoger después de la posada."}
+      {
+        "full": "Aun estando de vacaciones, revisé el correo del trabajo.",
+        "blanked": "Aun ____ de vacaciones, revisé el correo del trabajo.",
+        "subject": "yo"
+      },
+      {
+        "full": "¿Cómo te enteraste del apagón estando fuera de la ciudad?",
+        "blanked": "¿Cómo te enteraste del apagón ____ fuera de la ciudad?",
+        "subject": "tú"
+      },
+      {
+        "full": "Mi hermana aprendió a hacer mole estando en Oaxaca.",
+        "blanked": "Mi hermana aprendió a hacer mole ____ en Oaxaca.",
+        "subject": "ella"
+      },
+      {
+        "full": "Ya estando en el mercado, aprovechamos para comprar tortillas.",
+        "blanked": "Ya ____ en el mercado, aprovechamos para comprar tortillas.",
+        "subject": "nosotros"
+      },
+      {
+        "full": "Mis vecinos se enteraron de la noticia estando en la fila de las tortillas.",
+        "blanked": "Mis vecinos se enteraron de la noticia ____ en la fila de las tortillas.",
+        "subject": "ellos"
+      }
     ],
     "participle": [
-      {"full": "He estado pensando en lo que me dijiste.", "blanked": "He ____ pensando en lo que me dijiste."},
-      {"full": "¿Alguna vez has estado en Mérida en mayo?", "blanked": "¿Alguna vez has ____ en Mérida en mayo?"},
-      {"full": "Mi hermana ha estado muy ocupada con la mudanza.", "blanked": "Mi hermana ha ____ muy ocupada con la mudanza."},
-      {"full": "Nunca habíamos estado tan cerca del escenario.", "blanked": "Nunca habíamos ____ tan cerca del escenario."},
-      {"full": "¿Ustedes han estado practicando para el desfile?", "blanked": "¿Ustedes han ____ practicando para el desfile?"}
+      {
+        "full": "Ultimamente he estado muy ocupado con la mudanza.",
+        "blanked": "Ultimamente he ____ muy ocupado con la mudanza.",
+        "subject": "yo"
+      },
+      {
+        "full": "¿Has estado alguna vez en la Feria de San Marcos?",
+        "blanked": "¿Has ____ alguna vez en la Feria de San Marcos?",
+        "subject": "tú"
+      },
+      {
+        "full": "Mi abuelo ha estado de buen humor toda la semana.",
+        "blanked": "Mi abuelo ha ____ de buen humor toda la semana.",
+        "subject": "él"
+      },
+      {
+        "full": "Ya habíamos estado en ese balneario cuando éramos niños.",
+        "blanked": "Ya habíamos ____ en ese balneario cuando éramos niños.",
+        "subject": "nosotros"
+      },
+      {
+        "full": "¿Cuánto tiempo han estado ustedes aquí?",
+        "blanked": "¿Cuánto tiempo han ____ ustedes aquí?",
+        "subject": "Uds."
+      }
     ],
     "indicative": {
       "present": [
-        {"full": "Ya estoy en el metro, te aviso cuando salga.", "blanked": "Ya ____ en el metro, te aviso cuando salga."},
-        {"full": "¿Todavía estás en la oficina?", "blanked": "¿Todavía ____ en la oficina?"},
-        {"full": "La salsa verde está bien picosa.", "blanked": "La salsa verde ____ bien picosa."},
-        {"full": "Estamos en la mesa junto a la ventana.", "blanked": "____ en la mesa junto a la ventana."},
-        {"full": "¿Ustedes ya están listos para salir?", "blanked": "¿Ustedes ya ____ listos para salir?"}
+        {
+          "full": "Ya estoy en la parada del camión.",
+          "blanked": "Ya ____ en la parada del camión.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿A qué hora estás libre hoy?",
+          "blanked": "¿A qué hora ____ libre hoy?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi mamá está en el tianguis comprando fruta.",
+          "blanked": "Mi mamá ____ en el tianguis comprando fruta.",
+          "subject": "ella"
+        },
+        {
+          "full": "Todavía estamos a tiempo de alcanzar la función.",
+          "blanked": "Todavía ____ a tiempo de alcanzar la función.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "¿Ustedes están listos para pedir?",
+          "blanked": "¿Ustedes ____ listos para pedir?",
+          "subject": "Uds."
+        }
       ],
       "preterite": [
-        {"full": "Ayer estuve en el tianguis toda la mañana.", "blanked": "Ayer ____ en el tianguis toda la mañana."},
-        {"full": "¿Cuánto tiempo estuviste en Puebla?", "blanked": "¿Cuánto tiempo ____ en Puebla?"},
-        {"full": "La farmacia estuvo cerrada todo el domingo.", "blanked": "La farmacia ____ cerrada todo el domingo."},
-        {"full": "Estuvimos dos horas esperando el camión.", "blanked": "____ dos horas esperando el camión."},
-        {"full": "¿Ustedes estuvieron en la junta del viernes?", "blanked": "¿Ustedes ____ en la junta del viernes?"}
+        {
+          "full": "Ayer estuve en el taller toda la mañana.",
+          "blanked": "Ayer ____ en el taller toda la mañana.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿Cuánto tiempo estuviste en la fila?",
+          "blanked": "¿Cuánto tiempo ____ en la fila?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi hermano estuvo enfermo toda la semana pasada.",
+          "blanked": "Mi hermano ____ enfermo toda la semana pasada.",
+          "subject": "él"
+        },
+        {
+          "full": "El domingo estuvimos en casa de mis abuelos.",
+          "blanked": "El domingo ____ en casa de mis abuelos.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Mis primas estuvieron en Mérida durante las vacaciones.",
+          "blanked": "Mis primas ____ en Mérida durante las vacaciones.",
+          "subject": "ellas"
+        }
       ],
       "imperfect": [
-        {"full": "Cuando me hablaste, yo estaba haciendo la cena.", "blanked": "Cuando me hablaste, yo ____ haciendo la cena."},
-        {"full": "¿Dónde estabas cuando empezó a llover?", "blanked": "¿Dónde ____ cuando empezó a llover?"},
-        {"full": "Antes, la panadería estaba junto al mercado.", "blanked": "Antes, la panadería ____ junto al mercado."},
-        {"full": "Estábamos en el patio cuando se fue la luz.", "blanked": "____ en el patio cuando se fue la luz."},
-        {"full": "Cuando llegué, ustedes ya estaban formados.", "blanked": "Cuando llegué, ustedes ya ____ formados."}
+        {
+          "full": "Yo estaba en el camión cuando me llamaste.",
+          "blanked": "Yo ____ en el camión cuando me llamaste.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿Dónde estabas cuando empezó a llover?",
+          "blanked": "¿Dónde ____ cuando empezó a llover?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi tía estaba en la cocina preparando el desayuno.",
+          "blanked": "Mi tía ____ en la cocina preparando el desayuno.",
+          "subject": "ella"
+        },
+        {
+          "full": "Todavía estábamos en la sobremesa cuando llegaron.",
+          "blanked": "Todavía ____ en la sobremesa cuando llegaron.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Los niños estaban en el patio jugando a las escondidas.",
+          "blanked": "Los niños ____ en el patio jugando a las escondidas.",
+          "subject": "ellos"
+        }
       ],
       "future": [
-        {"full": "Mañana estaré en casa después de las seis.", "blanked": "Mañana ____ en casa después de las seis."},
-        {"full": "¿A qué hora estarás en la terminal?", "blanked": "¿A qué hora ____ en la terminal?"},
-        {"full": "El pedido estará listo el jueves.", "blanked": "El pedido ____ listo el jueves."},
-        {"full": "El fin de semana estaremos en casa de mi abuela.", "blanked": "El fin de semana ____ en casa de mi abuela."},
-        {"full": "¿Ustedes estarán en la ciudad durante el puente?", "blanked": "¿Ustedes ____ en la ciudad durante el puente?"}
+        {
+          "full": "Mañana estaré en casa después de las seis.",
+          "blanked": "Mañana ____ en casa después de las seis.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿A qué hora estarás en la terminal?",
+          "blanked": "¿A qué hora ____ en la terminal?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi papá estará de guardia el sábado.",
+          "blanked": "Mi papá ____ de guardia el sábado.",
+          "subject": "él"
+        },
+        {
+          "full": "Para las ocho ya estaremos en Guadalajara.",
+          "blanked": "Para las ocho ya ____ en Guadalajara.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "¿Hasta qué día estarán ustedes en Puebla?",
+          "blanked": "¿Hasta qué día ____ ustedes en Puebla?",
+          "subject": "Uds."
+        }
       ],
       "conditional": [
-        {"full": "Yo estaría más tranquilo si me avisaras al llegar.", "blanked": "Yo ____ más tranquilo si me avisaras al llegar."},
-        {"full": "¿Estarías más cómoda en la mesa de afuera?", "blanked": "¿____ más cómoda en la mesa de afuera?"},
-        {"full": "El pastel estaría listo para las seis si lo metiéramos al horno ahorita.", "blanked": "El pastel ____ listo para las seis si lo metiéramos al horno ahorita."},
-        {"full": "Ya estaríamos en casa si hubiéramos salido más temprano.", "blanked": "Ya ____ en casa si hubiéramos salido más temprano."},
-        {"full": "¿Ustedes estarían de acuerdo en cambiar la fecha?", "blanked": "¿Ustedes ____ de acuerdo en cambiar la fecha?"}
+        {
+          "full": "Yo estaría más tranquilo si me avisaras al llegar.",
+          "blanked": "Yo ____ más tranquilo si me avisaras al llegar.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿Estarías dispuesto a cambiar tu turno conmigo?",
+          "blanked": "¿____ dispuesto a cambiar tu turno conmigo?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi hermana estaría aquí si no le tocara trabajar.",
+          "blanked": "Mi hermana ____ aquí si no le tocara trabajar.",
+          "subject": "ella"
+        },
+        {
+          "full": "Con menos tráfico, ya estaríamos en casa.",
+          "blanked": "Con menos tráfico, ya ____ en casa.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Mis papás estarían de acuerdo si les explicaras el plan.",
+          "blanked": "Mis papás ____ de acuerdo si les explicaras el plan.",
+          "subject": "ellos"
+        }
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi mamá quiere que yo esté en casa antes de que oscurezca.", "blanked": "Mi mamá quiere que yo ____ en casa antes de que oscurezca."},
-        {"full": "Avísame cuando estés afuera y te abro.", "blanked": "Avísame cuando ____ afuera y te abro."},
-        {"full": "Ojalá que la tortillería todavía esté abierta.", "blanked": "Ojalá que la tortillería todavía ____ abierta."},
-        {"full": "Hay que esperar a que estemos todos para partir el pastel.", "blanked": "Hay que esperar a que ____ todos para partir el pastel."},
-        {"full": "Les mando la ubicación para que estén aquí a tiempo.", "blanked": "Les mando la ubicación para que ____ aquí a tiempo."}
+        {
+          "full": "Mi mamá quiere que esté en casa antes de que anochezca.",
+          "blanked": "Mi mamá quiere que ____ en casa antes de que anochezca.",
+          "subject": "yo"
+        },
+        {
+          "full": "Avísame cuando estés en la entrada del metro.",
+          "blanked": "Avísame cuando ____ en la entrada del metro.",
+          "subject": "tú"
+        },
+        {
+          "full": "Ojalá que mi primo esté libre el domingo.",
+          "blanked": "Ojalá que mi primo ____ libre el domingo.",
+          "subject": "él"
+        },
+        {
+          "full": "Salgamos temprano para que estemos allá antes del mediodía.",
+          "blanked": "Salgamos temprano para que ____ allá antes del mediodía.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Les pido que estén en la entrada a las siete, por favor.",
+          "blanked": "Les pido que ____ en la entrada a las siete, por favor.",
+          "subject": "Uds."
+        }
       ],
       "imperfect": [
-        {"full": "Mi jefe me pidió que yo estuviera en la oficina desde las ocho.", "blanked": "Mi jefe me pidió que yo ____ en la oficina desde las ocho."},
-        {"full": "Si estuvieras aquí, te guardaría un taco de carnitas.", "blanked": "Si ____ aquí, te guardaría un taco de carnitas."},
-        {"full": "Me sorprendió que la tienda estuviera abierta tan temprano.", "blanked": "Me sorprendió que la tienda ____ abierta tan temprano."},
-        {"full": "Mi abuela esperó a que estuviéramos todos para servir el pozole.", "blanked": "Mi abuela esperó a que ____ todos para servir el pozole."},
-        {"full": "Les pedí que estuvieran listos antes de las siete.", "blanked": "Les pedí que ____ listos antes de las siete."}
+        {
+          "full": "Mi hermana me pidió que estuviera pendiente del teléfono.",
+          "blanked": "Mi hermana me pidió que ____ pendiente del teléfono.",
+          "subject": "yo"
+        },
+        {
+          "full": "Si estuvieras aquí, podríamos ir por unos tacos.",
+          "blanked": "Si ____ aquí, podríamos ir por unos tacos.",
+          "subject": "tú"
+        },
+        {
+          "full": "Me sorprendió que mi abuela estuviera despierta tan tarde.",
+          "blanked": "Me sorprendió que mi abuela ____ despierta tan tarde.",
+          "subject": "ella"
+        },
+        {
+          "full": "Nos pidieron que estuviéramos en la terminal media hora antes.",
+          "blanked": "Nos pidieron que ____ en la terminal media hora antes.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "La directora pidió que los maestros estuvieran en el patio a las ocho.",
+          "blanked": "La directora pidió que los maestros ____ en el patio a las ocho.",
+          "subject": "ellos"
+        }
       ]
     }
   }

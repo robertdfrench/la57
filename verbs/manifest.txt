@@ -3,6 +3,7 @@ andar
 avisar
 borrar
 caminar
+chingar
 comer
 correr
 dar

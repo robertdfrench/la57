@@ -17,70 +17,70 @@
   },
   "examples": {
     "gerundo": [
-      {"full": "Estoy caminando hacia la estación del metro.", "blanked": "Estoy ____ hacia la estación del metro."},
-      {"full": "¿Sigues caminando bajo la lluvia?", "blanked": "¿Sigues ____ bajo la lluvia?"},
-      {"full": "Mi hermana viene caminando desde el mercado.", "blanked": "Mi hermana viene ____ desde el mercado."},
-      {"full": "Íbamos caminando por el malecón cuando vimos a mi tío.", "blanked": "Íbamos ____ por el malecón cuando vimos a mi tío."},
-      {"full": "Los niños están caminando por la orilla del río.", "blanked": "Los niños están ____ por la orilla del río."}
+      {"full": "Estoy caminando al tianguis, pero ya casi llego.", "blanked": "Estoy ____ al tianguis, pero ya casi llego.", "subject": "yo"},
+      {"full": "¿Sigues caminando por el parque?", "blanked": "¿Sigues ____ por el parque?", "subject": "tú"},
+      {"full": "Mi hermana se fue caminando a la papelería.", "blanked": "Mi hermana se fue ____ a la papelería.", "subject": "ella"},
+      {"full": "Estamos caminando por la orilla del lago.", "blanked": "Estamos ____ por la orilla del lago.", "subject": "nosotros"},
+      {"full": "Los vecinos venían caminando desde la plaza.", "blanked": "Los vecinos venían ____ desde la plaza.", "subject": "ellos"}
     ],
     "participle": [
-      {"full": "Nunca he caminado tanto en un solo día.", "blanked": "Nunca he ____ tanto en un solo día."},
-      {"full": "¿Alguna vez has caminado por el centro de Puebla?", "blanked": "¿Alguna vez has ____ por el centro de Puebla?"},
-      {"full": "Mi papá ya había caminado cinco kilómetros cuando salió el sol.", "blanked": "Mi papá ya había ____ cinco kilómetros cuando salió el sol."},
-      {"full": "Ya hemos caminado bastante por hoy.", "blanked": "Ya hemos ____ bastante por hoy."},
-      {"full": "Cuando lleguen al mirador, ustedes habrán caminado casi dos horas.", "blanked": "Cuando lleguen al mirador, ustedes habrán ____ casi dos horas."}
+      {"full": "Nunca he caminado tanto en un solo día.", "blanked": "Nunca he ____ tanto en un solo día.", "subject": "yo"},
+      {"full": "¿Has caminado por el centro de noche?", "blanked": "¿Has ____ por el centro de noche?", "subject": "tú"},
+      {"full": "Mi papá ya había caminado dos kilómetros cuando empezó a llover.", "blanked": "Mi papá ya había ____ dos kilómetros cuando empezó a llover.", "subject": "él"},
+      {"full": "Ya hemos caminado por este sendero varias veces.", "blanked": "Ya hemos ____ por este sendero varias veces.", "subject": "nosotros"},
+      {"full": "¿Ustedes habían caminado hasta el mirador antes de hoy?", "blanked": "¿Ustedes habían ____ hasta el mirador antes de hoy?", "subject": "Uds."}
     ],
     "indicative": {
       "present": [
-        {"full": "Todos los días camino hasta la parada del camión.", "blanked": "Todos los días ____ hasta la parada del camión."},
-        {"full": "¿Tú caminas al trabajo o vas en bici?", "blanked": "¿Tú ____ al trabajo o vas en bici?"},
-        {"full": "Mi abuela camina por la plaza todas las tardes.", "blanked": "Mi abuela ____ por la plaza todas las tardes."},
-        {"full": "Los domingos caminamos por el Bosque de Chapultepec.", "blanked": "Los domingos ____ por el Bosque de Chapultepec."},
-        {"full": "¿Ustedes caminan juntos de regreso a casa?", "blanked": "¿Ustedes ____ juntos de regreso a casa?"}
+        {"full": "Todos los días camino hasta la parada del camión.", "blanked": "Todos los días ____ hasta la parada del camión.", "subject": "yo"},
+        {"full": "¿Siempre caminas tan rápido?", "blanked": "¿Siempre ____ tan rápido?", "subject": "tú"},
+        {"full": "Mi abuelo camina por la plaza todas las mañanas.", "blanked": "Mi abuelo ____ por la plaza todas las mañanas.", "subject": "él"},
+        {"full": "Los domingos caminamos por el barrio después de desayunar.", "blanked": "Los domingos ____ por el barrio después de desayunar.", "subject": "nosotros"},
+        {"full": "¿Ustedes caminan hasta la estación del metro?", "blanked": "¿Ustedes ____ hasta la estación del metro?", "subject": "Uds."}
       ],
       "preterite": [
-        {"full": "Ayer caminé del zócalo al mercado de artesanías.", "blanked": "Ayer ____ del zócalo al mercado de artesanías."},
-        {"full": "¿Cuánto caminaste para llegar a la cascada?", "blanked": "¿Cuánto ____ para llegar a la cascada?"},
-        {"full": "El bebé caminó por primera vez ayer.", "blanked": "El bebé ____ por primera vez ayer."},
-        {"full": "Anoche caminamos tres cuadras para comprar tacos.", "blanked": "Anoche ____ tres cuadras para comprar tacos."},
-        {"full": "¿Ustedes caminaron hasta el hotel después del concierto?", "blanked": "¿Ustedes ____ hasta el hotel después del concierto?"}
+        {"full": "Ayer caminé hasta la casa de mi tía.", "blanked": "Ayer ____ hasta la casa de mi tía.", "subject": "yo"},
+        {"full": "¿Caminaste desde la terminal con todas esas maletas?", "blanked": "¿____ desde la terminal con todas esas maletas?", "subject": "tú"},
+        {"full": "Mi prima caminó cinco kilómetros el sábado.", "blanked": "Mi prima ____ cinco kilómetros el sábado.", "subject": "ella"},
+        {"full": "Anoche caminamos de regreso al hotel.", "blanked": "Anoche ____ de regreso al hotel.", "subject": "nosotros"},
+        {"full": "Mis amigos caminaron hasta el puesto de tacos después del partido.", "blanked": "Mis amigos ____ hasta el puesto de tacos después del partido.", "subject": "ellos"}
       ],
       "imperfect": [
-        {"full": "De niña, yo caminaba a la escuela con mi hermana.", "blanked": "De niña, yo ____ a la escuela con mi hermana."},
-        {"full": "¿Antes caminabas al tianguis con tu mamá?", "blanked": "¿Antes ____ al tianguis con tu mamá?"},
-        {"full": "Mi abuelo caminaba despacio por las calles del pueblo.", "blanked": "Mi abuelo ____ despacio por las calles del pueblo."},
-        {"full": "Cuando vivíamos cerca del parque, caminábamos ahí todas las tardes.", "blanked": "Cuando vivíamos cerca del parque, ____ ahí todas las tardes."},
-        {"full": "Cuando vivían en la colonia, ¿ustedes caminaban hasta el mercado?", "blanked": "Cuando vivían en la colonia, ¿ustedes ____ hasta el mercado?"}
+        {"full": "De niño, caminaba a la primaria con mi hermano.", "blanked": "De niño, ____ a la primaria con mi hermano.", "subject": "yo"},
+        {"full": "Antes caminabas al trabajo todos los días, ¿verdad?", "blanked": "Antes ____ al trabajo todos los días, ¿verdad?", "subject": "tú"},
+        {"full": "Mi abuela caminaba al mercado con su canasta.", "blanked": "Mi abuela ____ al mercado con su canasta.", "subject": "ella"},
+        {"full": "Cuando vivíamos en Veracruz, caminábamos por el malecón al atardecer.", "blanked": "Cuando vivíamos en Veracruz, ____ por el malecón al atardecer.", "subject": "nosotros"},
+        {"full": "Mis primas caminaban juntas a la prepa.", "blanked": "Mis primas ____ juntas a la prepa.", "subject": "ellas"}
       ],
       "future": [
-        {"full": "Mañana caminaré hasta la oficina para evitar el tráfico.", "blanked": "Mañana ____ hasta la oficina para evitar el tráfico."},
-        {"full": "¿Con quién caminarás mañana por el sendero?", "blanked": "¿Con quién ____ mañana por el sendero?"},
-        {"full": "Mi hermano caminará hasta la terminal para alcanzarnos.", "blanked": "Mi hermano ____ hasta la terminal para alcanzarnos."},
-        {"full": "Después de desayunar, caminaremos hasta la playa.", "blanked": "Después de desayunar, ____ hasta la playa."},
-        {"full": "En el último tramo, ustedes caminarán junto al río.", "blanked": "En el último tramo, ustedes ____ junto al río."}
+        {"full": "Mañana caminaré al trabajo para evitar el tráfico.", "blanked": "Mañana ____ al trabajo para evitar el tráfico.", "subject": "yo"},
+        {"full": "¿Caminarás conmigo hasta la parada después de la fiesta?", "blanked": "¿____ conmigo hasta la parada después de la fiesta?", "subject": "tú"},
+        {"full": "Mi hermano caminará hasta la clínica si no pasa el camión.", "blanked": "Mi hermano ____ hasta la clínica si no pasa el camión.", "subject": "él"},
+        {"full": "El sábado caminaremos hasta la cascada si no llueve.", "blanked": "El sábado ____ hasta la cascada si no llueve.", "subject": "nosotros"},
+        {"full": "Mañana ustedes caminarán por el centro con la guía.", "blanked": "Mañana ustedes ____ por el centro con la guía.", "subject": "Uds."}
       ],
       "conditional": [
-        {"full": "Yo caminaría al trabajo si viviera más cerca.", "blanked": "Yo ____ al trabajo si viviera más cerca."},
-        {"full": "¿Tú caminarías por esta calle de noche?", "blanked": "¿Tú ____ por esta calle de noche?"},
-        {"full": "Mi papá caminaría más si le dejara de doler la rodilla.", "blanked": "Mi papá ____ más si le dejara de doler la rodilla."},
-        {"full": "Con un poco de sombra, caminaríamos más a gusto.", "blanked": "Con un poco de sombra, ____ más a gusto."},
-        {"full": "¿Ustedes caminarían hasta el estadio si no hubiera camiones?", "blanked": "¿Ustedes ____ hasta el estadio si no hubiera camiones?"}
+        {"full": "Yo caminaría al trabajo si me quedara más cerca.", "blanked": "Yo ____ al trabajo si me quedara más cerca.", "subject": "yo"},
+        {"full": "¿Caminarías hasta la tienda con este calor?", "blanked": "¿____ hasta la tienda con este calor?", "subject": "tú"},
+        {"full": "Mi mamá caminaría más seguido si no le doliera la rodilla.", "blanked": "Mi mamá ____ más seguido si no le doliera la rodilla.", "subject": "ella"},
+        {"full": "Caminaríamos junto al río si hubiera un sendero.", "blanked": "____ junto al río si hubiera un sendero.", "subject": "nosotros"},
+        {"full": "Mis vecinos caminarían al mercado si hubiera banquetas en esa avenida.", "blanked": "Mis vecinos ____ al mercado si hubiera banquetas en esa avenida.", "subject": "ellos"}
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi hermana quiere que yo camine con ella después de comer.", "blanked": "Mi hermana quiere que yo ____ con ella después de comer."},
-        {"full": "Prefiero que camines por la banqueta.", "blanked": "Prefiero que ____ por la banqueta."},
-        {"full": "Luis busca a alguien que camine con él por las mañanas.", "blanked": "Luis busca a alguien que ____ con él por las mañanas."},
-        {"full": "¿Te parece bien que caminemos hasta la panadería?", "blanked": "¿Te parece bien que ____ hasta la panadería?"},
-        {"full": "Les sugiero que caminen por la avenida principal.", "blanked": "Les sugiero que ____ por la avenida principal."}
+        {"full": "Mi doctora quiere que camine media hora todos los días.", "blanked": "Mi doctora quiere que ____ media hora todos los días.", "subject": "yo"},
+        {"full": "Te recomiendo que camines por la sombra.", "blanked": "Te recomiendo que ____ por la sombra.", "subject": "tú"},
+        {"full": "Ojalá mi papá ya camine sin dolor cuando salgamos de viaje.", "blanked": "Ojalá mi papá ya ____ sin dolor cuando salgamos de viaje.", "subject": "él"},
+        {"full": "¿Te parece bien que caminemos hasta el metro?", "blanked": "¿Te parece bien que ____ hasta el metro?", "subject": "nosotros"},
+        {"full": "Les sugiero que caminen por la banqueta de enfrente.", "blanked": "Les sugiero que ____ por la banqueta de enfrente.", "subject": "Uds."}
       ],
       "imperfect": [
-        {"full": "Mi mamá prefería que yo caminara a la escuela con mi prima.", "blanked": "Mi mamá prefería que yo ____ a la escuela con mi prima."},
-        {"full": "Te presté mis tenis para que caminaras más a gusto.", "blanked": "Te presté mis tenis para que ____ más a gusto."},
-        {"full": "El guía le pidió a mi hermano que caminara más despacio.", "blanked": "El guía le pidió a mi hermano que ____ más despacio."},
-        {"full": "Si camináramos un poco más rápido, alcanzaríamos el camión.", "blanked": "Si ____ un poco más rápido, alcanzaríamos el camión."},
-        {"full": "Les recomendaron que caminaran por el centro antes de que anocheciera.", "blanked": "Les recomendaron que ____ por el centro antes de que anocheciera."}
+        {"full": "Mi doctora me recomendó que caminara un rato después de comer.", "blanked": "Mi doctora me recomendó que ____ un rato después de comer.", "subject": "yo"},
+        {"full": "Si caminaras más despacio, podríamos platicar a gusto.", "blanked": "Si ____ más despacio, podríamos platicar a gusto.", "subject": "tú"},
+        {"full": "A mi tía le preocupaba que su hija caminara sola de noche.", "blanked": "A mi tía le preocupaba que su hija ____ sola de noche.", "subject": "ella"},
+        {"full": "Si camináramos por la avenida principal, llegaríamos más rápido.", "blanked": "Si ____ por la avenida principal, llegaríamos más rápido.", "subject": "nosotros"},
+        {"full": "El maestro les pidió a los niños que caminaran en fila hasta el salón.", "blanked": "El maestro les pidió a los niños que ____ en fila hasta el salón.", "subject": "ellos"}
       ]
     }
   }

@@ -4,83 +4,305 @@
     "gerund": "yendo",
     "participle": "ido",
     "indicative": {
-      "present": {"yo": "voy", "tú": "vas", "él": "va", "nosotros": "vamos", "Uds.": "van"},
-      "preterite": {"yo": "fui", "tú": "fuiste", "él": "fue", "nosotros": "fuimos", "Uds.": "fueron"},
-      "imperfect": {"yo": "iba", "tú": "ibas", "él": "iba", "nosotros": "íbamos", "Uds.": "iban"},
-      "future": {"yo": "iré", "tú": "irás", "él": "irá", "nosotros": "iremos", "Uds.": "irán"},
-      "conditional": {"yo": "iría", "tú": "irías", "él": "iría", "nosotros": "iríamos", "Uds.": "irían"}
+      "present": {
+        "yo": "voy",
+        "tú": "vas",
+        "él": "va",
+        "nosotros": "vamos",
+        "Uds.": "van"
+      },
+      "preterite": {
+        "yo": "fui",
+        "tú": "fuiste",
+        "él": "fue",
+        "nosotros": "fuimos",
+        "Uds.": "fueron"
+      },
+      "imperfect": {
+        "yo": "iba",
+        "tú": "ibas",
+        "él": "iba",
+        "nosotros": "íbamos",
+        "Uds.": "iban"
+      },
+      "future": {
+        "yo": "iré",
+        "tú": "irás",
+        "él": "irá",
+        "nosotros": "iremos",
+        "Uds.": "irán"
+      },
+      "conditional": {
+        "yo": "iría",
+        "tú": "irías",
+        "él": "iría",
+        "nosotros": "iríamos",
+        "Uds.": "irían"
+      }
     },
     "subjunctive": {
-      "present": {"yo": "vaya", "tú": "vayas", "él": "vaya", "nosotros": "vayamos", "Uds.": "vayan"},
-      "imperfect": {"yo": "fuera", "tú": "fueras", "él": "fuera", "nosotros": "fuéramos", "Uds.": "fueran"}
+      "present": {
+        "yo": "vaya",
+        "tú": "vayas",
+        "él": "vaya",
+        "nosotros": "vayamos",
+        "Uds.": "vayan"
+      },
+      "imperfect": {
+        "yo": "fuera",
+        "tú": "fueras",
+        "él": "fuera",
+        "nosotros": "fuéramos",
+        "Uds.": "fueran"
+      }
     }
   },
   "examples": {
     "gerundo": [
-      {"full": "Mi hermano está yendo a clases de guitarra los martes.", "blanked": "Mi hermano está ____ a clases de guitarra los martes."},
-      {"full": "Aunque nos queda lejos, seguimos yendo al mismo mercado.", "blanked": "Aunque nos queda lejos, seguimos ____ al mismo mercado."},
-      {"full": "Últimamente he estado yendo al trabajo en bici.", "blanked": "Últimamente he estado ____ al trabajo en bici."},
-      {"full": "Desde que cerraron la tienda de la esquina, estamos yendo al súper.", "blanked": "Desde que cerraron la tienda de la esquina, estamos ____ al súper."},
-      {"full": "¿Todavía sigues yendo a nadar los sábados?", "blanked": "¿Todavía sigues ____ a nadar los sábados?"}
+      {
+        "full": "Últimamente estoy yendo al trabajo en bici.",
+        "blanked": "Últimamente estoy ____ al trabajo en bici.",
+        "subject": "yo"
+      },
+      {
+        "full": "¿Todavía sigues yendo a clases de baile los jueves?",
+        "blanked": "¿Todavía sigues ____ a clases de baile los jueves?",
+        "subject": "tú"
+      },
+      {
+        "full": "Mi hermana está yendo a nadar antes del trabajo.",
+        "blanked": "Mi hermana está ____ a nadar antes del trabajo.",
+        "subject": "ella"
+      },
+      {
+        "full": "Desde enero estamos yendo al tianguis de los domingos.",
+        "blanked": "Desde enero estamos ____ al tianguis de los domingos.",
+        "subject": "nosotros"
+      },
+      {
+        "full": "Mis vecinos siguen yendo a la misma panadería.",
+        "blanked": "Mis vecinos siguen ____ a la misma panadería.",
+        "subject": "ellos"
+      }
     ],
     "participle": [
-      {"full": "Nunca he ido a la Feria de San Marcos.", "blanked": "Nunca he ____ a la Feria de San Marcos."},
-      {"full": "¿Ya has ido al mercado nuevo?", "blanked": "¿Ya has ____ al mercado nuevo?"},
-      {"full": "Mi papá nunca había ido a un partido en el Estadio Azteca.", "blanked": "Mi papá nunca había ____ a un partido en el Estadio Azteca."},
-      {"full": "Ya hemos ido dos veces a esa fonda.", "blanked": "Ya hemos ____ dos veces a esa fonda."},
-      {"full": "Cuando llamé, mis primos ya habían ido por el pastel.", "blanked": "Cuando llamé, mis primos ya habían ____ por el pastel."}
+      {
+        "full": "Nunca he ido a la Feria de San Marcos.",
+        "blanked": "Nunca he ____ a la Feria de San Marcos.",
+        "subject": "yo"
+      },
+      {
+        "full": "¿Ya has ido al puesto de birria de la esquina?",
+        "blanked": "¿Ya has ____ al puesto de birria de la esquina?",
+        "subject": "tú"
+      },
+      {
+        "full": "Para cuando llamé, mi papá ya había ido por las tortillas.",
+        "blanked": "Para cuando llamé, mi papá ya había ____ por las tortillas.",
+        "subject": "él"
+      },
+      {
+        "full": "Hemos ido a ese balneario varias veces.",
+        "blanked": "Hemos ____ a ese balneario varias veces.",
+        "subject": "nosotros"
+      },
+      {
+        "full": "¿Ustedes ya han ido al museo que abrieron en el centro?",
+        "blanked": "¿Ustedes ya han ____ al museo que abrieron en el centro?",
+        "subject": "Uds."
+      }
     ],
     "indicative": {
       "present": [
-        {"full": "Los sábados voy al tianguis con mi mamá.", "blanked": "Los sábados ____ al tianguis con mi mamá."},
-        {"full": "¿Tú vas al trabajo en metro?", "blanked": "¿Tú ____ al trabajo en metro?"},
-        {"full": "Mi hermana va por las tortillas mientras yo caliento los frijoles.", "blanked": "Mi hermana ____ por las tortillas mientras yo caliento los frijoles."},
-        {"full": "Cada diciembre vamos a la posada de los vecinos.", "blanked": "Cada diciembre ____ a la posada de los vecinos."},
-        {"full": "¿Ustedes van a la misma escuela?", "blanked": "¿Ustedes ____ a la misma escuela?"}
+        {
+          "full": "Cada viernes voy por tamales para el desayuno.",
+          "blanked": "Cada viernes ____ por tamales para el desayuno.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿A qué hora vas al mercado?",
+          "blanked": "¿A qué hora ____ al mercado?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi hermana va a la escuela en combi.",
+          "blanked": "Mi hermana ____ a la escuela en combi.",
+          "subject": "ella"
+        },
+        {
+          "full": "Los domingos vamos a desayunar con mis abuelos.",
+          "blanked": "Los domingos ____ a desayunar con mis abuelos.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "¿Ustedes van a la posada de la colonia?",
+          "blanked": "¿Ustedes ____ a la posada de la colonia?",
+          "subject": "Uds."
+        }
       ],
       "preterite": [
-        {"full": "Ayer fui a la papelería por una cartulina.", "blanked": "Ayer ____ a la papelería por una cartulina."},
-        {"full": "¿El sábado fuiste al cumpleaños de Ana?", "blanked": "¿El sábado ____ al cumpleaños de Ana?"},
-        {"full": "Mi tío fue al banco antes de comer.", "blanked": "Mi tío ____ al banco antes de comer."},
-        {"full": "El domingo fuimos a desayunar barbacoa.", "blanked": "El domingo ____ a desayunar barbacoa."},
-        {"full": "¿A qué playa fueron ustedes en Semana Santa?", "blanked": "¿A qué playa ____ ustedes en Semana Santa?"}
+        {
+          "full": "Ayer fui al centro a recoger mis lentes.",
+          "blanked": "Ayer ____ al centro a recoger mis lentes.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿Con quién fuiste al concierto?",
+          "blanked": "¿Con quién ____ al concierto?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi papá fue por hielo antes de que llegaran los invitados.",
+          "blanked": "Mi papá ____ por hielo antes de que llegaran los invitados.",
+          "subject": "él"
+        },
+        {
+          "full": "El sábado fuimos a comer barbacoa al mercado.",
+          "blanked": "El sábado ____ a comer barbacoa al mercado.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Mis primas fueron a Puebla el fin de semana pasado.",
+          "blanked": "Mis primas ____ a Puebla el fin de semana pasado.",
+          "subject": "ellas"
+        }
       ],
       "imperfect": [
-        {"full": "De niño, iba a la escuela a pie.", "blanked": "De niño, ____ a la escuela a pie."},
-        {"full": "¿Antes ibas al cine con tu hermana?", "blanked": "¿Antes ____ al cine con tu hermana?"},
-        {"full": "Mi abuela iba al mercado cada miércoles.", "blanked": "Mi abuela ____ al mercado cada miércoles."},
-        {"full": "En vacaciones íbamos a casa de mis abuelos.", "blanked": "En vacaciones ____ a casa de mis abuelos."},
-        {"full": "¿Ustedes también iban a la biblioteca después de clases?", "blanked": "¿Ustedes también ____ a la biblioteca después de clases?"}
+        {
+          "full": "De niño, yo iba a la escuela a pie.",
+          "blanked": "De niño, yo ____ a la escuela a pie.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿A qué parque ibas cuando vivías en Toluca?",
+          "blanked": "¿A qué parque ____ cuando vivías en Toluca?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi abuela iba al molino todas las mañanas.",
+          "blanked": "Mi abuela ____ al molino todas las mañanas.",
+          "subject": "ella"
+        },
+        {
+          "full": "Antes íbamos al cine los miércoles porque salía más barato.",
+          "blanked": "Antes ____ al cine los miércoles porque salía más barato.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Mis primos iban a la cancha después de hacer la tarea.",
+          "blanked": "Mis primos ____ a la cancha después de hacer la tarea.",
+          "subject": "ellos"
+        }
       ],
       "future": [
-        {"full": "Mañana iré al banco en cuanto abran.", "blanked": "Mañana ____ al banco en cuanto abran."},
-        {"full": "¿Con quién irás al concierto?", "blanked": "¿Con quién ____ al concierto?"},
-        {"full": "Mi hermano irá por los niños cuando salga del trabajo.", "blanked": "Mi hermano ____ por los niños cuando salga del trabajo."},
-        {"full": "Si deja de llover, iremos a la plaza por un elote.", "blanked": "Si deja de llover, ____ a la plaza por un elote."},
-        {"full": "¿A qué hora irán ustedes a la central de autobuses?", "blanked": "¿A qué hora ____ ustedes a la central de autobuses?"}
+        {
+          "full": "Mañana iré por las llaves antes de entrar a trabajar.",
+          "blanked": "Mañana ____ por las llaves antes de entrar a trabajar.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿Con quién irás al partido del domingo?",
+          "blanked": "¿Con quién ____ al partido del domingo?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi hermano irá al aeropuerto por mi tía.",
+          "blanked": "Mi hermano ____ al aeropuerto por mi tía.",
+          "subject": "él"
+        },
+        {
+          "full": "Si deja de llover, iremos a caminar al parque.",
+          "blanked": "Si deja de llover, ____ a caminar al parque.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Mis primas irán a Oaxaca en diciembre.",
+          "blanked": "Mis primas ____ a Oaxaca en diciembre.",
+          "subject": "ellas"
+        }
       ],
       "conditional": [
-        {"full": "Yo iría contigo si pudiera salir temprano.", "blanked": "Yo ____ contigo si pudiera salir temprano."},
-        {"full": "¿Tú irías a la fiesta aunque no conocieras a nadie?", "blanked": "¿Tú ____ a la fiesta aunque no conocieras a nadie?"},
-        {"full": "Mi hermano iría en bici si viviera más cerca.", "blanked": "Mi hermano ____ en bici si viviera más cerca."},
-        {"full": "Con un día más de vacaciones, iríamos a Puebla.", "blanked": "Con un día más de vacaciones, ____ a Puebla."},
-        {"full": "¿Ustedes irían al partido si les regaláramos los boletos?", "blanked": "¿Ustedes ____ al partido si les regaláramos los boletos?"}
+        {
+          "full": "Yo iría contigo al mercado si saliera temprano del trabajo.",
+          "blanked": "Yo ____ contigo al mercado si saliera temprano del trabajo.",
+          "subject": "yo"
+        },
+        {
+          "full": "¿A qué playa irías si tuvieras una semana de vacaciones?",
+          "blanked": "¿A qué playa ____ si tuvieras una semana de vacaciones?",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi hermana iría en bici si hubiera ciclovía.",
+          "blanked": "Mi hermana ____ en bici si hubiera ciclovía.",
+          "subject": "ella"
+        },
+        {
+          "full": "Iríamos al centro en metro si la estación estuviera abierta.",
+          "blanked": "____ al centro en metro si la estación estuviera abierta.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "¿Ustedes irían a la feria aunque lloviera?",
+          "blanked": "¿Ustedes ____ a la feria aunque lloviera?",
+          "subject": "Uds."
+        }
       ]
     },
     "subjunctive": {
       "present": [
-        {"full": "Mi mamá quiere que yo vaya por el pan.", "blanked": "Mi mamá quiere que yo ____ por el pan."},
-        {"full": "Avísame antes de que vayas al súper.", "blanked": "Avísame antes de que ____ al súper."},
-        {"full": "Ojalá mi hermana vaya con nosotros al concierto.", "blanked": "Ojalá mi hermana ____ con nosotros al concierto."},
-        {"full": "¿Te parece bien que vayamos al mercado temprano?", "blanked": "¿Te parece bien que ____ al mercado temprano?"},
-        {"full": "Les pedí que vayan directo a casa después de clases.", "blanked": "Les pedí que ____ directo a casa después de clases."}
+        {
+          "full": "¿Quieres que yo vaya por el pan?",
+          "blanked": "¿Quieres que yo ____ por el pan?",
+          "subject": "yo"
+        },
+        {
+          "full": "Ojalá vayas a la fiesta el sábado.",
+          "blanked": "Ojalá ____ a la fiesta el sábado.",
+          "subject": "tú"
+        },
+        {
+          "full": "Mi mamá quiere que mi hermano vaya con ella al mercado.",
+          "blanked": "Mi mamá quiere que mi hermano ____ con ella al mercado.",
+          "subject": "él"
+        },
+        {
+          "full": "Puede que vayamos a Querétaro este fin de semana.",
+          "blanked": "Puede que ____ a Querétaro este fin de semana.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Les sugiero que ustedes vayan temprano para evitar la fila.",
+          "blanked": "Les sugiero que ustedes ____ temprano para evitar la fila.",
+          "subject": "Uds."
+        }
       ],
       "imperfect": [
-        {"full": "Mi mamá me pidió que fuera por las tortillas.", "blanked": "Mi mamá me pidió que ____ por las tortillas."},
-        {"full": "Si fueras en metro, llegarías más rápido.", "blanked": "Si ____ en metro, llegarías más rápido."},
-        {"full": "Mi tía quería que su hijo fuera a la posada.", "blanked": "Mi tía quería que su hijo ____ a la posada."},
-        {"full": "Si fuéramos temprano al tianguis, encontraríamos de todo.", "blanked": "Si ____ temprano al tianguis, encontraríamos de todo."},
-        {"full": "Les dejé dinero para que fueran por unos tacos.", "blanked": "Les dejé dinero para que ____ por unos tacos."}
+        {
+          "full": "Mi abuela me pidió que fuera por tortillas.",
+          "blanked": "Mi abuela me pidió que ____ por tortillas.",
+          "subject": "yo"
+        },
+        {
+          "full": "Me dio gusto que fueras a la graduación de mi hermana.",
+          "blanked": "Me dio gusto que ____ a la graduación de mi hermana.",
+          "subject": "tú"
+        },
+        {
+          "full": "Le recomendé a mi tía que fuera al mercado antes del mediodía.",
+          "blanked": "Le recomendé a mi tía que ____ al mercado antes del mediodía.",
+          "subject": "ella"
+        },
+        {
+          "full": "Si fuéramos en metro, llegaríamos más rápido.",
+          "blanked": "Si ____ en metro, llegaríamos más rápido.",
+          "subject": "nosotros"
+        },
+        {
+          "full": "Les pedí a mis vecinos que fueran a la junta de la colonia.",
+          "blanked": "Les pedí a mis vecinos que ____ a la junta de la colonia.",
+          "subject": "ellos"
+        }
       ]
     }
   }
