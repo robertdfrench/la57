@@ -1,0 +1,87 @@
+{
+  "infinitive": "caminar",
+  "conjugations": {
+    "gerund": "caminando",
+    "participle": "caminado",
+    "indicative": {
+      "present": {"yo": "camino", "tú": "caminas", "él": "camina", "nosotros": "caminamos", "Uds.": "caminan"},
+      "preterite": {"yo": "caminé", "tú": "caminaste", "él": "caminó", "nosotros": "caminamos", "Uds.": "caminaron"},
+      "imperfect": {"yo": "caminaba", "tú": "caminabas", "él": "caminaba", "nosotros": "caminábamos", "Uds.": "caminaban"},
+      "future": {"yo": "caminaré", "tú": "caminarás", "él": "caminará", "nosotros": "caminaremos", "Uds.": "caminarán"},
+      "conditional": {"yo": "caminaría", "tú": "caminarías", "él": "caminaría", "nosotros": "caminaríamos", "Uds.": "caminarían"}
+    },
+    "subjunctive": {
+      "present": {"yo": "camine", "tú": "camines", "él": "camine", "nosotros": "caminemos", "Uds.": "caminen"},
+      "imperfect": {"yo": "caminara", "tú": "caminaras", "él": "caminara", "nosotros": "camináramos", "Uds.": "caminaran"}
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {"full": "Estoy caminando hacia la estación del metro.", "blanked": "Estoy ____ hacia la estación del metro."},
+      {"full": "¿Sigues caminando bajo la lluvia?", "blanked": "¿Sigues ____ bajo la lluvia?"},
+      {"full": "Mi hermana viene caminando desde el mercado.", "blanked": "Mi hermana viene ____ desde el mercado."},
+      {"full": "Íbamos caminando por el malecón cuando vimos a mi tío.", "blanked": "Íbamos ____ por el malecón cuando vimos a mi tío."},
+      {"full": "Los niños están caminando por la orilla del río.", "blanked": "Los niños están ____ por la orilla del río."}
+    ],
+    "participle": [
+      {"full": "Nunca he caminado tanto en un solo día.", "blanked": "Nunca he ____ tanto en un solo día."},
+      {"full": "¿Alguna vez has caminado por el centro de Puebla?", "blanked": "¿Alguna vez has ____ por el centro de Puebla?"},
+      {"full": "Mi papá ya había caminado cinco kilómetros cuando salió el sol.", "blanked": "Mi papá ya había ____ cinco kilómetros cuando salió el sol."},
+      {"full": "Ya hemos caminado bastante por hoy.", "blanked": "Ya hemos ____ bastante por hoy."},
+      {"full": "Cuando lleguen al mirador, ustedes habrán caminado casi dos horas.", "blanked": "Cuando lleguen al mirador, ustedes habrán ____ casi dos horas."}
+    ],
+    "indicative": {
+      "present": [
+        {"full": "Todos los días camino hasta la parada del camión.", "blanked": "Todos los días ____ hasta la parada del camión."},
+        {"full": "¿Tú caminas al trabajo o vas en bici?", "blanked": "¿Tú ____ al trabajo o vas en bici?"},
+        {"full": "Mi abuela camina por la plaza todas las tardes.", "blanked": "Mi abuela ____ por la plaza todas las tardes."},
+        {"full": "Los domingos caminamos por el Bosque de Chapultepec.", "blanked": "Los domingos ____ por el Bosque de Chapultepec."},
+        {"full": "¿Ustedes caminan juntos de regreso a casa?", "blanked": "¿Ustedes ____ juntos de regreso a casa?"}
+      ],
+      "preterite": [
+        {"full": "Ayer caminé del zócalo al mercado de artesanías.", "blanked": "Ayer ____ del zócalo al mercado de artesanías."},
+        {"full": "¿Cuánto caminaste para llegar a la cascada?", "blanked": "¿Cuánto ____ para llegar a la cascada?"},
+        {"full": "El bebé caminó por primera vez ayer.", "blanked": "El bebé ____ por primera vez ayer."},
+        {"full": "Anoche caminamos tres cuadras para comprar tacos.", "blanked": "Anoche ____ tres cuadras para comprar tacos."},
+        {"full": "¿Ustedes caminaron hasta el hotel después del concierto?", "blanked": "¿Ustedes ____ hasta el hotel después del concierto?"}
+      ],
+      "imperfect": [
+        {"full": "De niña, yo caminaba a la escuela con mi hermana.", "blanked": "De niña, yo ____ a la escuela con mi hermana."},
+        {"full": "¿Antes caminabas al tianguis con tu mamá?", "blanked": "¿Antes ____ al tianguis con tu mamá?"},
+        {"full": "Mi abuelo caminaba despacio por las calles del pueblo.", "blanked": "Mi abuelo ____ despacio por las calles del pueblo."},
+        {"full": "Cuando vivíamos cerca del parque, caminábamos ahí todas las tardes.", "blanked": "Cuando vivíamos cerca del parque, ____ ahí todas las tardes."},
+        {"full": "Cuando vivían en la colonia, ¿ustedes caminaban hasta el mercado?", "blanked": "Cuando vivían en la colonia, ¿ustedes ____ hasta el mercado?"}
+      ],
+      "future": [
+        {"full": "Mañana caminaré hasta la oficina para evitar el tráfico.", "blanked": "Mañana ____ hasta la oficina para evitar el tráfico."},
+        {"full": "¿Con quién caminarás mañana por el sendero?", "blanked": "¿Con quién ____ mañana por el sendero?"},
+        {"full": "Mi hermano caminará hasta la terminal para alcanzarnos.", "blanked": "Mi hermano ____ hasta la terminal para alcanzarnos."},
+        {"full": "Después de desayunar, caminaremos hasta la playa.", "blanked": "Después de desayunar, ____ hasta la playa."},
+        {"full": "En el último tramo, ustedes caminarán junto al río.", "blanked": "En el último tramo, ustedes ____ junto al río."}
+      ],
+      "conditional": [
+        {"full": "Yo caminaría al trabajo si viviera más cerca.", "blanked": "Yo ____ al trabajo si viviera más cerca."},
+        {"full": "¿Tú caminarías por esta calle de noche?", "blanked": "¿Tú ____ por esta calle de noche?"},
+        {"full": "Mi papá caminaría más si le dejara de doler la rodilla.", "blanked": "Mi papá ____ más si le dejara de doler la rodilla."},
+        {"full": "Con un poco de sombra, caminaríamos más a gusto.", "blanked": "Con un poco de sombra, ____ más a gusto."},
+        {"full": "¿Ustedes caminarían hasta el estadio si no hubiera camiones?", "blanked": "¿Ustedes ____ hasta el estadio si no hubiera camiones?"}
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {"full": "Mi hermana quiere que yo camine con ella después de comer.", "blanked": "Mi hermana quiere que yo ____ con ella después de comer."},
+        {"full": "Prefiero que camines por la banqueta.", "blanked": "Prefiero que ____ por la banqueta."},
+        {"full": "Luis busca a alguien que camine con él por las mañanas.", "blanked": "Luis busca a alguien que ____ con él por las mañanas."},
+        {"full": "¿Te parece bien que caminemos hasta la panadería?", "blanked": "¿Te parece bien que ____ hasta la panadería?"},
+        {"full": "Les sugiero que caminen por la avenida principal.", "blanked": "Les sugiero que ____ por la avenida principal."}
+      ],
+      "imperfect": [
+        {"full": "Mi mamá prefería que yo caminara a la escuela con mi prima.", "blanked": "Mi mamá prefería que yo ____ a la escuela con mi prima."},
+        {"full": "Te presté mis tenis para que caminaras más a gusto.", "blanked": "Te presté mis tenis para que ____ más a gusto."},
+        {"full": "El guía le pidió a mi hermano que caminara más despacio.", "blanked": "El guía le pidió a mi hermano que ____ más despacio."},
+        {"full": "Si camináramos un poco más rápido, alcanzaríamos el camión.", "blanked": "Si ____ un poco más rápido, alcanzaríamos el camión."},
+        {"full": "Les recomendaron que caminaran por el centro antes de que anocheciera.", "blanked": "Les recomendaron que ____ por el centro antes de que anocheciera."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "infinitive": "decir",
+  "conjugations": {
+    "gerund": "diciendo",
+    "participle": "dicho",
+    "indicative": {
+      "present": {"yo": "digo", "tú": "dices", "él": "dice", "nosotros": "decimos", "Uds.": "dicen"},
+      "preterite": {"yo": "dije", "tú": "dijiste", "él": "dijo", "nosotros": "dijimos", "Uds.": "dijeron"},
+      "imperfect": {"yo": "decía", "tú": "decías", "él": "decía", "nosotros": "decíamos", "Uds.": "decían"},
+      "future": {"yo": "diré", "tú": "dirás", "él": "dirá", "nosotros": "diremos", "Uds.": "dirán"},
+      "conditional": {"yo": "diría", "tú": "dirías", "él": "diría", "nosotros": "diríamos", "Uds.": "dirían"}
+    },
+    "subjunctive": {
+      "present": {"yo": "diga", "tú": "digas", "él": "diga", "nosotros": "digamos", "Uds.": "digan"},
+      "imperfect": {"yo": "dijera", "tú": "dijeras", "él": "dijera", "nosotros": "dijéramos", "Uds.": "dijeran"}
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {"full": "Te estoy diciendo que el camión ya pasó.", "blanked": "Te estoy ____ que el camión ya pasó."},
+      {"full": "Mi tío sigue diciendo que su salsa no pica.", "blanked": "Mi tío sigue ____ que su salsa no pica."},
+      {"full": "¿Me estás diciendo que ya no hay boletos?", "blanked": "¿Me estás ____ que ya no hay boletos?"},
+      {"full": "En el grupo andan diciendo que mañana no hay clases.", "blanked": "En el grupo andan ____ que mañana no hay clases."},
+      {"full": "El señor del puesto estaba diciendo que se le acabaron los tamales.", "blanked": "El señor del puesto estaba ____ que se le acabaron los tamales."}
+    ],
+    "participle": [
+      {"full": "Ya te he dicho que me avises cuando llegues.", "blanked": "Ya te he ____ que me avises cuando llegues."},
+      {"full": "¿Te han dicho cuánto cuesta el boleto?", "blanked": "¿Te han ____ cuánto cuesta el boleto?"},
+      {"full": "Nos habían dicho que la fonda cerraba a las cinco.", "blanked": "Nos habían ____ que la fonda cerraba a las cinco."},
+      {"full": "Todavía no le hemos dicho a mi mamá lo de la fiesta.", "blanked": "Todavía no le hemos ____ a mi mamá lo de la fiesta."},
+      {"full": "Ojalá les hayas dicho que traigan suéter.", "blanked": "Ojalá les hayas ____ que traigan suéter."}
+    ],
+    "indicative": {
+      "present": [
+        {"full": "Siempre le digo a mi hermano que guarde las llaves en el mismo lugar.", "blanked": "Siempre le ____ a mi hermano que guarde las llaves en el mismo lugar."},
+        {"full": "¿Por qué dices que esa salsa no pica?", "blanked": "¿Por qué ____ que esa salsa no pica?"},
+        {"full": "Mi vecina dice que el tianguis se pone los martes.", "blanked": "Mi vecina ____ que el tianguis se pone los martes."},
+        {"full": "En mi casa le decimos jitomate al tomate rojo.", "blanked": "En mi casa le ____ jitomate al tomate rojo."},
+        {"full": "¿Ustedes también le dicen lonche a la comida que llevan a la escuela?", "blanked": "¿Ustedes también le ____ lonche a la comida que llevan a la escuela?"}
+      ],
+      "preterite": [
+        {"full": "Ayer le dije a Ana que pasara por las tortillas.", "blanked": "Ayer le ____ a Ana que pasara por las tortillas."},
+        {"full": "¿A qué hora dijiste que empieza la posada?", "blanked": "¿A qué hora ____ que empieza la posada?"},
+        {"full": "El chofer dijo que nos bajáramos en la siguiente esquina.", "blanked": "El chofer ____ que nos bajáramos en la siguiente esquina."},
+        {"full": "Les dijimos a mis primos que trajeran una cobija para el picnic.", "blanked": "Les ____ a mis primos que trajeran una cobija para el picnic."},
+        {"full": "¿Qué les dijeron ustedes a los vecinos sobre el agua?", "blanked": "¿Qué les ____ ustedes a los vecinos sobre el agua?"}
+      ],
+      "imperfect": [
+        {"full": "De niño, siempre decía que quería ser bombero.", "blanked": "De niño, siempre ____ que quería ser bombero."},
+        {"full": "Antes decías que no te gustaba el mole.", "blanked": "Antes ____ que no te gustaba el mole."},
+        {"full": "Mi abuelo decía que el pan de esa panadería era el mejor del barrio.", "blanked": "Mi abuelo ____ que el pan de esa panadería era el mejor del barrio."},
+        {"full": "De niños, decíamos que la cancha era nuestra aunque jugaba todo el barrio.", "blanked": "De niños, ____ que la cancha era nuestra aunque jugaba todo el barrio."},
+        {"full": "Antes ustedes decían que ese camino era más rápido.", "blanked": "Antes ustedes ____ que ese camino era más rápido."}
+      ],
+      "future": [
+        {"full": "Te diré cuánto salió cuando me llegue la cuenta.", "blanked": "Te ____ cuánto salió cuando me llegue la cuenta."},
+        {"full": "¿Qué les dirás a tus papás cuando se enteren del viaje?", "blanked": "¿Qué les ____ a tus papás cuando se enteren del viaje?"},
+        {"full": "La maestra nos dirá mañana cuándo es el examen.", "blanked": "La maestra nos ____ mañana cuándo es el examen."},
+        {"full": "Les diremos dónde queda el salón en cuanto lo confirmemos.", "blanked": "Les ____ dónde queda el salón en cuanto lo confirmemos."},
+        {"full": "¿Qué dirán ustedes si les preguntan por qué se canceló el partido?", "blanked": "¿Qué ____ ustedes si les preguntan por qué se canceló el partido?"}
+      ],
+      "conditional": [
+        {"full": "Yo diría que con dos kilos de tortillas alcanza.", "blanked": "Yo ____ que con dos kilos de tortillas alcanza."},
+        {"full": "¿Qué dirías si te invitaran a trabajar en Guadalajara?", "blanked": "¿Qué ____ si te invitaran a trabajar en Guadalajara?"},
+        {"full": "Mi abuela diría que a este caldo le falta sal.", "blanked": "Mi abuela ____ que a este caldo le falta sal."},
+        {"full": "Te diríamos cómo llegar si conociéramos esa colonia.", "blanked": "Te ____ cómo llegar si conociéramos esa colonia."},
+        {"full": "¿Qué dirían ustedes si les pidieran organizar la posada?", "blanked": "¿Qué ____ ustedes si les pidieran organizar la posada?"}
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {"full": "¿Quieres que yo le diga a Laura que ya llegamos?", "blanked": "¿Quieres que yo le ____ a Laura que ya llegamos?"},
+        {"full": "Espero que me digas cuánto te debo por los tacos.", "blanked": "Espero que me ____ cuánto te debo por los tacos."},
+        {"full": "Avísame cuando el encargado te diga a qué hora abre la tienda.", "blanked": "Avísame cuando el encargado te ____ a qué hora abre la tienda."},
+        {"full": "La maestra quiere que digamos nuestro nombre antes de empezar.", "blanked": "La maestra quiere que ____ nuestro nombre antes de empezar."},
+        {"full": "Necesito que ustedes me digan cuántas sillas van a ocupar.", "blanked": "Necesito que ustedes me ____ cuántas sillas van a ocupar."}
+      ],
+      "imperfect": [
+        {"full": "Mi hermana quería que yo le dijera a mi papá lo del choque.", "blanked": "Mi hermana quería que yo le ____ a mi papá lo del choque."},
+        {"full": "Te mandé una foto para que me dijeras cuál camisa te gustaba más.", "blanked": "Te mandé una foto para que me ____ cuál camisa te gustaba más."},
+        {"full": "Esperamos a que el señor del puesto nos dijera cuánto era.", "blanked": "Esperamos a que el señor del puesto nos ____ cuánto era."},
+        {"full": "La maestra nos pidió que dijéramos en voz alta lo que habíamos escrito.", "blanked": "La maestra nos pidió que ____ en voz alta lo que habíamos escrito."},
+        {"full": "Les marqué para que ustedes me dijeran dónde quedaba la clínica.", "blanked": "Les marqué para que ustedes me ____ dónde quedaba la clínica."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "infinitive": "descansar",
+  "conjugations": {
+    "gerund": "descansando",
+    "participle": "descansado",
+    "indicative": {
+      "present": {"yo": "descanso", "tú": "descansas", "él": "descansa", "nosotros": "descansamos", "Uds.": "descansan"},
+      "preterite": {"yo": "descansé", "tú": "descansaste", "él": "descansó", "nosotros": "descansamos", "Uds.": "descansaron"},
+      "imperfect": {"yo": "descansaba", "tú": "descansabas", "él": "descansaba", "nosotros": "descansábamos", "Uds.": "descansaban"},
+      "future": {"yo": "descansaré", "tú": "descansarás", "él": "descansará", "nosotros": "descansaremos", "Uds.": "descansarán"},
+      "conditional": {"yo": "descansaría", "tú": "descansarías", "él": "descansaría", "nosotros": "descansaríamos", "Uds.": "descansarían"}
+    },
+    "subjunctive": {
+      "present": {"yo": "descanse", "tú": "descanses", "él": "descanse", "nosotros": "descansemos", "Uds.": "descansen"},
+      "imperfect": {"yo": "descansara", "tú": "descansaras", "él": "descansara", "nosotros": "descansáramos", "Uds.": "descansaran"}
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {"full": "Estoy descansando tantito antes de hacer la cena.", "blanked": "Estoy ____ tantito antes de hacer la cena."},
+      {"full": "¿Sigues descansando o ya saliste a hacer el mandado?", "blanked": "¿Sigues ____ o ya saliste a hacer el mandado?"},
+      {"full": "Mi papá está descansando en el sillón.", "blanked": "Mi papá está ____ en el sillón."},
+      {"full": "Estamos descansando a la sombra porque hace mucho calor.", "blanked": "Estamos ____ a la sombra porque hace mucho calor."},
+      {"full": "Los niños estaban descansando después del partido.", "blanked": "Los niños estaban ____ después del partido."}
+    ],
+    "participle": [
+      {"full": "Esta semana casi no he descansado.", "blanked": "Esta semana casi no he ____."},
+      {"full": "¿Has descansado bien desde que cambiaste de turno?", "blanked": "¿Has ____ bien desde que cambiaste de turno?"},
+      {"full": "Mi hermana ya había descansado un rato cuando llegué.", "blanked": "Mi hermana ya había ____ un rato cuando llegué."},
+      {"full": "Por fin hemos descansado después de tantos días de trabajo.", "blanked": "Por fin hemos ____ después de tantos días de trabajo."},
+      {"full": "Ojalá hayan descansado bien después del viaje.", "blanked": "Ojalá hayan ____ bien después del viaje."}
+    ],
+    "indicative": {
+      "present": [
+        {"full": "Los lunes descanso porque trabajo todo el fin de semana.", "blanked": "Los lunes ____ porque trabajo todo el fin de semana."},
+        {"full": "¿Tú descansas los domingos?", "blanked": "¿Tú ____ los domingos?"},
+        {"full": "Mi abuela descansa un rato después de comer.", "blanked": "Mi abuela ____ un rato después de comer."},
+        {"full": "Cada vez que hacemos esa caminata, descansamos junto al río.", "blanked": "Cada vez que hacemos esa caminata, ____ junto al río."},
+        {"full": "¿Ustedes descansan el mismo día?", "blanked": "¿Ustedes ____ el mismo día?"}
+      ],
+      "preterite": [
+        {"full": "Ayer descansé un rato antes de ir al tianguis.", "blanked": "Ayer ____ un rato antes de ir al tianguis."},
+        {"full": "¿Ya descansaste tantito después del viaje?", "blanked": "¿Ya ____ tantito después del viaje?"},
+        {"full": "Mi mamá descansó toda la tarde.", "blanked": "Mi mamá ____ toda la tarde."},
+        {"full": "El domingo descansamos en casa y pedimos comida.", "blanked": "El domingo ____ en casa y pedimos comida."},
+        {"full": "Los jugadores descansaron diez minutos antes de volver a la cancha.", "blanked": "Los jugadores ____ diez minutos antes de volver a la cancha."}
+      ],
+      "imperfect": [
+        {"full": "Cuando trabajaba de noche, descansaba por las mañanas.", "blanked": "Cuando trabajaba de noche, ____ por las mañanas."},
+        {"full": "¿En qué días descansabas cuando trabajabas en la fonda?", "blanked": "¿En qué días ____ cuando trabajabas en la fonda?"},
+        {"full": "Mi abuelo descansaba en el patio después de regar las plantas.", "blanked": "Mi abuelo ____ en el patio después de regar las plantas."},
+        {"full": "De niños, descansábamos a la sombra del limonero.", "blanked": "De niños, ____ a la sombra del limonero."},
+        {"full": "Antes, mis papás descansaban los martes.", "blanked": "Antes, mis papás ____ los martes."}
+      ],
+      "future": [
+        {"full": "En cuanto entregue el trabajo, descansaré un par de días.", "blanked": "En cuanto entregue el trabajo, ____ un par de días."},
+        {"full": "¿Tú descansarás el lunes o te toca trabajar?", "blanked": "¿Tú ____ el lunes o te toca trabajar?"},
+        {"full": "Mi hermano descansará en casa cuando vuelva de Monterrey.", "blanked": "Mi hermano ____ en casa cuando vuelva de Monterrey."},
+        {"full": "Cuando lleguemos a la cabaña, descansaremos un rato.", "blanked": "Cuando lleguemos a la cabaña, ____ un rato."},
+        {"full": "Los muchachos descansarán mañana y volverán a entrenar el jueves.", "blanked": "Los muchachos ____ mañana y volverán a entrenar el jueves."}
+      ],
+      "conditional": [
+        {"full": "Si pudiera cambiar mi turno, descansaría los sábados.", "blanked": "Si pudiera cambiar mi turno, ____ los sábados."},
+        {"full": "¿Tú descansarías mejor si apagaras el celular antes de dormir?", "blanked": "¿Tú ____ mejor si apagaras el celular antes de dormir?"},
+        {"full": "Mi papá descansaría más si no tuviera que madrugar tanto.", "blanked": "Mi papá ____ más si no tuviera que madrugar tanto."},
+        {"full": "Si encontráramos una banca, descansaríamos tantito.", "blanked": "Si encontráramos una banca, ____ tantito."},
+        {"full": "Con un día más de vacaciones, ustedes descansarían mejor antes de regresar al trabajo.", "blanked": "Con un día más de vacaciones, ustedes ____ mejor antes de regresar al trabajo."}
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {"full": "Mi jefe quiere que yo descanse mañana.", "blanked": "Mi jefe quiere que yo ____ mañana."},
+        {"full": "Ojalá descanses bien esta noche.", "blanked": "Ojalá ____ bien esta noche."},
+        {"full": "Voy a bajar el volumen para que mi abuela descanse.", "blanked": "Voy a bajar el volumen para que mi abuela ____."},
+        {"full": "El entrenador prefiere que descansemos antes del partido.", "blanked": "El entrenador prefiere que ____ antes del partido."},
+        {"full": "Les dejé listo el cuarto para que descansen cuando lleguen.", "blanked": "Les dejé listo el cuarto para que ____ cuando lleguen."}
+      ],
+      "imperfect": [
+        {"full": "Mi mamá quería que yo descansara antes de salir a carretera.", "blanked": "Mi mamá quería que yo ____ antes de salir a carretera."},
+        {"full": "Te guardé un lugar a la sombra para que descansaras tantito.", "blanked": "Te guardé un lugar a la sombra para que ____ tantito."},
+        {"full": "Le llevamos la comida a mi abuelo para que descansara el resto de la tarde.", "blanked": "Le llevamos la comida a mi abuelo para que ____ el resto de la tarde."},
+        {"full": "Si descansáramos un rato, podríamos seguir hasta el mirador.", "blanked": "Si ____ un rato, podríamos seguir hasta el mirador."},
+        {"full": "La maestra les dio diez minutos para que descansaran antes de seguir con el ensayo.", "blanked": "La maestra les dio diez minutos para que ____ antes de seguir con el ensayo."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "infinitive": "disfrutar",
+  "conjugations": {
+    "gerund": "disfrutando",
+    "participle": "disfrutado",
+    "indicative": {
+      "present": {"yo": "disfruto", "tú": "disfrutas", "él": "disfruta", "nosotros": "disfrutamos", "Uds.": "disfrutan"},
+      "preterite": {"yo": "disfruté", "tú": "disfrutaste", "él": "disfrutó", "nosotros": "disfrutamos", "Uds.": "disfrutaron"},
+      "imperfect": {"yo": "disfrutaba", "tú": "disfrutabas", "él": "disfrutaba", "nosotros": "disfrutábamos", "Uds.": "disfrutaban"},
+      "future": {"yo": "disfrutaré", "tú": "disfrutarás", "él": "disfrutará", "nosotros": "disfrutaremos", "Uds.": "disfrutarán"},
+      "conditional": {"yo": "disfrutaría", "tú": "disfrutarías", "él": "disfrutaría", "nosotros": "disfrutaríamos", "Uds.": "disfrutarían"}
+    },
+    "subjunctive": {
+      "present": {"yo": "disfrute", "tú": "disfrutes", "él": "disfrute", "nosotros": "disfrutemos", "Uds.": "disfruten"},
+      "imperfect": {"yo": "disfrutara", "tú": "disfrutaras", "él": "disfrutara", "nosotros": "disfrutáramos", "Uds.": "disfrutaran"}
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {"full": "Estoy disfrutando mi café de olla antes de salir.", "blanked": "Estoy ____ mi café de olla antes de salir."},
+      {"full": "¿Estás disfrutando el concierto desde allá arriba?", "blanked": "¿Estás ____ el concierto desde allá arriba?"},
+      {"full": "Mi abuela está disfrutando el aire fresco en el patio.", "blanked": "Mi abuela está ____ el aire fresco en el patio."},
+      {"full": "Seguimos disfrutando de la fiesta aunque ya se fue el mariachi.", "blanked": "Seguimos ____ de la fiesta aunque ya se fue el mariachi."},
+      {"full": "Los niños están disfrutando sus paletas de mango en la plaza.", "blanked": "Los niños están ____ sus paletas de mango en la plaza."}
+    ],
+    "participle": [
+      {"full": "He disfrutado mucho las clases de cocina.", "blanked": "He ____ mucho las clases de cocina."},
+      {"full": "¿Has disfrutado tus vacaciones en Mazatlán?", "blanked": "¿Has ____ tus vacaciones en Mazatlán?"},
+      {"full": "Mi tía nunca había disfrutado tanto de un partido de futbol.", "blanked": "Mi tía nunca había ____ tanto de un partido de futbol."},
+      {"full": "Hemos disfrutado cada comida en esa fonda.", "blanked": "Hemos ____ cada comida en esa fonda."},
+      {"full": "Espero que hayan disfrutado la posada.", "blanked": "Espero que hayan ____ la posada."}
+    ],
+    "indicative": {
+      "present": [
+        {"full": "Yo disfruto el silencio de la casa cuando todos se duermen.", "blanked": "Yo ____ el silencio de la casa cuando todos se duermen."},
+        {"full": "¿Tú disfrutas caminar por el centro los domingos?", "blanked": "¿Tú ____ caminar por el centro los domingos?"},
+        {"full": "Mi papá disfruta preparar la carne asada para toda la familia.", "blanked": "Mi papá ____ preparar la carne asada para toda la familia."},
+        {"full": "En casa disfrutamos mucho los desayunos del domingo.", "blanked": "En casa ____ mucho los desayunos del domingo."},
+        {"full": "¿Ustedes disfrutan los conciertos al aire libre?", "blanked": "¿Ustedes ____ los conciertos al aire libre?"}
+      ],
+      "preterite": [
+        {"full": "Ayer disfruté mucho la plática con mi abuelo.", "blanked": "Ayer ____ mucho la plática con mi abuelo."},
+        {"full": "¿Disfrutaste el paseo por Xochimilco?", "blanked": "¿____ el paseo por Xochimilco?"},
+        {"full": "Mi hermana disfrutó tanto el mole que pidió otro plato.", "blanked": "Mi hermana ____ tanto el mole que pidió otro plato."},
+        {"full": "El sábado disfrutamos del desfile desde la banqueta.", "blanked": "El sábado ____ del desfile desde la banqueta."},
+        {"full": "¿Ustedes disfrutaron el partido de anoche?", "blanked": "¿Ustedes ____ el partido de anoche?"}
+      ],
+      "imperfect": [
+        {"full": "De niña, yo disfrutaba hacer tortillas con mi abuela.", "blanked": "De niña, yo ____ hacer tortillas con mi abuela."},
+        {"full": "Antes disfrutabas ir al tianguis conmigo los sábados.", "blanked": "Antes ____ ir al tianguis conmigo los sábados."},
+        {"full": "Mi abuelo disfrutaba sentarse en el patio al atardecer.", "blanked": "Mi abuelo ____ sentarse en el patio al atardecer."},
+        {"full": "Cuando vivíamos cerca del mar, disfrutábamos caminar por la playa.", "blanked": "Cuando vivíamos cerca del mar, ____ caminar por la playa."},
+        {"full": "De chicos, mis primos disfrutaban romper la piñata en las posadas.", "blanked": "De chicos, mis primos ____ romper la piñata en las posadas."}
+      ],
+      "future": [
+        {"full": "Mañana disfrutaré mi día libre sin poner la alarma.", "blanked": "Mañana ____ mi día libre sin poner la alarma."},
+        {"full": "Seguro disfrutarás el recorrido por el centro de Puebla.", "blanked": "Seguro ____ el recorrido por el centro de Puebla."},
+        {"full": "Mi mamá disfrutará la función desde la primera fila.", "blanked": "Mi mamá ____ la función desde la primera fila."},
+        {"full": "Este fin de semana disfrutaremos del bosque con toda la familia.", "blanked": "Este fin de semana ____ del bosque con toda la familia."},
+        {"full": "Con sus boletos, ustedes disfrutarán del concierto desde la terraza.", "blanked": "Con sus boletos, ustedes ____ del concierto desde la terraza."}
+      ],
+      "conditional": [
+        {"full": "Yo disfrutaría más el viaje si pudiéramos hacer una parada para comer.", "blanked": "Yo ____ más el viaje si pudiéramos hacer una parada para comer."},
+        {"full": "Tú disfrutarías esa película si la vieras con tus primos.", "blanked": "Tú ____ esa película si la vieras con tus primos."},
+        {"full": "Mi papá disfrutaría el partido si pudiera verlo completo.", "blanked": "Mi papá ____ el partido si pudiera verlo completo."},
+        {"full": "Disfrutaríamos más la comida si nos sentáramos en el patio.", "blanked": "____ más la comida si nos sentáramos en el patio."},
+        {"full": "Ustedes disfrutarían más la feria si llegaran antes de que se llene.", "blanked": "Ustedes ____ más la feria si llegaran antes de que se llene."}
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {"full": "Mi hermana quiere que yo disfrute el viaje sin estar al pendiente del celular.", "blanked": "Mi hermana quiere que yo ____ el viaje sin estar al pendiente del celular."},
+        {"full": "Ojalá disfrutes la comida que preparó mi tía.", "blanked": "Ojalá ____ la comida que preparó mi tía."},
+        {"full": "Espero que mi papá disfrute su primera visita a Oaxaca.", "blanked": "Espero que mi papá ____ su primera visita a Oaxaca."},
+        {"full": "Apartaron una mesa afuera para que disfrutemos de la vista.", "blanked": "Apartaron una mesa afuera para que ____ de la vista."},
+        {"full": "Les dejé unas cobijas para que disfruten la película en el patio.", "blanked": "Les dejé unas cobijas para que ____ la película en el patio."}
+      ],
+      "imperfect": [
+        {"full": "Mi mamá quería que yo disfrutara la fiesta sin preocuparme por los platos.", "blanked": "Mi mamá quería que yo ____ la fiesta sin preocuparme por los platos."},
+        {"full": "Guardé un pedazo de pastel para que lo disfrutaras con tu café.", "blanked": "Guardé un pedazo de pastel para que lo ____ con tu café."},
+        {"full": "Mi hermana escogió una ruta corta para que mi abuelo disfrutara el paseo.", "blanked": "Mi hermana escogió una ruta corta para que mi abuelo ____ el paseo."},
+        {"full": "Nos prestaron unas sillas para que disfrutáramos el desfile desde la banqueta.", "blanked": "Nos prestaron unas sillas para que ____ el desfile desde la banqueta."},
+        {"full": "Les conseguimos boletos para que disfrutaran el concierto juntos.", "blanked": "Les conseguimos boletos para que ____ el concierto juntos."}
+      ]
+    }
+  }
+}
