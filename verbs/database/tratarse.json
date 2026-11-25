@@ -1,0 +1,367 @@
+{
+  "infinitive": "tratarse",
+  "english": [
+    "to be about",
+    "to concern",
+    "to deal with"
+  ],
+  "conjugations": {
+    "gerund": "tratando",
+    "participle": "tratado",
+    "indicative": {
+      "present": {
+        "yo": "me trato",
+        "tú": "te tratas",
+        "él": "se trata",
+        "nosotros": "nos tratamos",
+        "Uds.": "se tratan"
+      },
+      "preterite": {
+        "yo": "me traté",
+        "tú": "te trataste",
+        "él": "se trató",
+        "nosotros": "nos tratamos",
+        "Uds.": "se trataron"
+      },
+      "imperfect": {
+        "yo": "me trataba",
+        "tú": "te tratabas",
+        "él": "se trataba",
+        "nosotros": "nos tratábamos",
+        "Uds.": "se trataban"
+      },
+      "future": {
+        "yo": "me trataré",
+        "tú": "te tratarás",
+        "él": "se tratará",
+        "nosotros": "nos trataremos",
+        "Uds.": "se tratarán"
+      },
+      "conditional": {
+        "yo": "me trataría",
+        "tú": "te tratarías",
+        "él": "se trataría",
+        "nosotros": "nos trataríamos",
+        "Uds.": "se tratarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me trate",
+        "tú": "te trates",
+        "él": "se trate",
+        "nosotros": "nos tratemos",
+        "Uds.": "se traten"
+      },
+      "imperfect": {
+        "yo": "me tratara",
+        "tú": "te trataras",
+        "él": "se tratara",
+        "nosotros": "nos tratáramos",
+        "Uds.": "se trataran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "La película está tratándose de una familia que busca a su hijo",
+        "blanked": "La película está ____ de una familia que busca a su hijo",
+        "subject": "ella",
+        "english": "The movie is about a family searching for their son."
+      },
+      {
+        "full": "La conversación sigue tratándose de la nueva ley",
+        "blanked": "La conversación sigue ____ de la nueva ley",
+        "subject": "ella",
+        "english": "The conversation is still about the new law."
+      },
+      {
+        "full": "El problema está tratándose con mucho cuidado",
+        "blanked": "El problema está ____ con mucho cuidado",
+        "subject": "él",
+        "english": "The problem is being handled very carefully."
+      },
+      {
+        "full": "Estamos tratándonos con respeto en el trabajo",
+        "blanked": "Estamos ____ con respeto en el trabajo",
+        "subject": "nosotros",
+        "english": "We're treating each other with respect at work."
+      },
+      {
+        "full": "Ustedes siguen tratándose de usted aunque son amigos",
+        "blanked": "Ustedes siguen ____ de usted aunque son amigos",
+        "subject": "Uds.",
+        "english": "You all still address each other formally even though you're friends."
+      }
+    ],
+    "participle": [
+      {
+        "full": "La reunión se ha tratado de los cambios al horario",
+        "blanked": "La reunión se ha ____ de los cambios al horario",
+        "subject": "ella",
+        "english": "The meeting has been about the schedule changes."
+      },
+      {
+        "full": "Me he tratado con paciencia durante este proceso",
+        "blanked": "Me he ____ con paciencia durante este proceso",
+        "subject": "yo",
+        "english": "I've treated myself patiently during this process."
+      },
+      {
+        "full": "¿Te has tratado con un especialista por ese dolor?",
+        "blanked": "¿Te has ____ con un especialista por ese dolor?",
+        "subject": "tú",
+        "english": "Have you seen a specialist about that pain?"
+      },
+      {
+        "full": "Nos hemos tratado con mucha confianza desde la universidad",
+        "blanked": "Nos hemos ____ con mucha confianza desde la universidad",
+        "subject": "nosotros",
+        "english": "We've treated each other with a lot of trust since college."
+      },
+      {
+        "full": "Ellos se han tratado de tú desde que se conocieron",
+        "blanked": "Ellos se han ____ de tú desde que se conocieron",
+        "subject": "ellos",
+        "english": "They've addressed each other informally since they met."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "La película se trata de dos hermanos que regresan a Oaxaca",
+          "blanked": "La película ____ de dos hermanos que regresan a Oaxaca",
+          "subject": "ella",
+          "english": "The movie is about two brothers who return to Oaxaca."
+        },
+        {
+          "full": "¿De qué se trata la junta de mañana?",
+          "blanked": "¿De qué ____ la junta de mañana?",
+          "subject": "ella",
+          "english": "What is tomorrow's meeting about?"
+        },
+        {
+          "full": "Yo me trato con respeto, aunque esté bajo presión",
+          "blanked": "Yo ____ con respeto, aunque esté bajo presión",
+          "subject": "yo",
+          "english": "I treat myself with respect, even when I'm under pressure."
+        },
+        {
+          "full": "Nos tratamos de tú en la oficina",
+          "blanked": "____ de tú en la oficina",
+          "subject": "nosotros",
+          "english": "We address each other informally at the office."
+        },
+        {
+          "full": "Ustedes se tratan como familia desde hace años",
+          "blanked": "Ustedes ____ como familia desde hace años",
+          "subject": "Uds.",
+          "english": "You all have treated each other like family for years."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "La charla se trató de cómo ahorrar agua en la colonia",
+          "blanked": "La charla ____ de cómo ahorrar agua en la colonia",
+          "subject": "ella",
+          "english": "The talk was about how to save water in the neighborhood."
+        },
+        {
+          "full": "Ayer me traté con más paciencia después del error",
+          "blanked": "Ayer ____ con más paciencia después del error",
+          "subject": "yo",
+          "english": "Yesterday I treated myself with more patience after the mistake."
+        },
+        {
+          "full": "¿Te trataste con un doctor por la tos?",
+          "blanked": "¿____ con un doctor por la tos?",
+          "subject": "tú",
+          "english": "Did you see a doctor about the cough?"
+        },
+        {
+          "full": "Nos tratamos de usted al principio, pero luego agarramos confianza",
+          "blanked": "____ de usted al principio, pero luego agarramos confianza",
+          "subject": "nosotros",
+          "english": "We addressed each other formally at first, but then we got comfortable."
+        },
+        {
+          "full": "Ellos se trataron con respeto durante la discusión",
+          "blanked": "Ellos ____ con respeto durante la discusión",
+          "subject": "ellos",
+          "english": "They treated each other with respect during the discussion."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, la serie se trataba de una familia de Guadalajara",
+          "blanked": "De niña, la serie ____ de una familia de Guadalajara",
+          "subject": "ella",
+          "english": "When it was new, the series was about a family from Guadalajara."
+        },
+        {
+          "full": "Antes me trataba con demasiada dureza cuando me equivocaba",
+          "blanked": "Antes ____ con demasiada dureza cuando me equivocaba",
+          "subject": "yo",
+          "english": "I used to treat myself too harshly when I made a mistake."
+        },
+        {
+          "full": "¿Te tratabas con el dentista de la colonia?",
+          "blanked": "¿____ con el dentista de la colonia?",
+          "subject": "tú",
+          "english": "Did you used to see the neighborhood dentist?"
+        },
+        {
+          "full": "Nos tratábamos de tú desde que éramos estudiantes",
+          "blanked": "____ de tú desde que éramos estudiantes",
+          "subject": "nosotros",
+          "english": "We addressed each other informally ever since we were students."
+        },
+        {
+          "full": "Mis abuelos se trataban con mucho cariño",
+          "blanked": "Mis abuelos ____ con mucho cariño",
+          "subject": "ellos",
+          "english": "My grandparents treated each other with a lot of affection."
+        }
+      ],
+      "future": [
+        {
+          "full": "La plática se tratará de los apoyos para estudiantes",
+          "blanked": "La plática ____ de los apoyos para estudiantes",
+          "subject": "ella",
+          "english": "The talk will be about student aid."
+        },
+        {
+          "full": "Mañana me trataré con más calma cuando hable con mi jefe",
+          "blanked": "Mañana ____ con más calma cuando hable con mi jefe",
+          "subject": "yo",
+          "english": "Tomorrow I'll treat myself more gently when I talk to my boss."
+        },
+        {
+          "full": "¿Te tratarás con la doctora que recomendó tu mamá?",
+          "blanked": "¿____ con la doctora que recomendó tu mamá?",
+          "subject": "tú",
+          "english": "Will you see the doctor your mom recommended?"
+        },
+        {
+          "full": "Nos trataremos de tú en cuanto haya confianza",
+          "blanked": "____ de tú en cuanto haya confianza",
+          "subject": "nosotros",
+          "english": "We'll address each other informally once we feel comfortable."
+        },
+        {
+          "full": "Los temas se tratarán al final de la reunión",
+          "blanked": "Los temas ____ al final de la reunión",
+          "subject": "ellos",
+          "english": "The topics will be dealt with at the end of the meeting."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "La película se trataría de una mudanza a la Ciudad de México",
+          "blanked": "La película ____ de una mudanza a la Ciudad de México",
+          "subject": "ella",
+          "english": "The movie would be about a move to Mexico City."
+        },
+        {
+          "full": "Yo me trataría con más paciencia si no tuviera tanta prisa",
+          "blanked": "Yo ____ con más paciencia si no tuviera tanta prisa",
+          "subject": "yo",
+          "english": "I'd treat myself more patiently if I weren't in such a hurry."
+        },
+        {
+          "full": "¿Te tratarías con un terapeuta si sintieras que lo necesitas?",
+          "blanked": "¿____ con un terapeuta si sintieras que lo necesitas?",
+          "subject": "tú",
+          "english": "Would you see a therapist if you felt you needed to?"
+        },
+        {
+          "full": "Nos trataríamos de tú si fuéramos más cercanos",
+          "blanked": "____ de tú si fuéramos más cercanos",
+          "subject": "nosotros",
+          "english": "We'd address each other informally if we were closer."
+        },
+        {
+          "full": "Ellos se tratarían con más respeto si hablaran con calma",
+          "blanked": "Ellos ____ con más respeto si hablaran con calma",
+          "subject": "ellos",
+          "english": "They'd treat each other with more respect if they spoke calmly."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que la película se trate de algo que nos importe",
+          "blanked": "Espero que la película ____ de algo que nos importe",
+          "subject": "ella",
+          "english": "I hope the movie is about something that matters to us."
+        },
+        {
+          "full": "Mi doctora recomienda que me trate con más cuidado la espalda",
+          "blanked": "Mi doctora recomienda que ____ con más cuidado la espalda",
+          "subject": "yo",
+          "english": "My doctor recommends that I treat my back more carefully."
+        },
+        {
+          "full": "Quiero que te trates con más cariño",
+          "blanked": "Quiero que ____ con más cariño",
+          "subject": "tú",
+          "english": "I want you to treat yourself more kindly."
+        },
+        {
+          "full": "Es mejor que nos tratemos de tú desde el inicio",
+          "blanked": "Es mejor que ____ de tú desde el inicio",
+          "subject": "nosotros",
+          "english": "It's better for us to address each other informally from the start."
+        },
+        {
+          "full": "La maestra pide que los alumnos se traten con respeto",
+          "blanked": "La maestra pide que los alumnos ____ con respeto",
+          "subject": "ellos",
+          "english": "The teacher asks the students to treat each other with respect."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Quería que la charla se tratara de salud mental",
+          "blanked": "Quería que la charla ____ de salud mental",
+          "subject": "ella",
+          "english": "I wanted the talk to be about mental health."
+        },
+        {
+          "full": "Mi terapeuta sugirió que me tratara con más compasión",
+          "blanked": "Mi terapeuta sugirió que ____ con más compasión",
+          "subject": "yo",
+          "english": "My therapist suggested that I treat myself with more compassion."
+        },
+        {
+          "full": "Te pedí que te trataras con paciencia durante el duelo",
+          "blanked": "Te pedí que ____ con paciencia durante el duelo",
+          "subject": "tú",
+          "english": "I asked you to be patient with yourself during the grieving process."
+        },
+        {
+          "full": "La directora quería que nos tratáramos de usted en la ceremonia",
+          "blanked": "La directora quería que ____ de usted en la ceremonia",
+          "subject": "nosotros",
+          "english": "The principal wanted us to address each other formally at the ceremony."
+        },
+        {
+          "full": "Era importante que ustedes se trataran con respeto en línea",
+          "blanked": "Era importante que ustedes ____ con respeto en línea",
+          "subject": "Uds.",
+          "english": "It was important for you all to treat each other respectfully online."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "tratándome",
+    "tú": "tratándote",
+    "él": "tratándose",
+    "nosotros": "tratándonos",
+    "Uds.": "tratándose"
+  }
+}

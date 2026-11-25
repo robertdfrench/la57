@@ -1,0 +1,367 @@
+{
+  "infinitive": "comprarse",
+  "english": [
+    "to buy oneself something",
+    "to buy for oneself",
+    "to buy"
+  ],
+  "conjugations": {
+    "gerund": "comprando",
+    "participle": "comprado",
+    "indicative": {
+      "present": {
+        "yo": "me compro",
+        "tú": "te compras",
+        "él": "se compra",
+        "nosotros": "nos compramos",
+        "Uds.": "se compran"
+      },
+      "preterite": {
+        "yo": "me compré",
+        "tú": "te compraste",
+        "él": "se compró",
+        "nosotros": "nos compramos",
+        "Uds.": "se compraron"
+      },
+      "imperfect": {
+        "yo": "me compraba",
+        "tú": "te comprabas",
+        "él": "se compraba",
+        "nosotros": "nos comprábamos",
+        "Uds.": "se compraban"
+      },
+      "future": {
+        "yo": "me compraré",
+        "tú": "te comprarás",
+        "él": "se comprará",
+        "nosotros": "nos compraremos",
+        "Uds.": "se comprarán"
+      },
+      "conditional": {
+        "yo": "me compraría",
+        "tú": "te comprarías",
+        "él": "se compraría",
+        "nosotros": "nos compraríamos",
+        "Uds.": "se comprarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me compre",
+        "tú": "te compres",
+        "él": "se compre",
+        "nosotros": "nos compremos",
+        "Uds.": "se compren"
+      },
+      "imperfect": {
+        "yo": "me comprara",
+        "tú": "te compraras",
+        "él": "se comprara",
+        "nosotros": "nos compráramos",
+        "Uds.": "se compraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy comprándome unos tenis nuevos para correr",
+        "blanked": "Estoy ____ unos tenis nuevos para correr",
+        "subject": "yo",
+        "english": "I'm buying myself some new sneakers for running."
+      },
+      {
+        "full": "¿Estás comprándote una chamarra para el frío?",
+        "blanked": "¿Estás ____ una chamarra para el frío?",
+        "subject": "tú",
+        "english": "Are you buying yourself a jacket for the cold?"
+      },
+      {
+        "full": "Mi hermano sigue comprándose videojuegos aunque ya tiene muchos",
+        "blanked": "Mi hermano sigue ____ videojuegos aunque ya tiene muchos",
+        "subject": "él",
+        "english": "My brother keeps buying himself video games even though he already has a lot."
+      },
+      {
+        "full": "Estamos comprándonos unos boletos para el concierto",
+        "blanked": "Estamos ____ unos boletos para el concierto",
+        "subject": "nosotros",
+        "english": "We're buying ourselves some tickets to the concert."
+      },
+      {
+        "full": "Mis papás están comprándose una casa cerca de la playa",
+        "blanked": "Mis papás están ____ una casa cerca de la playa",
+        "subject": "ellos",
+        "english": "My parents are buying themselves a house near the beach."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he comprado una cafetera nueva",
+        "blanked": "Me he ____ una cafetera nueva",
+        "subject": "yo",
+        "english": "I've bought myself a new coffee maker."
+      },
+      {
+        "full": "¿Te has comprado ya el libro para la clase?",
+        "blanked": "¿Te has ____ ya el libro para la clase?",
+        "subject": "tú",
+        "english": "Have you bought yourself the book for class yet?"
+      },
+      {
+        "full": "Mi hermana se ha comprado un vestido para la boda",
+        "blanked": "Mi hermana se ha ____ un vestido para la boda",
+        "subject": "ella",
+        "english": "My sister has bought herself a dress for the wedding."
+      },
+      {
+        "full": "Nos hemos comprado una mesa para el comedor",
+        "blanked": "Nos hemos ____ una mesa para el comedor",
+        "subject": "nosotros",
+        "english": "We've bought ourselves a dining table."
+      },
+      {
+        "full": "¿Ustedes ya se han comprado los uniformes?",
+        "blanked": "¿Ustedes ya se han ____ los uniformes?",
+        "subject": "Uds.",
+        "english": "Have you all bought yourselves the uniforms yet?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me compro café en la cafetería de la esquina",
+          "blanked": "Yo ____ café en la cafetería de la esquina",
+          "subject": "yo",
+          "english": "I buy myself coffee at the café on the corner."
+        },
+        {
+          "full": "¿Te compras ropa en el tianguis?",
+          "blanked": "¿____ ropa en el tianguis?",
+          "subject": "tú",
+          "english": "Do you buy yourself clothes at the street market?"
+        },
+        {
+          "full": "Mi papá se compra un periódico los domingos",
+          "blanked": "Mi papá ____ un periódico los domingos",
+          "subject": "él",
+          "english": "My dad buys himself a newspaper on Sundays."
+        },
+        {
+          "full": "Nos compramos fruta fresca en el mercado",
+          "blanked": "____ fruta fresca en el mercado",
+          "subject": "nosotros",
+          "english": "We buy ourselves fresh fruit at the market."
+        },
+        {
+          "full": "¿Ustedes se compran boletos por internet?",
+          "blanked": "¿Ustedes ____ boletos por internet?",
+          "subject": "Uds.",
+          "english": "Do you all buy yourselves tickets online?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me compré unos tacos antes de entrar al cine",
+          "blanked": "Ayer ____ unos tacos antes de entrar al cine",
+          "subject": "yo",
+          "english": "Yesterday I bought myself some tacos before going into the movie theater."
+        },
+        {
+          "full": "¿Te compraste una mochila nueva para la escuela?",
+          "blanked": "¿____ una mochila nueva para la escuela?",
+          "subject": "tú",
+          "english": "Did you buy yourself a new backpack for school?"
+        },
+        {
+          "full": "Mi prima se compró unos aretes en el centro",
+          "blanked": "Mi prima ____ unos aretes en el centro",
+          "subject": "ella",
+          "english": "My cousin bought herself some earrings downtown."
+        },
+        {
+          "full": "Nos compramos una rosca de Reyes para compartir",
+          "blanked": "____ una rosca de Reyes para compartir",
+          "subject": "nosotros",
+          "english": "We bought ourselves a King Cake to share."
+        },
+        {
+          "full": "Los vecinos se compraron un carro usado el mes pasado",
+          "blanked": "Los vecinos ____ un carro usado el mes pasado",
+          "subject": "ellos",
+          "english": "The neighbors bought themselves a used car last month."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me compraba dulces con mi domingo",
+          "blanked": "De niño, ____ dulces con mi domingo",
+          "subject": "yo",
+          "english": "As a kid, I used to buy myself candy with my allowance."
+        },
+        {
+          "full": "Antes te comprabas revistas cada semana",
+          "blanked": "Antes ____ revistas cada semana",
+          "subject": "tú",
+          "english": "You used to buy yourself magazines every week."
+        },
+        {
+          "full": "Mi abuelo se compraba un café después de caminar",
+          "blanked": "Mi abuelo ____ un café después de caminar",
+          "subject": "él",
+          "english": "My grandfather used to buy himself a coffee after walking."
+        },
+        {
+          "full": "Nos comprábamos pan dulce para el desayuno",
+          "blanked": "____ pan dulce para el desayuno",
+          "subject": "nosotros",
+          "english": "We used to buy ourselves sweet bread for breakfast."
+        },
+        {
+          "full": "Mis tías se compraban ropa en ese mercado",
+          "blanked": "Mis tías ____ ropa en ese mercado",
+          "subject": "ellas",
+          "english": "My aunts used to buy themselves clothes at that market."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me compraré unos lentes de sol",
+          "blanked": "Mañana ____ unos lentes de sol",
+          "subject": "yo",
+          "english": "I'll buy myself some sunglasses tomorrow."
+        },
+        {
+          "full": "¿Te comprarás una chamarra antes del viaje?",
+          "blanked": "¿____ una chamarra antes del viaje?",
+          "subject": "tú",
+          "english": "Will you buy yourself a jacket before the trip?"
+        },
+        {
+          "full": "Mi hermano se comprará una bicicleta para ir al trabajo",
+          "blanked": "Mi hermano ____ una bicicleta para ir al trabajo",
+          "subject": "él",
+          "english": "My brother will buy himself a bike to get to work."
+        },
+        {
+          "full": "Nos compraremos una pantalla nueva cuando haya ofertas",
+          "blanked": "____ una pantalla nueva cuando haya ofertas",
+          "subject": "nosotros",
+          "english": "We'll buy ourselves a new TV when there are sales."
+        },
+        {
+          "full": "Los invitados se comprarán algo de comer en la terminal",
+          "blanked": "Los invitados ____ algo de comer en la terminal",
+          "subject": "ellos",
+          "english": "The guests will buy themselves something to eat at the terminal."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me compraría una laptop nueva si tuviera dinero",
+          "blanked": "Yo ____ una laptop nueva si tuviera dinero",
+          "subject": "yo",
+          "english": "I'd buy myself a new laptop if I had the money."
+        },
+        {
+          "full": "¿Te comprarías una casa en ese barrio?",
+          "blanked": "¿____ una casa en ese barrio?",
+          "subject": "tú",
+          "english": "Would you buy yourself a house in that neighborhood?"
+        },
+        {
+          "full": "Mi mamá se compraría un coche más pequeño si encontrara uno bueno",
+          "blanked": "Mi mamá ____ un coche más pequeño si encontrara uno bueno",
+          "subject": "ella",
+          "english": "My mom would buy herself a smaller car if she found a good one."
+        },
+        {
+          "full": "Nos compraríamos unos boletos para el partido si no estuvieran tan caros",
+          "blanked": "____ unos boletos para el partido si no estuvieran tan caros",
+          "subject": "nosotros",
+          "english": "We'd buy ourselves tickets to the game if they weren't so expensive."
+        },
+        {
+          "full": "Mis amigos se comprarían una casa juntos si pudieran",
+          "blanked": "Mis amigos ____ una casa juntos si pudieran",
+          "subject": "ellos",
+          "english": "My friends would buy themselves a house together if they could."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te compres algo bonito para tu cumpleaños",
+          "blanked": "Espero que ____ algo bonito para tu cumpleaños",
+          "subject": "tú",
+          "english": "I hope you buy yourself something nice for your birthday."
+        },
+        {
+          "full": "Es importante que nos compremos los boletos hoy",
+          "blanked": "Es importante que ____ los boletos hoy",
+          "subject": "nosotros",
+          "english": "It's important that we buy ourselves the tickets today."
+        },
+        {
+          "full": "Mi mamá quiere que me compre zapatos cómodos",
+          "blanked": "Mi mamá quiere que ____ zapatos cómodos",
+          "subject": "yo",
+          "english": "My mom wants me to buy myself comfortable shoes."
+        },
+        {
+          "full": "Ojalá que mi hermana se compre un vestido que le guste",
+          "blanked": "Ojalá que mi hermana ____ un vestido que le guste",
+          "subject": "ella",
+          "english": "I hope my sister buys herself a dress she likes."
+        },
+        {
+          "full": "Les recomiendo que se compren los boletos con anticipación",
+          "blanked": "Les recomiendo que ____ los boletos con anticipación",
+          "subject": "Uds.",
+          "english": "I recommend that you all buy yourselves the tickets in advance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me comprara una chamarra más abrigadora",
+          "blanked": "Mi papá quería que ____ una chamarra más abrigadora",
+          "subject": "yo",
+          "english": "My dad wanted me to buy myself a warmer jacket."
+        },
+        {
+          "full": "Si te compraras un celular nuevo, podrías tomar mejores fotos",
+          "blanked": "Si ____ un celular nuevo, podrías tomar mejores fotos",
+          "subject": "tú",
+          "english": "If you bought yourself a new phone, you could take better pictures."
+        },
+        {
+          "full": "La maestra esperaba que su alumno se comprara los materiales",
+          "blanked": "La maestra esperaba que su alumno ____ los materiales",
+          "subject": "él",
+          "english": "The teacher hoped her student would buy himself the supplies."
+        },
+        {
+          "full": "Nos pidieron que nos compráramos comida antes de subir al autobús",
+          "blanked": "Nos pidieron que ____ comida antes de subir al autobús",
+          "subject": "nosotros",
+          "english": "They asked us to buy ourselves food before getting on the bus."
+        },
+        {
+          "full": "Mi tía quería que sus hijas se compraran ropa para la fiesta",
+          "blanked": "Mi tía quería que sus hijas ____ ropa para la fiesta",
+          "subject": "ellas",
+          "english": "My aunt wanted her daughters to buy themselves clothes for the party."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "comprándome",
+    "tú": "comprándote",
+    "él": "comprándose",
+    "nosotros": "comprándonos",
+    "Uds.": "comprándose"
+  }
+}

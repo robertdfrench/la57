@@ -1,0 +1,367 @@
+{
+  "infinitive": "conocerse",
+  "english": [
+    "to meet each other",
+    "to get to know each other",
+    "to know oneself"
+  ],
+  "conjugations": {
+    "gerund": "conociendo",
+    "participle": "conocido",
+    "indicative": {
+      "present": {
+        "yo": "me conozco",
+        "tú": "te conoces",
+        "él": "se conoce",
+        "nosotros": "nos conocemos",
+        "Uds.": "se conocen"
+      },
+      "preterite": {
+        "yo": "me conocí",
+        "tú": "te conociste",
+        "él": "se conoció",
+        "nosotros": "nos conocimos",
+        "Uds.": "se conocieron"
+      },
+      "imperfect": {
+        "yo": "me conocía",
+        "tú": "te conocías",
+        "él": "se conocía",
+        "nosotros": "nos conocíamos",
+        "Uds.": "se conocían"
+      },
+      "future": {
+        "yo": "me conoceré",
+        "tú": "te conocerás",
+        "él": "se conocerá",
+        "nosotros": "nos conoceremos",
+        "Uds.": "se conocerán"
+      },
+      "conditional": {
+        "yo": "me conocería",
+        "tú": "te conocerías",
+        "él": "se conocería",
+        "nosotros": "nos conoceríamos",
+        "Uds.": "se conocerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me conozca",
+        "tú": "te conozcas",
+        "él": "se conozca",
+        "nosotros": "nos conozcamos",
+        "Uds.": "se conozcan"
+      },
+      "imperfect": {
+        "yo": "me conociera",
+        "tú": "te conocieras",
+        "él": "se conociera",
+        "nosotros": "nos conociéramos",
+        "Uds.": "se conocieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy conociéndome mejor desde que empecé terapia",
+        "blanked": "Estoy ____ mejor desde que empecé terapia",
+        "subject": "yo",
+        "english": "I've been getting to know myself better since I started therapy."
+      },
+      {
+        "full": "Estás conociéndote con calma en este viaje",
+        "blanked": "Estás ____ con calma en este viaje",
+        "subject": "tú",
+        "english": "You're getting to know yourself at your own pace on this trip."
+      },
+      {
+        "full": "Estamos conociéndonos desde hace unos meses",
+        "blanked": "Estamos ____ desde hace unos meses",
+        "subject": "nosotros",
+        "english": "We've been getting to know each other for a few months."
+      },
+      {
+        "full": "Mi hermana está conociéndose mejor después de mudarse sola",
+        "blanked": "Mi hermana está ____ mejor después de mudarse sola",
+        "subject": "ella",
+        "english": "My sister is getting to know herself better after moving out on her own."
+      },
+      {
+        "full": "Ustedes siguen conociéndose en las reuniones del equipo",
+        "blanked": "Ustedes siguen ____ en las reuniones del equipo",
+        "subject": "Uds.",
+        "english": "You all are still getting to know each other at the team meetings."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he conocido mejor desde que empecé a escribir un diario",
+        "blanked": "Me he ____ mejor desde que empecé a escribir un diario",
+        "subject": "yo",
+        "english": "I've gotten to know myself better since I started keeping a journal."
+      },
+      {
+        "full": "Te has conocido en situaciones muy distintas",
+        "blanked": "Te has ____ en situaciones muy distintas",
+        "subject": "tú",
+        "english": "You've gotten to know yourself in very different situations."
+      },
+      {
+        "full": "Nos hemos conocido por medio de amigos en común",
+        "blanked": "Nos hemos ____ por medio de amigos en común",
+        "subject": "nosotros",
+        "english": "We've met through mutual friends."
+      },
+      {
+        "full": "Mi hermano se ha conocido mejor al vivir solo",
+        "blanked": "Mi hermano se ha ____ mejor al vivir solo",
+        "subject": "él",
+        "english": "My brother has gotten to know himself better by living alone."
+      },
+      {
+        "full": "Ustedes se han conocido en el trabajo",
+        "blanked": "Ustedes se han ____ en el trabajo",
+        "subject": "Uds.",
+        "english": "You all have met at work."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me conozco bastante bien después de tantos años",
+          "blanked": "____ bastante bien después de tantos años",
+          "subject": "yo",
+          "english": "I know myself pretty well after all these years."
+        },
+        {
+          "full": "¿Te conoces con tus nuevos compañeros de clase?",
+          "blanked": "¿____ con tus nuevos compañeros de clase?",
+          "subject": "tú",
+          "english": "Are you getting to know your new classmates?"
+        },
+        {
+          "full": "Mi prima se conoce muy bien y sabe poner límites",
+          "blanked": "Mi prima ____ muy bien y sabe poner límites",
+          "subject": "ella",
+          "english": "My cousin knows herself very well and knows how to set boundaries."
+        },
+        {
+          "full": "Nos conocemos desde la secundaria",
+          "blanked": "____ desde la secundaria",
+          "subject": "nosotros",
+          "english": "We've known each other since middle school."
+        },
+        {
+          "full": "¿Ustedes se conocen desde hace mucho?",
+          "blanked": "¿Ustedes ____ desde hace mucho?",
+          "subject": "Uds.",
+          "english": "Have you all known each other for a long time?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me conocí mejor durante el año que viví en Oaxaca",
+          "blanked": "____ mejor durante el año que viví en Oaxaca",
+          "subject": "yo",
+          "english": "I got to know myself better during the year I lived in Oaxaca."
+        },
+        {
+          "full": "¿Te conociste con tus vecinos en la posada?",
+          "blanked": "¿____ con tus vecinos en la posada?",
+          "subject": "tú",
+          "english": "Did you meet your neighbors at the posada?"
+        },
+        {
+          "full": "Mi hermano se conoció mejor después de cambiar de trabajo",
+          "blanked": "Mi hermano ____ mejor después de cambiar de trabajo",
+          "subject": "él",
+          "english": "My brother got to know himself better after changing jobs."
+        },
+        {
+          "full": "Nos conocimos en una fiesta de cumpleaños",
+          "blanked": "____ en una fiesta de cumpleaños",
+          "subject": "nosotros",
+          "english": "We met at a birthday party."
+        },
+        {
+          "full": "Ustedes se conocieron en la universidad",
+          "blanked": "Ustedes ____ en la universidad",
+          "subject": "Uds.",
+          "english": "You all met in college."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me conocía poco y me costaba decir que no",
+          "blanked": "De niña, ____ poco y me costaba decir que no",
+          "subject": "yo",
+          "english": "As a girl, I didn't know myself very well and had a hard time saying no."
+        },
+        {
+          "full": "Antes te conocías mejor y confiabas más en tus decisiones",
+          "blanked": "Antes ____ mejor y confiabas más en tus decisiones",
+          "subject": "tú",
+          "english": "You used to know yourself better and trust your decisions more."
+        },
+        {
+          "full": "Mi papá se conocía muy bien desde joven",
+          "blanked": "Mi papá ____ muy bien desde joven",
+          "subject": "él",
+          "english": "My dad knew himself very well from a young age."
+        },
+        {
+          "full": "Nos conocíamos de vista antes de trabajar juntos",
+          "blanked": "____ de vista antes de trabajar juntos",
+          "subject": "nosotros",
+          "english": "We knew each other by sight before working together."
+        },
+        {
+          "full": "Ustedes se conocían desde la primaria",
+          "blanked": "Ustedes ____ desde la primaria",
+          "subject": "Uds.",
+          "english": "You all had known each other since elementary school."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me conoceré mejor cuando viva por mi cuenta",
+          "blanked": "____ mejor cuando viva por mi cuenta",
+          "subject": "yo",
+          "english": "I'll get to know myself better when I live on my own."
+        },
+        {
+          "full": "¿Te conocerás con el equipo antes del torneo?",
+          "blanked": "¿____ con el equipo antes del torneo?",
+          "subject": "tú",
+          "english": "Will you meet the team before the tournament?"
+        },
+        {
+          "full": "Mi prima se conocerá mejor al probar cosas nuevas",
+          "blanked": "Mi prima ____ mejor al probar cosas nuevas",
+          "subject": "ella",
+          "english": "My cousin will get to know herself better by trying new things."
+        },
+        {
+          "full": "Nos conoceremos en persona el sábado",
+          "blanked": "____ en persona el sábado",
+          "subject": "nosotros",
+          "english": "We'll meet in person on Saturday."
+        },
+        {
+          "full": "Ustedes se conocerán en la capacitación de la próxima semana",
+          "blanked": "Ustedes ____ en la capacitación de la próxima semana",
+          "subject": "Uds.",
+          "english": "You all will meet at next week's training."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me conocería mejor si tuviera más tiempo para estar a solas",
+          "blanked": "____ mejor si tuviera más tiempo para estar a solas",
+          "subject": "yo",
+          "english": "I'd get to know myself better if I had more time alone."
+        },
+        {
+          "full": "¿Te conocerías con mis amigos si los invitara?",
+          "blanked": "¿____ con mis amigos si los invitara?",
+          "subject": "tú",
+          "english": "Would you meet my friends if I invited them?"
+        },
+        {
+          "full": "Mi hermano se conocería mejor si hablara más de lo que siente",
+          "blanked": "Mi hermano ____ mejor si hablara más de lo que siente",
+          "subject": "él",
+          "english": "My brother would get to know himself better if he talked more about what he feels."
+        },
+        {
+          "full": "Nos conoceríamos mejor si hiciéramos más cosas juntos",
+          "blanked": "____ mejor si hiciéramos más cosas juntos",
+          "subject": "nosotros",
+          "english": "We'd get to know each other better if we did more things together."
+        },
+        {
+          "full": "Ustedes se conocerían rápido en un viaje así",
+          "blanked": "Ustedes ____ rápido en un viaje así",
+          "subject": "Uds.",
+          "english": "You all would get to know each other quickly on a trip like that."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te conozcas mejor con el tiempo",
+          "blanked": "Espero que ____ mejor con el tiempo",
+          "subject": "tú",
+          "english": "I hope you get to know yourself better over time."
+        },
+        {
+          "full": "Es importante que nos conozcamos antes de empezar el proyecto",
+          "blanked": "Es importante que ____ antes de empezar el proyecto",
+          "subject": "nosotros",
+          "english": "It's important that we get to know each other before starting the project."
+        },
+        {
+          "full": "Mi terapeuta quiere que me conozca mejor",
+          "blanked": "Mi terapeuta quiere que ____ mejor",
+          "subject": "yo",
+          "english": "My therapist wants me to get to know myself better."
+        },
+        {
+          "full": "Quiero que él se conozca antes de tomar una decisión",
+          "blanked": "Quiero que él ____ antes de tomar una decisión",
+          "subject": "él",
+          "english": "I want him to get to know himself before making a decision."
+        },
+        {
+          "full": "Ojalá que ustedes se conozcan pronto",
+          "blanked": "Ojalá que ustedes ____ pronto",
+          "subject": "Uds.",
+          "english": "I hope you all meet soon."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me conociera mejor",
+          "blanked": "Mi mamá quería que ____ mejor",
+          "subject": "yo",
+          "english": "My mom wanted me to get to know myself better."
+        },
+        {
+          "full": "Si te conocieras más, confiarías en tus decisiones",
+          "blanked": "Si ____ más, confiarías en tus decisiones",
+          "subject": "tú",
+          "english": "If you knew yourself better, you'd trust your decisions."
+        },
+        {
+          "full": "Mi papá esperaba que su hermano se conociera mejor",
+          "blanked": "Mi papá esperaba que su hermano ____ mejor",
+          "subject": "él",
+          "english": "My dad hoped his brother would get to know himself better."
+        },
+        {
+          "full": "Nos recomendaron que nos conociéramos antes de asociarnos",
+          "blanked": "Nos recomendaron que ____ antes de asociarnos",
+          "subject": "nosotros",
+          "english": "They recommended that we get to know each other before becoming business partners."
+        },
+        {
+          "full": "La maestra quería que ustedes se conocieran antes del trabajo en equipo",
+          "blanked": "La maestra quería que ustedes ____ antes del trabajo en equipo",
+          "subject": "Uds.",
+          "english": "The teacher wanted you all to get to know each other before the group assignment."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "conociéndome",
+    "tú": "conociéndote",
+    "él": "conociéndose",
+    "nosotros": "conociéndonos",
+    "Uds.": "conociéndose"
+  }
+}

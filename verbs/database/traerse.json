@@ -1,0 +1,367 @@
+{
+  "infinitive": "traerse",
+  "english": [
+    "to bring along",
+    "to take away",
+    "to get or buy for oneself"
+  ],
+  "conjugations": {
+    "gerund": "trayendo",
+    "participle": "traído",
+    "indicative": {
+      "present": {
+        "yo": "me traigo",
+        "tú": "te traes",
+        "él": "se trae",
+        "nosotros": "nos traemos",
+        "Uds.": "se traen"
+      },
+      "preterite": {
+        "yo": "me traje",
+        "tú": "te trajiste",
+        "él": "se trajo",
+        "nosotros": "nos trajimos",
+        "Uds.": "se trajeron"
+      },
+      "imperfect": {
+        "yo": "me traía",
+        "tú": "te traías",
+        "él": "se traía",
+        "nosotros": "nos traíamos",
+        "Uds.": "se traían"
+      },
+      "future": {
+        "yo": "me traeré",
+        "tú": "te traerás",
+        "él": "se traerá",
+        "nosotros": "nos traeremos",
+        "Uds.": "se traerán"
+      },
+      "conditional": {
+        "yo": "me traería",
+        "tú": "te traerías",
+        "él": "se traería",
+        "nosotros": "nos traeríamos",
+        "Uds.": "se traerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me traiga",
+        "tú": "te traigas",
+        "él": "se traiga",
+        "nosotros": "nos traigamos",
+        "Uds.": "se traigan"
+      },
+      "imperfect": {
+        "yo": "me trajera",
+        "tú": "te trajeras",
+        "él": "se trajera",
+        "nosotros": "nos trajéramos",
+        "Uds.": "se trajeran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy trayéndome una chamarra por si refresca",
+        "blanked": "Estoy ____ una chamarra por si refresca",
+        "subject": "yo",
+        "english": "I'm bringing a jacket along in case it gets chilly."
+      },
+      {
+        "full": "Estás trayéndote tus cosas para quedarte el fin de semana",
+        "blanked": "Estás ____ tus cosas para quedarte el fin de semana",
+        "subject": "tú",
+        "english": "You're bringing your things along to stay for the weekend."
+      },
+      {
+        "full": "Mi hermana está trayéndose comida de la fonda",
+        "blanked": "Mi hermana está ____ comida de la fonda",
+        "subject": "ella",
+        "english": "My sister is bringing herself food from the little restaurant."
+      },
+      {
+        "full": "Estamos trayéndonos las sillas del patio",
+        "blanked": "Estamos ____ las sillas del patio",
+        "subject": "nosotros",
+        "english": "We're bringing the patio chairs in."
+      },
+      {
+        "full": "Ustedes están trayéndose a sus hijos a la reunión",
+        "blanked": "Ustedes están ____ a sus hijos a la reunión",
+        "subject": "Uds.",
+        "english": "You're bringing your kids along to the gathering."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he traído una torta para el camino",
+        "blanked": "Me he ____ una torta para el camino",
+        "subject": "yo",
+        "english": "I've brought myself a sandwich for the road."
+      },
+      {
+        "full": "¿Te has traído el cargador?",
+        "blanked": "¿Te has ____ el cargador?",
+        "subject": "tú",
+        "english": "Did you bring your charger?"
+      },
+      {
+        "full": "Ella se ha traído una cobija porque hace frío",
+        "blanked": "Ella se ha ____ una cobija porque hace frío",
+        "subject": "ella",
+        "english": "She brought a blanket along because it's cold."
+      },
+      {
+        "full": "Nos hemos traído unos recuerdos de Oaxaca",
+        "blanked": "Nos hemos ____ unos recuerdos de Oaxaca",
+        "subject": "nosotros",
+        "english": "We brought back some souvenirs from Oaxaca."
+      },
+      {
+        "full": "Ustedes se han traído a sus perros al rancho",
+        "blanked": "Ustedes se han ____ a sus perros al rancho",
+        "subject": "Uds.",
+        "english": "You brought your dogs along to the ranch."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me traigo un suéter por si baja la temperatura",
+          "blanked": "____ un suéter por si baja la temperatura",
+          "subject": "yo",
+          "english": "I bring a sweater along in case the temperature drops."
+        },
+        {
+          "full": "¿Te traes algo para compartir en la comida?",
+          "blanked": "¿____ algo para compartir en la comida?",
+          "subject": "tú",
+          "english": "Are you bringing something to share at the meal?"
+        },
+        {
+          "full": "Mi papá se trae café de Chiapas cada vez que viaja",
+          "blanked": "Mi papá ____ café de Chiapas cada vez que viaja",
+          "subject": "él",
+          "english": "My dad brings coffee from Chiapas back every time he travels."
+        },
+        {
+          "full": "Nos traemos agua para el camino",
+          "blanked": "____ agua para el camino",
+          "subject": "nosotros",
+          "english": "We bring water along for the trip."
+        },
+        {
+          "full": "¿Ustedes se traen a los niños al partido?",
+          "blanked": "¿Ustedes ____ a los niños al partido?",
+          "subject": "Uds.",
+          "english": "Are you bringing the kids to the game?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me traje una chamarra de la oficina",
+          "blanked": "Ayer ____ una chamarra de la oficina",
+          "subject": "yo",
+          "english": "I brought a jacket home from the office yesterday."
+        },
+        {
+          "full": "¿Te trajiste las llaves del coche?",
+          "blanked": "¿____ las llaves del coche?",
+          "subject": "tú",
+          "english": "Did you bring the car keys with you?"
+        },
+        {
+          "full": "Mi hermana se trajo unos tamales de la feria",
+          "blanked": "Mi hermana ____ unos tamales de la feria",
+          "subject": "ella",
+          "english": "My sister brought some tamales back from the fair."
+        },
+        {
+          "full": "Nos trajimos a la abuela para que pasara el domingo con nosotros",
+          "blanked": "____ a la abuela para que pasara el domingo con nosotros",
+          "subject": "nosotros",
+          "english": "We brought Grandma along so she could spend Sunday with us."
+        },
+        {
+          "full": "Los vecinos se trajeron sus propias sillas a la kermés",
+          "blanked": "Los vecinos ____ sus propias sillas a la kermés",
+          "subject": "ellos",
+          "english": "The neighbors brought their own chairs to the school fair."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, siempre me traía un juguete a la escuela",
+          "blanked": "De niño, siempre ____ un juguete a la escuela",
+          "subject": "yo",
+          "english": "When I was a kid, I always brought a toy to school."
+        },
+        {
+          "full": "Antes te traías el almuerzo de tu casa",
+          "blanked": "Antes ____ el almuerzo de tu casa",
+          "subject": "tú",
+          "english": "You used to bring your lunch from home."
+        },
+        {
+          "full": "Mi abuelo se traía pan dulce para el café",
+          "blanked": "Mi abuelo ____ pan dulce para el café",
+          "subject": "él",
+          "english": "My grandfather used to bring sweet bread for coffee."
+        },
+        {
+          "full": "Nos traíamos cobijas cuando íbamos a casa de mis tíos",
+          "blanked": "____ cobijas cuando íbamos a casa de mis tíos",
+          "subject": "nosotros",
+          "english": "We used to bring blankets when we went to my uncle's house."
+        },
+        {
+          "full": "Mis primas se traían sus trajes de baño a la alberca",
+          "blanked": "Mis primas ____ sus trajes de baño a la alberca",
+          "subject": "ellas",
+          "english": "My cousins used to bring their swimsuits to the pool."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me traeré algo de comer para el viaje",
+          "blanked": "Mañana ____ algo de comer para el viaje",
+          "subject": "yo",
+          "english": "Tomorrow I'll bring something to eat for the trip."
+        },
+        {
+          "full": "¿Te traerás la laptop a la reunión?",
+          "blanked": "¿____ la laptop a la reunión?",
+          "subject": "tú",
+          "english": "Will you bring your laptop to the meeting?"
+        },
+        {
+          "full": "Mi hermano se traerá su bicicleta cuando se mude",
+          "blanked": "Mi hermano ____ su bicicleta cuando se mude",
+          "subject": "él",
+          "english": "My brother will bring his bike when he moves."
+        },
+        {
+          "full": "Nos traeremos unos suéteres por si hace frío",
+          "blanked": "____ unos suéteres por si hace frío",
+          "subject": "nosotros",
+          "english": "We'll bring some sweaters in case it gets cold."
+        },
+        {
+          "full": "Ustedes se traerán a sus amigos a la carne asada",
+          "blanked": "Ustedes ____ a sus amigos a la carne asada",
+          "subject": "Uds.",
+          "english": "You'll bring your friends to the cookout."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me traería una torta si todavía estuviera abierta la tienda",
+          "blanked": "____ una torta si todavía estuviera abierta la tienda",
+          "subject": "yo",
+          "english": "I'd get myself a sandwich if the shop were still open."
+        },
+        {
+          "full": "¿Te traerías una chamarra para el paseo?",
+          "blanked": "¿____ una chamarra para el paseo?",
+          "subject": "tú",
+          "english": "Would you bring a jacket for the outing?"
+        },
+        {
+          "full": "Mi mamá se traería a mi tía si tuviera espacio en el coche",
+          "blanked": "Mi mamá ____ a mi tía si tuviera espacio en el coche",
+          "subject": "ella",
+          "english": "My mom would bring my aunt along if she had room in the car."
+        },
+        {
+          "full": "Nos traeríamos la mesa del patio si cupiera en la camioneta",
+          "blanked": "____ la mesa del patio si cupiera en la camioneta",
+          "subject": "nosotros",
+          "english": "We'd bring the patio table if it fit in the pickup."
+        },
+        {
+          "full": "Los muchachos se traerían sus guitarras a la fiesta",
+          "blanked": "Los muchachos ____ sus guitarras a la fiesta",
+          "subject": "ellos",
+          "english": "The guys would bring their guitars to the party."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te traigas una chamarra para la noche",
+          "blanked": "Espero que ____ una chamarra para la noche",
+          "subject": "tú",
+          "english": "I hope you bring a jacket for the evening."
+        },
+        {
+          "full": "Es mejor que nos traigamos agua para todos",
+          "blanked": "Es mejor que ____ agua para todos",
+          "subject": "nosotros",
+          "english": "We'd better bring water for everyone."
+        },
+        {
+          "full": "Mi mamá quiere que me traiga el recibo",
+          "blanked": "Mi mamá quiere que ____ el recibo",
+          "subject": "yo",
+          "english": "My mom wants me to bring the receipt."
+        },
+        {
+          "full": "El doctor prefiere que él se traiga sus estudios",
+          "blanked": "El doctor prefiere que él ____ sus estudios",
+          "subject": "él",
+          "english": "The doctor prefers that he bring his test results."
+        },
+        {
+          "full": "Les pedimos que se traigan una identificación",
+          "blanked": "Les pedimos que ____ una identificación",
+          "subject": "Uds.",
+          "english": "We asked you all to bring an ID."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me trajera los documentos",
+          "blanked": "Mi papá quería que ____ los documentos",
+          "subject": "yo",
+          "english": "My dad wanted me to bring the documents."
+        },
+        {
+          "full": "Si te trajeras una gorra, no te daría tanto el sol",
+          "blanked": "Si ____ una gorra, no te daría tanto el sol",
+          "subject": "tú",
+          "english": "If you brought a cap, the sun wouldn't beat down on you so much."
+        },
+        {
+          "full": "La maestra pidió que él se trajera su cuaderno",
+          "blanked": "La maestra pidió que él ____ su cuaderno",
+          "subject": "él",
+          "english": "The teacher asked him to bring his notebook."
+        },
+        {
+          "full": "Nos convenía que nos trajéramos comida de casa",
+          "blanked": "Nos convenía que ____ comida de casa",
+          "subject": "nosotros",
+          "english": "It worked better for us to bring food from home."
+        },
+        {
+          "full": "Les dijimos que se trajeran una cobija para el campamento",
+          "blanked": "Les dijimos que ____ una cobija para el campamento",
+          "subject": "Uds.",
+          "english": "We told you all to bring a blanket for the camping trip."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "trayéndome",
+    "tú": "trayéndote",
+    "él": "trayéndose",
+    "nosotros": "trayéndonos",
+    "Uds.": "trayéndose"
+  }
+}

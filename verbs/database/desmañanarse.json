@@ -1,0 +1,366 @@
+{
+  "infinitive": "desmañanarse",
+  "english": [
+    "to get up early",
+    "to rise early (often reluctantly or before one’s usual time)"
+  ],
+  "conjugations": {
+    "gerund": "desmañanando",
+    "participle": "desmañanado",
+    "indicative": {
+      "present": {
+        "yo": "me desmañano",
+        "tú": "te desmañanas",
+        "él": "se desmañana",
+        "nosotros": "nos desmañanamos",
+        "Uds.": "se desmañanan"
+      },
+      "preterite": {
+        "yo": "me desmañané",
+        "tú": "te desmañanaste",
+        "él": "se desmañanó",
+        "nosotros": "nos desmañanamos",
+        "Uds.": "se desmañanaron"
+      },
+      "imperfect": {
+        "yo": "me desmañanaba",
+        "tú": "te desmañanabas",
+        "él": "se desmañanaba",
+        "nosotros": "nos desmañanábamos",
+        "Uds.": "se desmañanaban"
+      },
+      "future": {
+        "yo": "me desmañanaré",
+        "tú": "te desmañanarás",
+        "él": "se desmañanará",
+        "nosotros": "nos desmañanaremos",
+        "Uds.": "se desmañanarán"
+      },
+      "conditional": {
+        "yo": "me desmañanaría",
+        "tú": "te desmañanarías",
+        "él": "se desmañanaría",
+        "nosotros": "nos desmañanaríamos",
+        "Uds.": "se desmañanarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desmañane",
+        "tú": "te desmañanes",
+        "él": "se desmañane",
+        "nosotros": "nos desmañanemos",
+        "Uds.": "se desmañanen"
+      },
+      "imperfect": {
+        "yo": "me desmañanara",
+        "tú": "te desmañanaras",
+        "él": "se desmañanara",
+        "nosotros": "nos desmañanáramos",
+        "Uds.": "se desmañanaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy desmañanándome toda la semana para alcanzar el camión",
+        "blanked": "Estoy ____ toda la semana para alcanzar el camión",
+        "subject": "yo",
+        "english": "I've been getting up early all week to catch the bus."
+      },
+      {
+        "full": "¿Estás desmañanándote para ir al mercado con tu mamá?",
+        "blanked": "¿Estás ____ para ir al mercado con tu mamá?",
+        "subject": "tú",
+        "english": "Are you getting up early to go to the market with your mom?"
+      },
+      {
+        "full": "Mi hermano sigue desmañanándose para entrenar antes del trabajo",
+        "blanked": "Mi hermano sigue ____ para entrenar antes del trabajo",
+        "subject": "él",
+        "english": "My brother keeps getting up early to train before work."
+      },
+      {
+        "full": "Estamos desmañanándonos para llegar temprano a la obra",
+        "blanked": "Estamos ____ para llegar temprano a la obra",
+        "subject": "nosotros",
+        "english": "We're getting up early to arrive at the job site on time."
+      },
+      {
+        "full": "Ustedes llevan varios días desmañanándose por la mudanza",
+        "blanked": "Ustedes llevan varios días ____ por la mudanza",
+        "subject": "Uds.",
+        "english": "You all have been getting up early for several days because of the move."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he desmañanado toda la semana por el trabajo",
+        "blanked": "Me he ____ toda la semana por el trabajo",
+        "subject": "yo",
+        "english": "I've gotten up early all week for work."
+      },
+      {
+        "full": "¿Te has desmañanado para llevar a los niños a la escuela?",
+        "blanked": "¿Te has ____ para llevar a los niños a la escuela?",
+        "subject": "tú",
+        "english": "Have you gotten up early to take the kids to school?"
+      },
+      {
+        "full": "Mi hermana se ha desmañanado para abrir la tienda",
+        "blanked": "Mi hermana se ha ____ para abrir la tienda",
+        "subject": "ella",
+        "english": "My sister has gotten up early to open the store."
+      },
+      {
+        "full": "Nos hemos desmañanado para apartar lugar en la fila",
+        "blanked": "Nos hemos ____ para apartar lugar en la fila",
+        "subject": "nosotros",
+        "english": "We've gotten up early to save our place in line."
+      },
+      {
+        "full": "Los vecinos se han desmañanado para ir al tianguis",
+        "blanked": "Los vecinos se han ____ para ir al tianguis",
+        "subject": "ellos",
+        "english": "The neighbors have gotten up early to go to the street market."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me desmañano cuando me toca abrir la cafetería",
+          "blanked": "____ cuando me toca abrir la cafetería",
+          "subject": "yo",
+          "english": "I get up early when it's my turn to open the café."
+        },
+        {
+          "full": "¿Te desmañanas para tomar el primer camión?",
+          "blanked": "¿____ para tomar el primer camión?",
+          "subject": "tú",
+          "english": "Do you get up early to catch the first bus?"
+        },
+        {
+          "full": "Mi papá se desmañana para ir a la central de abastos",
+          "blanked": "Mi papá ____ para ir a la central de abastos",
+          "subject": "él",
+          "english": "My dad gets up early to go to the wholesale market."
+        },
+        {
+          "full": "Nos desmañanamos cada domingo para desayunar barbacoa",
+          "blanked": "____ cada domingo para desayunar barbacoa",
+          "subject": "nosotros",
+          "english": "We get up early every Sunday to have barbacoa for breakfast."
+        },
+        {
+          "full": "¿Ustedes se desmañanan para alcanzar lugar en el estacionamiento?",
+          "blanked": "¿Ustedes ____ para alcanzar lugar en el estacionamiento?",
+          "subject": "Uds.",
+          "english": "Do you all get up early to find a parking spot?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me desmañané para hacer el trámite en el centro",
+          "blanked": "Ayer ____ para hacer el trámite en el centro",
+          "subject": "yo",
+          "english": "I got up early yesterday to take care of the paperwork downtown."
+        },
+        {
+          "full": "¿Te desmañanaste para comprar boletos?",
+          "blanked": "¿____ para comprar boletos?",
+          "subject": "tú",
+          "english": "Did you get up early to buy tickets?"
+        },
+        {
+          "full": "Mi tía se desmañanó para preparar el desayuno de todos",
+          "blanked": "Mi tía ____ para preparar el desayuno de todos",
+          "subject": "ella",
+          "english": "My aunt got up early to make breakfast for everyone."
+        },
+        {
+          "full": "Nos desmañanamos para salir rumbo a Puebla antes del tráfico",
+          "blanked": "____ para salir rumbo a Puebla antes del tráfico",
+          "subject": "nosotros",
+          "english": "We got up early to head to Puebla before traffic."
+        },
+        {
+          "full": "Los muchachos se desmañanaron para llegar a tiempo al partido",
+          "blanked": "Los muchachos ____ para llegar a tiempo al partido",
+          "subject": "ellos",
+          "english": "The guys got up early to make it to the game on time."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me desmañanaba para ayudar en el puesto de mi abuela",
+          "blanked": "De niña, ____ para ayudar en el puesto de mi abuela",
+          "subject": "yo",
+          "english": "When I was a girl, I used to get up early to help at my grandmother's stand."
+        },
+        {
+          "full": "Antes te desmañanabas para ir a correr al parque",
+          "blanked": "Antes ____ para ir a correr al parque",
+          "subject": "tú",
+          "english": "You used to get up early to go running in the park."
+        },
+        {
+          "full": "Mi abuelo se desmañanaba para regar las plantas antes del calor",
+          "blanked": "Mi abuelo ____ para regar las plantas antes del calor",
+          "subject": "él",
+          "english": "My grandfather used to get up early to water the plants before it got hot."
+        },
+        {
+          "full": "Nos desmañanábamos durante la temporada de cosecha",
+          "blanked": "____ durante la temporada de cosecha",
+          "subject": "nosotros",
+          "english": "We used to get up early during harvest season."
+        },
+        {
+          "full": "Mis primas se desmañanaban para tomar clases de natación",
+          "blanked": "Mis primas ____ para tomar clases de natación",
+          "subject": "ellas",
+          "english": "My cousins used to get up early to take swimming lessons."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me desmañanaré para llevar el coche al taller",
+          "blanked": "Mañana ____ para llevar el coche al taller",
+          "subject": "yo",
+          "english": "I'll get up early tomorrow to take the car to the shop."
+        },
+        {
+          "full": "¿Te desmañanarás para ver el desfile?",
+          "blanked": "¿____ para ver el desfile?",
+          "subject": "tú",
+          "english": "Will you get up early to watch the parade?"
+        },
+        {
+          "full": "Mi mamá se desmañanará para alcanzar ficha en la clínica",
+          "blanked": "Mi mamá ____ para alcanzar ficha en la clínica",
+          "subject": "ella",
+          "english": "My mom will get up early to get a number at the clinic."
+        },
+        {
+          "full": "Nos desmañanaremos para llegar a la playa antes de que se llene",
+          "blanked": "____ para llegar a la playa antes de que se llene",
+          "subject": "nosotros",
+          "english": "We'll get up early to reach the beach before it gets crowded."
+        },
+        {
+          "full": "Los vendedores se desmañanarán para montar sus puestos",
+          "blanked": "Los vendedores ____ para montar sus puestos",
+          "subject": "ellos",
+          "english": "The vendors will get up early to set up their stands."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me desmañanaría para acompañarte al aeropuerto",
+          "blanked": "____ para acompañarte al aeropuerto",
+          "subject": "yo",
+          "english": "I'd get up early to go with you to the airport."
+        },
+        {
+          "full": "¿Te desmañanarías para ir a la central conmigo?",
+          "blanked": "¿____ para ir a la central conmigo?",
+          "subject": "tú",
+          "english": "Would you get up early to go to the bus station with me?"
+        },
+        {
+          "full": "Mi hermano se desmañanaría si el vuelo saliera al amanecer",
+          "blanked": "Mi hermano ____ si el vuelo saliera al amanecer",
+          "subject": "él",
+          "english": "My brother would get up early if the flight left at dawn."
+        },
+        {
+          "full": "Nos desmañanaríamos para alcanzar boletos de primera fila",
+          "blanked": "____ para alcanzar boletos de primera fila",
+          "subject": "nosotros",
+          "english": "We'd get up early to get front-row tickets."
+        },
+        {
+          "full": "Mis papás se desmañanarían para visitarnos el domingo",
+          "blanked": "Mis papás ____ para visitarnos el domingo",
+          "subject": "ellos",
+          "english": "My parents would get up early to visit us on Sunday."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te desmañanes para llegar a tiempo a la cita",
+          "blanked": "Espero que ____ para llegar a tiempo a la cita",
+          "subject": "tú",
+          "english": "I hope you get up early to make it to the appointment on time."
+        },
+        {
+          "full": "Mi mamá quiere que me desmañane para ayudarle con el desayuno",
+          "blanked": "Mi mamá quiere que ____ para ayudarle con el desayuno",
+          "subject": "yo",
+          "english": "My mom wants me to get up early to help her with breakfast."
+        },
+        {
+          "full": "Es mejor que se desmañane y salga antes del tráfico",
+          "blanked": "Es mejor que ____ y salga antes del tráfico",
+          "subject": "él",
+          "english": "It's better for him to get up early and leave before traffic."
+        },
+        {
+          "full": "El jefe pide que nos desmañanemos para llegar antes de que abran",
+          "blanked": "El jefe pide que ____ para llegar antes de que abran",
+          "subject": "nosotros",
+          "english": "The boss asks us to get up early so we arrive before they open."
+        },
+        {
+          "full": "Ojalá que ustedes se desmañanen para alcanzar lugar en la fila",
+          "blanked": "Ojalá que ustedes ____ para alcanzar lugar en la fila",
+          "subject": "Uds.",
+          "english": "I hope you all get up early to get a place in line."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Quería que me desmañanara para ayudar en la cocina",
+          "blanked": "Quería que ____ para ayudar en la cocina",
+          "subject": "yo",
+          "english": "She wanted me to get up early to help in the kitchen."
+        },
+        {
+          "full": "Si te desmañanaras, alcanzarías el primer camión",
+          "blanked": "Si ____, alcanzarías el primer camión",
+          "subject": "tú",
+          "english": "If you got up early, you'd catch the first bus."
+        },
+        {
+          "full": "Mi papá prefería que se desmañanara para evitar el tráfico",
+          "blanked": "Mi papá prefería que ____ para evitar el tráfico",
+          "subject": "él",
+          "english": "My dad preferred that he get up early to avoid traffic."
+        },
+        {
+          "full": "Nos pidieron que nos desmañanáramos para salir antes del amanecer",
+          "blanked": "Nos pidieron que ____ para salir antes del amanecer",
+          "subject": "nosotros",
+          "english": "They asked us to get up early so we could leave before dawn."
+        },
+        {
+          "full": "La maestra quería que ustedes se desmañanaran para llegar temprano al festival",
+          "blanked": "La maestra quería que ustedes ____ para llegar temprano al festival",
+          "subject": "Uds.",
+          "english": "The teacher wanted you all to get up early to arrive at the festival on time."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desmañanándome",
+    "tú": "desmañanándote",
+    "él": "desmañanándose",
+    "nosotros": "desmañanándonos",
+    "Uds.": "desmañanándose"
+  }
+}

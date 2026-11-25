@@ -1,0 +1,360 @@
+{
+  "infinitive": "mirar",
+  "english": [
+    "to look at",
+    "to watch",
+    "to see",
+    "to check"
+  ],
+  "conjugations": {
+    "gerund": "mirando",
+    "participle": "mirado",
+    "indicative": {
+      "present": {
+        "yo": "miro",
+        "tú": "miras",
+        "él": "mira",
+        "nosotros": "miramos",
+        "Uds.": "miran"
+      },
+      "preterite": {
+        "yo": "miré",
+        "tú": "miraste",
+        "él": "miró",
+        "nosotros": "miramos",
+        "Uds.": "miraron"
+      },
+      "imperfect": {
+        "yo": "miraba",
+        "tú": "mirabas",
+        "él": "miraba",
+        "nosotros": "mirábamos",
+        "Uds.": "miraban"
+      },
+      "future": {
+        "yo": "miraré",
+        "tú": "mirarás",
+        "él": "mirará",
+        "nosotros": "miraremos",
+        "Uds.": "mirarán"
+      },
+      "conditional": {
+        "yo": "miraría",
+        "tú": "mirarías",
+        "él": "miraría",
+        "nosotros": "miraríamos",
+        "Uds.": "mirarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "mire",
+        "tú": "mires",
+        "él": "mire",
+        "nosotros": "miremos",
+        "Uds.": "miren"
+      },
+      "imperfect": {
+        "yo": "mirara",
+        "tú": "miraras",
+        "él": "mirara",
+        "nosotros": "miráramos",
+        "Uds.": "miraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy mirando el partido con mi papá",
+        "blanked": "Estoy ____ el partido con mi papá",
+        "subject": "yo",
+        "english": "I'm watching the game with my dad."
+      },
+      {
+        "full": "¿Estás mirando lo que te mandé por WhatsApp?",
+        "blanked": "¿Estás ____ lo que te mandé por WhatsApp?",
+        "subject": "tú",
+        "english": "Are you looking at what I sent you on WhatsApp?"
+      },
+      {
+        "full": "Estamos mirando casas cerca del trabajo",
+        "blanked": "Estamos ____ casas cerca del trabajo",
+        "subject": "nosotros",
+        "english": "We're looking at houses near work."
+      },
+      {
+        "full": "Mi hermana sigue mirando videos de recetas",
+        "blanked": "Mi hermana sigue ____ videos de recetas",
+        "subject": "ella",
+        "english": "My sister keeps watching recipe videos."
+      },
+      {
+        "full": "Los niños están mirando los fuegos artificiales desde la azotea",
+        "blanked": "Los niños están ____ los fuegos artificiales desde la azotea",
+        "subject": "ellos",
+        "english": "The kids are watching the fireworks from the rooftop."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he mirado el recibo y sí está bien",
+        "blanked": "Ya he ____ el recibo y sí está bien",
+        "subject": "yo",
+        "english": "I've checked the receipt, and it's fine."
+      },
+      {
+        "full": "Espero que hayas mirado bien antes de cruzar",
+        "blanked": "Espero que hayas ____ bien antes de cruzar",
+        "subject": "tú",
+        "english": "I hope you looked carefully before crossing."
+      },
+      {
+        "full": "Hemos mirado varias opciones para el viaje",
+        "blanked": "Hemos ____ varias opciones para el viaje",
+        "subject": "nosotros",
+        "english": "We've looked at several options for the trip."
+      },
+      {
+        "full": "Mi tía ya había mirado el menú cuando llegamos",
+        "blanked": "Mi tía ya había ____ el menú cuando llegamos",
+        "subject": "ella",
+        "english": "My aunt had already looked at the menu when we arrived."
+      },
+      {
+        "full": "¿Ya han mirado el mapa para llegar al centro?",
+        "blanked": "¿Ya han ____ el mapa para llegar al centro?",
+        "subject": "Uds.",
+        "english": "Have you all looked at the map to get downtown?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Miro las noticias mientras desayuno",
+          "blanked": "____ las noticias mientras desayuno",
+          "subject": "yo",
+          "english": "I watch the news while I eat breakfast."
+        },
+        {
+          "full": "¿Miras la hora en tu celular?",
+          "blanked": "¿____ la hora en tu celular?",
+          "subject": "tú",
+          "english": "Do you check the time on your phone?"
+        },
+        {
+          "full": "Mi abuelo mira los partidos de futbol los domingos",
+          "blanked": "Mi abuelo ____ los partidos de futbol los domingos",
+          "subject": "él",
+          "english": "My grandpa watches soccer games on Sundays."
+        },
+        {
+          "full": "Miramos los puestos del mercado antes de comprar",
+          "blanked": "____ los puestos del mercado antes de comprar",
+          "subject": "nosotros",
+          "english": "We look at the market stalls before buying anything."
+        },
+        {
+          "full": "¿Ustedes miran la cartelera antes de escoger una película?",
+          "blanked": "¿Ustedes ____ la cartelera antes de escoger una película?",
+          "subject": "Uds.",
+          "english": "Do you all check the movie listings before choosing a movie?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer miré una película mexicana en casa",
+          "blanked": "Ayer ____ una película mexicana en casa",
+          "subject": "yo",
+          "english": "I watched a Mexican movie at home yesterday."
+        },
+        {
+          "full": "¿Miraste el mensaje que te mandé?",
+          "blanked": "¿____ el mensaje que te mandé?",
+          "subject": "tú",
+          "english": "Did you look at the message I sent you?"
+        },
+        {
+          "full": "Mi mamá miró los precios antes de pagar",
+          "blanked": "Mi mamá ____ los precios antes de pagar",
+          "subject": "ella",
+          "english": "My mom checked the prices before paying."
+        },
+        {
+          "full": "El sábado miramos el partido en casa de mis primos",
+          "blanked": "El sábado ____ el partido en casa de mis primos",
+          "subject": "nosotros",
+          "english": "On Saturday we watched the game at my cousins' house."
+        },
+        {
+          "full": "Los turistas miraron el mapa y siguieron caminando",
+          "blanked": "Los turistas ____ el mapa y siguieron caminando",
+          "subject": "ellos",
+          "english": "The tourists looked at the map and kept walking."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, miraba caricaturas después de la escuela",
+          "blanked": "De niña, ____ caricaturas después de la escuela",
+          "subject": "yo",
+          "english": "When I was a girl, I used to watch cartoons after school."
+        },
+        {
+          "full": "Antes mirabas por la ventana cuando llovía",
+          "blanked": "Antes ____ por la ventana cuando llovía",
+          "subject": "tú",
+          "english": "You used to look out the window when it rained."
+        },
+        {
+          "full": "Mi papá miraba el noticiero todas las noches",
+          "blanked": "Mi papá ____ el noticiero todas las noches",
+          "subject": "él",
+          "english": "My dad used to watch the news every night."
+        },
+        {
+          "full": "De chicos, mirábamos los aviones desde el parque",
+          "blanked": "De chicos, ____ los aviones desde el parque",
+          "subject": "nosotros",
+          "english": "When we were kids, we used to watch the planes from the park."
+        },
+        {
+          "full": "Mis primas miraban tiendas en el centro cada sábado",
+          "blanked": "Mis primas ____ tiendas en el centro cada sábado",
+          "subject": "ellas",
+          "english": "My cousins used to browse the shops downtown every Saturday."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana miraré los resultados en internet",
+          "blanked": "Mañana ____ los resultados en internet",
+          "subject": "yo",
+          "english": "I'll check the results online tomorrow."
+        },
+        {
+          "full": "¿Mirarás el partido con nosotros esta noche?",
+          "blanked": "¿____ el partido con nosotros esta noche?",
+          "subject": "tú",
+          "english": "Will you watch the game with us tonight?"
+        },
+        {
+          "full": "Mi hermano mirará el departamento después del trabajo",
+          "blanked": "Mi hermano ____ el departamento después del trabajo",
+          "subject": "él",
+          "english": "My brother will look at the apartment after work."
+        },
+        {
+          "full": "El domingo miraremos el desfile desde el balcón",
+          "blanked": "El domingo ____ el desfile desde el balcón",
+          "subject": "nosotros",
+          "english": "We'll watch the parade from the balcony on Sunday."
+        },
+        {
+          "full": "¿Ustedes mirarán la transmisión en vivo?",
+          "blanked": "¿Ustedes ____ la transmisión en vivo?",
+          "subject": "Uds.",
+          "english": "Will you all watch the livestream?"
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo miraría esa serie si tuviera tiempo",
+          "blanked": "Yo ____ esa serie si tuviera tiempo",
+          "subject": "yo",
+          "english": "I'd watch that show if I had time."
+        },
+        {
+          "full": "¿Mirarías el departamento conmigo antes de decidir?",
+          "blanked": "¿____ el departamento conmigo antes de decidir?",
+          "subject": "tú",
+          "english": "Would you look at the apartment with me before deciding?"
+        },
+        {
+          "full": "Mi abuela miraría las fotos con gusto",
+          "blanked": "Mi abuela ____ las fotos con gusto",
+          "subject": "ella",
+          "english": "My grandma would gladly look at the photos."
+        },
+        {
+          "full": "Nosotros miraríamos el partido en el estadio si encontráramos boletos",
+          "blanked": "Nosotros ____ el partido en el estadio si encontráramos boletos",
+          "subject": "nosotros",
+          "english": "We'd watch the game at the stadium if we found tickets."
+        },
+        {
+          "full": "Mis amigos mirarían otras opciones antes de comprar",
+          "blanked": "Mis amigos ____ otras opciones antes de comprar",
+          "subject": "ellos",
+          "english": "My friends would look at other options before buying."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que mires el camino mientras manejo",
+          "blanked": "Espero que ____ el camino mientras manejo",
+          "subject": "tú",
+          "english": "I hope you watch the road while I drive."
+        },
+        {
+          "full": "Es importante que miremos bien antes de cruzar",
+          "blanked": "Es importante que ____ bien antes de cruzar",
+          "subject": "nosotros",
+          "english": "It's important that we look carefully before crossing."
+        },
+        {
+          "full": "Mi mamá quiere que mire el precio antes de comprarlo",
+          "blanked": "Mi mamá quiere que ____ el precio antes de comprarlo",
+          "subject": "yo",
+          "english": "My mom wants me to check the price before buying it."
+        },
+        {
+          "full": "Ojalá que mi tío mire el partido con nosotros",
+          "blanked": "Ojalá que mi tío ____ el partido con nosotros",
+          "subject": "él",
+          "english": "I hope my uncle watches the game with us."
+        },
+        {
+          "full": "Les recomiendo que miren la entrada por el otro lado",
+          "blanked": "Les recomiendo que ____ la entrada por el otro lado",
+          "subject": "Uds.",
+          "english": "I recommend that you all check the entrance on the other side."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que mirara las instrucciones primero",
+          "blanked": "Mi papá quería que ____ las instrucciones primero",
+          "subject": "yo",
+          "english": "My dad wanted me to look at the instructions first."
+        },
+        {
+          "full": "Si miráramos el mapa, no nos perderíamos",
+          "blanked": "Si ____ el mapa, no nos perderíamos",
+          "subject": "nosotros",
+          "english": "If we looked at the map, we wouldn't get lost."
+        },
+        {
+          "full": "Te pedí que miraras la hora antes de salir",
+          "blanked": "Te pedí que ____ la hora antes de salir",
+          "subject": "tú",
+          "english": "I asked you to check the time before leaving."
+        },
+        {
+          "full": "Mi tía prefería que su hijo mirara a los dos lados antes de cruzar",
+          "blanked": "Mi tía prefería que su hijo ____ a los dos lados antes de cruzar",
+          "subject": "él",
+          "english": "My aunt preferred that her son look both ways before crossing."
+        },
+        {
+          "full": "Les dije que miraran el video antes de la junta",
+          "blanked": "Les dije que ____ el video antes de la junta",
+          "subject": "Uds.",
+          "english": "I told you all to watch the video before the meeting."
+        }
+      ]
+    }
+  }
+}

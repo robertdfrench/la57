@@ -1,0 +1,367 @@
+{
+  "infinitive": "querellarse",
+  "english": [
+    "to file a legal complaint",
+    "to sue",
+    "to lodge a complaint (formal/legal)"
+  ],
+  "conjugations": {
+    "gerund": "querellando",
+    "participle": "querellado",
+    "indicative": {
+      "present": {
+        "yo": "me querello",
+        "tú": "te querellas",
+        "él": "se querella",
+        "nosotros": "nos querellamos",
+        "Uds.": "se querellan"
+      },
+      "preterite": {
+        "yo": "me querellé",
+        "tú": "te querellaste",
+        "él": "se querelló",
+        "nosotros": "nos querellamos",
+        "Uds.": "se querellaron"
+      },
+      "imperfect": {
+        "yo": "me querellaba",
+        "tú": "te querellabas",
+        "él": "se querellaba",
+        "nosotros": "nos querellábamos",
+        "Uds.": "se querellaban"
+      },
+      "future": {
+        "yo": "me querellaré",
+        "tú": "te querellarás",
+        "él": "se querellará",
+        "nosotros": "nos querellaremos",
+        "Uds.": "se querellarán"
+      },
+      "conditional": {
+        "yo": "me querellaría",
+        "tú": "te querellarías",
+        "él": "se querellaría",
+        "nosotros": "nos querellaríamos",
+        "Uds.": "se querellarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me querelle",
+        "tú": "te querelles",
+        "él": "se querelle",
+        "nosotros": "nos querellemos",
+        "Uds.": "se querellen"
+      },
+      "imperfect": {
+        "yo": "me querellara",
+        "tú": "te querellaras",
+        "él": "se querellara",
+        "nosotros": "nos querelláramos",
+        "Uds.": "se querellaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy querellándome contra la empresa por incumplimiento de contrato.",
+        "blanked": "Estoy ____ contra la empresa por incumplimiento de contrato.",
+        "subject": "yo",
+        "english": "I'm filing a complaint against the company for breach of contract."
+      },
+      {
+        "full": "Estás querellándote contra tu vecino por daños a tu propiedad.",
+        "blanked": "Estás ____ contra tu vecino por daños a tu propiedad.",
+        "subject": "tú",
+        "english": "You're suing your neighbor for damage to your property."
+      },
+      {
+        "full": "El periodista está querellándose contra el funcionario por difamación.",
+        "blanked": "El periodista está ____ contra el funcionario por difamación.",
+        "subject": "él",
+        "english": "The journalist is filing a defamation suit against the official."
+      },
+      {
+        "full": "Estamos querellándonos contra la constructora por los daños en el edificio.",
+        "blanked": "Estamos ____ contra la constructora por los daños en el edificio.",
+        "subject": "nosotros",
+        "english": "We're suing the construction company over the damage to the building."
+      },
+      {
+        "full": "Ustedes están querellándose contra el proveedor por fraude.",
+        "blanked": "Ustedes están ____ contra el proveedor por fraude.",
+        "subject": "Uds.",
+        "english": "You all are filing a complaint against the supplier for fraud."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he querellado ante la fiscalía por las amenazas.",
+        "blanked": "Me he ____ ante la fiscalía por las amenazas.",
+        "subject": "yo",
+        "english": "I've filed a complaint with the prosecutor's office over the threats."
+      },
+      {
+        "full": "Espero que ya te hayas querellado contra el arrendador.",
+        "blanked": "Espero que ya te hayas ____ contra el arrendador.",
+        "subject": "tú",
+        "english": "I hope you've already filed a complaint against the landlord."
+      },
+      {
+        "full": "Él se ha querellado contra el alcalde por abuso de autoridad.",
+        "blanked": "Él se ha ____ contra el alcalde por abuso de autoridad.",
+        "subject": "él",
+        "english": "He has filed a complaint against the mayor for abuse of authority."
+      },
+      {
+        "full": "Nos hemos querellado contra la compañía por el incumplimiento.",
+        "blanked": "Nos hemos ____ contra la compañía por el incumplimiento.",
+        "subject": "nosotros",
+        "english": "We've sued the company for breach of contract."
+      },
+      {
+        "full": "¿Ustedes se han querellado por el uso indebido de sus datos?",
+        "blanked": "¿Ustedes se han ____ por el uso indebido de sus datos?",
+        "subject": "Uds.",
+        "english": "Have you all filed a complaint over the improper use of your data?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me querello contra la empresa porque no respetó el acuerdo.",
+          "blanked": "____ contra la empresa porque no respetó el acuerdo.",
+          "subject": "yo",
+          "english": "I file a complaint against the company because it didn't honor the agreement."
+        },
+        {
+          "full": "¿Te querellas contra el vecino por el ruido?",
+          "blanked": "¿____ contra el vecino por el ruido?",
+          "subject": "tú",
+          "english": "Are you filing a complaint against the neighbor over the noise?"
+        },
+        {
+          "full": "La funcionaria se querella contra el periódico por difamación.",
+          "blanked": "La funcionaria ____ contra el periódico por difamación.",
+          "subject": "ella",
+          "english": "The official is suing the newspaper for defamation."
+        },
+        {
+          "full": "Nos querellamos contra la inmobiliaria por ocultar daños en la casa.",
+          "blanked": "____ contra la inmobiliaria por ocultar daños en la casa.",
+          "subject": "nosotros",
+          "english": "We file a complaint against the real estate agency for hiding damage to the house."
+        },
+        {
+          "full": "Ustedes se querellan contra el proveedor por cobrarles de más.",
+          "blanked": "Ustedes ____ contra el proveedor por cobrarles de más.",
+          "subject": "Uds.",
+          "english": "You all are filing a complaint against the supplier for overcharging you."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me querellé contra mi expareja por las amenazas que recibí.",
+          "blanked": "____ contra mi expareja por las amenazas que recibí.",
+          "subject": "yo",
+          "english": "I filed a complaint against my ex-partner over the threats I received."
+        },
+        {
+          "full": "¿Te querellaste contra la empresa después de que te despidieron?",
+          "blanked": "¿____ contra la empresa después de que te despidieron?",
+          "subject": "tú",
+          "english": "Did you sue the company after they fired you?"
+        },
+        {
+          "full": "El músico se querelló contra el productor por incumplimiento de contrato.",
+          "blanked": "El músico ____ contra el productor por incumplimiento de contrato.",
+          "subject": "él",
+          "english": "The musician filed a complaint against the producer for breach of contract."
+        },
+        {
+          "full": "Nos querellamos contra el hospital por negligencia.",
+          "blanked": "____ contra el hospital por negligencia.",
+          "subject": "nosotros",
+          "english": "We filed a complaint against the hospital for negligence."
+        },
+        {
+          "full": "Ustedes se querellaron contra el funcionario por abuso de autoridad.",
+          "blanked": "Ustedes ____ contra el funcionario por abuso de autoridad.",
+          "subject": "Uds.",
+          "english": "You all filed a complaint against the official for abuse of authority."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me querellaba contra quienes publicaban rumores sobre mí.",
+          "blanked": "De joven, ____ contra quienes publicaban rumores sobre mí.",
+          "subject": "yo",
+          "english": "When I was young, I used to sue people who published rumors about me."
+        },
+        {
+          "full": "Antes te querellabas contra cualquier medio que te criticara.",
+          "blanked": "Antes ____ contra cualquier medio que te criticara.",
+          "subject": "tú",
+          "english": "You used to file complaints against any media outlet that criticized you."
+        },
+        {
+          "full": "El empresario se querellaba contra sus competidores por difamación.",
+          "blanked": "El empresario ____ contra sus competidores por difamación.",
+          "subject": "él",
+          "english": "The businessman used to sue his competitors for defamation."
+        },
+        {
+          "full": "Nos querellábamos contra la compañía cada vez que incumplía el contrato.",
+          "blanked": "____ contra la compañía cada vez que incumplía el contrato.",
+          "subject": "nosotros",
+          "english": "We used to file a complaint against the company whenever it breached the contract."
+        },
+        {
+          "full": "Los vecinos se querellaban contra la constructora por el ruido y los daños.",
+          "blanked": "Los vecinos ____ contra la constructora por el ruido y los daños.",
+          "subject": "ellos",
+          "english": "The neighbors used to sue the construction company over the noise and damage."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me querellaré contra el banco si no corrige el cargo.",
+          "blanked": "____ contra el banco si no corrige el cargo.",
+          "subject": "yo",
+          "english": "I'll file a complaint against the bank if it doesn't correct the charge."
+        },
+        {
+          "full": "¿Te querellarás contra el arrendador por no devolverte el depósito?",
+          "blanked": "¿____ contra el arrendador por no devolverte el depósito?",
+          "subject": "tú",
+          "english": "Will you sue the landlord for not returning your deposit?"
+        },
+        {
+          "full": "La asociación se querellará contra la empresa por contaminación.",
+          "blanked": "La asociación ____ contra la empresa por contaminación.",
+          "subject": "ella",
+          "english": "The association will file a complaint against the company over pollution."
+        },
+        {
+          "full": "Nos querellaremos contra la aseguradora si rechaza el reclamo sin motivo.",
+          "blanked": "____ contra la aseguradora si rechaza el reclamo sin motivo.",
+          "subject": "nosotros",
+          "english": "We'll sue the insurance company if it denies the claim without a reason."
+        },
+        {
+          "full": "Ustedes se querellarán contra el contratista si no repara los daños.",
+          "blanked": "Ustedes ____ contra el contratista si no repara los daños.",
+          "subject": "Uds.",
+          "english": "You all will sue the contractor if he doesn't repair the damage."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me querellaría contra la empresa si tuviera pruebas suficientes.",
+          "blanked": "____ contra la empresa si tuviera pruebas suficientes.",
+          "subject": "yo",
+          "english": "I'd sue the company if I had enough evidence."
+        },
+        {
+          "full": "¿Te querellarías contra tu socio por quedarse con el dinero?",
+          "blanked": "¿____ contra tu socio por quedarse con el dinero?",
+          "subject": "tú",
+          "english": "Would you file a complaint against your partner for keeping the money?"
+        },
+        {
+          "full": "El artista se querellaría contra la revista si publicara información falsa.",
+          "blanked": "El artista ____ contra la revista si publicara información falsa.",
+          "subject": "él",
+          "english": "The artist would sue the magazine if it published false information."
+        },
+        {
+          "full": "Nos querellaríamos contra el municipio si ignorara las denuncias.",
+          "blanked": "____ contra el municipio si ignorara las denuncias.",
+          "subject": "nosotros",
+          "english": "We would file a complaint against the municipality if it ignored the complaints."
+        },
+        {
+          "full": "Los clientes se querellarían contra la financiera si les cobrara comisiones indebidas.",
+          "blanked": "Los clientes ____ contra la financiera si les cobrara comisiones indebidas.",
+          "subject": "ellos",
+          "english": "The customers would sue the finance company if it charged them improper fees."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Quiero que me querelle contra la empresa con asesoría legal.",
+          "blanked": "Quiero que ____ contra la empresa con asesoría legal.",
+          "subject": "yo",
+          "english": "I want to file a complaint against the company with legal counsel."
+        },
+        {
+          "full": "Es importante que te querelles ante la autoridad competente.",
+          "blanked": "Es importante que ____ ante la autoridad competente.",
+          "subject": "tú",
+          "english": "It's important that you file a complaint with the proper authority."
+        },
+        {
+          "full": "La abogada recomienda que él se querelle contra su antiguo patrón.",
+          "blanked": "La abogada recomienda que él ____ contra su antiguo patrón.",
+          "subject": "él",
+          "english": "The lawyer recommends that he sue his former employer."
+        },
+        {
+          "full": "Es mejor que nos querellemos cuanto antes para proteger nuestros derechos.",
+          "blanked": "Es mejor que ____ cuanto antes para proteger nuestros derechos.",
+          "subject": "nosotros",
+          "english": "We'd better file a complaint as soon as possible to protect our rights."
+        },
+        {
+          "full": "La asesora sugiere que ustedes se querellen contra el proveedor.",
+          "blanked": "La asesora sugiere que ustedes ____ contra el proveedor.",
+          "subject": "Uds.",
+          "english": "The adviser suggests that you all file a complaint against the supplier."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abogado quería que me querellara antes de que venciera el plazo.",
+          "blanked": "Mi abogado quería que ____ antes de que venciera el plazo.",
+          "subject": "yo",
+          "english": "My lawyer wanted me to file a complaint before the deadline expired."
+        },
+        {
+          "full": "Tu familia esperaba que te querellaras contra el responsable.",
+          "blanked": "Tu familia esperaba que ____ contra el responsable.",
+          "subject": "tú",
+          "english": "Your family hoped that you would file a complaint against the person responsible."
+        },
+        {
+          "full": "La jueza pidió que el testigo se querellara formalmente.",
+          "blanked": "La jueza pidió que el testigo ____ formalmente.",
+          "subject": "él",
+          "english": "The judge asked the witness to file a formal complaint."
+        },
+        {
+          "full": "Nos sugirieron que nos querelláramos contra la empresa por los daños.",
+          "blanked": "Nos sugirieron que ____ contra la empresa por los daños.",
+          "subject": "nosotros",
+          "english": "They suggested that we file a complaint against the company for the damage."
+        },
+        {
+          "full": "El abogado insistió en que ustedes se querellaran dentro del plazo legal.",
+          "blanked": "El abogado insistió en que ustedes ____ dentro del plazo legal.",
+          "subject": "Uds.",
+          "english": "The lawyer insisted that you all file a complaint within the legal deadline."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "querellándome",
+    "tú": "querellándote",
+    "él": "querellándose",
+    "nosotros": "querellándonos",
+    "Uds.": "querellándose"
+  }
+}

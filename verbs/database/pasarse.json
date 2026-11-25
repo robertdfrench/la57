@@ -1,0 +1,368 @@
+{
+  "infinitive": "pasarse",
+  "english": [
+    "to go overboard",
+    "to overdo it",
+    "to have a good time",
+    "to pass by"
+  ],
+  "conjugations": {
+    "gerund": "pasando",
+    "participle": "pasado",
+    "indicative": {
+      "present": {
+        "yo": "me paso",
+        "tú": "te pasas",
+        "él": "se pasa",
+        "nosotros": "nos pasamos",
+        "Uds.": "se pasan"
+      },
+      "preterite": {
+        "yo": "me pasé",
+        "tú": "te pasaste",
+        "él": "se pasó",
+        "nosotros": "nos pasamos",
+        "Uds.": "se pasaron"
+      },
+      "imperfect": {
+        "yo": "me pasaba",
+        "tú": "te pasabas",
+        "él": "se pasaba",
+        "nosotros": "nos pasábamos",
+        "Uds.": "se pasaban"
+      },
+      "future": {
+        "yo": "me pasaré",
+        "tú": "te pasarás",
+        "él": "se pasará",
+        "nosotros": "nos pasaremos",
+        "Uds.": "se pasarán"
+      },
+      "conditional": {
+        "yo": "me pasaría",
+        "tú": "te pasarías",
+        "él": "se pasaría",
+        "nosotros": "nos pasaríamos",
+        "Uds.": "se pasarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pase",
+        "tú": "te pases",
+        "él": "se pase",
+        "nosotros": "nos pasemos",
+        "Uds.": "se pasen"
+      },
+      "imperfect": {
+        "yo": "me pasara",
+        "tú": "te pasaras",
+        "él": "se pasara",
+        "nosotros": "nos pasáramos",
+        "Uds.": "se pasaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy pasándome con la salsa porque está buenísima",
+        "blanked": "Estoy ____ con la salsa porque está buenísima",
+        "subject": "yo",
+        "english": "I'm going overboard with the salsa because it's so good."
+      },
+      {
+        "full": "Estás pasándote de sal con la sopa",
+        "blanked": "Estás ____ de sal con la sopa",
+        "subject": "tú",
+        "english": "You're putting way too much salt in the soup."
+      },
+      {
+        "full": "Mi hermano está pasándose con las bromas",
+        "blanked": "Mi hermano está ____ con las bromas",
+        "subject": "él",
+        "english": "My brother is taking the jokes too far."
+      },
+      {
+        "full": "Estamos pasándonos de copas en la fiesta",
+        "blanked": "Estamos ____ de copas en la fiesta",
+        "subject": "nosotros",
+        "english": "We're overdoing it with the drinks at the party."
+      },
+      {
+        "full": "Ustedes están pasándose con el ruido",
+        "blanked": "Ustedes están ____ con el ruido",
+        "subject": "Uds.",
+        "english": "You all are making way too much noise."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he pasado de la raya con ese comentario",
+        "blanked": "Me he ____ de la raya con ese comentario",
+        "subject": "yo",
+        "english": "I've gone too far with that comment."
+      },
+      {
+        "full": "Ojalá que ya te hayas pasado un buen rato en la playa",
+        "blanked": "Ojalá que ya te hayas ____ un buen rato en la playa",
+        "subject": "tú",
+        "english": "I hope you've already had a good time at the beach."
+      },
+      {
+        "full": "Mi prima se ha pasado todo el día estudiando",
+        "blanked": "Mi prima se ha ____ todo el día estudiando",
+        "subject": "ella",
+        "english": "My cousin has spent the whole day studying."
+      },
+      {
+        "full": "Nos hemos pasado la salida de la carretera",
+        "blanked": "Nos hemos ____ la salida de la carretera",
+        "subject": "nosotros",
+        "english": "We've passed our highway exit."
+      },
+      {
+        "full": "Ustedes se han pasado con el precio de los boletos",
+        "blanked": "Ustedes se han ____ con el precio de los boletos",
+        "subject": "Uds.",
+        "english": "You all have gone overboard with the ticket price."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me paso de chile cuando preparo la salsa",
+          "blanked": "Yo ____ de chile cuando preparo la salsa",
+          "subject": "yo",
+          "english": "I use too much chili when I make the salsa."
+        },
+        {
+          "full": "¿Te pasas por la casa de tu abuela después del trabajo?",
+          "blanked": "¿____ por la casa de tu abuela después del trabajo?",
+          "subject": "tú",
+          "english": "Do you stop by your grandmother's house after work?"
+        },
+        {
+          "full": "Mi papá se pasa horas viendo partidos de futbol",
+          "blanked": "Mi papá ____ horas viendo partidos de futbol",
+          "subject": "él",
+          "english": "My dad spends hours watching soccer games."
+        },
+        {
+          "full": "Nos pasamos de listos cuando hacemos bromas pesadas",
+          "blanked": "____ de listos cuando hacemos bromas pesadas",
+          "subject": "nosotros",
+          "english": "We get too smart for our own good when we play mean pranks."
+        },
+        {
+          "full": "¿Ustedes se pasan por el mercado los sábados?",
+          "blanked": "¿Ustedes ____ por el mercado los sábados?",
+          "subject": "Uds.",
+          "english": "Do you all stop by the market on Saturdays?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me pasé con el tequila y me dolió la cabeza",
+          "blanked": "Ayer ____ con el tequila y me dolió la cabeza",
+          "subject": "yo",
+          "english": "I overdid it with the tequila yesterday, and my head hurt."
+        },
+        {
+          "full": "Te pasaste toda la tarde en el tráfico",
+          "blanked": "____ toda la tarde en el tráfico",
+          "subject": "tú",
+          "english": "You spent the whole afternoon in traffic."
+        },
+        {
+          "full": "Mi hermana se pasó de sal con los frijoles",
+          "blanked": "Mi hermana ____ de sal con los frijoles",
+          "subject": "ella",
+          "english": "My sister put too much salt in the beans."
+        },
+        {
+          "full": "Nos pasamos la parada del camión por ir platicando",
+          "blanked": "____ la parada del camión por ir platicando",
+          "subject": "nosotros",
+          "english": "We missed the bus stop because we were chatting."
+        },
+        {
+          "full": "Ustedes se pasaron un rato muy a gusto en la feria",
+          "blanked": "Ustedes ____ un rato muy a gusto en la feria",
+          "subject": "Uds.",
+          "english": "You all had a really good time at the fair."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me pasaba las tardes jugando en la calle",
+          "blanked": "De niño, ____ las tardes jugando en la calle",
+          "subject": "yo",
+          "english": "When I was a kid, I used to spend my afternoons playing in the street."
+        },
+        {
+          "full": "Antes te pasabas por la oficina cada viernes",
+          "blanked": "Antes ____ por la oficina cada viernes",
+          "subject": "tú",
+          "english": "You used to stop by the office every Friday."
+        },
+        {
+          "full": "Mi tío se pasaba de bromista en las reuniones familiares",
+          "blanked": "Mi tío ____ de bromista en las reuniones familiares",
+          "subject": "él",
+          "english": "My uncle used to take the joking too far at family gatherings."
+        },
+        {
+          "full": "Nos pasábamos horas platicando afuera de la escuela",
+          "blanked": "____ horas platicando afuera de la escuela",
+          "subject": "nosotros",
+          "english": "We used to spend hours chatting outside the school."
+        },
+        {
+          "full": "Mis primos se pasaban de copas en las posadas",
+          "blanked": "Mis primos ____ de copas en las posadas",
+          "subject": "ellos",
+          "english": "My cousins used to overdo it with the drinks at the posadas."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me pasaré por tu casa para dejarte las llaves",
+          "blanked": "Mañana ____ por tu casa para dejarte las llaves",
+          "subject": "yo",
+          "english": "I'll stop by your place tomorrow to drop off the keys."
+        },
+        {
+          "full": "Te pasarás toda la mañana haciendo fila para el trámite",
+          "blanked": "____ toda la mañana haciendo fila para el trámite",
+          "subject": "tú",
+          "english": "You'll spend the whole morning waiting in line for the paperwork."
+        },
+        {
+          "full": "Mi mamá se pasará el día preparando comida para la fiesta",
+          "blanked": "Mi mamá ____ el día preparando comida para la fiesta",
+          "subject": "ella",
+          "english": "My mom will spend the day making food for the party."
+        },
+        {
+          "full": "Nos pasaremos por la tienda antes de llegar a casa",
+          "blanked": "____ por la tienda antes de llegar a casa",
+          "subject": "nosotros",
+          "english": "We'll stop by the store before we get home."
+        },
+        {
+          "full": "Ustedes se pasarán un buen rato en la playa",
+          "blanked": "Ustedes ____ un buen rato en la playa",
+          "subject": "Uds.",
+          "english": "You all will have a good time at the beach."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me pasaría por tu casa si saliera temprano",
+          "blanked": "Yo ____ por tu casa si saliera temprano",
+          "subject": "yo",
+          "english": "I'd stop by your place if I got off early."
+        },
+        {
+          "full": "Te pasarías de confianza si le hablaras así a la directora",
+          "blanked": "____ de confianza si le hablaras así a la directora",
+          "subject": "tú",
+          "english": "You'd be too familiar if you spoke to the principal that way."
+        },
+        {
+          "full": "Mi hermano se pasaría horas jugando videojuegos si lo dejaran",
+          "blanked": "Mi hermano ____ horas jugando videojuegos si lo dejaran",
+          "subject": "él",
+          "english": "My brother would spend hours playing video games if they let him."
+        },
+        {
+          "full": "Nos pasaríamos por el tianguis si tuviéramos tiempo",
+          "blanked": "____ por el tianguis si tuviéramos tiempo",
+          "subject": "nosotros",
+          "english": "We'd stop by the street market if we had time."
+        },
+        {
+          "full": "Ustedes se pasarían de listos con ese comentario",
+          "blanked": "Ustedes ____ de listos con ese comentario",
+          "subject": "Uds.",
+          "english": "You all would be getting too clever with that comment."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que no te pases con la salsa picante",
+          "blanked": "Espero que no ____ con la salsa picante",
+          "subject": "tú",
+          "english": "I hope you don't overdo it with the hot salsa."
+        },
+        {
+          "full": "Es mejor que nos pasemos por la farmacia antes de cerrar",
+          "blanked": "Es mejor que ____ por la farmacia antes de cerrar",
+          "subject": "nosotros",
+          "english": "It's better for us to stop by the pharmacy before it closes."
+        },
+        {
+          "full": "Mi mamá quiere que me pase por la casa de mi tía",
+          "blanked": "Mi mamá quiere que ____ por la casa de mi tía",
+          "subject": "yo",
+          "english": "My mom wants me to stop by my aunt's house."
+        },
+        {
+          "full": "El doctor recomienda que él no se pase con el café",
+          "blanked": "El doctor recomienda que él no ____ con el café",
+          "subject": "él",
+          "english": "The doctor recommends that he not overdo it with coffee."
+        },
+        {
+          "full": "Les sugiero que se pasen por el módulo de información",
+          "blanked": "Les sugiero que ____ por el módulo de información",
+          "subject": "Uds.",
+          "english": "I suggest you all stop by the information desk."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me pasara por la tienda",
+          "blanked": "Mi papá quería que ____ por la tienda",
+          "subject": "yo",
+          "english": "My dad wanted me to stop by the store."
+        },
+        {
+          "full": "Si te pasaras menos con los gastos, ahorrarías más",
+          "blanked": "Si ____ menos con los gastos, ahorrarías más",
+          "subject": "tú",
+          "english": "If you spent less, you'd save more."
+        },
+        {
+          "full": "Nos convenía que nos pasáramos por la oficina temprano",
+          "blanked": "Nos convenía que ____ por la oficina temprano",
+          "subject": "nosotros",
+          "english": "It worked better for us to stop by the office early."
+        },
+        {
+          "full": "La maestra quería que él no se pasara de listo en clase",
+          "blanked": "La maestra quería que él no ____ de listo en clase",
+          "subject": "él",
+          "english": "The teacher wanted him not to get too clever in class."
+        },
+        {
+          "full": "Mi tía pidió que ustedes se pasaran por su casa el domingo",
+          "blanked": "Mi tía pidió que ustedes ____ por su casa el domingo",
+          "subject": "Uds.",
+          "english": "My aunt asked you all to stop by her house on Sunday."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "pasándome",
+    "tú": "pasándote",
+    "él": "pasándose",
+    "nosotros": "pasándonos",
+    "Uds.": "pasándose"
+  }
+}

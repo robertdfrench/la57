@@ -1,0 +1,359 @@
+{
+  "infinitive": "iniciar",
+  "english": [
+    "to begin",
+    "to start",
+    "to initiate"
+  ],
+  "conjugations": {
+    "gerund": "iniciando",
+    "participle": "iniciado",
+    "indicative": {
+      "present": {
+        "yo": "inicio",
+        "tú": "inicias",
+        "él": "inicia",
+        "nosotros": "iniciamos",
+        "Uds.": "inician"
+      },
+      "preterite": {
+        "yo": "inicié",
+        "tú": "iniciaste",
+        "él": "inició",
+        "nosotros": "iniciamos",
+        "Uds.": "iniciaron"
+      },
+      "imperfect": {
+        "yo": "iniciaba",
+        "tú": "iniciabas",
+        "él": "iniciaba",
+        "nosotros": "iniciábamos",
+        "Uds.": "iniciaban"
+      },
+      "future": {
+        "yo": "iniciaré",
+        "tú": "iniciarás",
+        "él": "iniciará",
+        "nosotros": "iniciaremos",
+        "Uds.": "iniciarán"
+      },
+      "conditional": {
+        "yo": "iniciaría",
+        "tú": "iniciarías",
+        "él": "iniciaría",
+        "nosotros": "iniciaríamos",
+        "Uds.": "iniciarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "inicie",
+        "tú": "inicies",
+        "él": "inicie",
+        "nosotros": "iniciemos",
+        "Uds.": "inicien"
+      },
+      "imperfect": {
+        "yo": "iniciara",
+        "tú": "iniciaras",
+        "él": "iniciara",
+        "nosotros": "iniciáramos",
+        "Uds.": "iniciaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy iniciando el trámite en línea",
+        "blanked": "Estoy ____ el trámite en línea",
+        "subject": "yo",
+        "english": "I'm starting the process online."
+      },
+      {
+        "full": "La maestra está iniciando la clase con una pregunta",
+        "blanked": "La maestra está ____ la clase con una pregunta",
+        "subject": "ella",
+        "english": "The teacher is starting class with a question."
+      },
+      {
+        "full": "Estamos iniciando el proyecto con una reunión breve",
+        "blanked": "Estamos ____ el proyecto con una reunión breve",
+        "subject": "nosotros",
+        "english": "We're starting the project with a brief meeting."
+      },
+      {
+        "full": "¿Estás iniciando sesión en la computadora de la oficina?",
+        "blanked": "¿Estás ____ sesión en la computadora de la oficina?",
+        "subject": "tú",
+        "english": "Are you logging in on the office computer?"
+      },
+      {
+        "full": "Los organizadores siguen iniciando las actividades a tiempo",
+        "blanked": "Los organizadores siguen ____ las actividades a tiempo",
+        "subject": "ellos",
+        "english": "The organizers keep starting the activities on time."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he iniciado el trámite para renovar mi licencia",
+        "blanked": "Ya he ____ el trámite para renovar mi licencia",
+        "subject": "yo",
+        "english": "I've already started the process to renew my license."
+      },
+      {
+        "full": "Espero que ya hayas iniciado la sesión",
+        "blanked": "Espero que ya hayas ____ la sesión",
+        "subject": "tú",
+        "english": "I hope you've already logged in."
+      },
+      {
+        "full": "Hemos iniciado las clases esta semana",
+        "blanked": "Hemos ____ las clases esta semana",
+        "subject": "nosotros",
+        "english": "We've started classes this week."
+      },
+      {
+        "full": "Cuando llegamos, el director ya había iniciado la reunión",
+        "blanked": "Cuando llegamos, el director ya había ____ la reunión",
+        "subject": "él",
+        "english": "By the time we arrived, the principal had already started the meeting."
+      },
+      {
+        "full": "¿Ya iniciaron el trámite en la oficina?",
+        "blanked": "¿Ya ____ el trámite en la oficina?",
+        "subject": "Uds.",
+        "english": "Have you all started the process at the office yet?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Inicio mi turno a las ocho de la mañana",
+          "blanked": "____ mi turno a las ocho de la mañana",
+          "subject": "yo",
+          "english": "I start my shift at eight in the morning."
+        },
+        {
+          "full": "¿Inicias la tarea antes de cenar?",
+          "blanked": "¿____ la tarea antes de cenar?",
+          "subject": "tú",
+          "english": "Do you start your homework before dinner?"
+        },
+        {
+          "full": "Mi hermana inicia sus prácticas en el hospital hoy",
+          "blanked": "Mi hermana ____ sus prácticas en el hospital hoy",
+          "subject": "ella",
+          "english": "My sister starts her internship at the hospital today."
+        },
+        {
+          "full": "Iniciamos la junta con un resumen de los pendientes",
+          "blanked": "____ la junta con un resumen de los pendientes",
+          "subject": "nosotros",
+          "english": "We start the meeting with a summary of the outstanding items."
+        },
+        {
+          "full": "¿Ustedes inician el recorrido en la entrada principal?",
+          "blanked": "¿Ustedes ____ el recorrido en la entrada principal?",
+          "subject": "Uds.",
+          "english": "Do you all start the tour at the main entrance?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer inicié el trámite para sacar mi pasaporte",
+          "blanked": "Ayer ____ el trámite para sacar mi pasaporte",
+          "subject": "yo",
+          "english": "I started the process to get my passport yesterday."
+        },
+        {
+          "full": "¿Iniciaste la presentación a tiempo?",
+          "blanked": "¿____ la presentación a tiempo?",
+          "subject": "tú",
+          "english": "Did you start the presentation on time?"
+        },
+        {
+          "full": "La función inició a las siete en punto",
+          "blanked": "La función ____ a las siete en punto",
+          "subject": "ella",
+          "english": "The show started at seven sharp."
+        },
+        {
+          "full": "Iniciamos el recorrido por el centro después del desayuno",
+          "blanked": "____ el recorrido por el centro después del desayuno",
+          "subject": "nosotros",
+          "english": "We started the tour downtown after breakfast."
+        },
+        {
+          "full": "Los vecinos iniciaron una colecta para arreglar el parque",
+          "blanked": "Los vecinos ____ una colecta para arreglar el parque",
+          "subject": "ellos",
+          "english": "The neighbors started a fundraiser to fix the park."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, iniciaba mis tareas después de comer",
+          "blanked": "De niña, ____ mis tareas después de comer",
+          "subject": "yo",
+          "english": "When I was a girl, I used to start my homework after lunch."
+        },
+        {
+          "full": "¿Iniciabas el día con café o con té?",
+          "blanked": "¿____ el día con café o con té?",
+          "subject": "tú",
+          "english": "Did you used to start the day with coffee or tea?"
+        },
+        {
+          "full": "Mi papá iniciaba su trabajo muy temprano",
+          "blanked": "Mi papá ____ su trabajo muy temprano",
+          "subject": "él",
+          "english": "My dad used to start work very early."
+        },
+        {
+          "full": "Iniciábamos las vacaciones con una visita a mis abuelos",
+          "blanked": "____ las vacaciones con una visita a mis abuelos",
+          "subject": "nosotros",
+          "english": "We used to start our vacation with a visit to my grandparents."
+        },
+        {
+          "full": "Los partidos iniciaban después de las seis",
+          "blanked": "Los partidos ____ después de las seis",
+          "subject": "ellos",
+          "english": "The games used to start after six."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana iniciaré el curso de manejo",
+          "blanked": "Mañana ____ el curso de manejo",
+          "subject": "yo",
+          "english": "I'll start the driving course tomorrow."
+        },
+        {
+          "full": "¿Iniciarás el trámite por internet?",
+          "blanked": "¿____ el trámite por internet?",
+          "subject": "tú",
+          "english": "Will you start the process online?"
+        },
+        {
+          "full": "El festival iniciará con música en vivo",
+          "blanked": "El festival ____ con música en vivo",
+          "subject": "él",
+          "english": "The festival will start with live music."
+        },
+        {
+          "full": "Iniciaremos la reunión en cuanto llegue la directora",
+          "blanked": "____ la reunión en cuanto llegue la directora",
+          "subject": "nosotros",
+          "english": "We'll start the meeting as soon as the director arrives."
+        },
+        {
+          "full": "Ustedes iniciarán el recorrido en el museo",
+          "blanked": "Ustedes ____ el recorrido en el museo",
+          "subject": "Uds.",
+          "english": "You all will start the tour at the museum."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo iniciaría el trámite hoy si tuviera todos los documentos",
+          "blanked": "Yo ____ el trámite hoy si tuviera todos los documentos",
+          "subject": "yo",
+          "english": "I'd start the process today if I had all the documents."
+        },
+        {
+          "full": "¿Iniciarías la conversación con una disculpa?",
+          "blanked": "¿____ la conversación con una disculpa?",
+          "subject": "tú",
+          "english": "Would you start the conversation with an apology?"
+        },
+        {
+          "full": "Mi hermano iniciaría su negocio en Puebla",
+          "blanked": "Mi hermano ____ su negocio en Puebla",
+          "subject": "él",
+          "english": "My brother would start his business in Puebla."
+        },
+        {
+          "full": "Iniciaríamos la mudanza el sábado si consiguiéramos una camioneta",
+          "blanked": "____ la mudanza el sábado si consiguiéramos una camioneta",
+          "subject": "nosotros",
+          "english": "We'd start the move on Saturday if we could get a pickup truck."
+        },
+        {
+          "full": "Los alumnos iniciarían el proyecto en equipo",
+          "blanked": "Los alumnos ____ el proyecto en equipo",
+          "subject": "ellos",
+          "english": "The students would start the project as a team."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que inicies el curso la próxima semana",
+          "blanked": "Espero que ____ el curso la próxima semana",
+          "subject": "tú",
+          "english": "I hope you start the course next week."
+        },
+        {
+          "full": "Es importante que iniciemos la junta a tiempo",
+          "blanked": "Es importante que ____ la junta a tiempo",
+          "subject": "nosotros",
+          "english": "It's important that we start the meeting on time."
+        },
+        {
+          "full": "Mi jefa quiere que inicie el informe hoy",
+          "blanked": "Mi jefa quiere que ____ el informe hoy",
+          "subject": "yo",
+          "english": "My boss wants me to start the report today."
+        },
+        {
+          "full": "El doctor recomienda que ella inicie el tratamiento cuanto antes",
+          "blanked": "El doctor recomienda que ella ____ el tratamiento cuanto antes",
+          "subject": "ella",
+          "english": "The doctor recommends that she start treatment as soon as possible."
+        },
+        {
+          "full": "Les pido que inicien el recorrido por la entrada principal",
+          "blanked": "Les pido que ____ el recorrido por la entrada principal",
+          "subject": "Uds.",
+          "english": "I'm asking you all to start the tour at the main entrance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que iniciara la cena antes de que llegaran todos",
+          "blanked": "Mi mamá quería que ____ la cena antes de que llegaran todos",
+          "subject": "yo",
+          "english": "My mom wanted me to start dinner before everyone arrived."
+        },
+        {
+          "full": "Si iniciáramos el viaje temprano, evitaríamos el tráfico",
+          "blanked": "Si ____ el viaje temprano, evitaríamos el tráfico",
+          "subject": "nosotros",
+          "english": "If we started the trip early, we'd avoid traffic."
+        },
+        {
+          "full": "Te pedí que iniciaras el trámite en línea",
+          "blanked": "Te pedí que ____ el trámite en línea",
+          "subject": "tú",
+          "english": "I asked you to start the process online."
+        },
+        {
+          "full": "El director quería que ella iniciara la ceremonia con unas palabras",
+          "blanked": "El director quería que ella ____ la ceremonia con unas palabras",
+          "subject": "ella",
+          "english": "The principal wanted her to start the ceremony with a few words."
+        },
+        {
+          "full": "Les recomendamos que iniciaran la visita por el segundo piso",
+          "blanked": "Les recomendamos que ____ la visita por el segundo piso",
+          "subject": "Uds.",
+          "english": "We recommended that you all start the visit on the second floor."
+        }
+      ]
+    }
+  }
+}

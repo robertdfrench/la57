@@ -1,0 +1,360 @@
+{
+  "infinitive": "casar",
+  "english": [
+    "to marry",
+    "to wed",
+    "to match",
+    "to pair"
+  ],
+  "conjugations": {
+    "gerund": "casando",
+    "participle": "casado",
+    "indicative": {
+      "present": {
+        "yo": "caso",
+        "tú": "casas",
+        "él": "casa",
+        "nosotros": "casamos",
+        "Uds.": "casan"
+      },
+      "preterite": {
+        "yo": "casé",
+        "tú": "casaste",
+        "él": "casó",
+        "nosotros": "casamos",
+        "Uds.": "casaron"
+      },
+      "imperfect": {
+        "yo": "casaba",
+        "tú": "casabas",
+        "él": "casaba",
+        "nosotros": "casábamos",
+        "Uds.": "casaban"
+      },
+      "future": {
+        "yo": "casaré",
+        "tú": "casarás",
+        "él": "casará",
+        "nosotros": "casaremos",
+        "Uds.": "casarán"
+      },
+      "conditional": {
+        "yo": "casaría",
+        "tú": "casarías",
+        "él": "casaría",
+        "nosotros": "casaríamos",
+        "Uds.": "casarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "case",
+        "tú": "cases",
+        "él": "case",
+        "nosotros": "casemos",
+        "Uds.": "casen"
+      },
+      "imperfect": {
+        "yo": "casara",
+        "tú": "casaras",
+        "él": "casara",
+        "nosotros": "casáramos",
+        "Uds.": "casaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Mi hermana está casando a una pareja en la iglesia del pueblo",
+        "blanked": "Mi hermana está ____ a una pareja en la iglesia del pueblo",
+        "subject": "ella",
+        "english": "My sister is marrying a couple at the town church."
+      },
+      {
+        "full": "El juez está casando a mis primos en el registro civil",
+        "blanked": "El juez está ____ a mis primos en el registro civil",
+        "subject": "él",
+        "english": "The judge is marrying my cousins at the civil registry."
+      },
+      {
+        "full": "Estamos casando a los personajes al final de la obra",
+        "blanked": "Estamos ____ a los personajes al final de la obra",
+        "subject": "nosotros",
+        "english": "We're marrying off the characters at the end of the play."
+      },
+      {
+        "full": "¿Estás casando las cortinas con los cojines de la sala?",
+        "blanked": "¿Estás ____ las cortinas con los cojines de la sala?",
+        "subject": "tú",
+        "english": "Are you matching the curtains with the living room cushions?"
+      },
+      {
+        "full": "Los organizadores siguen casando a los participantes para el concurso",
+        "blanked": "Los organizadores siguen ____ a los participantes para el concurso",
+        "subject": "ellos",
+        "english": "The organizers are still pairing the participants for the contest."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Mis papás ya han casado a tres de mis tíos",
+        "blanked": "Mis papás ya han ____ a tres de mis tíos",
+        "subject": "ellos",
+        "english": "My parents have already married off three of my uncles."
+      },
+      {
+        "full": "Espero que ya te hayas casado por el civil",
+        "blanked": "Espero que ya te hayas ____ por el civil",
+        "subject": "tú",
+        "english": "I hope you've already gotten legally married."
+      },
+      {
+        "full": "Nos hemos casado en una ceremonia pequeña en Oaxaca",
+        "blanked": "Nos hemos ____ en una ceremonia pequeña en Oaxaca",
+        "subject": "nosotros",
+        "english": "We got married in a small ceremony in Oaxaca."
+      },
+      {
+        "full": "Mi prima se había casado antes de mudarse a Guadalajara",
+        "blanked": "Mi prima se había ____ antes de mudarse a Guadalajara",
+        "subject": "ella",
+        "english": "My cousin had gotten married before moving to Guadalajara."
+      },
+      {
+        "full": "¿Alguna vez te has casado en una playa?",
+        "blanked": "¿Alguna vez te has ____ en una playa?",
+        "subject": "tú",
+        "english": "Have you ever gotten married on a beach?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo caso a las parejas en el registro civil",
+          "blanked": "Yo ____ a las parejas en el registro civil",
+          "subject": "yo",
+          "english": "I marry couples at the civil registry."
+        },
+        {
+          "full": "¿Te casas este año?",
+          "blanked": "¿Te ____ este año?",
+          "subject": "tú",
+          "english": "Are you getting married this year?"
+        },
+        {
+          "full": "Mi tía casa a muchas parejas en su trabajo",
+          "blanked": "Mi tía ____ a muchas parejas en su trabajo",
+          "subject": "ella",
+          "english": "My aunt marries many couples at her job."
+        },
+        {
+          "full": "Nosotros casamos los colores de la sala con las cortinas",
+          "blanked": "Nosotros ____ los colores de la sala con las cortinas",
+          "subject": "nosotros",
+          "english": "We match the living room colors with the curtains."
+        },
+        {
+          "full": "¿Ustedes casan a sus clientes con los proveedores adecuados?",
+          "blanked": "¿Ustedes ____ a sus clientes con los proveedores adecuados?",
+          "subject": "Uds.",
+          "english": "Do you match your clients with the right suppliers?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer casé a mi mejor amiga en una ceremonia civil",
+          "blanked": "Ayer ____ a mi mejor amiga en una ceremonia civil",
+          "subject": "yo",
+          "english": "I married my best friend in a civil ceremony yesterday."
+        },
+        {
+          "full": "¿Te casaste en la iglesia de tu colonia?",
+          "blanked": "¿Te ____ en la iglesia de tu colonia?",
+          "subject": "tú",
+          "english": "Did you get married at the church in your neighborhood?"
+        },
+        {
+          "full": "El juez casó a mis primos el sábado",
+          "blanked": "El juez ____ a mis primos el sábado",
+          "subject": "él",
+          "english": "The judge married my cousins on Saturday."
+        },
+        {
+          "full": "Nos casamos en una hacienda cerca de Querétaro",
+          "blanked": "Nos ____ en una hacienda cerca de Querétaro",
+          "subject": "nosotros",
+          "english": "We got married at a hacienda near Querétaro."
+        },
+        {
+          "full": "Mis vecinos casaron a su hija en una ceremonia muy bonita",
+          "blanked": "Mis vecinos ____ a su hija en una ceremonia muy bonita",
+          "subject": "ellos",
+          "english": "My neighbors married off their daughter in a very lovely ceremony."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, casaba a las parejas en el pueblo",
+          "blanked": "De joven, ____ a las parejas en el pueblo",
+          "subject": "yo",
+          "english": "When I was young, I used to marry couples in the town."
+        },
+        {
+          "full": "Antes te casabas cada vez que cambiabas de ciudad en la obra",
+          "blanked": "Antes te ____ cada vez que cambiabas de ciudad en la obra",
+          "subject": "tú",
+          "english": "In the play, you used to get married every time you moved to a new city."
+        },
+        {
+          "full": "Mi abuelo casaba a las parejas de la comunidad",
+          "blanked": "Mi abuelo ____ a las parejas de la comunidad",
+          "subject": "él",
+          "english": "My grandfather used to marry couples in the community."
+        },
+        {
+          "full": "Nosotros casábamos los tonos de pintura antes de decorar la casa",
+          "blanked": "Nosotros ____ los tonos de pintura antes de decorar la casa",
+          "subject": "nosotros",
+          "english": "We used to match the paint shades before decorating the house."
+        },
+        {
+          "full": "Los organizadores casaban a los participantes según sus intereses",
+          "blanked": "Los organizadores ____ a los participantes según sus intereses",
+          "subject": "ellos",
+          "english": "The organizers used to pair the participants according to their interests."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana casaré a mi prima y a su novio en el registro civil",
+          "blanked": "Mañana ____ a mi prima y a su novio en el registro civil",
+          "subject": "yo",
+          "english": "I'll marry my cousin and her boyfriend at the civil registry tomorrow."
+        },
+        {
+          "full": "¿Te casarás en la playa o en la ciudad?",
+          "blanked": "¿Te ____ en la playa o en la ciudad?",
+          "subject": "tú",
+          "english": "Will you get married on the beach or in the city?"
+        },
+        {
+          "full": "El juez casará a la pareja después de la ceremonia",
+          "blanked": "El juez ____ a la pareja después de la ceremonia",
+          "subject": "él",
+          "english": "The judge will marry the couple after the ceremony."
+        },
+        {
+          "full": "Nos casaremos en primavera, cuando termine la remodelación",
+          "blanked": "Nos ____ en primavera, cuando termine la remodelación",
+          "subject": "nosotros",
+          "english": "We'll get married in the spring, when the renovation is finished."
+        },
+        {
+          "full": "Mis tíos casarán a su hija en Guadalajara",
+          "blanked": "Mis tíos ____ a su hija en Guadalajara",
+          "subject": "ellos",
+          "english": "My aunt and uncle will marry off their daughter in Guadalajara."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo casaría a mi hermana con alguien que la respete",
+          "blanked": "Yo ____ a mi hermana con alguien que la respete",
+          "subject": "yo",
+          "english": "I would marry my sister to someone who respects her."
+        },
+        {
+          "full": "¿Te casarías en una ceremonia sencilla?",
+          "blanked": "¿Te ____ en una ceremonia sencilla?",
+          "subject": "tú",
+          "english": "Would you get married in a simple ceremony?"
+        },
+        {
+          "full": "Mi papá casaría a mi hermano mañana si pudiera",
+          "blanked": "Mi papá ____ a mi hermano mañana si pudiera",
+          "subject": "él",
+          "english": "My dad would marry my brother off tomorrow if he could."
+        },
+        {
+          "full": "Nosotros casaríamos los muebles con el estilo de la casa",
+          "blanked": "Nosotros ____ los muebles con el estilo de la casa",
+          "subject": "nosotros",
+          "english": "We would match the furniture to the style of the house."
+        },
+        {
+          "full": "Los organizadores casarían a cada participante con un mentor",
+          "blanked": "Los organizadores ____ a cada participante con un mentor",
+          "subject": "ellos",
+          "english": "The organizers would pair each participant with a mentor."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te cases pronto, si eso es lo que quieres",
+          "blanked": "Espero que te ____ pronto, si eso es lo que quieres",
+          "subject": "tú",
+          "english": "I hope you get married soon, if that's what you want."
+        },
+        {
+          "full": "Es importante que casemos a la pareja antes de que se vaya",
+          "blanked": "Es importante que ____ a la pareja antes de que se vaya",
+          "subject": "nosotros",
+          "english": "It's important that we marry the couple before they leave."
+        },
+        {
+          "full": "Mi mamá quiere que yo case a mis primos en la ceremonia",
+          "blanked": "Mi mamá quiere que yo ____ a mis primos en la ceremonia",
+          "subject": "yo",
+          "english": "My mom wants me to marry my cousins at the ceremony."
+        },
+        {
+          "full": "El director prefiere que su asistente case a los personajes al final",
+          "blanked": "El director prefiere que su asistente ____ a los personajes al final",
+          "subject": "él",
+          "english": "The director prefers that his assistant marry the characters at the end."
+        },
+        {
+          "full": "Les recomiendo que se casen por el civil primero",
+          "blanked": "Les recomiendo que se ____ por el civil primero",
+          "subject": "Uds.",
+          "english": "I recommend that you all get legally married first."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que yo casara a mis tíos en la fiesta",
+          "blanked": "Mi abuela quería que yo ____ a mis tíos en la fiesta",
+          "subject": "yo",
+          "english": "My grandmother wanted me to marry my uncles at the party."
+        },
+        {
+          "full": "Si te casaras en Oaxaca, ¿dónde sería la ceremonia?",
+          "blanked": "Si te ____ en Oaxaca, ¿dónde sería la ceremonia?",
+          "subject": "tú",
+          "english": "If you got married in Oaxaca, where would the ceremony be?"
+        },
+        {
+          "full": "El juez pidió que su asistente casara a la pareja al mediodía",
+          "blanked": "El juez pidió que su asistente ____ a la pareja al mediodía",
+          "subject": "él",
+          "english": "The judge asked his assistant to marry the couple at noon."
+        },
+        {
+          "full": "Nos convenía que casáramos los tonos antes de pintar",
+          "blanked": "Nos convenía que ____ los tonos antes de pintar",
+          "subject": "nosotros",
+          "english": "It suited us to match the shades before painting."
+        },
+        {
+          "full": "Los novios querían que sus padres los casaran en casa",
+          "blanked": "Los novios querían que sus padres los ____ en casa",
+          "subject": "ellos",
+          "english": "The couple wanted their parents to marry them at home."
+        }
+      ]
+    }
+  }
+}

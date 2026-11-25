@@ -1,0 +1,367 @@
+{
+  "infinitive": "ufanarse",
+  "english": [
+    "to boast",
+    "to brag",
+    "to pride oneself (on)"
+  ],
+  "conjugations": {
+    "gerund": "ufanando",
+    "participle": "ufanado",
+    "indicative": {
+      "present": {
+        "yo": "me ufano",
+        "tú": "te ufanas",
+        "él": "se ufana",
+        "nosotros": "nos ufanamos",
+        "Uds.": "se ufanan"
+      },
+      "preterite": {
+        "yo": "me ufané",
+        "tú": "te ufanaste",
+        "él": "se ufanó",
+        "nosotros": "nos ufanamos",
+        "Uds.": "se ufanaron"
+      },
+      "imperfect": {
+        "yo": "me ufanaba",
+        "tú": "te ufanabas",
+        "él": "se ufanaba",
+        "nosotros": "nos ufanábamos",
+        "Uds.": "se ufanaban"
+      },
+      "future": {
+        "yo": "me ufanaré",
+        "tú": "te ufanarás",
+        "él": "se ufanará",
+        "nosotros": "nos ufanaremos",
+        "Uds.": "se ufanarán"
+      },
+      "conditional": {
+        "yo": "me ufanaría",
+        "tú": "te ufanarías",
+        "él": "se ufanaría",
+        "nosotros": "nos ufanaríamos",
+        "Uds.": "se ufanarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ufane",
+        "tú": "te ufanes",
+        "él": "se ufane",
+        "nosotros": "nos ufanemos",
+        "Uds.": "se ufanen"
+      },
+      "imperfect": {
+        "yo": "me ufanara",
+        "tú": "te ufanaras",
+        "él": "se ufanara",
+        "nosotros": "nos ufanáramos",
+        "Uds.": "se ufanaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy ufanándome de mi equipo",
+        "blanked": "Estoy ____ de mi equipo",
+        "subject": "yo",
+        "english": "I'm bragging about my team."
+      },
+      {
+        "full": "Estás ufanándote de tus calificaciones",
+        "blanked": "Estás ____ de tus calificaciones",
+        "subject": "tú",
+        "english": "You're bragging about your grades."
+      },
+      {
+        "full": "Está ufanándose de su nuevo puesto",
+        "blanked": "Está ____ de su nuevo puesto",
+        "subject": "él",
+        "english": "He's boasting about his new position."
+      },
+      {
+        "full": "Estamos ufanándonos de nuestra comida",
+        "blanked": "Estamos ____ de nuestra comida",
+        "subject": "nosotros",
+        "english": "We're proud of our food."
+      },
+      {
+        "full": "Están ufanándose de haber terminado el proyecto",
+        "blanked": "Están ____ de haber terminado el proyecto",
+        "subject": "Uds.",
+        "english": "You're all boasting about having finished the project."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he ufanado de mis logros",
+        "blanked": "Me he ____ de mis logros",
+        "subject": "yo",
+        "english": "I've bragged about my accomplishments."
+      },
+      {
+        "full": "Te has ufanado mucho de tu familia",
+        "blanked": "Te has ____ mucho de tu familia",
+        "subject": "tú",
+        "english": "You've often spoken proudly of your family."
+      },
+      {
+        "full": "Se ha ufanado de su experiencia en varias entrevistas",
+        "blanked": "Se ha ____ de su experiencia en varias entrevistas",
+        "subject": "ella",
+        "english": "She's boasted about her experience in several interviews."
+      },
+      {
+        "full": "Nos hemos ufanado de nuestras raíces",
+        "blanked": "Nos hemos ____ de nuestras raíces",
+        "subject": "nosotros",
+        "english": "We've taken pride in our roots."
+      },
+      {
+        "full": "Se han ufanado de sus resultados",
+        "blanked": "Se han ____ de sus resultados",
+        "subject": "ellos",
+        "english": "They've bragged about their results."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me ufano de haber aprendido a cocinar mole",
+          "blanked": "____ de haber aprendido a cocinar mole",
+          "subject": "yo",
+          "english": "I pride myself on having learned to cook mole."
+        },
+        {
+          "full": "¿Te ufanas de conocer bien la ciudad?",
+          "blanked": "¿____ de conocer bien la ciudad?",
+          "subject": "tú",
+          "english": "Do you pride yourself on knowing the city well?"
+        },
+        {
+          "full": "Mi primo se ufana de su colección de discos",
+          "blanked": "Mi primo ____ de su colección de discos",
+          "subject": "él",
+          "english": "My cousin brags about his record collection."
+        },
+        {
+          "full": "Nos ufanamos de apoyar a los negocios locales",
+          "blanked": "____ de apoyar a los negocios locales",
+          "subject": "nosotros",
+          "english": "We take pride in supporting local businesses."
+        },
+        {
+          "full": "¿Ustedes se ufanan de sus tradiciones?",
+          "blanked": "¿Ustedes ____ de sus tradiciones?",
+          "subject": "Uds.",
+          "english": "Do you all take pride in your traditions?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me ufané de mi equipo después del campeonato",
+          "blanked": "____ de mi equipo después del campeonato",
+          "subject": "yo",
+          "english": "I bragged about my team after the championship."
+        },
+        {
+          "full": "Te ufanaste de tu ascenso en la oficina",
+          "blanked": "____ de tu ascenso en la oficina",
+          "subject": "tú",
+          "english": "You bragged about your promotion at the office."
+        },
+        {
+          "full": "Mi hermana se ufanó de su receta de birria",
+          "blanked": "Mi hermana ____ de su receta de birria",
+          "subject": "ella",
+          "english": "My sister bragged about her birria recipe."
+        },
+        {
+          "full": "Nos ufanamos de haber organizado la fiesta",
+          "blanked": "____ de haber organizado la fiesta",
+          "subject": "nosotros",
+          "english": "We took pride in having organized the party."
+        },
+        {
+          "full": "Los jugadores se ufanaron de su victoria",
+          "blanked": "Los jugadores ____ de su victoria",
+          "subject": "ellos",
+          "english": "The players bragged about their victory."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me ufanaba de mis buenas calificaciones",
+          "blanked": "De joven, ____ de mis buenas calificaciones",
+          "subject": "yo",
+          "english": "When I was young, I used to brag about my good grades."
+        },
+        {
+          "full": "Antes te ufanabas de tus viajes por México",
+          "blanked": "Antes ____ de tus viajes por México",
+          "subject": "tú",
+          "english": "You used to brag about your trips around Mexico."
+        },
+        {
+          "full": "Mi abuelo se ufanaba de conocer a todo el barrio",
+          "blanked": "Mi abuelo ____ de conocer a todo el barrio",
+          "subject": "él",
+          "english": "My grandfather used to boast about knowing everyone in the neighborhood."
+        },
+        {
+          "full": "Nos ufanábamos de preparar la mejor salsa",
+          "blanked": "____ de preparar la mejor salsa",
+          "subject": "nosotros",
+          "english": "We used to take pride in making the best salsa."
+        },
+        {
+          "full": "Mis tíos se ufanaban de sus caballos",
+          "blanked": "Mis tíos ____ de sus caballos",
+          "subject": "ellos",
+          "english": "My uncles used to boast about their horses."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me ufanaré de este logro cuando termine el proyecto",
+          "blanked": "____ de este logro cuando termine el proyecto",
+          "subject": "yo",
+          "english": "I'll be proud of this achievement when I finish the project."
+        },
+        {
+          "full": "Te ufanarás de tu esfuerzo al ver el resultado",
+          "blanked": "____ de tu esfuerzo al ver el resultado",
+          "subject": "tú",
+          "english": "You'll take pride in your hard work when you see the result."
+        },
+        {
+          "full": "La directora se ufanará de los avances de la escuela",
+          "blanked": "La directora ____ de los avances de la escuela",
+          "subject": "ella",
+          "english": "The principal will boast about the school's progress."
+        },
+        {
+          "full": "Nos ufanaremos de representar a nuestro pueblo",
+          "blanked": "____ de representar a nuestro pueblo",
+          "subject": "nosotros",
+          "english": "We'll take pride in representing our town."
+        },
+        {
+          "full": "Los vecinos se ufanarán de su nuevo parque",
+          "blanked": "Los vecinos ____ de su nuevo parque",
+          "subject": "ellos",
+          "english": "The neighbors will be proud of their new park."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me ufanaría de ese premio si lo ganara",
+          "blanked": "____ de ese premio si lo ganara",
+          "subject": "yo",
+          "english": "I'd brag about that award if I won it."
+        },
+        {
+          "full": "Te ufanarías de tu trabajo si vieras cuánto ayuda",
+          "blanked": "____ de tu trabajo si vieras cuánto ayuda",
+          "subject": "tú",
+          "english": "You'd take pride in your work if you saw how much it helps."
+        },
+        {
+          "full": "Mi hermano se ufanaría de su coche nuevo",
+          "blanked": "Mi hermano ____ de su coche nuevo",
+          "subject": "él",
+          "english": "My brother would brag about his new car."
+        },
+        {
+          "full": "Nos ufanaríamos de nuestro equipo si llegara a la final",
+          "blanked": "____ de nuestro equipo si llegara a la final",
+          "subject": "nosotros",
+          "english": "We'd be proud of our team if it made it to the final."
+        },
+        {
+          "full": "Los alumnos se ufanarían de sus proyectos",
+          "blanked": "Los alumnos ____ de sus proyectos",
+          "subject": "ellos",
+          "english": "The students would take pride in their projects."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te ufanes de lo que has logrado",
+          "blanked": "Espero que ____ de lo que has logrado",
+          "subject": "tú",
+          "english": "I hope you take pride in what you've accomplished."
+        },
+        {
+          "full": "Es bueno que nos ufanemos de nuestras raíces",
+          "blanked": "Es bueno que ____ de nuestras raíces",
+          "subject": "nosotros",
+          "english": "It's good that we take pride in our roots."
+        },
+        {
+          "full": "Mi mamá quiere que me ufane de mi trabajo",
+          "blanked": "Mi mamá quiere que ____ de mi trabajo",
+          "subject": "yo",
+          "english": "My mom wants me to be proud of my work."
+        },
+        {
+          "full": "El entrenador prefiere que su equipo se ufane de su esfuerzo",
+          "blanked": "El entrenador prefiere que su equipo ____ de su esfuerzo",
+          "subject": "él",
+          "english": "The coach prefers that his team take pride in its hard work."
+        },
+        {
+          "full": "Ojalá que ustedes se ufanen de lo que consiguieron",
+          "blanked": "Ojalá que ustedes ____ de lo que consiguieron",
+          "subject": "Uds.",
+          "english": "I hope you all are proud of what you accomplished."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me ufanara de mis raíces",
+          "blanked": "Mi papá quería que ____ de mis raíces",
+          "subject": "yo",
+          "english": "My dad wanted me to take pride in my roots."
+        },
+        {
+          "full": "Si te ufanaras menos, escucharías mejor a los demás",
+          "blanked": "Si ____ menos, escucharías mejor a los demás",
+          "subject": "tú",
+          "english": "If you bragged less, you'd listen to others better."
+        },
+        {
+          "full": "La maestra quería que su alumna se ufanara de su esfuerzo",
+          "blanked": "La maestra quería que su alumna ____ de su esfuerzo",
+          "subject": "ella",
+          "english": "The teacher wanted her student to take pride in her hard work."
+        },
+        {
+          "full": "Nos pidieron que nos ufanáramos de nuestra cultura",
+          "blanked": "Nos pidieron que ____ de nuestra cultura",
+          "subject": "nosotros",
+          "english": "They asked us to take pride in our culture."
+        },
+        {
+          "full": "El director esperaba que los alumnos se ufanaran de sus proyectos",
+          "blanked": "El director esperaba que los alumnos ____ de sus proyectos",
+          "subject": "ellos",
+          "english": "The principal hoped the students would take pride in their projects."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ufanándome",
+    "tú": "ufanándote",
+    "él": "ufanándose",
+    "nosotros": "ufanándonos",
+    "Uds.": "ufanándose"
+  }
+}

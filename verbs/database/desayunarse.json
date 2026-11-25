@@ -1,0 +1,366 @@
+{
+  "infinitive": "desayunarse",
+  "english": [
+    "to eat breakfast",
+    "to have breakfast"
+  ],
+  "conjugations": {
+    "gerund": "desayunando",
+    "participle": "desayunado",
+    "indicative": {
+      "present": {
+        "yo": "me desayuno",
+        "tú": "te desayunas",
+        "él": "se desayuna",
+        "nosotros": "nos desayunamos",
+        "Uds.": "se desayunan"
+      },
+      "preterite": {
+        "yo": "me desayuné",
+        "tú": "te desayunaste",
+        "él": "se desayunó",
+        "nosotros": "nos desayunamos",
+        "Uds.": "se desayunaron"
+      },
+      "imperfect": {
+        "yo": "me desayunaba",
+        "tú": "te desayunabas",
+        "él": "se desayunaba",
+        "nosotros": "nos desayunábamos",
+        "Uds.": "se desayunaban"
+      },
+      "future": {
+        "yo": "me desayunaré",
+        "tú": "te desayunarás",
+        "él": "se desayunará",
+        "nosotros": "nos desayunaremos",
+        "Uds.": "se desayunarán"
+      },
+      "conditional": {
+        "yo": "me desayunaría",
+        "tú": "te desayunarías",
+        "él": "se desayunaría",
+        "nosotros": "nos desayunaríamos",
+        "Uds.": "se desayunarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desayune",
+        "tú": "te desayunes",
+        "él": "se desayune",
+        "nosotros": "nos desayunemos",
+        "Uds.": "se desayunen"
+      },
+      "imperfect": {
+        "yo": "me desayunara",
+        "tú": "te desayunaras",
+        "él": "se desayunara",
+        "nosotros": "nos desayunáramos",
+        "Uds.": "se desayunaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy desayunándome unos chilaquiles antes de salir",
+        "blanked": "Estoy ____ unos chilaquiles antes de salir",
+        "subject": "yo",
+        "english": "I'm having some chilaquiles for breakfast before heading out."
+      },
+      {
+        "full": "¿Estás desayunándote una torta en el camino?",
+        "blanked": "¿Estás ____ una torta en el camino?",
+        "subject": "tú",
+        "english": "Are you having a sandwich for breakfast on the way?"
+      },
+      {
+        "full": "Mi hermana sigue desayunándose un licuado después de correr",
+        "blanked": "Mi hermana sigue ____ un licuado después de correr",
+        "subject": "ella",
+        "english": "My sister is still having a smoothie for breakfast after running."
+      },
+      {
+        "full": "Estamos desayunándonos unos tacos en el mercado",
+        "blanked": "Estamos ____ unos tacos en el mercado",
+        "subject": "nosotros",
+        "english": "We're having some tacos for breakfast at the market."
+      },
+      {
+        "full": "Los niños están desayunándose cereal antes de ir a la escuela",
+        "blanked": "Los niños están ____ cereal antes de ir a la escuela",
+        "subject": "ellos",
+        "english": "The kids are having cereal for breakfast before going to school."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he desayunado unos huevos con frijoles",
+        "blanked": "Me he ____ unos huevos con frijoles",
+        "subject": "yo",
+        "english": "I've had eggs and beans for breakfast."
+      },
+      {
+        "full": "¿Ya te has desayunado algo?",
+        "blanked": "¿Ya te has ____ algo?",
+        "subject": "tú",
+        "english": "Have you had anything for breakfast yet?"
+      },
+      {
+        "full": "Mi papá se ha desayunado un tamal antes de salir",
+        "blanked": "Mi papá se ha ____ un tamal antes de salir",
+        "subject": "él",
+        "english": "My dad has had a tamale for breakfast before heading out."
+      },
+      {
+        "full": "Nos hemos desayunado en esa fonda varias veces",
+        "blanked": "Nos hemos ____ en esa fonda varias veces",
+        "subject": "nosotros",
+        "english": "We've had breakfast at that little restaurant several times."
+      },
+      {
+        "full": "Ustedes ya se habían desayunado cuando llegamos",
+        "blanked": "Ustedes ya se habían ____ cuando llegamos",
+        "subject": "Uds.",
+        "english": "You all had already eaten breakfast when we arrived."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me desayuno un café y un pan dulce antes del trabajo",
+          "blanked": "____ un café y un pan dulce antes del trabajo",
+          "subject": "yo",
+          "english": "I have coffee and a sweet bread for breakfast before work."
+        },
+        {
+          "full": "¿Te desayunas unos chilaquiles los domingos?",
+          "blanked": "¿____ unos chilaquiles los domingos?",
+          "subject": "tú",
+          "english": "Do you have chilaquiles for breakfast on Sundays?"
+        },
+        {
+          "full": "Mi mamá se desayuna fruta y yogurt cada mañana",
+          "blanked": "Mi mamá ____ fruta y yogurt cada mañana",
+          "subject": "ella",
+          "english": "My mom has fruit and yogurt for breakfast every morning."
+        },
+        {
+          "full": "Nos desayunamos unos tacos de guisado en el puesto",
+          "blanked": "____ unos tacos de guisado en el puesto",
+          "subject": "nosotros",
+          "english": "We have some stewed-food tacos for breakfast at the stand."
+        },
+        {
+          "full": "¿Ustedes se desayunan antes de salir de viaje?",
+          "blanked": "¿Ustedes ____ antes de salir de viaje?",
+          "subject": "Uds.",
+          "english": "Do you all eat breakfast before leaving on a trip?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me desayuné un tamal en la oficina",
+          "blanked": "Ayer ____ un tamal en la oficina",
+          "subject": "yo",
+          "english": "I had a tamale for breakfast at the office yesterday."
+        },
+        {
+          "full": "¿Te desayunaste unos tacos de canasta en el centro?",
+          "blanked": "¿____ unos tacos de canasta en el centro?",
+          "subject": "tú",
+          "english": "Did you have some basket tacos for breakfast downtown?"
+        },
+        {
+          "full": "Mi hermana se desayunó un licuado de plátano",
+          "blanked": "Mi hermana ____ un licuado de plátano",
+          "subject": "ella",
+          "english": "My sister had a banana smoothie for breakfast."
+        },
+        {
+          "full": "Nos desayunamos unas quesadillas en el mercado",
+          "blanked": "____ unas quesadillas en el mercado",
+          "subject": "nosotros",
+          "english": "We had some quesadillas for breakfast at the market."
+        },
+        {
+          "full": "Ellos se desayunaron antes de manejar a Querétaro",
+          "blanked": "Ellos ____ antes de manejar a Querétaro",
+          "subject": "ellos",
+          "english": "They ate breakfast before driving to Querétaro."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me desayunaba un vaso de leche con pan",
+          "blanked": "De niño, ____ un vaso de leche con pan",
+          "subject": "yo",
+          "english": "As a kid, I used to have a glass of milk with bread for breakfast."
+        },
+        {
+          "full": "Antes te desayunabas muy temprano para alcanzar el camión",
+          "blanked": "Antes ____ muy temprano para alcanzar el camión",
+          "subject": "tú",
+          "english": "You used to eat breakfast very early to catch the bus."
+        },
+        {
+          "full": "Mi abuelo se desayunaba huevos con salsa cada mañana",
+          "blanked": "Mi abuelo ____ huevos con salsa cada mañana",
+          "subject": "él",
+          "english": "My grandfather used to have eggs with salsa for breakfast every morning."
+        },
+        {
+          "full": "Nos desayunábamos en la cocina antes de ir a la escuela",
+          "blanked": "____ en la cocina antes de ir a la escuela",
+          "subject": "nosotros",
+          "english": "We used to eat breakfast in the kitchen before going to school."
+        },
+        {
+          "full": "Mis primos se desayunaban un atole cuando visitaban a la abuela",
+          "blanked": "Mis primos ____ un atole cuando visitaban a la abuela",
+          "subject": "ellos",
+          "english": "My cousins used to have atole for breakfast when they visited Grandma."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me desayunaré unos huevos antes de la junta",
+          "blanked": "Mañana ____ unos huevos antes de la junta",
+          "subject": "yo",
+          "english": "I'll have some eggs for breakfast before the meeting tomorrow."
+        },
+        {
+          "full": "¿Te desayunarás en casa o en la oficina?",
+          "blanked": "¿____ en casa o en la oficina?",
+          "subject": "tú",
+          "english": "Will you eat breakfast at home or at the office?"
+        },
+        {
+          "full": "Mi hermana se desayunará un licuado después de correr",
+          "blanked": "Mi hermana ____ un licuado después de correr",
+          "subject": "ella",
+          "english": "My sister will have a smoothie for breakfast after running."
+        },
+        {
+          "full": "Nos desayunaremos unos tacos antes de salir",
+          "blanked": "____ unos tacos antes de salir",
+          "subject": "nosotros",
+          "english": "We'll have some tacos for breakfast before heading out."
+        },
+        {
+          "full": "Ustedes se desayunarán en el hotel antes del tour",
+          "blanked": "Ustedes ____ en el hotel antes del tour",
+          "subject": "Uds.",
+          "english": "You all will eat breakfast at the hotel before the tour."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me desayunaría algo si tuviera tiempo",
+          "blanked": "____ algo si tuviera tiempo",
+          "subject": "yo",
+          "english": "I'd have something for breakfast if I had time."
+        },
+        {
+          "full": "¿Te desayunarías unos chilaquiles si te los preparara?",
+          "blanked": "¿____ unos chilaquiles si te los preparara?",
+          "subject": "tú",
+          "english": "Would you have chilaquiles for breakfast if I made them for you?"
+        },
+        {
+          "full": "Mi papá se desayunaría un café con pan si no tuviera prisa",
+          "blanked": "Mi papá ____ un café con pan si no tuviera prisa",
+          "subject": "él",
+          "english": "My dad would have coffee and bread for breakfast if he weren't in a hurry."
+        },
+        {
+          "full": "Nos desayunaríamos en el mercado si abrieran más temprano",
+          "blanked": "____ en el mercado si abrieran más temprano",
+          "subject": "nosotros",
+          "english": "We'd eat breakfast at the market if it opened earlier."
+        },
+        {
+          "full": "Ellas se desayunarían juntas antes de entrar a trabajar",
+          "blanked": "Ellas ____ juntas antes de entrar a trabajar",
+          "subject": "ellas",
+          "english": "They would eat breakfast together before starting work."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te desayunes antes de salir",
+          "blanked": "Espero que ____ antes de salir",
+          "subject": "tú",
+          "english": "I hope you eat breakfast before heading out."
+        },
+        {
+          "full": "Es importante que nos desayunemos bien antes del partido",
+          "blanked": "Es importante que ____ bien antes del partido",
+          "subject": "nosotros",
+          "english": "It's important that we eat a good breakfast before the game."
+        },
+        {
+          "full": "Mi mamá quiere que me desayune antes de irme",
+          "blanked": "Mi mamá quiere que ____ antes de irme",
+          "subject": "yo",
+          "english": "My mom wants me to eat breakfast before I leave."
+        },
+        {
+          "full": "El doctor recomienda que él se desayune algo ligero",
+          "blanked": "El doctor recomienda que él ____ algo ligero",
+          "subject": "él",
+          "english": "The doctor recommends that he have something light for breakfast."
+        },
+        {
+          "full": "Les preparé fruta para que se desayunen antes del paseo",
+          "blanked": "Les preparé fruta para que ____ antes del paseo",
+          "subject": "Uds.",
+          "english": "I prepared fruit for you all to eat for breakfast before the outing."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que me desayunara antes de ir a la escuela",
+          "blanked": "Mi abuela quería que ____ antes de ir a la escuela",
+          "subject": "yo",
+          "english": "My grandmother wanted me to eat breakfast before going to school."
+        },
+        {
+          "full": "Si te desayunaras más temprano, no llegarías con hambre",
+          "blanked": "Si ____ más temprano, no llegarías con hambre",
+          "subject": "tú",
+          "english": "If you ate breakfast earlier, you wouldn't arrive hungry."
+        },
+        {
+          "full": "Nos sugirieron que nos desayunáramos en el hotel",
+          "blanked": "Nos sugirieron que ____ en el hotel",
+          "subject": "nosotros",
+          "english": "They suggested that we eat breakfast at the hotel."
+        },
+        {
+          "full": "Mi papá prefería que ella se desayunara en casa",
+          "blanked": "Mi papá prefería que ella ____ en casa",
+          "subject": "ella",
+          "english": "My dad preferred that she eat breakfast at home."
+        },
+        {
+          "full": "Les llevamos tamales para que se desayunaran antes del viaje",
+          "blanked": "Les llevamos tamales para que ____ antes del viaje",
+          "subject": "Uds.",
+          "english": "We brought you all tamales to eat for breakfast before the trip."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desayunándome",
+    "tú": "desayunándote",
+    "él": "desayunándose",
+    "nosotros": "desayunándonos",
+    "Uds.": "desayunándose"
+  }
+}

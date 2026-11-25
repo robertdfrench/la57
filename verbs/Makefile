@@ -1,11 +1,14 @@
 # Partial files are removed if the recipe fails
 .DELETE_ON_ERROR:
 
+VERBS=$(shell cat manifest.txt)
+DB_ENTRIES=$(patsubst %,database/%.json,$(VERBS))
+DRAFTS=$(patsubst %,drafts/%.json,$(VERBS))
 
-TARGETS=$(patsubst %,database/%.json,$(shell cat manifest.txt))
+.SECONDARY: $(DRAFTS)
 
-.PHONY: all validate clean
-all: $(TARGETS)
+.PHONY: all clean
+all: $(DB_ENTRIES)
 
 define generate
 	codex exec \
@@ -22,32 +25,29 @@ define generate
 endef
 
 # Generation inputs are order-only so editing them leaves existing records reusable.
-drafts/%se.json: | drafts/.pronominal-schema.json drafts/.pronominal-instructions.md logs/.dir
-	$(call generate,drafts/.pronominal-schema.json,drafts/.pronominal-instructions.md)
+drafts/%se.json: | pronominal-schema.json pronominal-instructions.md logs/.dir
+	$(call generate,pronominal-schema.json,pronominal-instructions.md)
 
 drafts/%.json: | instructions.md schema.json drafts/.dir logs/.dir
 	$(call generate,schema.json,instructions.md)
 
-drafts/.pronominal-schema.json: schema.json pronominal_schema.py | drafts/.dir
-	python3 pronominal_schema.py "$<" "$@"
+pronominal-schema.json: schema.json pronominal-extension.json | drafts/.dir
+	jq --slurpfile extension "$(word 2,$^)" \
+		'.properties += $$extension[0].properties | .required += $$extension[0].required' \
+		"$<" > "$@"
 
-drafts/.pronominal-instructions.md: instructions.md pronominal.md | drafts/.dir
+pronominal-instructions.md: instructions.md pronominal.md | drafts/.dir
 	cat $^ > "$@"
 
-database/%se.json: drafts/%se.json | drafts/.pronominal-schema.json validate.py database/.dir
-	python3 validate.py "$<" drafts/.pronominal-schema.json "$*se"
+database/%se.json: drafts/%se.json | pronominal-schema.json validate.py database/.dir
+	python3 validate.py "$<" pronominal-schema.json "$*se"
 	cp "$<" "$@"
+	rm -f "$<" # remove the draft after install
 
 database/%.json: drafts/%.json | schema.json validate.py database/.dir
 	python3 validate.py "$<" schema.json "$*"
 	cp "$<" "$@"
-
-validate: drafts/.pronominal-schema.json
-	@status=0; for file in $(TARGETS); do \
-		verb=$${file##*/}; verb=$${verb%.json}; \
-		case "$$verb" in *se) schema="$<";; *) schema=schema.json;; esac; \
-		python3 validate.py "$$file" "$$schema" "$$verb" || status=1; \
-	done; exit "$$status"
+	rm -f "$<" # remove the draft after install
 
 %/.dir:
 	mkdir -p $*

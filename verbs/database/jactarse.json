@@ -1,0 +1,366 @@
+{
+  "infinitive": "jactarse",
+  "english": [
+    "to boast",
+    "to brag"
+  ],
+  "conjugations": {
+    "gerund": "jactando",
+    "participle": "jactado",
+    "indicative": {
+      "present": {
+        "yo": "me jacto",
+        "tú": "te jactas",
+        "él": "se jacta",
+        "nosotros": "nos jactamos",
+        "Uds.": "se jactan"
+      },
+      "preterite": {
+        "yo": "me jacté",
+        "tú": "te jactaste",
+        "él": "se jactó",
+        "nosotros": "nos jactamos",
+        "Uds.": "se jactaron"
+      },
+      "imperfect": {
+        "yo": "me jactaba",
+        "tú": "te jactabas",
+        "él": "se jactaba",
+        "nosotros": "nos jactábamos",
+        "Uds.": "se jactaban"
+      },
+      "future": {
+        "yo": "me jactaré",
+        "tú": "te jactarás",
+        "él": "se jactará",
+        "nosotros": "nos jactaremos",
+        "Uds.": "se jactarán"
+      },
+      "conditional": {
+        "yo": "me jactaría",
+        "tú": "te jactarías",
+        "él": "se jactaría",
+        "nosotros": "nos jactaríamos",
+        "Uds.": "se jactarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me jacte",
+        "tú": "te jactes",
+        "él": "se jacte",
+        "nosotros": "nos jactemos",
+        "Uds.": "se jacten"
+      },
+      "imperfect": {
+        "yo": "me jactara",
+        "tú": "te jactaras",
+        "él": "se jactara",
+        "nosotros": "nos jactáramos",
+        "Uds.": "se jactaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy jactándome de mis logros",
+        "blanked": "Estoy ____ de mis logros",
+        "subject": "yo",
+        "english": "I'm bragging about my accomplishments."
+      },
+      {
+        "full": "Sigues jactándote de conocer a todos",
+        "blanked": "Sigues ____ de conocer a todos",
+        "subject": "tú",
+        "english": "You keep bragging about knowing everyone."
+      },
+      {
+        "full": "Está jactándose de su nuevo puesto",
+        "blanked": "Está ____ de su nuevo puesto",
+        "subject": "él",
+        "english": "He's bragging about his new position."
+      },
+      {
+        "full": "Estamos jactándonos de haber terminado el proyecto",
+        "blanked": "Estamos ____ de haber terminado el proyecto",
+        "subject": "nosotros",
+        "english": "We're boasting about having finished the project."
+      },
+      {
+        "full": "Siguen jactándose de sus contactos",
+        "blanked": "Siguen ____ de sus contactos",
+        "subject": "Uds.",
+        "english": "You all keep bragging about your connections."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he jactado de mis resultados",
+        "blanked": "Me he ____ de mis resultados",
+        "subject": "yo",
+        "english": "I've bragged about my results."
+      },
+      {
+        "full": "Te has jactado de ayudar a tus vecinos",
+        "blanked": "Te has ____ de ayudar a tus vecinos",
+        "subject": "tú",
+        "english": "You've boasted about helping your neighbors."
+      },
+      {
+        "full": "Se ha jactado de su experiencia",
+        "blanked": "Se ha ____ de su experiencia",
+        "subject": "él",
+        "english": "He's bragged about his experience."
+      },
+      {
+        "full": "Nos hemos jactado de nuestro trabajo",
+        "blanked": "Nos hemos ____ de nuestro trabajo",
+        "subject": "nosotros",
+        "english": "We've boasted about our work."
+      },
+      {
+        "full": "Se han jactado de conocer al director",
+        "blanked": "Se han ____ de conocer al director",
+        "subject": "Uds.",
+        "english": "You've all bragged about knowing the director."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me jacto de no faltar nunca al trabajo",
+          "blanked": "____ de no faltar nunca al trabajo",
+          "subject": "yo",
+          "english": "I brag about never missing work."
+        },
+        {
+          "full": "Te jactas de cocinar la mejor birria",
+          "blanked": "____ de cocinar la mejor birria",
+          "subject": "tú",
+          "english": "You brag about making the best birria."
+        },
+        {
+          "full": "Se jacta de sus buenas calificaciones",
+          "blanked": "____ de sus buenas calificaciones",
+          "subject": "ella",
+          "english": "She boasts about her good grades."
+        },
+        {
+          "full": "Nos jactamos de apoyar a los negocios locales",
+          "blanked": "____ de apoyar a los negocios locales",
+          "subject": "nosotros",
+          "english": "We boast about supporting local businesses."
+        },
+        {
+          "full": "Ustedes se jactan de tener mucha experiencia",
+          "blanked": "Ustedes ____ de tener mucha experiencia",
+          "subject": "Uds.",
+          "english": "You all brag about having a lot of experience."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me jacté de haber resuelto el problema",
+          "blanked": "____ de haber resuelto el problema",
+          "subject": "yo",
+          "english": "I bragged about having solved the problem."
+        },
+        {
+          "full": "Te jactaste de ganar el torneo",
+          "blanked": "____ de ganar el torneo",
+          "subject": "tú",
+          "english": "You bragged about winning the tournament."
+        },
+        {
+          "full": "Se jactó de su nuevo carro",
+          "blanked": "____ de su nuevo carro",
+          "subject": "él",
+          "english": "He bragged about his new car."
+        },
+        {
+          "full": "Nos jactamos de terminar la mudanza en un día",
+          "blanked": "____ de terminar la mudanza en un día",
+          "subject": "nosotros",
+          "english": "We boasted about finishing the move in a day."
+        },
+        {
+          "full": "Ellas se jactaron de organizar una fiesta excelente",
+          "blanked": "Ellas ____ de organizar una fiesta excelente",
+          "subject": "ellas",
+          "english": "They bragged about organizing an excellent party."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me jactaba de mis trofeos",
+          "blanked": "De joven, ____ de mis trofeos",
+          "subject": "yo",
+          "english": "When I was young, I used to brag about my trophies."
+        },
+        {
+          "full": "Antes te jactabas de conocer todos los restaurantes del centro",
+          "blanked": "Antes ____ de conocer todos los restaurantes del centro",
+          "subject": "tú",
+          "english": "You used to brag about knowing all the restaurants downtown."
+        },
+        {
+          "full": "Mi primo se jactaba de hablar tres idiomas",
+          "blanked": "Mi primo ____ de hablar tres idiomas",
+          "subject": "él",
+          "english": "My cousin used to boast about speaking three languages."
+        },
+        {
+          "full": "Nos jactábamos de tener el mejor equipo de la oficina",
+          "blanked": "____ de tener el mejor equipo de la oficina",
+          "subject": "nosotros",
+          "english": "We used to brag about having the best team in the office."
+        },
+        {
+          "full": "Los vecinos se jactaban de su jardín",
+          "blanked": "Los vecinos ____ de su jardín",
+          "subject": "ellos",
+          "english": "The neighbors used to boast about their garden."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me jactaré de este logro cuando termine el proyecto",
+          "blanked": "____ de este logro cuando termine el proyecto",
+          "subject": "yo",
+          "english": "I'll brag about this achievement when I finish the project."
+        },
+        {
+          "full": "Te jactarás de tu viaje por Oaxaca",
+          "blanked": "____ de tu viaje por Oaxaca",
+          "subject": "tú",
+          "english": "You'll boast about your trip through Oaxaca."
+        },
+        {
+          "full": "Mi hermana se jactará de su ascenso",
+          "blanked": "Mi hermana ____ de su ascenso",
+          "subject": "ella",
+          "english": "My sister will brag about her promotion."
+        },
+        {
+          "full": "Nos jactaremos de haber cumplido con la entrega",
+          "blanked": "____ de haber cumplido con la entrega",
+          "subject": "nosotros",
+          "english": "We'll boast about having met the deadline."
+        },
+        {
+          "full": "Ustedes se jactarán de sus resultados",
+          "blanked": "Ustedes ____ de sus resultados",
+          "subject": "Uds.",
+          "english": "You all will brag about your results."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me jactaría de mi equipo si ganáramos el campeonato",
+          "blanked": "____ de mi equipo si ganáramos el campeonato",
+          "subject": "yo",
+          "english": "I'd brag about my team if we won the championship."
+        },
+        {
+          "full": "Te jactarías de tu colección si te preguntaran",
+          "blanked": "____ de tu colección si te preguntaran",
+          "subject": "tú",
+          "english": "You'd boast about your collection if they asked you."
+        },
+        {
+          "full": "Se jactaría de sus contactos para conseguir trabajo",
+          "blanked": "____ de sus contactos para conseguir trabajo",
+          "subject": "él",
+          "english": "He'd brag about his connections to get a job."
+        },
+        {
+          "full": "Nos jactaríamos de la comida si nos quedara tan rica",
+          "blanked": "____ de la comida si nos quedara tan rica",
+          "subject": "nosotros",
+          "english": "We'd boast about the food if it turned out that good."
+        },
+        {
+          "full": "Mis amigos se jactarían de sus ahorros",
+          "blanked": "Mis amigos ____ de sus ahorros",
+          "subject": "ellos",
+          "english": "My friends would brag about their savings."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te jactes de tus avances",
+          "blanked": "Espero que ____ de tus avances",
+          "subject": "tú",
+          "english": "I hope you brag about your progress."
+        },
+        {
+          "full": "Es mejor que nos jactemos con humildad",
+          "blanked": "Es mejor que ____ con humildad",
+          "subject": "nosotros",
+          "english": "It's better for us to boast modestly."
+        },
+        {
+          "full": "Mi mamá quiere que me jacte menos de mis logros",
+          "blanked": "Mi mamá quiere que ____ menos de mis logros",
+          "subject": "yo",
+          "english": "My mom wants me to brag less about my accomplishments."
+        },
+        {
+          "full": "El jefe exige que se jacte de su experiencia en la entrevista",
+          "blanked": "El jefe exige que ____ de su experiencia en la entrevista",
+          "subject": "ella",
+          "english": "The boss insists that she boast about her experience in the interview."
+        },
+        {
+          "full": "Les pido que se jacten de sus propuestas",
+          "blanked": "Les pido que ____ de sus propuestas",
+          "subject": "Uds.",
+          "english": "I'm asking you all to brag about your proposals."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me jactara menos",
+          "blanked": "Mi papá quería que ____ menos",
+          "subject": "yo",
+          "english": "My dad wanted me to brag less."
+        },
+        {
+          "full": "Te pidió que te jactaras de tus resultados",
+          "blanked": "Te pidió que ____ de tus resultados",
+          "subject": "tú",
+          "english": "He asked you to boast about your results."
+        },
+        {
+          "full": "La maestra quería que se jactara de su esfuerzo",
+          "blanked": "La maestra quería que ____ de su esfuerzo",
+          "subject": "él",
+          "english": "The teacher wanted him to boast about his effort."
+        },
+        {
+          "full": "Preferíamos que nos jactáramos solo cuando fuera necesario",
+          "blanked": "Preferíamos que ____ solo cuando fuera necesario",
+          "subject": "nosotros",
+          "english": "We preferred that we boast only when necessary."
+        },
+        {
+          "full": "Les sugirieron que se jactaran de sus logros en la presentación",
+          "blanked": "Les sugirieron que ____ de sus logros en la presentación",
+          "subject": "Uds.",
+          "english": "They suggested that you all boast about your accomplishments in the presentation."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "jactándome",
+    "tú": "jactándote",
+    "él": "jactándose",
+    "nosotros": "jactándonos",
+    "Uds.": "jactándose"
+  }
+}

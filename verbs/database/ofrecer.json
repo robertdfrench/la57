@@ -1,0 +1,359 @@
+{
+  "infinitive": "ofrecer",
+  "english": [
+    "to offer",
+    "to provide",
+    "to serve"
+  ],
+  "conjugations": {
+    "gerund": "ofreciendo",
+    "participle": "ofrecido",
+    "indicative": {
+      "present": {
+        "yo": "ofrezco",
+        "tú": "ofreces",
+        "él": "ofrece",
+        "nosotros": "ofrecemos",
+        "Uds.": "ofrecen"
+      },
+      "preterite": {
+        "yo": "ofrecí",
+        "tú": "ofreciste",
+        "él": "ofreció",
+        "nosotros": "ofrecimos",
+        "Uds.": "ofrecieron"
+      },
+      "imperfect": {
+        "yo": "ofrecía",
+        "tú": "ofrecías",
+        "él": "ofrecía",
+        "nosotros": "ofrecíamos",
+        "Uds.": "ofrecían"
+      },
+      "future": {
+        "yo": "ofreceré",
+        "tú": "ofrecerás",
+        "él": "ofrecerá",
+        "nosotros": "ofreceremos",
+        "Uds.": "ofrecerán"
+      },
+      "conditional": {
+        "yo": "ofrecería",
+        "tú": "ofrecerías",
+        "él": "ofrecería",
+        "nosotros": "ofreceríamos",
+        "Uds.": "ofrecerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "ofrezca",
+        "tú": "ofrezcas",
+        "él": "ofrezca",
+        "nosotros": "ofrezcamos",
+        "Uds.": "ofrezcan"
+      },
+      "imperfect": {
+        "yo": "ofreciera",
+        "tú": "ofrecieras",
+        "él": "ofreciera",
+        "nosotros": "ofreciéramos",
+        "Uds.": "ofrecieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy ofreciendo café de olla a los clientes.",
+        "blanked": "Estoy ____ café de olla a los clientes.",
+        "subject": "yo",
+        "english": "I'm offering the customers café de olla."
+      },
+      {
+        "full": "¿Estás ofreciendo tus servicios de traducción por internet?",
+        "blanked": "¿Estás ____ tus servicios de traducción por internet?",
+        "subject": "tú",
+        "english": "Are you offering your translation services online?"
+      },
+      {
+        "full": "La clínica está ofreciendo consultas gratuitas este mes.",
+        "blanked": "La clínica está ____ consultas gratuitas este mes.",
+        "subject": "ella",
+        "english": "The clinic is offering free appointments this month."
+      },
+      {
+        "full": "Estamos ofreciendo comida corrida hasta las cuatro.",
+        "blanked": "Estamos ____ comida corrida hasta las cuatro.",
+        "subject": "nosotros",
+        "english": "We're serving a set lunch until four."
+      },
+      {
+        "full": "Los vecinos siguen ofreciendo ayuda después de la inundación.",
+        "blanked": "Los vecinos siguen ____ ayuda después de la inundación.",
+        "subject": "ellos",
+        "english": "The neighbors are still offering help after the flood."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He ofrecido mi ayuda varias veces.",
+        "blanked": "He ____ mi ayuda varias veces.",
+        "subject": "yo",
+        "english": "I've offered my help several times."
+      },
+      {
+        "full": "¿Ya has ofrecido una disculpa?",
+        "blanked": "¿Ya has ____ una disculpa?",
+        "subject": "tú",
+        "english": "Have you apologized yet?"
+      },
+      {
+        "full": "La empresa ha ofrecido mejores prestaciones este año.",
+        "blanked": "La empresa ha ____ mejores prestaciones este año.",
+        "subject": "ella",
+        "english": "The company has offered better benefits this year."
+      },
+      {
+        "full": "Hemos ofrecido café y pan dulce a todos.",
+        "blanked": "Hemos ____ café y pan dulce a todos.",
+        "subject": "nosotros",
+        "english": "We've offered everyone coffee and sweet bread."
+      },
+      {
+        "full": "Ustedes habían ofrecido llevarnos al aeropuerto.",
+        "blanked": "Ustedes habían ____ llevarnos al aeropuerto.",
+        "subject": "Uds.",
+        "english": "You all had offered to take us to the airport."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Ofrezco clases de inglés los sábados.",
+          "blanked": "____ clases de inglés los sábados.",
+          "subject": "yo",
+          "english": "I offer English classes on Saturdays."
+        },
+        {
+          "full": "¿Ofreces café o té en tu oficina?",
+          "blanked": "¿____ café o té en tu oficina?",
+          "subject": "tú",
+          "english": "Do you offer coffee or tea at your office?"
+        },
+        {
+          "full": "El restaurante ofrece comida vegetariana todos los días.",
+          "blanked": "El restaurante ____ comida vegetariana todos los días.",
+          "subject": "él",
+          "english": "The restaurant offers vegetarian food every day."
+        },
+        {
+          "full": "Ofrecemos transporte gratuito desde el metro.",
+          "blanked": "____ transporte gratuito desde el metro.",
+          "subject": "nosotros",
+          "english": "We offer free transportation from the metro station."
+        },
+        {
+          "full": "¿Ustedes ofrecen garantía en sus productos?",
+          "blanked": "¿Ustedes ____ garantía en sus productos?",
+          "subject": "Uds.",
+          "english": "Do you all offer a warranty on your products?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer ofrecí llevar a mi hermana a la central camionera.",
+          "blanked": "Ayer ____ llevar a mi hermana a la central camionera.",
+          "subject": "yo",
+          "english": "Yesterday I offered to take my sister to the bus station."
+        },
+        {
+          "full": "¿Le ofreciste un vaso de agua a la señora?",
+          "blanked": "¿Le ____ un vaso de agua a la señora?",
+          "subject": "tú",
+          "english": "Did you offer the woman a glass of water?"
+        },
+        {
+          "full": "La universidad ofreció becas a varios estudiantes.",
+          "blanked": "La universidad ____ becas a varios estudiantes.",
+          "subject": "ella",
+          "english": "The university offered scholarships to several students."
+        },
+        {
+          "full": "Ofrecimos tacos y aguas frescas en la fiesta.",
+          "blanked": "____ tacos y aguas frescas en la fiesta.",
+          "subject": "nosotros",
+          "english": "We served tacos and aguas frescas at the party."
+        },
+        {
+          "full": "Los vecinos ofrecieron su casa para la reunión.",
+          "blanked": "Los vecinos ____ su casa para la reunión.",
+          "subject": "ellos",
+          "english": "The neighbors offered their house for the gathering."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, ofrecía asesorías en la biblioteca de la colonia.",
+          "blanked": "De joven, ____ asesorías en la biblioteca de la colonia.",
+          "subject": "yo",
+          "english": "When I was young, I used to offer tutoring at the neighborhood library."
+        },
+        {
+          "full": "¿Ofrecías ponche en las posadas de tu casa?",
+          "blanked": "¿____ ponche en las posadas de tu casa?",
+          "subject": "tú",
+          "english": "Did you used to serve punch at the posadas at your house?"
+        },
+        {
+          "full": "La tienda ofrecía descuentos cada quincena.",
+          "blanked": "La tienda ____ descuentos cada quincena.",
+          "subject": "ella",
+          "english": "The store used to offer discounts every payday."
+        },
+        {
+          "full": "Ofrecíamos apoyo a las familias recién llegadas.",
+          "blanked": "____ apoyo a las familias recién llegadas.",
+          "subject": "nosotros",
+          "english": "We used to offer support to newly arrived families."
+        },
+        {
+          "full": "Los hoteles ofrecían desayuno incluido en el precio.",
+          "blanked": "Los hoteles ____ desayuno incluido en el precio.",
+          "subject": "ellos",
+          "english": "The hotels used to include breakfast in the price."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana ofreceré una disculpa en la junta.",
+          "blanked": "Mañana ____ una disculpa en la junta.",
+          "subject": "yo",
+          "english": "Tomorrow I'll apologize at the meeting."
+        },
+        {
+          "full": "¿Ofrecerás tu casa para la cena del sábado?",
+          "blanked": "¿____ tu casa para la cena del sábado?",
+          "subject": "tú",
+          "english": "Will you offer your home for Saturday's dinner?"
+        },
+        {
+          "full": "El museo ofrecerá entrada gratuita el domingo.",
+          "blanked": "El museo ____ entrada gratuita el domingo.",
+          "subject": "él",
+          "english": "The museum will offer free admission on Sunday."
+        },
+        {
+          "full": "Ofreceremos más opciones vegetarianas en el menú.",
+          "blanked": "____ más opciones vegetarianas en el menú.",
+          "subject": "nosotros",
+          "english": "We'll offer more vegetarian options on the menu."
+        },
+        {
+          "full": "Los organizadores ofrecerán transporte para los asistentes.",
+          "blanked": "Los organizadores ____ transporte para los asistentes.",
+          "subject": "ellos",
+          "english": "The organizers will provide transportation for attendees."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Ofrecería mis servicios si tuviera más tiempo.",
+          "blanked": "____ mis servicios si tuviera más tiempo.",
+          "subject": "yo",
+          "english": "I'd offer my services if I had more time."
+        },
+        {
+          "full": "¿Ofrecerías llevar a tu mamá al mercado?",
+          "blanked": "¿____ llevar a tu mamá al mercado?",
+          "subject": "tú",
+          "english": "Would you offer to take your mom to the market?"
+        },
+        {
+          "full": "El hotel ofrecería una tarifa más baja en temporada baja.",
+          "blanked": "El hotel ____ una tarifa más baja en temporada baja.",
+          "subject": "él",
+          "english": "The hotel would offer a lower rate during the off-season."
+        },
+        {
+          "full": "Ofreceríamos comida y alojamiento a los voluntarios.",
+          "blanked": "____ comida y alojamiento a los voluntarios.",
+          "subject": "nosotros",
+          "english": "We'd provide food and lodging for the volunteers."
+        },
+        {
+          "full": "Las empresas ofrecerían más puestos si creciera la economía.",
+          "blanked": "Las empresas ____ más puestos si creciera la economía.",
+          "subject": "ellas",
+          "english": "The companies would offer more jobs if the economy grew."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que ofrezcas llevar a tu abuela al doctor.",
+          "blanked": "Espero que ____ llevar a tu abuela al doctor.",
+          "subject": "tú",
+          "english": "I hope you offer to take your grandma to the doctor."
+        },
+        {
+          "full": "Es importante que ofrezcamos opciones accesibles.",
+          "blanked": "Es importante que ____ opciones accesibles.",
+          "subject": "nosotros",
+          "english": "It's important that we offer affordable options."
+        },
+        {
+          "full": "Mi jefe quiere que ofrezca una solución hoy.",
+          "blanked": "Mi jefe quiere que ____ una solución hoy.",
+          "subject": "yo",
+          "english": "My boss wants me to offer a solution today."
+        },
+        {
+          "full": "La directora pide que el museo ofrezca visitas guiadas.",
+          "blanked": "La directora pide que el museo ____ visitas guiadas.",
+          "subject": "él",
+          "english": "The director asks that the museum offer guided tours."
+        },
+        {
+          "full": "Ojalá que ustedes ofrezcan algo de comer a los invitados.",
+          "blanked": "Ojalá que ustedes ____ algo de comer a los invitados.",
+          "subject": "Uds.",
+          "english": "I hope you all offer the guests something to eat."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que ofreciera mi ayuda en la mudanza.",
+          "blanked": "Mi mamá quería que ____ mi ayuda en la mudanza.",
+          "subject": "yo",
+          "english": "My mom wanted me to offer my help with the move."
+        },
+        {
+          "full": "Si ofreciéramos transporte, más personas podrían venir.",
+          "blanked": "Si ____ transporte, más personas podrían venir.",
+          "subject": "nosotros",
+          "english": "If we offered transportation, more people could come."
+        },
+        {
+          "full": "Te pedí que ofrecieras una disculpa por llegar tarde.",
+          "blanked": "Te pedí que ____ una disculpa por llegar tarde.",
+          "subject": "tú",
+          "english": "I asked you to apologize for being late."
+        },
+        {
+          "full": "El doctor recomendó que el hospital ofreciera terapia física.",
+          "blanked": "El doctor recomendó que el hospital ____ terapia física.",
+          "subject": "él",
+          "english": "The doctor recommended that the hospital offer physical therapy."
+        },
+        {
+          "full": "Les sugerimos que ofrecieran agua a los corredores.",
+          "blanked": "Les sugerimos que ____ agua a los corredores.",
+          "subject": "Uds.",
+          "english": "We suggested that you all offer water to the runners."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "infinitive": "considerarse",
+  "english": [
+    "to consider oneself",
+    "to regard oneself as",
+    "to think of oneself as"
+  ],
+  "conjugations": {
+    "gerund": "considerando",
+    "participle": "considerado",
+    "indicative": {
+      "present": {
+        "yo": "me considero",
+        "tú": "te consideras",
+        "él": "se considera",
+        "nosotros": "nos consideramos",
+        "Uds.": "se consideran"
+      },
+      "preterite": {
+        "yo": "me consideré",
+        "tú": "te consideraste",
+        "él": "se consideró",
+        "nosotros": "nos consideramos",
+        "Uds.": "se consideraron"
+      },
+      "imperfect": {
+        "yo": "me consideraba",
+        "tú": "te considerabas",
+        "él": "se consideraba",
+        "nosotros": "nos considerábamos",
+        "Uds.": "se consideraban"
+      },
+      "future": {
+        "yo": "me consideraré",
+        "tú": "te considerarás",
+        "él": "se considerará",
+        "nosotros": "nos consideraremos",
+        "Uds.": "se considerarán"
+      },
+      "conditional": {
+        "yo": "me consideraría",
+        "tú": "te considerarías",
+        "él": "se consideraría",
+        "nosotros": "nos consideraríamos",
+        "Uds.": "se considerarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me considere",
+        "tú": "te consideres",
+        "él": "se considere",
+        "nosotros": "nos consideremos",
+        "Uds.": "se consideren"
+      },
+      "imperfect": {
+        "yo": "me considerara",
+        "tú": "te consideraras",
+        "él": "se considerara",
+        "nosotros": "nos consideráramos",
+        "Uds.": "se consideraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy considerándome para el puesto de gerente",
+        "blanked": "Estoy ____ para el puesto de gerente",
+        "subject": "yo",
+        "english": "I'm considering myself for the manager position."
+      },
+      {
+        "full": "Estás considerándote demasiado importante para ayudar",
+        "blanked": "Estás ____ demasiado importante para ayudar",
+        "subject": "tú",
+        "english": "You're considering yourself too important to help."
+      },
+      {
+        "full": "Está considerándose una persona paciente",
+        "blanked": "Está ____ una persona paciente",
+        "subject": "ella",
+        "english": "She's considering herself a patient person."
+      },
+      {
+        "full": "Estamos considerándonos para el equipo de la escuela",
+        "blanked": "Estamos ____ para el equipo de la escuela",
+        "subject": "nosotros",
+        "english": "We're considering ourselves for the school team."
+      },
+      {
+        "full": "Están considerándose parte de la comunidad",
+        "blanked": "Están ____ parte de la comunidad",
+        "subject": "Uds.",
+        "english": "You all are considering yourselves part of the community."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he considerado afortunado por tener trabajo",
+        "blanked": "Me he ____ afortunado por tener trabajo",
+        "subject": "yo",
+        "english": "I've considered myself lucky to have a job."
+      },
+      {
+        "full": "Te has considerado responsable de lo que pasó",
+        "blanked": "Te has ____ responsable de lo que pasó",
+        "subject": "tú",
+        "english": "You've considered yourself responsible for what happened."
+      },
+      {
+        "full": "Se ha considerado una persona muy independiente",
+        "blanked": "Se ha ____ una persona muy independiente",
+        "subject": "él",
+        "english": "He's considered himself a very independent person."
+      },
+      {
+        "full": "Nos hemos considerado parte de esta colonia desde hace años",
+        "blanked": "Nos hemos ____ parte de esta colonia desde hace años",
+        "subject": "nosotros",
+        "english": "We've considered ourselves part of this neighborhood for years."
+      },
+      {
+        "full": "Se han considerado candidatos para el puesto",
+        "blanked": "Se han ____ candidatos para el puesto",
+        "subject": "Uds.",
+        "english": "You all have considered yourselves candidates for the position."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me considero una persona tranquila",
+          "blanked": "____ una persona tranquila",
+          "subject": "yo",
+          "english": "I consider myself a calm person."
+        },
+        {
+          "full": "¿Te consideras buen amigo?",
+          "blanked": "¿____ buen amigo?",
+          "subject": "tú",
+          "english": "Do you consider yourself a good friend?"
+        },
+        {
+          "full": "Mi hermana se considera muy organizada",
+          "blanked": "Mi hermana ____ muy organizada",
+          "subject": "ella",
+          "english": "My sister considers herself very organized."
+        },
+        {
+          "full": "Nos consideramos parte de esta comunidad",
+          "blanked": "____ parte de esta comunidad",
+          "subject": "nosotros",
+          "english": "We consider ourselves part of this community."
+        },
+        {
+          "full": "¿Ustedes se consideran listos para el examen?",
+          "blanked": "¿Ustedes ____ listos para el examen?",
+          "subject": "Uds.",
+          "english": "Do you all consider yourselves ready for the exam?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me consideré afortunado de encontrar lugar en el estacionamiento",
+          "blanked": "____ afortunado de encontrar lugar en el estacionamiento",
+          "subject": "yo",
+          "english": "I considered myself lucky to find a parking spot."
+        },
+        {
+          "full": "¿Te consideraste preparado para la entrevista?",
+          "blanked": "¿____ preparado para la entrevista?",
+          "subject": "tú",
+          "english": "Did you consider yourself prepared for the interview?"
+        },
+        {
+          "full": "Mi prima se consideró responsable del proyecto",
+          "blanked": "Mi prima ____ responsable del proyecto",
+          "subject": "ella",
+          "english": "My cousin considered herself responsible for the project."
+        },
+        {
+          "full": "Nos consideramos parte del equipo desde el primer día",
+          "blanked": "____ parte del equipo desde el primer día",
+          "subject": "nosotros",
+          "english": "We considered ourselves part of the team from the first day."
+        },
+        {
+          "full": "Los vecinos se consideraron afectados por el ruido",
+          "blanked": "Los vecinos ____ afectados por el ruido",
+          "subject": "ellos",
+          "english": "The neighbors considered themselves affected by the noise."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me consideraba muy tímido",
+          "blanked": "De joven, ____ muy tímido",
+          "subject": "yo",
+          "english": "When I was young, I considered myself very shy."
+        },
+        {
+          "full": "Antes te considerabas el más rápido del equipo",
+          "blanked": "Antes ____ el más rápido del equipo",
+          "subject": "tú",
+          "english": "You used to consider yourself the fastest on the team."
+        },
+        {
+          "full": "Mi mamá se consideraba buena para las cuentas",
+          "blanked": "Mi mamá ____ buena para las cuentas",
+          "subject": "ella",
+          "english": "My mom considered herself good with numbers."
+        },
+        {
+          "full": "Nos considerábamos afortunados de vivir cerca del mercado",
+          "blanked": "____ afortunados de vivir cerca del mercado",
+          "subject": "nosotros",
+          "english": "We considered ourselves lucky to live near the market."
+        },
+        {
+          "full": "Mis tíos se consideraban parte de la familia desde el principio",
+          "blanked": "Mis tíos ____ parte de la familia desde el principio",
+          "subject": "ellos",
+          "english": "My uncles considered themselves part of the family from the start."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me consideraré listo cuando termine el curso",
+          "blanked": "____ listo cuando termine el curso",
+          "subject": "yo",
+          "english": "I'll consider myself ready when I finish the course."
+        },
+        {
+          "full": "¿Te considerarás satisfecho con esa respuesta?",
+          "blanked": "¿____ satisfecho con esa respuesta?",
+          "subject": "tú",
+          "english": "Will you consider yourself satisfied with that answer?"
+        },
+        {
+          "full": "Mi hermano se considerará independiente cuando se mude",
+          "blanked": "Mi hermano ____ independiente cuando se mude",
+          "subject": "él",
+          "english": "My brother will consider himself independent when he moves out."
+        },
+        {
+          "full": "Nos consideraremos afortunados si alcanzamos boletos",
+          "blanked": "____ afortunados si alcanzamos boletos",
+          "subject": "nosotros",
+          "english": "We'll consider ourselves lucky if we get tickets."
+        },
+        {
+          "full": "¿Ustedes se considerarán parte del grupo después del curso?",
+          "blanked": "¿Ustedes ____ parte del grupo después del curso?",
+          "subject": "Uds.",
+          "english": "Will you all consider yourselves part of the group after the course?"
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me consideraría listo si practicara más",
+          "blanked": "____ listo si practicara más",
+          "subject": "yo",
+          "english": "I'd consider myself ready if I practiced more."
+        },
+        {
+          "full": "¿Te considerarías capaz de manejar hasta Guadalajara?",
+          "blanked": "¿____ capaz de manejar hasta Guadalajara?",
+          "subject": "tú",
+          "english": "Would you consider yourself capable of driving to Guadalajara?"
+        },
+        {
+          "full": "Mi amiga se consideraría afortunada con ese sueldo",
+          "blanked": "Mi amiga ____ afortunada con ese sueldo",
+          "subject": "ella",
+          "english": "My friend would consider herself lucky with that salary."
+        },
+        {
+          "full": "Nos consideraríamos parte del proyecto si nos invitaran",
+          "blanked": "____ parte del proyecto si nos invitaran",
+          "subject": "nosotros",
+          "english": "We'd consider ourselves part of the project if they invited us."
+        },
+        {
+          "full": "Los alumnos se considerarían preparados con más práctica",
+          "blanked": "Los alumnos ____ preparados con más práctica",
+          "subject": "ellos",
+          "english": "The students would consider themselves prepared with more practice."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me considere una buena opción",
+          "blanked": "Espero que ____ una buena opción",
+          "subject": "yo",
+          "english": "I hope they consider me a good option."
+        },
+        {
+          "full": "Quiero que te consideres capaz de hacerlo",
+          "blanked": "Quiero que ____ capaz de hacerlo",
+          "subject": "tú",
+          "english": "I want you to consider yourself capable of doing it."
+        },
+        {
+          "full": "Mi papá quiere que mi hermano se considere parte del equipo",
+          "blanked": "Mi papá quiere que mi hermano ____ parte del equipo",
+          "subject": "él",
+          "english": "My dad wants my brother to consider himself part of the team."
+        },
+        {
+          "full": "Es importante que nos consideremos antes de tomar una decisión",
+          "blanked": "Es importante que ____ antes de tomar una decisión",
+          "subject": "nosotros",
+          "english": "It's important that we consider ourselves before making a decision."
+        },
+        {
+          "full": "La directora espera que ustedes se consideren preparados para el cambio",
+          "blanked": "La directora espera que ustedes ____ preparados para el cambio",
+          "subject": "Uds.",
+          "english": "The principal hopes you all consider yourselves prepared for the change."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me considerara en la lista de invitados",
+          "blanked": "Mi mamá quería que ____ en la lista de invitados",
+          "subject": "yo",
+          "english": "My mom wanted me to include myself on the guest list."
+        },
+        {
+          "full": "Te recomendé que te consideraras para la vacante",
+          "blanked": "Te recomendé que ____ para la vacante",
+          "subject": "tú",
+          "english": "I recommended that you consider yourself for the opening."
+        },
+        {
+          "full": "El entrenador quería que ella se considerara una líder",
+          "blanked": "El entrenador quería que ella ____ una líder",
+          "subject": "ella",
+          "english": "The coach wanted her to consider herself a leader."
+        },
+        {
+          "full": "Era importante que nos consideráramos parte de la solución",
+          "blanked": "Era importante que ____ parte de la solución",
+          "subject": "nosotros",
+          "english": "It was important that we consider ourselves part of the solution."
+        },
+        {
+          "full": "La maestra pidió que ustedes se consideraran listos antes de entregar el examen",
+          "blanked": "La maestra pidió que ustedes ____ listos antes de entregar el examen",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to consider yourselves ready before turning in the exam."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "considerándome",
+    "tú": "considerándote",
+    "él": "considerándose",
+    "nosotros": "considerándonos",
+    "Uds.": "considerándose"
+  }
+}

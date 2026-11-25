@@ -1,0 +1,366 @@
+{
+  "infinitive": "empecinarse",
+  "english": [
+    "to dig one's heels in",
+    "to stubbornly insist"
+  ],
+  "conjugations": {
+    "gerund": "empecinando",
+    "participle": "empecinado",
+    "indicative": {
+      "present": {
+        "yo": "me empecino",
+        "tú": "te empecinas",
+        "él": "se empecina",
+        "nosotros": "nos empecinamos",
+        "Uds.": "se empecinan"
+      },
+      "preterite": {
+        "yo": "me empeciné",
+        "tú": "te empecinaste",
+        "él": "se empecinó",
+        "nosotros": "nos empecinamos",
+        "Uds.": "se empecinaron"
+      },
+      "imperfect": {
+        "yo": "me empecinaba",
+        "tú": "te empecinabas",
+        "él": "se empecinaba",
+        "nosotros": "nos empecinábamos",
+        "Uds.": "se empecinaban"
+      },
+      "future": {
+        "yo": "me empecinaré",
+        "tú": "te empecinarás",
+        "él": "se empecinará",
+        "nosotros": "nos empecinaremos",
+        "Uds.": "se empecinarán"
+      },
+      "conditional": {
+        "yo": "me empecinaría",
+        "tú": "te empecinarías",
+        "él": "se empecinaría",
+        "nosotros": "nos empecinaríamos",
+        "Uds.": "se empecinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me empecine",
+        "tú": "te empecines",
+        "él": "se empecine",
+        "nosotros": "nos empecinemos",
+        "Uds.": "se empecinen"
+      },
+      "imperfect": {
+        "yo": "me empecinara",
+        "tú": "te empecinaras",
+        "él": "se empecinara",
+        "nosotros": "nos empecináramos",
+        "Uds.": "se empecinaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy empecinándome en terminar el proyecto hoy",
+        "blanked": "Estoy ____ en terminar el proyecto hoy",
+        "subject": "yo",
+        "english": "I'm digging my heels in about finishing the project today."
+      },
+      {
+        "full": "Estás empecinándote en discutir por cualquier cosa",
+        "blanked": "Estás ____ en discutir por cualquier cosa",
+        "subject": "tú",
+        "english": "You're stubbornly insisting on arguing about everything."
+      },
+      {
+        "full": "Está empecinándose en no pedir ayuda",
+        "blanked": "Está ____ en no pedir ayuda",
+        "subject": "él",
+        "english": "He's digging his heels in about not asking for help."
+      },
+      {
+        "full": "Estamos empecinándonos en encontrar una solución entre todos",
+        "blanked": "Estamos ____ en encontrar una solución entre todos",
+        "subject": "nosotros",
+        "english": "We're stubbornly insisting on finding a solution together."
+      },
+      {
+        "full": "Están empecinándose en cambiar las reglas a última hora",
+        "blanked": "Están ____ en cambiar las reglas a última hora",
+        "subject": "Uds.",
+        "english": "You're all stubbornly insisting on changing the rules at the last minute."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he empecinado en resolverlo por mi cuenta",
+        "blanked": "Me he ____ en resolverlo por mi cuenta",
+        "subject": "yo",
+        "english": "I've dug my heels in about solving it on my own."
+      },
+      {
+        "full": "Te has empecinado en que todo salga a tu manera",
+        "blanked": "Te has ____ en que todo salga a tu manera",
+        "subject": "tú",
+        "english": "You've stubbornly insisted that everything go your way."
+      },
+      {
+        "full": "Se ha empecinado en seguir con el mismo plan",
+        "blanked": "Se ha ____ en seguir con el mismo plan",
+        "subject": "ella",
+        "english": "She's dug her heels in about sticking with the same plan."
+      },
+      {
+        "full": "Nos hemos empecinado en terminar antes del viernes",
+        "blanked": "Nos hemos ____ en terminar antes del viernes",
+        "subject": "nosotros",
+        "english": "We've stubbornly insisted on finishing before Friday."
+      },
+      {
+        "full": "Se han empecinado en no escuchar las recomendaciones",
+        "blanked": "Se han ____ en no escuchar las recomendaciones",
+        "subject": "Uds.",
+        "english": "You've all dug your heels in about not listening to the recommendations."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me empecino en revisar cada detalle antes de entregar el trabajo",
+          "blanked": "____ en revisar cada detalle antes de entregar el trabajo",
+          "subject": "yo",
+          "english": "I insist on checking every detail before turning in the work."
+        },
+        {
+          "full": "Te empecinas en llegar sin avisar",
+          "blanked": "____ en llegar sin avisar",
+          "subject": "tú",
+          "english": "You insist on showing up without letting anyone know."
+        },
+        {
+          "full": "Se empecina en hacer todo a su manera",
+          "blanked": "____ en hacer todo a su manera",
+          "subject": "él",
+          "english": "He insists on doing everything his own way."
+        },
+        {
+          "full": "Nos empecinamos en encontrar la salida aunque ya sea tarde",
+          "blanked": "____ en encontrar la salida aunque ya sea tarde",
+          "subject": "nosotros",
+          "english": "We stubbornly insist on finding the way out even though it's already late."
+        },
+        {
+          "full": "¿Ustedes se empecinan en discutir el mismo tema?",
+          "blanked": "¿Ustedes ____ en discutir el mismo tema?",
+          "subject": "Uds.",
+          "english": "Do you all insist on arguing about the same issue?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me empeciné en arreglar la computadora sin ayuda",
+          "blanked": "____ en arreglar la computadora sin ayuda",
+          "subject": "yo",
+          "english": "I dug my heels in about fixing the computer without help."
+        },
+        {
+          "full": "Te empecinaste en manejar aunque estabas cansado",
+          "blanked": "____ en manejar aunque estabas cansado",
+          "subject": "tú",
+          "english": "You insisted on driving even though you were tired."
+        },
+        {
+          "full": "Se empecinó en no cambiar de opinión",
+          "blanked": "____ en no cambiar de opinión",
+          "subject": "ella",
+          "english": "She dug her heels in and refused to change her mind."
+        },
+        {
+          "full": "Nos empecinamos en buscar el perro hasta encontrarlo",
+          "blanked": "____ en buscar el perro hasta encontrarlo",
+          "subject": "nosotros",
+          "english": "We stubbornly kept looking for the dog until we found it."
+        },
+        {
+          "full": "¿Ustedes se empecinaron en quedarse hasta el final?",
+          "blanked": "¿Ustedes ____ en quedarse hasta el final?",
+          "subject": "Uds.",
+          "english": "Did you all insist on staying until the end?"
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me empecinaba en hacer las cosas solo",
+          "blanked": "De joven, ____ en hacer las cosas solo",
+          "subject": "yo",
+          "english": "When I was young, I used to insist on doing things by myself."
+        },
+        {
+          "full": "Te empecinabas en usar siempre la misma ruta",
+          "blanked": "____ en usar siempre la misma ruta",
+          "subject": "tú",
+          "english": "You used to insist on taking the same route every time."
+        },
+        {
+          "full": "Mi abuelo se empecinaba en levantarse antes del amanecer",
+          "blanked": "Mi abuelo ____ en levantarse antes del amanecer",
+          "subject": "él",
+          "english": "My grandfather used to insist on getting up before dawn."
+        },
+        {
+          "full": "Nos empecinábamos en jugar aunque lloviera",
+          "blanked": "____ en jugar aunque lloviera",
+          "subject": "nosotros",
+          "english": "We used to insist on playing even when it rained."
+        },
+        {
+          "full": "Ustedes se empecinaban en comprar en esa tienda",
+          "blanked": "Ustedes ____ en comprar en esa tienda",
+          "subject": "Uds.",
+          "english": "You all used to insist on shopping at that store."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me empecinaré en terminar el curso este semestre",
+          "blanked": "____ en terminar el curso este semestre",
+          "subject": "yo",
+          "english": "I'll insist on finishing the course this semester."
+        },
+        {
+          "full": "Te empecinarás en convencerlos, aunque no quieran escuchar",
+          "blanked": "____ en convencerlos, aunque no quieran escuchar",
+          "subject": "tú",
+          "english": "You'll stubbornly try to convince them, even though they don't want to listen."
+        },
+        {
+          "full": "Se empecinará en presentar la propuesta mañana",
+          "blanked": "____ en presentar la propuesta mañana",
+          "subject": "él",
+          "english": "He'll insist on presenting the proposal tomorrow."
+        },
+        {
+          "full": "Nos empecinaremos en buscar una opción más barata",
+          "blanked": "____ en buscar una opción más barata",
+          "subject": "nosotros",
+          "english": "We'll dig our heels in and look for a cheaper option."
+        },
+        {
+          "full": "Ustedes se empecinarán en seguir con la obra durante las lluvias",
+          "blanked": "Ustedes ____ en seguir con la obra durante las lluvias",
+          "subject": "Uds.",
+          "english": "You'll all insist on continuing the construction during the rainy season."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me empecinaría en terminarlo hoy si tuviera más tiempo",
+          "blanked": "____ en terminarlo hoy si tuviera más tiempo",
+          "subject": "yo",
+          "english": "I'd insist on finishing it today if I had more time."
+        },
+        {
+          "full": "Te empecinarías en reclamar aunque supieras que fue un error",
+          "blanked": "____ en reclamar aunque supieras que fue un error",
+          "subject": "tú",
+          "english": "You'd stubbornly insist on complaining even if you knew it was a mistake."
+        },
+        {
+          "full": "Se empecinaría en ir a pie si no encontrara taxi",
+          "blanked": "____ en ir a pie si no encontrara taxi",
+          "subject": "ella",
+          "english": "She'd insist on walking if she couldn't find a taxi."
+        },
+        {
+          "full": "Nos empecinaríamos en defender nuestra propuesta frente al comité",
+          "blanked": "____ en defender nuestra propuesta frente al comité",
+          "subject": "nosotros",
+          "english": "We'd dig our heels in and defend our proposal before the committee."
+        },
+        {
+          "full": "Ustedes se empecinarían en pedir una segunda opinión",
+          "blanked": "Ustedes ____ en pedir una segunda opinión",
+          "subject": "Uds.",
+          "english": "You all would insist on asking for a second opinion."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me empecine menos en los detalles",
+          "blanked": "Espero que ____ menos en los detalles",
+          "subject": "yo",
+          "english": "I hope I insist less on the details."
+        },
+        {
+          "full": "Ojalá te empecines en terminar lo que empezaste",
+          "blanked": "Ojalá ____ en terminar lo que empezaste",
+          "subject": "tú",
+          "english": "I hope you stick to finishing what you started."
+        },
+        {
+          "full": "Mi mamá quiere que se empecine en buscar trabajo",
+          "blanked": "Mi mamá quiere que ____ en buscar trabajo",
+          "subject": "él",
+          "english": "My mom wants him to persist in looking for work."
+        },
+        {
+          "full": "Es mejor que nos empecinemos en encontrar una solución pacífica",
+          "blanked": "Es mejor que ____ en encontrar una solución pacífica",
+          "subject": "nosotros",
+          "english": "It's better for us to insist on finding a peaceful solution."
+        },
+        {
+          "full": "Les sugiero que se empecinen en aclarar el malentendido",
+          "blanked": "Les sugiero que ____ en aclarar el malentendido",
+          "subject": "Uds.",
+          "english": "I suggest that you all insist on clearing up the misunderstanding."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me empecinara menos en tener la razón",
+          "blanked": "Mi papá quería que ____ menos en tener la razón",
+          "subject": "yo",
+          "english": "My dad wanted me to be less stubborn about being right."
+        },
+        {
+          "full": "Si te empecinaras en hacerlo solo, tardarías más",
+          "blanked": "Si ____ en hacerlo solo, tardarías más",
+          "subject": "tú",
+          "english": "If you insisted on doing it alone, it would take you longer."
+        },
+        {
+          "full": "La maestra esperaba que se empecinara en estudiar para el examen",
+          "blanked": "La maestra esperaba que ____ en estudiar para el examen",
+          "subject": "ella",
+          "english": "The teacher hoped she would persist in studying for the exam."
+        },
+        {
+          "full": "Nos convenía que nos empecináramos en defender el proyecto",
+          "blanked": "Nos convenía que ____ en defender el proyecto",
+          "subject": "nosotros",
+          "english": "It was in our interest to insist on defending the project."
+        },
+        {
+          "full": "El jefe pidió que se empecinaran en buscar otra alternativa",
+          "blanked": "El jefe pidió que ____ en buscar otra alternativa",
+          "subject": "Uds.",
+          "english": "The boss asked you all to persist in looking for another alternative."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "empecinándome",
+    "tú": "empecinándote",
+    "él": "empecinándose",
+    "nosotros": "empecinándonos",
+    "Uds.": "empecinándose"
+  }
+}

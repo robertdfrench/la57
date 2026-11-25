@@ -1,0 +1,358 @@
+{
+  "infinitive": "recibir",
+  "english": [
+    "to receive",
+    "to get"
+  ],
+  "conjugations": {
+    "gerund": "recibiendo",
+    "participle": "recibido",
+    "indicative": {
+      "present": {
+        "yo": "recibo",
+        "tú": "recibes",
+        "él": "recibe",
+        "nosotros": "recibimos",
+        "Uds.": "reciben"
+      },
+      "preterite": {
+        "yo": "recibí",
+        "tú": "recibiste",
+        "él": "recibió",
+        "nosotros": "recibimos",
+        "Uds.": "recibieron"
+      },
+      "imperfect": {
+        "yo": "recibía",
+        "tú": "recibías",
+        "él": "recibía",
+        "nosotros": "recibíamos",
+        "Uds.": "recibían"
+      },
+      "future": {
+        "yo": "recibiré",
+        "tú": "recibirás",
+        "él": "recibirá",
+        "nosotros": "recibiremos",
+        "Uds.": "recibirán"
+      },
+      "conditional": {
+        "yo": "recibiría",
+        "tú": "recibirías",
+        "él": "recibiría",
+        "nosotros": "recibiríamos",
+        "Uds.": "recibirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "reciba",
+        "tú": "recibas",
+        "él": "reciba",
+        "nosotros": "recibamos",
+        "Uds.": "reciban"
+      },
+      "imperfect": {
+        "yo": "recibiera",
+        "tú": "recibieras",
+        "él": "recibiera",
+        "nosotros": "recibiéramos",
+        "Uds.": "recibieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy recibiendo mensajes de mi hermano",
+        "blanked": "Estoy ____ mensajes de mi hermano",
+        "subject": "yo",
+        "english": "I'm getting messages from my brother."
+      },
+      {
+        "full": "¿Estás recibiendo bien la señal en tu celular?",
+        "blanked": "¿Estás ____ bien la señal en tu celular?",
+        "subject": "tú",
+        "english": "Are you getting a good signal on your phone?"
+      },
+      {
+        "full": "Mi mamá está recibiendo a las visitas en la sala",
+        "blanked": "Mi mamá está ____ a las visitas en la sala",
+        "subject": "ella",
+        "english": "My mom is welcoming the guests in the living room."
+      },
+      {
+        "full": "Estamos recibiendo apoyo de nuestros vecinos",
+        "blanked": "Estamos ____ apoyo de nuestros vecinos",
+        "subject": "nosotros",
+        "english": "We're receiving support from our neighbors."
+      },
+      {
+        "full": "Los alumnos siguen recibiendo clases en línea",
+        "blanked": "Los alumnos siguen ____ clases en línea",
+        "subject": "ellos",
+        "english": "The students are still taking classes online."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he recibido tu mensaje",
+        "blanked": "Ya he ____ tu mensaje",
+        "subject": "yo",
+        "english": "I've already received your message."
+      },
+      {
+        "full": "¿Has recibido la confirmación del banco?",
+        "blanked": "¿Has ____ la confirmación del banco?",
+        "subject": "tú",
+        "english": "Have you received the bank's confirmation?"
+      },
+      {
+        "full": "Mi hermana ha recibido una beca para estudiar en Guadalajara",
+        "blanked": "Mi hermana ha ____ una beca para estudiar en Guadalajara",
+        "subject": "ella",
+        "english": "My sister has received a scholarship to study in Guadalajara."
+      },
+      {
+        "full": "Hemos recibido muchas solicitudes esta semana",
+        "blanked": "Hemos ____ muchas solicitudes esta semana",
+        "subject": "nosotros",
+        "english": "We've received a lot of applications this week."
+      },
+      {
+        "full": "Ustedes ya habían recibido las indicaciones para llegar",
+        "blanked": "Ustedes ya habían ____ las indicaciones para llegar",
+        "subject": "Uds.",
+        "english": "You all had already received the directions to get there."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Recibo mi sueldo cada quincena",
+          "blanked": "____ mi sueldo cada quincena",
+          "subject": "yo",
+          "english": "I get paid every two weeks."
+        },
+        {
+          "full": "¿Recibes muchos paquetes en tu casa?",
+          "blanked": "¿____ muchos paquetes en tu casa?",
+          "subject": "tú",
+          "english": "Do you receive a lot of packages at your house?"
+        },
+        {
+          "full": "Mi papá recibe llamadas del trabajo todo el día",
+          "blanked": "Mi papá ____ llamadas del trabajo todo el día",
+          "subject": "él",
+          "english": "My dad gets calls from work all day."
+        },
+        {
+          "full": "Recibimos a nuestros amigos con café y pan dulce",
+          "blanked": "____ a nuestros amigos con café y pan dulce",
+          "subject": "nosotros",
+          "english": "We welcome our friends with coffee and sweet bread."
+        },
+        {
+          "full": "¿Ustedes reciben pedidos por WhatsApp?",
+          "blanked": "¿Ustedes ____ pedidos por WhatsApp?",
+          "subject": "Uds.",
+          "english": "Do you all take orders through WhatsApp?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer recibí una llamada de mi tía",
+          "blanked": "Ayer ____ una llamada de mi tía",
+          "subject": "yo",
+          "english": "I got a call from my aunt yesterday."
+        },
+        {
+          "full": "¿Recibiste el paquete que te mandé?",
+          "blanked": "¿____ el paquete que te mandé?",
+          "subject": "tú",
+          "english": "Did you get the package I sent you?"
+        },
+        {
+          "full": "Mi prima recibió un reconocimiento en la escuela",
+          "blanked": "Mi prima ____ un reconocimiento en la escuela",
+          "subject": "ella",
+          "english": "My cousin received an award at school."
+        },
+        {
+          "full": "Recibimos buenas noticias durante la comida",
+          "blanked": "____ buenas noticias durante la comida",
+          "subject": "nosotros",
+          "english": "We got good news during lunch."
+        },
+        {
+          "full": "Los vecinos recibieron ayuda después de la inundación",
+          "blanked": "Los vecinos ____ ayuda después de la inundación",
+          "subject": "ellos",
+          "english": "The neighbors received help after the flood."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, recibía cartas de mis primos cada mes",
+          "blanked": "De niño, ____ cartas de mis primos cada mes",
+          "subject": "yo",
+          "english": "When I was a kid, I used to get letters from my cousins every month."
+        },
+        {
+          "full": "Antes recibías tu pago en efectivo",
+          "blanked": "Antes ____ tu pago en efectivo",
+          "subject": "tú",
+          "english": "You used to receive your pay in cash."
+        },
+        {
+          "full": "Mi abuelo recibía visitas todos los domingos",
+          "blanked": "Mi abuelo ____ visitas todos los domingos",
+          "subject": "él",
+          "english": "My grandfather used to have visitors every Sunday."
+        },
+        {
+          "full": "Recibíamos el año nuevo en casa de mis tíos",
+          "blanked": "____ el año nuevo en casa de mis tíos",
+          "subject": "nosotros",
+          "english": "We used to welcome the new year at my aunt and uncle's house."
+        },
+        {
+          "full": "Los comerciantes recibían mercancía del centro cada semana",
+          "blanked": "Los comerciantes ____ mercancía del centro cada semana",
+          "subject": "ellos",
+          "english": "The merchants used to receive merchandise from downtown every week."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana recibiré el resultado de mis análisis",
+          "blanked": "Mañana ____ el resultado de mis análisis",
+          "subject": "yo",
+          "english": "I'll get my test results tomorrow."
+        },
+        {
+          "full": "¿Recibirás a tus primos en el aeropuerto?",
+          "blanked": "¿____ a tus primos en el aeropuerto?",
+          "subject": "tú",
+          "english": "Will you meet your cousins at the airport?"
+        },
+        {
+          "full": "Mi jefa recibirá al proveedor en la oficina",
+          "blanked": "Mi jefa ____ al proveedor en la oficina",
+          "subject": "ella",
+          "english": "My boss will receive the supplier at the office."
+        },
+        {
+          "full": "Recibiremos a la familia con una comida casera",
+          "blanked": "____ a la familia con una comida casera",
+          "subject": "nosotros",
+          "english": "We'll welcome the family with a home-cooked meal."
+        },
+        {
+          "full": "Ustedes recibirán las instrucciones por correo electrónico",
+          "blanked": "Ustedes ____ las instrucciones por correo electrónico",
+          "subject": "Uds.",
+          "english": "You all will receive the instructions by email."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Recibiría más paquetes si estuviera en casa",
+          "blanked": "____ más paquetes si estuviera en casa",
+          "subject": "yo",
+          "english": "I'd receive more packages if I were home."
+        },
+        {
+          "full": "¿Recibirías a mis papás en la central de autobuses?",
+          "blanked": "¿____ a mis papás en la central de autobuses?",
+          "subject": "tú",
+          "english": "Would you meet my parents at the bus station?"
+        },
+        {
+          "full": "Mi hermana recibiría el puesto si le ofrecieran mejores condiciones",
+          "blanked": "Mi hermana ____ el puesto si le ofrecieran mejores condiciones",
+          "subject": "ella",
+          "english": "My sister would accept the position if they offered her better terms."
+        },
+        {
+          "full": "Recibiríamos más clientes con un letrero nuevo",
+          "blanked": "____ más clientes con un letrero nuevo",
+          "subject": "nosotros",
+          "english": "We'd get more customers with a new sign."
+        },
+        {
+          "full": "Los estudiantes recibirían apoyo si lo solicitaran",
+          "blanked": "Los estudiantes ____ apoyo si lo solicitaran",
+          "subject": "ellos",
+          "english": "The students would receive support if they requested it."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que recibas buenas noticias pronto",
+          "blanked": "Espero que ____ buenas noticias pronto",
+          "subject": "tú",
+          "english": "I hope you get good news soon."
+        },
+        {
+          "full": "Es importante que recibamos el comprobante antes de salir",
+          "blanked": "Es importante que ____ el comprobante antes de salir",
+          "subject": "nosotros",
+          "english": "It's important that we get the receipt before leaving."
+        },
+        {
+          "full": "Mi mamá quiere que reciba a los invitados en la puerta",
+          "blanked": "Mi mamá quiere que ____ a los invitados en la puerta",
+          "subject": "yo",
+          "english": "My mom wants me to greet the guests at the door."
+        },
+        {
+          "full": "Ojalá que mi hermano reciba una buena oferta de trabajo",
+          "blanked": "Ojalá que mi hermano ____ una buena oferta de trabajo",
+          "subject": "él",
+          "english": "I hope my brother gets a good job offer."
+        },
+        {
+          "full": "Les pedimos que reciban el pedido antes del mediodía",
+          "blanked": "Les pedimos que ____ el pedido antes del mediodía",
+          "subject": "Uds.",
+          "english": "We asked you all to accept the order before noon."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que recibiera el paquete en persona",
+          "blanked": "Mi papá quería que ____ el paquete en persona",
+          "subject": "yo",
+          "english": "My dad wanted me to receive the package in person."
+        },
+        {
+          "full": "Si recibieras el apoyo, podrías terminar tus estudios",
+          "blanked": "Si ____ el apoyo, podrías terminar tus estudios",
+          "subject": "tú",
+          "english": "If you received the support, you could finish your studies."
+        },
+        {
+          "full": "La maestra pidió que su alumno recibiera el reconocimiento",
+          "blanked": "La maestra pidió que su alumno ____ el reconocimiento",
+          "subject": "él",
+          "english": "The teacher asked that her student receive the award."
+        },
+        {
+          "full": "Esperábamos que recibiéramos los resultados esa misma tarde",
+          "blanked": "Esperábamos que ____ los resultados esa misma tarde",
+          "subject": "nosotros",
+          "english": "We hoped we'd receive the results that same afternoon."
+        },
+        {
+          "full": "El gerente pidió que ustedes recibieran a los clientes con amabilidad",
+          "blanked": "El gerente pidió que ustedes ____ a los clientes con amabilidad",
+          "subject": "Uds.",
+          "english": "The manager asked you all to welcome the customers warmly."
+        }
+      ]
+    }
+  }
+}

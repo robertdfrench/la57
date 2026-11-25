@@ -1,0 +1,367 @@
+{
+  "infinitive": "entrometerse",
+  "english": [
+    "to meddle",
+    "to interfere",
+    "to butt in"
+  ],
+  "conjugations": {
+    "gerund": "entrometiendo",
+    "participle": "entrometido",
+    "indicative": {
+      "present": {
+        "yo": "me entrometo",
+        "tú": "te entrometes",
+        "él": "se entromete",
+        "nosotros": "nos entrometemos",
+        "Uds.": "se entrometen"
+      },
+      "preterite": {
+        "yo": "me entrometí",
+        "tú": "te entrometiste",
+        "él": "se entrometió",
+        "nosotros": "nos entrometimos",
+        "Uds.": "se entrometieron"
+      },
+      "imperfect": {
+        "yo": "me entrometía",
+        "tú": "te entrometías",
+        "él": "se entrometía",
+        "nosotros": "nos entrometíamos",
+        "Uds.": "se entrometían"
+      },
+      "future": {
+        "yo": "me entrometeré",
+        "tú": "te entrometerás",
+        "él": "se entrometerá",
+        "nosotros": "nos entrometeremos",
+        "Uds.": "se entrometerán"
+      },
+      "conditional": {
+        "yo": "me entrometería",
+        "tú": "te entrometerías",
+        "él": "se entrometería",
+        "nosotros": "nos entrometeríamos",
+        "Uds.": "se entrometerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me entrometa",
+        "tú": "te entrometas",
+        "él": "se entrometa",
+        "nosotros": "nos entrometamos",
+        "Uds.": "se entrometan"
+      },
+      "imperfect": {
+        "yo": "me entrometiera",
+        "tú": "te entrometieras",
+        "él": "se entrometiera",
+        "nosotros": "nos entrometiéramos",
+        "Uds.": "se entrometieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy entrometiéndome en una conversación ajena",
+        "blanked": "Estoy ____ en una conversación ajena",
+        "subject": "yo",
+        "english": "I'm butting into someone else's conversation."
+      },
+      {
+        "full": "Estás entrometiéndote en un asunto que no te corresponde",
+        "blanked": "Estás ____ en un asunto que no te corresponde",
+        "subject": "tú",
+        "english": "You're meddling in something that isn't your business."
+      },
+      {
+        "full": "Está entrometiéndose en los problemas de sus vecinos",
+        "blanked": "Está ____ en los problemas de sus vecinos",
+        "subject": "ella",
+        "english": "She's getting involved in her neighbors' problems."
+      },
+      {
+        "full": "Estamos entrometiéndonos en la discusión de nuestros amigos",
+        "blanked": "Estamos ____ en la discusión de nuestros amigos",
+        "subject": "nosotros",
+        "english": "We're butting into our friends' argument."
+      },
+      {
+        "full": "Están entrometiéndose en las decisiones de la familia",
+        "blanked": "Están ____ en las decisiones de la familia",
+        "subject": "Uds.",
+        "english": "You're getting involved in the family's decisions."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he entrometido demasiado en su vida",
+        "blanked": "Me he ____ demasiado en su vida",
+        "subject": "yo",
+        "english": "I've meddled too much in their life."
+      },
+      {
+        "full": "¿Te has entrometido en la pelea de tus hermanos?",
+        "blanked": "¿Te has ____ en la pelea de tus hermanos?",
+        "subject": "tú",
+        "english": "Have you gotten involved in your siblings' fight?"
+      },
+      {
+        "full": "Se ha entrometido en un tema delicado",
+        "blanked": "Se ha ____ en un tema delicado",
+        "subject": "él",
+        "english": "He's meddled in a sensitive subject."
+      },
+      {
+        "full": "Nos hemos entrometido donde no nos llaman",
+        "blanked": "Nos hemos ____ donde no nos llaman",
+        "subject": "nosotros",
+        "english": "We've stuck our noses in where we weren't invited."
+      },
+      {
+        "full": "Se han entrometido en el pleito de sus vecinos",
+        "blanked": "Se han ____ en el pleito de sus vecinos",
+        "subject": "ellos",
+        "english": "They've meddled in their neighbors' dispute."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Siempre me entrometo cuando mis amigos discuten",
+          "blanked": "Siempre ____ cuando mis amigos discuten",
+          "subject": "yo",
+          "english": "I always butt in when my friends argue."
+        },
+        {
+          "full": "¿Por qué te entrometes en lo que hace tu hermana?",
+          "blanked": "¿Por qué ____ en lo que hace tu hermana?",
+          "subject": "tú",
+          "english": "Why do you meddle in what your sister does?"
+        },
+        {
+          "full": "Mi vecino se entromete en todos los asuntos de la colonia",
+          "blanked": "Mi vecino ____ en todos los asuntos de la colonia",
+          "subject": "él",
+          "english": "My neighbor meddles in every neighborhood matter."
+        },
+        {
+          "full": "Nos entrometemos en la conversación sin darnos cuenta",
+          "blanked": "____ en la conversación sin darnos cuenta",
+          "subject": "nosotros",
+          "english": "We butt into the conversation without realizing it."
+        },
+        {
+          "full": "¿Ustedes se entrometen en las decisiones de sus hijos?",
+          "blanked": "¿Ustedes ____ en las decisiones de sus hijos?",
+          "subject": "Uds.",
+          "english": "Do you all interfere in your children's decisions?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me entrometí en una discusión familiar",
+          "blanked": "Ayer ____ en una discusión familiar",
+          "subject": "yo",
+          "english": "I got involved in a family argument yesterday."
+        },
+        {
+          "full": "¿Te entrometiste en el problema de tus compañeros?",
+          "blanked": "¿____ en el problema de tus compañeros?",
+          "subject": "tú",
+          "english": "Did you meddle in your classmates' problem?"
+        },
+        {
+          "full": "Mi tía se entrometió en la organización de la fiesta",
+          "blanked": "Mi tía ____ en la organización de la fiesta",
+          "subject": "ella",
+          "english": "My aunt interfered with the party planning."
+        },
+        {
+          "full": "Nos entrometimos en la plática sin querer",
+          "blanked": "____ en la plática sin querer",
+          "subject": "nosotros",
+          "english": "We butted into the conversation by accident."
+        },
+        {
+          "full": "Los vecinos se entrometieron en el pleito de la pareja",
+          "blanked": "Los vecinos ____ en el pleito de la pareja",
+          "subject": "ellos",
+          "english": "The neighbors got involved in the couple's fight."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me entrometía en las conversaciones de los adultos",
+          "blanked": "De niño, ____ en las conversaciones de los adultos",
+          "subject": "yo",
+          "english": "As a kid, I used to butt into the adults' conversations."
+        },
+        {
+          "full": "Antes te entrometías en todos los asuntos de la oficina",
+          "blanked": "Antes ____ en todos los asuntos de la oficina",
+          "subject": "tú",
+          "english": "You used to meddle in every office matter."
+        },
+        {
+          "full": "Mi primo se entrometía en nuestras discusiones",
+          "blanked": "Mi primo ____ en nuestras discusiones",
+          "subject": "él",
+          "english": "My cousin used to get involved in our arguments."
+        },
+        {
+          "full": "Nos entrometíamos en los planes de nuestros amigos",
+          "blanked": "____ en los planes de nuestros amigos",
+          "subject": "nosotros",
+          "english": "We used to interfere with our friends' plans."
+        },
+        {
+          "full": "Mis tías se entrometían en cómo criábamos a los niños",
+          "blanked": "Mis tías ____ en cómo criábamos a los niños",
+          "subject": "ellas",
+          "english": "My aunts used to meddle in how we raised the kids."
+        }
+      ],
+      "future": [
+        {
+          "full": "Si no me preguntan, no me entrometeré en el asunto",
+          "blanked": "Si no me preguntan, no ____ en el asunto",
+          "subject": "yo",
+          "english": "If they don't ask me, I won't get involved in the matter."
+        },
+        {
+          "full": "¿Te entrometerás en la discusión de tus compañeros?",
+          "blanked": "¿____ en la discusión de tus compañeros?",
+          "subject": "tú",
+          "english": "Will you butt into your coworkers' argument?"
+        },
+        {
+          "full": "Mi hermano se entrometerá si escucha que están discutiendo",
+          "blanked": "Mi hermano ____ si escucha que están discutiendo",
+          "subject": "él",
+          "english": "My brother will get involved if he hears them arguing."
+        },
+        {
+          "full": "Nos entrometeremos solo si alguien nos pide ayuda",
+          "blanked": "____ solo si alguien nos pide ayuda",
+          "subject": "nosotros",
+          "english": "We'll get involved only if someone asks us for help."
+        },
+        {
+          "full": "Los abogados se entrometerán en el caso si hace falta",
+          "blanked": "Los abogados ____ en el caso si hace falta",
+          "subject": "ellos",
+          "english": "The lawyers will get involved in the case if needed."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me entrometería, pero no conozco bien la situación",
+          "blanked": "Yo ____, pero no conozco bien la situación",
+          "subject": "yo",
+          "english": "I'd get involved, but I don't know the situation well."
+        },
+        {
+          "full": "¿Te entrometerías si vieras que alguien necesita ayuda?",
+          "blanked": "¿____ si vieras que alguien necesita ayuda?",
+          "subject": "tú",
+          "english": "Would you step in if you saw that someone needed help?"
+        },
+        {
+          "full": "Mi mamá se entrometería para defender a mi hermana",
+          "blanked": "Mi mamá ____ para defender a mi hermana",
+          "subject": "ella",
+          "english": "My mom would intervene to defend my sister."
+        },
+        {
+          "full": "Nos entrometeríamos menos si respetáramos la privacidad de los demás",
+          "blanked": "____ menos si respetáramos la privacidad de los demás",
+          "subject": "nosotros",
+          "english": "We'd meddle less if we respected other people's privacy."
+        },
+        {
+          "full": "Mis primos se entrometerían en la conversación si los dejaran",
+          "blanked": "Mis primos ____ en la conversación si los dejaran",
+          "subject": "ellos",
+          "english": "My cousins would butt into the conversation if they were allowed."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "No quiero que te entrometas en mis asuntos",
+          "blanked": "No quiero que ____ en mis asuntos",
+          "subject": "tú",
+          "english": "I don't want you meddling in my affairs."
+        },
+        {
+          "full": "Es mejor que no nos entrometamos en su relación",
+          "blanked": "Es mejor que no ____ en su relación",
+          "subject": "nosotros",
+          "english": "It's better if we don't get involved in their relationship."
+        },
+        {
+          "full": "Mi papá prefiere que me entrometa solo cuando me lo piden",
+          "blanked": "Mi papá prefiere que ____ solo cuando me lo piden",
+          "subject": "yo",
+          "english": "My dad prefers that I get involved only when I'm asked."
+        },
+        {
+          "full": "La directora pidió que él no se entrometa en el trabajo de sus compañeros",
+          "blanked": "La directora pidió que él no ____ en el trabajo de sus compañeros",
+          "subject": "él",
+          "english": "The principal asked him not to interfere with his coworkers' work."
+        },
+        {
+          "full": "Les pedimos que no se entrometan en la decisión",
+          "blanked": "Les pedimos que no ____ en la decisión",
+          "subject": "Uds.",
+          "english": "We asked you all not to interfere in the decision."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que no me entrometiera en sus asuntos",
+          "blanked": "Mi abuela quería que no ____ en sus asuntos",
+          "subject": "yo",
+          "english": "My grandmother wanted me not to meddle in her affairs."
+        },
+        {
+          "full": "Si te entrometieras menos, habría menos problemas",
+          "blanked": "Si ____ menos, habría menos problemas",
+          "subject": "tú",
+          "english": "If you meddled less, there would be fewer problems."
+        },
+        {
+          "full": "Su jefe esperaba que se entrometiera solo cuando fuera necesario",
+          "blanked": "Su jefe esperaba que ____ solo cuando fuera necesario",
+          "subject": "él",
+          "english": "His boss expected him to get involved only when necessary."
+        },
+        {
+          "full": "Era mejor que no nos entrometiéramos en el conflicto",
+          "blanked": "Era mejor que no ____ en el conflicto",
+          "subject": "nosotros",
+          "english": "It was better for us not to get involved in the conflict."
+        },
+        {
+          "full": "Les pidieron que no se entrometieran en la negociación",
+          "blanked": "Les pidieron que no ____ en la negociación",
+          "subject": "Uds.",
+          "english": "They asked you all not to interfere in the negotiation."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "entrometiéndome",
+    "tú": "entrometiéndote",
+    "él": "entrometiéndose",
+    "nosotros": "entrometiéndonos",
+    "Uds.": "entrometiéndose"
+  }
+}

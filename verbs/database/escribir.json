@@ -1,0 +1,357 @@
+{
+  "infinitive": "escribir",
+  "english": [
+    "to write"
+  ],
+  "conjugations": {
+    "gerund": "escribiendo",
+    "participle": "escrito",
+    "indicative": {
+      "present": {
+        "yo": "escribo",
+        "tú": "escribes",
+        "él": "escribe",
+        "nosotros": "escribimos",
+        "Uds.": "escriben"
+      },
+      "preterite": {
+        "yo": "escribí",
+        "tú": "escribiste",
+        "él": "escribió",
+        "nosotros": "escribimos",
+        "Uds.": "escribieron"
+      },
+      "imperfect": {
+        "yo": "escribía",
+        "tú": "escribías",
+        "él": "escribía",
+        "nosotros": "escribíamos",
+        "Uds.": "escribían"
+      },
+      "future": {
+        "yo": "escribiré",
+        "tú": "escribirás",
+        "él": "escribirá",
+        "nosotros": "escribiremos",
+        "Uds.": "escribirán"
+      },
+      "conditional": {
+        "yo": "escribiría",
+        "tú": "escribirías",
+        "él": "escribiría",
+        "nosotros": "escribiríamos",
+        "Uds.": "escribirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "escriba",
+        "tú": "escribas",
+        "él": "escriba",
+        "nosotros": "escribamos",
+        "Uds.": "escriban"
+      },
+      "imperfect": {
+        "yo": "escribiera",
+        "tú": "escribieras",
+        "él": "escribiera",
+        "nosotros": "escribiéramos",
+        "Uds.": "escribieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy escribiendo una lista para el súper.",
+        "blanked": "Estoy ____ una lista para el súper.",
+        "subject": "yo",
+        "english": "I'm writing a grocery list."
+      },
+      {
+        "full": "¿Estás escribiendo el mensaje para tu jefe?",
+        "blanked": "¿Estás ____ el mensaje para tu jefe?",
+        "subject": "tú",
+        "english": "Are you writing the message to your boss?"
+      },
+      {
+        "full": "Mi hermana está escribiendo una novela.",
+        "blanked": "Mi hermana está ____ una novela.",
+        "subject": "ella",
+        "english": "My sister is writing a novel."
+      },
+      {
+        "full": "Estamos escribiendo las invitaciones para la fiesta.",
+        "blanked": "Estamos ____ las invitaciones para la fiesta.",
+        "subject": "nosotros",
+        "english": "We're writing the invitations for the party."
+      },
+      {
+        "full": "Ustedes están escribiendo sus nombres en la hoja.",
+        "blanked": "Ustedes están ____ sus nombres en la hoja.",
+        "subject": "Uds.",
+        "english": "You all are writing your names on the sheet."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he escrito la dirección en el sobre.",
+        "blanked": "Ya he ____ la dirección en el sobre.",
+        "subject": "yo",
+        "english": "I've already written the address on the envelope."
+      },
+      {
+        "full": "¿Has escrito la fecha en el formulario?",
+        "blanked": "¿Has ____ la fecha en el formulario?",
+        "subject": "tú",
+        "english": "Have you written the date on the form?"
+      },
+      {
+        "full": "Mi mamá ha escrito una carta para mi abuela.",
+        "blanked": "Mi mamá ha ____ una carta para mi abuela.",
+        "subject": "ella",
+        "english": "My mom has written a letter to my grandmother."
+      },
+      {
+        "full": "Hemos escrito todo lo que necesitamos para el viaje.",
+        "blanked": "Hemos ____ todo lo que necesitamos para el viaje.",
+        "subject": "nosotros",
+        "english": "We've written down everything we need for the trip."
+      },
+      {
+        "full": "Ustedes ya habían escrito sus preguntas antes de la clase.",
+        "blanked": "Ustedes ya habían ____ sus preguntas antes de la clase.",
+        "subject": "Uds.",
+        "english": "You all had already written your questions before class."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Escribo en mi diario antes de dormir.",
+          "blanked": "____ en mi diario antes de dormir.",
+          "subject": "yo",
+          "english": "I write in my journal before going to bed."
+        },
+        {
+          "full": "¿Escribes tus apuntes en una libreta?",
+          "blanked": "¿____ tus apuntes en una libreta?",
+          "subject": "tú",
+          "english": "Do you write your notes in a notebook?"
+        },
+        {
+          "full": "Mi papá escribe correos desde su celular.",
+          "blanked": "Mi papá ____ correos desde su celular.",
+          "subject": "él",
+          "english": "My dad writes emails from his phone."
+        },
+        {
+          "full": "Escribimos una tarjeta para nuestros amigos.",
+          "blanked": "____ una tarjeta para nuestros amigos.",
+          "subject": "nosotros",
+          "english": "We write a card for our friends."
+        },
+        {
+          "full": "¿Ustedes escriben sus tareas a mano?",
+          "blanked": "¿Ustedes ____ sus tareas a mano?",
+          "subject": "Uds.",
+          "english": "Do you all write your assignments by hand?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer escribí una nota para mi vecina.",
+          "blanked": "Ayer ____ una nota para mi vecina.",
+          "subject": "yo",
+          "english": "I wrote a note to my neighbor yesterday."
+        },
+        {
+          "full": "¿Escribiste el recado antes de salir?",
+          "blanked": "¿____ el recado antes de salir?",
+          "subject": "tú",
+          "english": "Did you write the note before leaving?"
+        },
+        {
+          "full": "Mi hermana escribió un poema para la escuela.",
+          "blanked": "Mi hermana ____ un poema para la escuela.",
+          "subject": "ella",
+          "english": "My sister wrote a poem for school."
+        },
+        {
+          "full": "Escribimos la lista de compras entre todos.",
+          "blanked": "____ la lista de compras entre todos.",
+          "subject": "nosotros",
+          "english": "We wrote the shopping list together."
+        },
+        {
+          "full": "Ustedes escribieron sus nombres en la entrada.",
+          "blanked": "Ustedes ____ sus nombres en la entrada.",
+          "subject": "Uds.",
+          "english": "You all wrote your names at the entrance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, escribía cuentos sobre animales.",
+          "blanked": "De niño, ____ cuentos sobre animales.",
+          "subject": "yo",
+          "english": "As a kid, I used to write stories about animals."
+        },
+        {
+          "full": "¿Escribías cartas a tus primos cuando vivías lejos?",
+          "blanked": "¿____ cartas a tus primos cuando vivías lejos?",
+          "subject": "tú",
+          "english": "Did you used to write letters to your cousins when you lived far away?"
+        },
+        {
+          "full": "Mi abuelo escribía recetas en un cuaderno viejo.",
+          "blanked": "Mi abuelo ____ recetas en un cuaderno viejo.",
+          "subject": "él",
+          "english": "My grandfather used to write recipes in an old notebook."
+        },
+        {
+          "full": "Escribíamos mensajes mientras esperábamos el camión.",
+          "blanked": "____ mensajes mientras esperábamos el camión.",
+          "subject": "nosotros",
+          "english": "We used to write messages while we waited for the bus."
+        },
+        {
+          "full": "Ustedes escribían en el pizarrón durante la clase.",
+          "blanked": "Ustedes ____ en el pizarrón durante la clase.",
+          "subject": "Uds.",
+          "english": "You all used to write on the board during class."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana escribiré el reporte en la oficina.",
+          "blanked": "Mañana ____ el reporte en la oficina.",
+          "subject": "yo",
+          "english": "I'll write the report at the office tomorrow."
+        },
+        {
+          "full": "¿Escribirás tu dirección en este espacio?",
+          "blanked": "¿____ tu dirección en este espacio?",
+          "subject": "tú",
+          "english": "Will you write your address in this space?"
+        },
+        {
+          "full": "Mi hermano escribirá una canción para la banda.",
+          "blanked": "Mi hermano ____ una canción para la banda.",
+          "subject": "él",
+          "english": "My brother will write a song for the band."
+        },
+        {
+          "full": "Escribiremos las instrucciones con letra grande.",
+          "blanked": "____ las instrucciones con letra grande.",
+          "subject": "nosotros",
+          "english": "We'll write the instructions in large letters."
+        },
+        {
+          "full": "Ustedes escribirán sus comentarios al final del documento.",
+          "blanked": "Ustedes ____ sus comentarios al final del documento.",
+          "subject": "Uds.",
+          "english": "You all will write your comments at the end of the document."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Escribiría más seguido si tuviera tiempo.",
+          "blanked": "____ más seguido si tuviera tiempo.",
+          "subject": "yo",
+          "english": "I'd write more often if I had time."
+        },
+        {
+          "full": "¿Escribirías una recomendación para mi solicitud?",
+          "blanked": "¿____ una recomendación para mi solicitud?",
+          "subject": "tú",
+          "english": "Would you write a recommendation for my application?"
+        },
+        {
+          "full": "Mi tía escribiría un libro sobre su vida.",
+          "blanked": "Mi tía ____ un libro sobre su vida.",
+          "subject": "ella",
+          "english": "My aunt would write a book about her life."
+        },
+        {
+          "full": "Escribiríamos nuestros nombres en la pared si nos dejaran.",
+          "blanked": "____ nuestros nombres en la pared si nos dejaran.",
+          "subject": "nosotros",
+          "english": "We'd write our names on the wall if they let us."
+        },
+        {
+          "full": "Ustedes escribirían una carta si supieran la dirección.",
+          "blanked": "Ustedes ____ una carta si supieran la dirección.",
+          "subject": "Uds.",
+          "english": "You all would write a letter if you knew the address."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que escribas pronto.",
+          "blanked": "Espero que ____ pronto.",
+          "subject": "tú",
+          "english": "I hope you write soon."
+        },
+        {
+          "full": "Es importante que escribamos todo con claridad.",
+          "blanked": "Es importante que ____ todo con claridad.",
+          "subject": "nosotros",
+          "english": "It's important that we write everything clearly."
+        },
+        {
+          "full": "Mi mamá quiere que escriba una carta de agradecimiento.",
+          "blanked": "Mi mamá quiere que ____ una carta de agradecimiento.",
+          "subject": "yo",
+          "english": "My mom wants me to write a thank-you letter."
+        },
+        {
+          "full": "La maestra pide que su alumno escriba con letra legible.",
+          "blanked": "La maestra pide que su alumno ____ con letra legible.",
+          "subject": "él",
+          "english": "The teacher asks that her student write legibly."
+        },
+        {
+          "full": "Les recomiendo que escriban sus dudas en el chat.",
+          "blanked": "Les recomiendo que ____ sus dudas en el chat.",
+          "subject": "Uds.",
+          "english": "I recommend that you all write your questions in the chat."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que escribiera un mensaje antes de irme.",
+          "blanked": "Mi papá quería que ____ un mensaje antes de irme.",
+          "subject": "yo",
+          "english": "My dad wanted me to write a message before I left."
+        },
+        {
+          "full": "Si escribiéramos con más cuidado, habría menos errores.",
+          "blanked": "Si ____ con más cuidado, habría menos errores.",
+          "subject": "nosotros",
+          "english": "If we wrote more carefully, there would be fewer mistakes."
+        },
+        {
+          "full": "Te pedí que escribieras tu nombre completo.",
+          "blanked": "Te pedí que ____ tu nombre completo.",
+          "subject": "tú",
+          "english": "I asked you to write your full name."
+        },
+        {
+          "full": "La directora esperaba que su asistente escribiera el informe ese día.",
+          "blanked": "La directora esperaba que su asistente ____ el informe ese día.",
+          "subject": "él",
+          "english": "The principal expected her assistant to write the report that day."
+        },
+        {
+          "full": "Les pedimos que escribieran sus comentarios al final.",
+          "blanked": "Les pedimos que ____ sus comentarios al final.",
+          "subject": "Uds.",
+          "english": "We asked you all to write your comments at the end."
+        }
+      ]
+    }
+  }
+}

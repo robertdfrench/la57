@@ -1,0 +1,367 @@
+{
+  "infinitive": "ponerse",
+  "english": [
+    "to put on (clothing)",
+    "to become",
+    "to get oneself into a position"
+  ],
+  "conjugations": {
+    "gerund": "poniendo",
+    "participle": "puesto",
+    "indicative": {
+      "present": {
+        "yo": "me pongo",
+        "tú": "te pones",
+        "él": "se pone",
+        "nosotros": "nos ponemos",
+        "Uds.": "se ponen"
+      },
+      "preterite": {
+        "yo": "me puse",
+        "tú": "te pusiste",
+        "él": "se puso",
+        "nosotros": "nos pusimos",
+        "Uds.": "se pusieron"
+      },
+      "imperfect": {
+        "yo": "me ponía",
+        "tú": "te ponías",
+        "él": "se ponía",
+        "nosotros": "nos poníamos",
+        "Uds.": "se ponían"
+      },
+      "future": {
+        "yo": "me pondré",
+        "tú": "te pondrás",
+        "él": "se pondrá",
+        "nosotros": "nos pondremos",
+        "Uds.": "se pondrán"
+      },
+      "conditional": {
+        "yo": "me pondría",
+        "tú": "te pondrías",
+        "él": "se pondría",
+        "nosotros": "nos pondríamos",
+        "Uds.": "se pondrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ponga",
+        "tú": "te pongas",
+        "él": "se ponga",
+        "nosotros": "nos pongamos",
+        "Uds.": "se pongan"
+      },
+      "imperfect": {
+        "yo": "me pusiera",
+        "tú": "te pusieras",
+        "él": "se pusiera",
+        "nosotros": "nos pusiéramos",
+        "Uds.": "se pusieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy poniéndome una chamarra porque ya refrescó",
+        "blanked": "Estoy ____ una chamarra porque ya refrescó",
+        "subject": "yo",
+        "english": "I'm putting on a jacket because it has already gotten chilly."
+      },
+      {
+        "full": "¿Sigues poniéndote bloqueador cada dos horas?",
+        "blanked": "¿Sigues ____ bloqueador cada dos horas?",
+        "subject": "tú",
+        "english": "Are you still putting on sunscreen every two hours?"
+      },
+      {
+        "full": "Mi hermano está poniéndose nervioso antes del examen",
+        "blanked": "Mi hermano está ____ nervioso antes del examen",
+        "subject": "él",
+        "english": "My brother is getting nervous before the exam."
+      },
+      {
+        "full": "Estamos poniéndonos los zapatos para salir",
+        "blanked": "Estamos ____ los zapatos para salir",
+        "subject": "nosotros",
+        "english": "We're putting on our shoes to go out."
+      },
+      {
+        "full": "Los niños siguen poniéndose sus disfraces para la fiesta",
+        "blanked": "Los niños siguen ____ sus disfraces para la fiesta",
+        "subject": "ellos",
+        "english": "The kids are still putting on their costumes for the party."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he puesto el suéter que me regalaste",
+        "blanked": "Me he ____ el suéter que me regalaste",
+        "subject": "yo",
+        "english": "I've put on the sweater you gave me."
+      },
+      {
+        "full": "¿Ya te has puesto el uniforme?",
+        "blanked": "¿Ya te has ____ el uniforme?",
+        "subject": "tú",
+        "english": "Have you put on your uniform yet?"
+      },
+      {
+        "full": "Mi papá se ha puesto de buen humor después de comer",
+        "blanked": "Mi papá se ha ____ de buen humor después de comer",
+        "subject": "él",
+        "english": "My dad has gotten in a good mood after eating."
+      },
+      {
+        "full": "Nos hemos puesto de acuerdo para vernos el sábado",
+        "blanked": "Nos hemos ____ de acuerdo para vernos el sábado",
+        "subject": "nosotros",
+        "english": "We've agreed to meet on Saturday."
+      },
+      {
+        "full": "Ustedes se han puesto las pilas con el proyecto",
+        "blanked": "Ustedes se han ____ las pilas con el proyecto",
+        "subject": "Uds.",
+        "english": "You all have really buckled down on the project."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me pongo bloqueador antes de ir a la playa",
+          "blanked": "Yo ____ bloqueador antes de ir a la playa",
+          "subject": "yo",
+          "english": "I put on sunscreen before going to the beach."
+        },
+        {
+          "full": "¿Te pones una chamarra cuando hace frío?",
+          "blanked": "¿____ una chamarra cuando hace frío?",
+          "subject": "tú",
+          "english": "Do you put on a jacket when it's cold?"
+        },
+        {
+          "full": "Mi hermana se pone de malas cuando tiene hambre",
+          "blanked": "Mi hermana ____ de malas cuando tiene hambre",
+          "subject": "ella",
+          "english": "My sister gets cranky when she's hungry."
+        },
+        {
+          "full": "Nos ponemos cómodos en la sala antes de ver una película",
+          "blanked": "____ cómodos en la sala antes de ver una película",
+          "subject": "nosotros",
+          "english": "We get comfortable in the living room before watching a movie."
+        },
+        {
+          "full": "¿Ustedes se ponen de acuerdo por mensaje?",
+          "blanked": "¿Ustedes ____ de acuerdo por mensaje?",
+          "subject": "Uds.",
+          "english": "Do you all reach an agreement by text?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me puse una camisa nueva para la entrevista",
+          "blanked": "Ayer ____ una camisa nueva para la entrevista",
+          "subject": "yo",
+          "english": "I put on a new shirt for the interview yesterday."
+        },
+        {
+          "full": "¿Te pusiste nervioso durante la presentación?",
+          "blanked": "¿____ nervioso durante la presentación?",
+          "subject": "tú",
+          "english": "Did you get nervous during the presentation?"
+        },
+        {
+          "full": "Mi vecino se puso a gritar cuando vio el choque",
+          "blanked": "Mi vecino ____ a gritar cuando vio el choque",
+          "subject": "él",
+          "english": "My neighbor started yelling when he saw the crash."
+        },
+        {
+          "full": "Nos pusimos de acuerdo para compartir el taxi",
+          "blanked": "____ de acuerdo para compartir el taxi",
+          "subject": "nosotros",
+          "english": "We agreed to share the cab."
+        },
+        {
+          "full": "Los invitados se pusieron sus abrigos antes de salir",
+          "blanked": "Los invitados ____ sus abrigos antes de salir",
+          "subject": "ellos",
+          "english": "The guests put on their coats before leaving."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me ponía una falda para ir a la escuela",
+          "blanked": "De niña, ____ una falda para ir a la escuela",
+          "subject": "yo",
+          "english": "When I was a girl, I used to put on a skirt to go to school."
+        },
+        {
+          "full": "Antes te ponías muy nervioso al hablar en público",
+          "blanked": "Antes ____ muy nervioso al hablar en público",
+          "subject": "tú",
+          "english": "You used to get very nervous speaking in public."
+        },
+        {
+          "full": "Mi abuelo se ponía su sombrero para salir al patio",
+          "blanked": "Mi abuelo ____ su sombrero para salir al patio",
+          "subject": "él",
+          "english": "My grandfather used to put on his hat to go out to the patio."
+        },
+        {
+          "full": "Nos poníamos al corriente durante la comida",
+          "blanked": "____ al corriente durante la comida",
+          "subject": "nosotros",
+          "english": "We used to catch up during lunch."
+        },
+        {
+          "full": "Mis primas se ponían suéteres cuando bajaba la temperatura",
+          "blanked": "Mis primas ____ suéteres cuando bajaba la temperatura",
+          "subject": "ellas",
+          "english": "My cousins used to put on sweaters when the temperature dropped."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me pondré el traje para la boda",
+          "blanked": "Mañana ____ el traje para la boda",
+          "subject": "yo",
+          "english": "I'll put on the suit for the wedding tomorrow."
+        },
+        {
+          "full": "¿Te pondrás zapatos cómodos para caminar por el centro?",
+          "blanked": "¿____ zapatos cómodos para caminar por el centro?",
+          "subject": "tú",
+          "english": "Will you put on comfortable shoes to walk around downtown?"
+        },
+        {
+          "full": "Mi hijo se pondrá contento cuando vea su regalo",
+          "blanked": "Mi hijo ____ contento cuando vea su regalo",
+          "subject": "él",
+          "english": "My son will be happy when he sees his gift."
+        },
+        {
+          "full": "Nos pondremos en contacto contigo al llegar",
+          "blanked": "____ en contacto contigo al llegar",
+          "subject": "nosotros",
+          "english": "We'll get in touch with you when we arrive."
+        },
+        {
+          "full": "Ustedes se pondrán de acuerdo en la reunión",
+          "blanked": "Ustedes ____ de acuerdo en la reunión",
+          "subject": "Uds.",
+          "english": "You all will reach an agreement at the meeting."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me pondría una chamarra si fuera a salir",
+          "blanked": "Yo ____ una chamarra si fuera a salir",
+          "subject": "yo",
+          "english": "I'd put on a jacket if I were going out."
+        },
+        {
+          "full": "¿Te pondrías ese sombrero para la fiesta?",
+          "blanked": "¿____ ese sombrero para la fiesta?",
+          "subject": "tú",
+          "english": "Would you wear that hat to the party?"
+        },
+        {
+          "full": "Mi hermana se pondría feliz si la visitáramos",
+          "blanked": "Mi hermana ____ feliz si la visitáramos",
+          "subject": "ella",
+          "english": "My sister would be happy if we visited her."
+        },
+        {
+          "full": "Nos pondríamos de acuerdo si habláramos con calma",
+          "blanked": "____ de acuerdo si habláramos con calma",
+          "subject": "nosotros",
+          "english": "We'd come to an agreement if we talked calmly."
+        },
+        {
+          "full": "Los estudiantes se pondrían al corriente con una semana extra",
+          "blanked": "Los estudiantes ____ al corriente con una semana extra",
+          "subject": "ellos",
+          "english": "The students would catch up with an extra week."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te pongas bloqueador antes de salir",
+          "blanked": "Espero que ____ bloqueador antes de salir",
+          "subject": "tú",
+          "english": "I hope you put on sunscreen before going out."
+        },
+        {
+          "full": "Es importante que nos pongamos de acuerdo hoy",
+          "blanked": "Es importante que ____ de acuerdo hoy",
+          "subject": "nosotros",
+          "english": "It's important that we reach an agreement today."
+        },
+        {
+          "full": "Mi mamá quiere que me ponga el suéter",
+          "blanked": "Mi mamá quiere que ____ el suéter",
+          "subject": "yo",
+          "english": "My mom wants me to put on the sweater."
+        },
+        {
+          "full": "El doctor recomienda que él se ponga de pie despacio",
+          "blanked": "El doctor recomienda que él ____ de pie despacio",
+          "subject": "él",
+          "english": "The doctor recommends that he stand up slowly."
+        },
+        {
+          "full": "Les sugiero que se pongan cómodos mientras esperan",
+          "blanked": "Les sugiero que ____ cómodos mientras esperan",
+          "subject": "Uds.",
+          "english": "I suggest you all get comfortable while you wait."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me pusiera una chamarra",
+          "blanked": "Mi papá quería que ____ una chamarra",
+          "subject": "yo",
+          "english": "My dad wanted me to put on a jacket."
+        },
+        {
+          "full": "Si te pusieras bloqueador, no te quemarías",
+          "blanked": "Si ____ bloqueador, no te quemarías",
+          "subject": "tú",
+          "english": "If you put on sunscreen, you wouldn't get sunburned."
+        },
+        {
+          "full": "La maestra pidió que él se pusiera al frente del grupo",
+          "blanked": "La maestra pidió que él ____ al frente del grupo",
+          "subject": "él",
+          "english": "The teacher asked him to stand at the front of the group."
+        },
+        {
+          "full": "Si nos pusiéramos de acuerdo, terminaríamos más rápido",
+          "blanked": "Si ____ de acuerdo, terminaríamos más rápido",
+          "subject": "nosotros",
+          "english": "If we reached an agreement, we'd finish faster."
+        },
+        {
+          "full": "Mi tía quería que sus hijos se pusieran suéteres",
+          "blanked": "Mi tía quería que sus hijos ____ suéteres",
+          "subject": "ellos",
+          "english": "My aunt wanted her children to put on sweaters."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "poniéndome",
+    "tú": "poniéndote",
+    "él": "poniéndose",
+    "nosotros": "poniéndonos",
+    "Uds.": "poniéndose"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "infinitive": "parecerse",
+  "english": [
+    "to look like",
+    "to resemble",
+    "to seem"
+  ],
+  "conjugations": {
+    "gerund": "pareciendo",
+    "participle": "parecido",
+    "indicative": {
+      "present": {
+        "yo": "me parezco",
+        "tú": "te pareces",
+        "él": "se parece",
+        "nosotros": "nos parecemos",
+        "Uds.": "se parecen"
+      },
+      "preterite": {
+        "yo": "me parecí",
+        "tú": "te pareciste",
+        "él": "se pareció",
+        "nosotros": "nos parecimos",
+        "Uds.": "se parecieron"
+      },
+      "imperfect": {
+        "yo": "me parecía",
+        "tú": "te parecías",
+        "él": "se parecía",
+        "nosotros": "nos parecíamos",
+        "Uds.": "se parecían"
+      },
+      "future": {
+        "yo": "me pareceré",
+        "tú": "te parecerás",
+        "él": "se parecerá",
+        "nosotros": "nos pareceremos",
+        "Uds.": "se parecerán"
+      },
+      "conditional": {
+        "yo": "me parecería",
+        "tú": "te parecerías",
+        "él": "se parecería",
+        "nosotros": "nos pareceríamos",
+        "Uds.": "se parecerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me parezca",
+        "tú": "te parezcas",
+        "él": "se parezca",
+        "nosotros": "nos parezcamos",
+        "Uds.": "se parezcan"
+      },
+      "imperfect": {
+        "yo": "me pareciera",
+        "tú": "te parecieras",
+        "él": "se pareciera",
+        "nosotros": "nos pareciéramos",
+        "Uds.": "se parecieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy pareciéndome cada vez más a mi mamá.",
+        "blanked": "Estoy ____ cada vez más a mi mamá.",
+        "subject": "yo",
+        "english": "I'm looking more and more like my mom."
+      },
+      {
+        "full": "Estás pareciéndote mucho a tu hermano.",
+        "blanked": "Estás ____ mucho a tu hermano.",
+        "subject": "tú",
+        "english": "You're looking a lot like your brother."
+      },
+      {
+        "full": "Mi hija está pareciéndose a su abuela en las fotos.",
+        "blanked": "Mi hija está ____ a su abuela en las fotos.",
+        "subject": "ella",
+        "english": "My daughter is looking like her grandmother in the photos."
+      },
+      {
+        "full": "Estamos pareciéndonos más desde que nos dejamos crecer el pelo.",
+        "blanked": "Estamos ____ más desde que nos dejamos crecer el pelo.",
+        "subject": "nosotros",
+        "english": "We're looking more alike since we grew our hair out."
+      },
+      {
+        "full": "Ustedes están pareciéndose a los personajes de esa serie.",
+        "blanked": "Ustedes están ____ a los personajes de esa serie.",
+        "subject": "Uds.",
+        "english": "You all are looking like the characters in that show."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he parecido mucho a mi papá desde niño.",
+        "blanked": "Me he ____ mucho a mi papá desde niño.",
+        "subject": "yo",
+        "english": "I've looked a lot like my dad since I was a kid."
+      },
+      {
+        "full": "¿Te has parecido siempre a tu mamá?",
+        "blanked": "¿Te has ____ siempre a tu mamá?",
+        "subject": "tú",
+        "english": "Have you always looked like your mom?"
+      },
+      {
+        "full": "Mi hermana se ha parecido más a mi tía con los años.",
+        "blanked": "Mi hermana se ha ____ más a mi tía con los años.",
+        "subject": "ella",
+        "english": "My sister has looked more like my aunt over the years."
+      },
+      {
+        "full": "Nos hemos parecido desde que éramos niños.",
+        "blanked": "Nos hemos ____ desde que éramos niños.",
+        "subject": "nosotros",
+        "english": "We've looked alike since we were kids."
+      },
+      {
+        "full": "Mis primos se han parecido mucho a su abuelo.",
+        "blanked": "Mis primos se han ____ mucho a su abuelo.",
+        "subject": "ellos",
+        "english": "My cousins have looked a lot like their grandfather."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me parezco mucho a mi mamá.",
+          "blanked": "____ mucho a mi mamá.",
+          "subject": "yo",
+          "english": "I look a lot like my mom."
+        },
+        {
+          "full": "¿Te pareces a alguien de tu familia?",
+          "blanked": "¿____ a alguien de tu familia?",
+          "subject": "tú",
+          "english": "Do you look like anyone in your family?"
+        },
+        {
+          "full": "Mi hijo se parece a su papá.",
+          "blanked": "Mi hijo ____ a su papá.",
+          "subject": "él",
+          "english": "My son looks like his dad."
+        },
+        {
+          "full": "Nos parecemos en la forma de hablar.",
+          "blanked": "____ en la forma de hablar.",
+          "subject": "nosotros",
+          "english": "We sound alike."
+        },
+        {
+          "full": "¿Ustedes se parecen mucho?",
+          "blanked": "¿Ustedes ____ mucho?",
+          "subject": "Uds.",
+          "english": "Do you all look a lot alike?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "De niño, me parecí mucho a mi abuelo.",
+          "blanked": "De niño, ____ mucho a mi abuelo.",
+          "subject": "yo",
+          "english": "As a kid, I looked a lot like my grandfather."
+        },
+        {
+          "full": "¿Te pareciste a tu mamá en las fotos de la graduación?",
+          "blanked": "¿____ a tu mamá en las fotos de la graduación?",
+          "subject": "tú",
+          "english": "Did you look like your mom in the graduation photos?"
+        },
+        {
+          "full": "El bebé se pareció a su papá desde que nació.",
+          "blanked": "El bebé ____ a su papá desde que nació.",
+          "subject": "él",
+          "english": "The baby looked like his dad from the day he was born."
+        },
+        {
+          "full": "Nos parecimos más cuando nos cortamos el pelo igual.",
+          "blanked": "____ más cuando nos cortamos el pelo igual.",
+          "subject": "nosotros",
+          "english": "We looked more alike when we got the same haircut."
+        },
+        {
+          "full": "Mis primas se parecieron mucho a su mamá en esa foto.",
+          "blanked": "Mis primas ____ mucho a su mamá en esa foto.",
+          "subject": "ellas",
+          "english": "My cousins looked a lot like their mom in that photo."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De chiquita, me parecía a mi hermana mayor.",
+          "blanked": "De chiquita, ____ a mi hermana mayor.",
+          "subject": "yo",
+          "english": "When I was little, I used to look like my older sister."
+        },
+        {
+          "full": "¿Te parecías a tu papá cuando eras niño?",
+          "blanked": "¿____ a tu papá cuando eras niño?",
+          "subject": "tú",
+          "english": "Did you look like your dad when you were a kid?"
+        },
+        {
+          "full": "Mi abuelo se parecía mucho a un actor de cine.",
+          "blanked": "Mi abuelo ____ mucho a un actor de cine.",
+          "subject": "él",
+          "english": "My grandfather looked a lot like a movie actor."
+        },
+        {
+          "full": "Nos parecíamos más antes de que ella se pintara el pelo.",
+          "blanked": "____ más antes de que ella se pintara el pelo.",
+          "subject": "nosotros",
+          "english": "We looked more alike before she dyed her hair."
+        },
+        {
+          "full": "Ustedes se parecían mucho de jóvenes.",
+          "blanked": "Ustedes ____ mucho de jóvenes.",
+          "subject": "Uds.",
+          "english": "You all looked a lot alike when you were young."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me pareceré más a mi papá cuando me deje la barba.",
+          "blanked": "____ más a mi papá cuando me deje la barba.",
+          "subject": "yo",
+          "english": "I'll look more like my dad when I grow a beard."
+        },
+        {
+          "full": "¿Te parecerás a tu mamá cuando seas mayor?",
+          "blanked": "¿____ a tu mamá cuando seas mayor?",
+          "subject": "tú",
+          "english": "Will you look like your mom when you're older?"
+        },
+        {
+          "full": "Mi sobrino se parecerá mucho a su papá.",
+          "blanked": "Mi sobrino ____ mucho a su papá.",
+          "subject": "él",
+          "english": "My nephew will look a lot like his dad."
+        },
+        {
+          "full": "Nos pareceremos más cuando usemos los mismos lentes.",
+          "blanked": "____ más cuando usemos los mismos lentes.",
+          "subject": "nosotros",
+          "english": "We'll look more alike when we wear the same glasses."
+        },
+        {
+          "full": "Los gemelos se parecerán todavía más cuando crezcan.",
+          "blanked": "Los gemelos ____ todavía más cuando crezcan.",
+          "subject": "ellos",
+          "english": "The twins will look even more alike when they grow up."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me parecería a mi papá si me dejara el bigote.",
+          "blanked": "____ a mi papá si me dejara el bigote.",
+          "subject": "yo",
+          "english": "I'd look like my dad if I grew a mustache."
+        },
+        {
+          "full": "¿Te parecerías a tu hermano con ese corte?",
+          "blanked": "¿____ a tu hermano con ese corte?",
+          "subject": "tú",
+          "english": "Would you look like your brother with that haircut?"
+        },
+        {
+          "full": "Mi hija se parecería más a mí si tuviera el pelo rizado.",
+          "blanked": "Mi hija ____ más a mí si tuviera el pelo rizado.",
+          "subject": "ella",
+          "english": "My daughter would look more like me if she had curly hair."
+        },
+        {
+          "full": "Nos pareceríamos más si nos vistiéramos igual.",
+          "blanked": "____ más si nos vistiéramos igual.",
+          "subject": "nosotros",
+          "english": "We'd look more alike if we dressed the same."
+        },
+        {
+          "full": "Los hermanos se parecerían a su papá con esos lentes.",
+          "blanked": "Los hermanos ____ a su papá con esos lentes.",
+          "subject": "ellos",
+          "english": "The brothers would look like their dad with those glasses."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me parezca más a mi mamá en las fotos.",
+          "blanked": "Espero que ____ más a mi mamá en las fotos.",
+          "subject": "yo",
+          "english": "I hope I look more like my mom in the photos."
+        },
+        {
+          "full": "Quiero que te parezcas a ti mismo, no a los demás.",
+          "blanked": "Quiero que ____ a ti mismo, no a los demás.",
+          "subject": "tú",
+          "english": "I want you to be yourself, not like everyone else."
+        },
+        {
+          "full": "Es posible que mi hermano se parezca a nuestro abuelo.",
+          "blanked": "Es posible que mi hermano ____ a nuestro abuelo.",
+          "subject": "él",
+          "english": "It's possible that my brother looks like our grandfather."
+        },
+        {
+          "full": "Ojalá nos parezcamos más cuando tengamos la misma edad.",
+          "blanked": "Ojalá ____ más cuando tengamos la misma edad.",
+          "subject": "nosotros",
+          "english": "I hope we look more alike when we're the same age."
+        },
+        {
+          "full": "La familia quiere que ustedes se parezcan más en la foto.",
+          "blanked": "La familia quiere que ustedes ____ más en la foto.",
+          "subject": "Uds.",
+          "english": "The family wants you all to look more alike in the photo."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me pareciera más a ella.",
+          "blanked": "Mi mamá quería que ____ más a ella.",
+          "subject": "yo",
+          "english": "My mom wanted me to look more like her."
+        },
+        {
+          "full": "Te pedí que te parecieras a ti mismo en la entrevista.",
+          "blanked": "Te pedí que ____ a ti mismo en la entrevista.",
+          "subject": "tú",
+          "english": "I asked you to be yourself in the interview."
+        },
+        {
+          "full": "Era probable que mi sobrino se pareciera a su papá.",
+          "blanked": "Era probable que mi sobrino ____ a su papá.",
+          "subject": "él",
+          "english": "It was likely that my nephew looked like his dad."
+        },
+        {
+          "full": "Mi abuela quería que nos pareciéramos más a ella.",
+          "blanked": "Mi abuela quería que ____ más a ella.",
+          "subject": "nosotros",
+          "english": "My grandmother wanted us to look more like her."
+        },
+        {
+          "full": "El fotógrafo pidió que ustedes se parecieran un poco más entre sí.",
+          "blanked": "El fotógrafo pidió que ustedes ____ un poco más entre sí.",
+          "subject": "Uds.",
+          "english": "The photographer asked you all to look a little more alike."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "pareciéndome",
+    "tú": "pareciéndote",
+    "él": "pareciéndose",
+    "nosotros": "pareciéndonos",
+    "Uds.": "pareciéndose"
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "infinitive": "cambiarse",
+  "english": [
+    "to change (oneself)",
+    "to get changed",
+    "to change one's mind"
+  ],
+  "conjugations": {
+    "gerund": "cambiando",
+    "participle": "cambiado",
+    "indicative": {
+      "present": {
+        "yo": "me cambio",
+        "tú": "te cambias",
+        "él": "se cambia",
+        "nosotros": "nos cambiamos",
+        "Uds.": "se cambian"
+      },
+      "preterite": {
+        "yo": "me cambié",
+        "tú": "te cambiaste",
+        "él": "se cambió",
+        "nosotros": "nos cambiamos",
+        "Uds.": "se cambiaron"
+      },
+      "imperfect": {
+        "yo": "me cambiaba",
+        "tú": "te cambiabas",
+        "él": "se cambiaba",
+        "nosotros": "nos cambiábamos",
+        "Uds.": "se cambiaban"
+      },
+      "future": {
+        "yo": "me cambiaré",
+        "tú": "te cambiarás",
+        "él": "se cambiará",
+        "nosotros": "nos cambiaremos",
+        "Uds.": "se cambiarán"
+      },
+      "conditional": {
+        "yo": "me cambiaría",
+        "tú": "te cambiarías",
+        "él": "se cambiaría",
+        "nosotros": "nos cambiaríamos",
+        "Uds.": "se cambiarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me cambie",
+        "tú": "te cambies",
+        "él": "se cambie",
+        "nosotros": "nos cambiemos",
+        "Uds.": "se cambien"
+      },
+      "imperfect": {
+        "yo": "me cambiara",
+        "tú": "te cambiaras",
+        "él": "se cambiara",
+        "nosotros": "nos cambiáramos",
+        "Uds.": "se cambiaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy cambiándome para la fiesta",
+        "blanked": "Estoy ____ para la fiesta",
+        "subject": "yo",
+        "english": "I'm getting changed for the party."
+      },
+      {
+        "full": "Estás cambiándote en el baño",
+        "blanked": "Estás ____ en el baño",
+        "subject": "tú",
+        "english": "You're getting changed in the bathroom."
+      },
+      {
+        "full": "Mi hermano está cambiándose antes de salir",
+        "blanked": "Mi hermano está ____ antes de salir",
+        "subject": "él",
+        "english": "My brother is getting changed before going out."
+      },
+      {
+        "full": "Estamos cambiándonos de casa este mes",
+        "blanked": "Estamos ____ de casa este mes",
+        "subject": "nosotros",
+        "english": "We're moving to a new home this month."
+      },
+      {
+        "full": "Ustedes siguen cambiándose de ropa para la presentación",
+        "blanked": "Ustedes siguen ____ de ropa para la presentación",
+        "subject": "Uds.",
+        "english": "You all are still changing clothes for the presentation."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he cambiado para la cena",
+        "blanked": "Me he ____ para la cena",
+        "subject": "yo",
+        "english": "I've changed for dinner."
+      },
+      {
+        "full": "¿Te has cambiado de opinión?",
+        "blanked": "¿Te has ____ de opinión?",
+        "subject": "tú",
+        "english": "Have you changed your mind?"
+      },
+      {
+        "full": "Mi hermana se ha cambiado de escuela",
+        "blanked": "Mi hermana se ha ____ de escuela",
+        "subject": "ella",
+        "english": "My sister has changed schools."
+      },
+      {
+        "full": "Nos hemos cambiado de departamento",
+        "blanked": "Nos hemos ____ de departamento",
+        "subject": "nosotros",
+        "english": "We've moved to a different apartment."
+      },
+      {
+        "full": "Ustedes se han cambiado para la ceremonia",
+        "blanked": "Ustedes se han ____ para la ceremonia",
+        "subject": "Uds.",
+        "english": "You all have changed for the ceremony."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me cambio de ropa al llegar a casa",
+          "blanked": "____ de ropa al llegar a casa",
+          "subject": "yo",
+          "english": "I change clothes when I get home."
+        },
+        {
+          "full": "¿Te cambias para la comida?",
+          "blanked": "¿____ para la comida?",
+          "subject": "tú",
+          "english": "Are you changing for lunch?"
+        },
+        {
+          "full": "Mi papá se cambia de camisa después del trabajo",
+          "blanked": "Mi papá ____ de camisa después del trabajo",
+          "subject": "él",
+          "english": "My dad changes his shirt after work."
+        },
+        {
+          "full": "Nos cambiamos de casa el próximo mes",
+          "blanked": "____ de casa el próximo mes",
+          "subject": "nosotros",
+          "english": "We're moving to a new home next month."
+        },
+        {
+          "full": "¿Ustedes se cambian de zapatos al entrar?",
+          "blanked": "¿Ustedes ____ de zapatos al entrar?",
+          "subject": "Uds.",
+          "english": "Do you all change shoes when you come in?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me cambié de ropa antes de la cena",
+          "blanked": "Ayer ____ de ropa antes de la cena",
+          "subject": "yo",
+          "english": "I changed clothes before dinner yesterday."
+        },
+        {
+          "full": "¿Te cambiaste de opinión después de hablar con ella?",
+          "blanked": "¿____ de opinión después de hablar con ella?",
+          "subject": "tú",
+          "english": "Did you change your mind after talking with her?"
+        },
+        {
+          "full": "Mi primo se cambió de trabajo el año pasado",
+          "blanked": "Mi primo ____ de trabajo el año pasado",
+          "subject": "él",
+          "english": "My cousin changed jobs last year."
+        },
+        {
+          "full": "Nos cambiamos de hotel porque el primero estaba lleno",
+          "blanked": "____ de hotel porque el primero estaba lleno",
+          "subject": "nosotros",
+          "english": "We changed hotels because the first one was full."
+        },
+        {
+          "full": "Ustedes se cambiaron para la boda en el salón",
+          "blanked": "Ustedes ____ para la boda en el salón",
+          "subject": "Uds.",
+          "english": "You all got changed for the wedding at the hall."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me cambiaba de uniforme al llegar a casa",
+          "blanked": "De niño, ____ de uniforme al llegar a casa",
+          "subject": "yo",
+          "english": "When I was a kid, I used to change out of my uniform when I got home."
+        },
+        {
+          "full": "Antes te cambiabas de ropa varias veces al día",
+          "blanked": "Antes ____ de ropa varias veces al día",
+          "subject": "tú",
+          "english": "You used to change clothes several times a day."
+        },
+        {
+          "full": "Mi abuela se cambiaba de vestido para cada ocasión",
+          "blanked": "Mi abuela ____ de vestido para cada ocasión",
+          "subject": "ella",
+          "english": "My grandmother used to change dresses for every occasion."
+        },
+        {
+          "full": "Nos cambiábamos de casa cada dos años",
+          "blanked": "____ de casa cada dos años",
+          "subject": "nosotros",
+          "english": "We used to move every two years."
+        },
+        {
+          "full": "Los jugadores se cambiaban en los vestidores del estadio",
+          "blanked": "Los jugadores ____ en los vestidores del estadio",
+          "subject": "ellos",
+          "english": "The players used to get changed in the stadium locker rooms."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me cambiaré antes de salir",
+          "blanked": "____ antes de salir",
+          "subject": "yo",
+          "english": "I'll get changed before going out."
+        },
+        {
+          "full": "¿Te cambiarás de equipo la próxima temporada?",
+          "blanked": "¿____ de equipo la próxima temporada?",
+          "subject": "tú",
+          "english": "Will you switch teams next season?"
+        },
+        {
+          "full": "Mi hermana se cambiará de carrera el próximo semestre",
+          "blanked": "Mi hermana ____ de carrera el próximo semestre",
+          "subject": "ella",
+          "english": "My sister will change majors next semester."
+        },
+        {
+          "full": "Nos cambiaremos de casa en diciembre",
+          "blanked": "____ de casa en diciembre",
+          "subject": "nosotros",
+          "english": "We'll move to a new home in December."
+        },
+        {
+          "full": "Ustedes se cambiarán de ropa al llegar al hotel",
+          "blanked": "Ustedes ____ de ropa al llegar al hotel",
+          "subject": "Uds.",
+          "english": "You all will change clothes when you get to the hotel."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me cambiaría de ropa si tuviera tiempo",
+          "blanked": "____ de ropa si tuviera tiempo",
+          "subject": "yo",
+          "english": "I'd change clothes if I had time."
+        },
+        {
+          "full": "¿Te cambiarías de ciudad por un buen trabajo?",
+          "blanked": "¿____ de ciudad por un buen trabajo?",
+          "subject": "tú",
+          "english": "Would you move to another city for a good job?"
+        },
+        {
+          "full": "Mi papá se cambiaría de carro si encontrara uno más barato",
+          "blanked": "Mi papá ____ de carro si encontrara uno más barato",
+          "subject": "él",
+          "english": "My dad would get a different car if he found a cheaper one."
+        },
+        {
+          "full": "Nos cambiaríamos de mesa si hubiera lugar junto a la ventana",
+          "blanked": "____ de mesa si hubiera lugar junto a la ventana",
+          "subject": "nosotros",
+          "english": "We'd switch tables if there were room by the window."
+        },
+        {
+          "full": "Ustedes se cambiarían de hotel si no les gustara el servicio",
+          "blanked": "Ustedes ____ de hotel si no les gustara el servicio",
+          "subject": "Uds.",
+          "english": "You all would change hotels if you didn't like the service."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me cambie antes de la reunión",
+          "blanked": "Espero que ____ antes de la reunión",
+          "subject": "yo",
+          "english": "I hope I get changed before the meeting."
+        },
+        {
+          "full": "Quiero que te cambies antes de la cena",
+          "blanked": "Quiero que ____ antes de la cena",
+          "subject": "tú",
+          "english": "I want you to change before dinner."
+        },
+        {
+          "full": "Mi mamá prefiere que mi hermano se cambie de camisa",
+          "blanked": "Mi mamá prefiere que mi hermano ____ de camisa",
+          "subject": "él",
+          "english": "My mom prefers that my brother change his shirt."
+        },
+        {
+          "full": "Es mejor que nos cambiemos de lugar",
+          "blanked": "Es mejor que ____ de lugar",
+          "subject": "nosotros",
+          "english": "It's better for us to switch seats."
+        },
+        {
+          "full": "Les recomiendo que se cambien antes de entrar",
+          "blanked": "Les recomiendo que ____ antes de entrar",
+          "subject": "Uds.",
+          "english": "I recommend that you all change before going in."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi jefa quería que me cambiara de turno",
+          "blanked": "Mi jefa quería que ____ de turno",
+          "subject": "yo",
+          "english": "My boss wanted me to switch shifts."
+        },
+        {
+          "full": "Te pedí que te cambiaras antes de salir",
+          "blanked": "Te pedí que ____ antes de salir",
+          "subject": "tú",
+          "english": "I asked you to get changed before going out."
+        },
+        {
+          "full": "Mi papá esperaba que mi hermana se cambiara de carrera",
+          "blanked": "Mi papá esperaba que mi hermana ____ de carrera",
+          "subject": "ella",
+          "english": "My dad hoped my sister would change majors."
+        },
+        {
+          "full": "Nos sugirieron que nos cambiáramos de hotel",
+          "blanked": "Nos sugirieron que ____ de hotel",
+          "subject": "nosotros",
+          "english": "They suggested that we change hotels."
+        },
+        {
+          "full": "La maestra pidió que ustedes se cambiaran de lugar",
+          "blanked": "La maestra pidió que ustedes ____ de lugar",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to switch seats."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "cambiándome",
+    "tú": "cambiándote",
+    "él": "cambiándose",
+    "nosotros": "cambiándonos",
+    "Uds.": "cambiándose"
+  }
+}

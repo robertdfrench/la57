@@ -1,0 +1,368 @@
+{
+  "infinitive": "encontrarse",
+  "english": [
+    "to meet",
+    "to run into",
+    "to find oneself",
+    "to feel"
+  ],
+  "conjugations": {
+    "gerund": "encontrando",
+    "participle": "encontrado",
+    "indicative": {
+      "present": {
+        "yo": "me encuentro",
+        "tú": "te encuentras",
+        "él": "se encuentra",
+        "nosotros": "nos encontramos",
+        "Uds.": "se encuentran"
+      },
+      "preterite": {
+        "yo": "me encontré",
+        "tú": "te encontraste",
+        "él": "se encontró",
+        "nosotros": "nos encontramos",
+        "Uds.": "se encontraron"
+      },
+      "imperfect": {
+        "yo": "me encontraba",
+        "tú": "te encontrabas",
+        "él": "se encontraba",
+        "nosotros": "nos encontrábamos",
+        "Uds.": "se encontraban"
+      },
+      "future": {
+        "yo": "me encontraré",
+        "tú": "te encontrarás",
+        "él": "se encontrará",
+        "nosotros": "nos encontraremos",
+        "Uds.": "se encontrarán"
+      },
+      "conditional": {
+        "yo": "me encontraría",
+        "tú": "te encontrarías",
+        "él": "se encontraría",
+        "nosotros": "nos encontraríamos",
+        "Uds.": "se encontrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me encuentre",
+        "tú": "te encuentres",
+        "él": "se encuentre",
+        "nosotros": "nos encontremos",
+        "Uds.": "se encuentren"
+      },
+      "imperfect": {
+        "yo": "me encontrara",
+        "tú": "te encontraras",
+        "él": "se encontrara",
+        "nosotros": "nos encontráramos",
+        "Uds.": "se encontraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy encontrándome con mis amigos en el centro",
+        "blanked": "Estoy ____ con mis amigos en el centro",
+        "subject": "yo",
+        "english": "I'm meeting up with my friends downtown."
+      },
+      {
+        "full": "Estás encontrándote mejor después de descansar",
+        "blanked": "Estás ____ mejor después de descansar",
+        "subject": "tú",
+        "english": "You're feeling better after resting."
+      },
+      {
+        "full": "Está encontrándose con su jefa para hablar del proyecto",
+        "blanked": "Está ____ con su jefa para hablar del proyecto",
+        "subject": "él",
+        "english": "He's meeting with his boss to talk about the project."
+      },
+      {
+        "full": "Estamos encontrándonos cada vez más seguido en el café",
+        "blanked": "Estamos ____ cada vez más seguido en el café",
+        "subject": "nosotros",
+        "english": "We're running into each other more and more often at the café."
+      },
+      {
+        "full": "Están encontrándose con varios problemas al organizar la fiesta",
+        "blanked": "Están ____ con varios problemas al organizar la fiesta",
+        "subject": "Uds.",
+        "english": "You're all running into several problems while organizing the party."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he encontrado con mi vecino en el mercado",
+        "blanked": "Me he ____ con mi vecino en el mercado",
+        "subject": "yo",
+        "english": "I've run into my neighbor at the market."
+      },
+      {
+        "full": "¿Te has encontrado con Ana últimamente?",
+        "blanked": "¿Te has ____ con Ana últimamente?",
+        "subject": "tú",
+        "english": "Have you run into Ana lately?"
+      },
+      {
+        "full": "Se ha encontrado en una situación complicada",
+        "blanked": "Se ha ____ en una situación complicada",
+        "subject": "ella",
+        "english": "She's found herself in a difficult situation."
+      },
+      {
+        "full": "Nos hemos encontrado varias veces en la misma cafetería",
+        "blanked": "Nos hemos ____ varias veces en la misma cafetería",
+        "subject": "nosotros",
+        "english": "We've run into each other several times at the same coffee shop."
+      },
+      {
+        "full": "Se han encontrado con una sorpresa al llegar a casa",
+        "blanked": "Se han ____ con una sorpresa al llegar a casa",
+        "subject": "Uds.",
+        "english": "You've all found a surprise when you got home."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me encuentro con mis compañeros para comer los viernes",
+          "blanked": "____ con mis compañeros para comer los viernes",
+          "subject": "yo",
+          "english": "I meet up with my coworkers for lunch on Fridays."
+        },
+        {
+          "full": "¿Te encuentras con tus primos en el parque?",
+          "blanked": "¿____ con tus primos en el parque?",
+          "subject": "tú",
+          "english": "Do you meet up with your cousins at the park?"
+        },
+        {
+          "full": "Mi hermana se encuentra con sus amigas después del trabajo",
+          "blanked": "Mi hermana ____ con sus amigas después del trabajo",
+          "subject": "ella",
+          "english": "My sister meets up with her friends after work."
+        },
+        {
+          "full": "Nos encontramos en la plaza antes del concierto",
+          "blanked": "____ en la plaza antes del concierto",
+          "subject": "nosotros",
+          "english": "We meet at the plaza before the concert."
+        },
+        {
+          "full": "¿Ustedes se encuentran seguido en el mercado?",
+          "blanked": "¿Ustedes ____ seguido en el mercado?",
+          "subject": "Uds.",
+          "english": "Do you all run into each other often at the market?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me encontré con una amiga en el metro",
+          "blanked": "Ayer ____ con una amiga en el metro",
+          "subject": "yo",
+          "english": "I ran into a friend on the subway yesterday."
+        },
+        {
+          "full": "¿Te encontraste con el doctor en la clínica?",
+          "blanked": "¿____ con el doctor en la clínica?",
+          "subject": "tú",
+          "english": "Did you meet with the doctor at the clinic?"
+        },
+        {
+          "full": "Mi papá se encontró con un viejo amigo en el centro",
+          "blanked": "Mi papá ____ con un viejo amigo en el centro",
+          "subject": "él",
+          "english": "My dad ran into an old friend downtown."
+        },
+        {
+          "full": "Nos encontramos por casualidad afuera del cine",
+          "blanked": "____ por casualidad afuera del cine",
+          "subject": "nosotros",
+          "english": "We ran into each other by chance outside the movie theater."
+        },
+        {
+          "full": "Ustedes se encontraron con mucho tráfico rumbo a Cuernavaca",
+          "blanked": "Ustedes ____ con mucho tráfico rumbo a Cuernavaca",
+          "subject": "Uds.",
+          "english": "You all ran into a lot of traffic on the way to Cuernavaca."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me encontraba con mis vecinos en la cancha",
+          "blanked": "De niño, ____ con mis vecinos en la cancha",
+          "subject": "yo",
+          "english": "When I was a kid, I used to meet up with my neighbors at the court."
+        },
+        {
+          "full": "Antes te encontrabas con tus amigos en esa cafetería",
+          "blanked": "Antes ____ con tus amigos en esa cafetería",
+          "subject": "tú",
+          "english": "You used to meet up with your friends at that café."
+        },
+        {
+          "full": "Mi abuela se encontraba mejor cuando vivía cerca del mar",
+          "blanked": "Mi abuela ____ mejor cuando vivía cerca del mar",
+          "subject": "ella",
+          "english": "My grandmother felt better when she lived near the sea."
+        },
+        {
+          "full": "Nos encontrábamos en la entrada de la escuela todas las mañanas",
+          "blanked": "____ en la entrada de la escuela todas las mañanas",
+          "subject": "nosotros",
+          "english": "We used to meet at the school entrance every morning."
+        },
+        {
+          "full": "Ustedes se encontraban con sus primos durante las vacaciones",
+          "blanked": "Ustedes ____ con sus primos durante las vacaciones",
+          "subject": "Uds.",
+          "english": "You all used to meet up with your cousins during vacation."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me encontraré con la arquitecta para revisar los planos",
+          "blanked": "Mañana ____ con la arquitecta para revisar los planos",
+          "subject": "yo",
+          "english": "I'll meet with the architect tomorrow to review the plans."
+        },
+        {
+          "full": "¿Te encontrarás con tus amigos después del partido?",
+          "blanked": "¿____ con tus amigos después del partido?",
+          "subject": "tú",
+          "english": "Will you meet up with your friends after the game?"
+        },
+        {
+          "full": "Mi hermano se encontrará con su novia en la plaza",
+          "blanked": "Mi hermano ____ con su novia en la plaza",
+          "subject": "él",
+          "english": "My brother will meet his girlfriend at the plaza."
+        },
+        {
+          "full": "Nos encontraremos en la terminal a las ocho",
+          "blanked": "____ en la terminal a las ocho",
+          "subject": "nosotros",
+          "english": "We'll meet at the terminal at eight."
+        },
+        {
+          "full": "Ustedes se encontrarán con sus guías en la entrada del museo",
+          "blanked": "Ustedes ____ con sus guías en la entrada del museo",
+          "subject": "Uds.",
+          "english": "You all will meet your guides at the museum entrance."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me encontraría con ustedes si saliera temprano del trabajo",
+          "blanked": "____ con ustedes si saliera temprano del trabajo",
+          "subject": "yo",
+          "english": "I'd meet up with you all if I left work early."
+        },
+        {
+          "full": "¿Te encontrarías con tu ex en una fiesta?",
+          "blanked": "¿____ con tu ex en una fiesta?",
+          "subject": "tú",
+          "english": "Would you run into your ex at a party?"
+        },
+        {
+          "full": "Mi mamá se encontraría más tranquila con noticias tuyas",
+          "blanked": "Mi mamá ____ más tranquila con noticias tuyas",
+          "subject": "ella",
+          "english": "My mom would feel more at ease with news from you."
+        },
+        {
+          "full": "Nos encontraríamos en el restaurante si no estuviera tan lleno",
+          "blanked": "____ en el restaurante si no estuviera tan lleno",
+          "subject": "nosotros",
+          "english": "We'd meet at the restaurant if it weren't so crowded."
+        },
+        {
+          "full": "Ustedes se encontrarían con menos problemas si reservaran con tiempo",
+          "blanked": "Ustedes ____ con menos problemas si reservaran con tiempo",
+          "subject": "Uds.",
+          "english": "You all would run into fewer problems if you booked ahead."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te encuentres bien después del viaje",
+          "blanked": "Espero que ____ bien después del viaje",
+          "subject": "tú",
+          "english": "I hope you're doing well after the trip."
+        },
+        {
+          "full": "Es mejor que nos encontremos en la entrada principal",
+          "blanked": "Es mejor que ____ en la entrada principal",
+          "subject": "nosotros",
+          "english": "It's better for us to meet at the main entrance."
+        },
+        {
+          "full": "Mi mamá quiere que me encuentre con ella antes de la cita",
+          "blanked": "Mi mamá quiere que ____ con ella antes de la cita",
+          "subject": "yo",
+          "english": "My mom wants me to meet her before the appointment."
+        },
+        {
+          "full": "El doctor recomienda que él se encuentre con la trabajadora social",
+          "blanked": "El doctor recomienda que él ____ con la trabajadora social",
+          "subject": "él",
+          "english": "The doctor recommends that he meet with the social worker."
+        },
+        {
+          "full": "Les pido que se encuentren conmigo en la recepción",
+          "blanked": "Les pido que ____ conmigo en la recepción",
+          "subject": "Uds.",
+          "english": "I'm asking you all to meet me at the front desk."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi tía quería que me encontrara con ella en la estación",
+          "blanked": "Mi tía quería que ____ con ella en la estación",
+          "subject": "yo",
+          "english": "My aunt wanted me to meet her at the station."
+        },
+        {
+          "full": "Si te encontraras con él, ¿qué le dirías?",
+          "blanked": "Si ____ con él, ¿qué le dirías?",
+          "subject": "tú",
+          "english": "If you ran into him, what would you say to him?"
+        },
+        {
+          "full": "El doctor pidió que se encontrara con la especialista",
+          "blanked": "El doctor pidió que ____ con la especialista",
+          "subject": "ella",
+          "english": "The doctor asked her to meet with the specialist."
+        },
+        {
+          "full": "Era importante que nos encontráramos antes de la junta",
+          "blanked": "Era importante que ____ antes de la junta",
+          "subject": "nosotros",
+          "english": "It was important for us to meet before the meeting."
+        },
+        {
+          "full": "La coordinadora pidió que se encontraran con ella en la oficina",
+          "blanked": "La coordinadora pidió que ____ con ella en la oficina",
+          "subject": "Uds.",
+          "english": "The coordinator asked you all to meet with her at the office."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "encontrándome",
+    "tú": "encontrándote",
+    "él": "encontrándose",
+    "nosotros": "encontrándonos",
+    "Uds.": "encontrándose"
+  }
+}

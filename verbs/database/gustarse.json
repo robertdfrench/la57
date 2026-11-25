@@ -1,0 +1,366 @@
+{
+  "infinitive": "gustarse",
+  "english": [
+    "to like each other",
+    "to be pleasing to oneself"
+  ],
+  "conjugations": {
+    "gerund": "gustando",
+    "participle": "gustado",
+    "indicative": {
+      "present": {
+        "yo": "me gusto",
+        "tú": "te gustas",
+        "él": "se gusta",
+        "nosotros": "nos gustamos",
+        "Uds.": "se gustan"
+      },
+      "preterite": {
+        "yo": "me gusté",
+        "tú": "te gustaste",
+        "él": "se gustó",
+        "nosotros": "nos gustamos",
+        "Uds.": "se gustaron"
+      },
+      "imperfect": {
+        "yo": "me gustaba",
+        "tú": "te gustabas",
+        "él": "se gustaba",
+        "nosotros": "nos gustábamos",
+        "Uds.": "se gustaban"
+      },
+      "future": {
+        "yo": "me gustaré",
+        "tú": "te gustarás",
+        "él": "se gustará",
+        "nosotros": "nos gustaremos",
+        "Uds.": "se gustarán"
+      },
+      "conditional": {
+        "yo": "me gustaría",
+        "tú": "te gustarías",
+        "él": "se gustaría",
+        "nosotros": "nos gustaríamos",
+        "Uds.": "se gustarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me guste",
+        "tú": "te gustes",
+        "él": "se guste",
+        "nosotros": "nos gustemos",
+        "Uds.": "se gusten"
+      },
+      "imperfect": {
+        "yo": "me gustara",
+        "tú": "te gustaras",
+        "él": "se gustara",
+        "nosotros": "nos gustáramos",
+        "Uds.": "se gustaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy gustándome más con el paso de los años.",
+        "blanked": "Estoy ____ más con el paso de los años.",
+        "subject": "yo",
+        "english": "I'm liking myself more as the years go by."
+      },
+      {
+        "full": "Estás gustándote más desde que cambiaste de look.",
+        "blanked": "Estás ____ más desde que cambiaste de look.",
+        "subject": "tú",
+        "english": "You're liking yourself more since you changed your look."
+      },
+      {
+        "full": "Está gustándose con su nuevo corte de pelo.",
+        "blanked": "Está ____ con su nuevo corte de pelo.",
+        "subject": "él",
+        "english": "He's liking himself with his new haircut."
+      },
+      {
+        "full": "Estamos gustándonos más en las fotos familiares.",
+        "blanked": "Estamos ____ más en las fotos familiares.",
+        "subject": "nosotros",
+        "english": "We're liking how we look more in family photos."
+      },
+      {
+        "full": "Están gustándose más después de empezar terapia.",
+        "blanked": "Están ____ más después de empezar terapia.",
+        "subject": "Uds.",
+        "english": "You're all liking yourselves more after starting therapy."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he gustado más desde que empecé a cuidarme.",
+        "blanked": "Me he ____ más desde que empecé a cuidarme.",
+        "subject": "yo",
+        "english": "I've liked myself more since I started taking care of myself."
+      },
+      {
+        "full": "Te has gustado en las fotos de la boda.",
+        "blanked": "Te has ____ en las fotos de la boda.",
+        "subject": "tú",
+        "english": "You've liked yourself in the wedding photos."
+      },
+      {
+        "full": "Se ha gustado con ese traje desde que se lo probó.",
+        "blanked": "Se ha ____ con ese traje desde que se lo probó.",
+        "subject": "él",
+        "english": "He's liked himself in that suit ever since he tried it on."
+      },
+      {
+        "full": "Nos hemos gustado más desde que cambiamos de estilo.",
+        "blanked": "Nos hemos ____ más desde que cambiamos de estilo.",
+        "subject": "nosotros",
+        "english": "We've liked ourselves more since we changed our style."
+      },
+      {
+        "full": "Se han gustado más en las fotos recientes.",
+        "blanked": "Se han ____ más en las fotos recientes.",
+        "subject": "Uds.",
+        "english": "You've all liked yourselves more in the recent photos."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me gusto más con el pelo corto.",
+          "blanked": "____ más con el pelo corto.",
+          "subject": "yo",
+          "english": "I like myself better with short hair."
+        },
+        {
+          "full": "¿Te gustas con ese vestido?",
+          "blanked": "¿____ con ese vestido?",
+          "subject": "tú",
+          "english": "Do you like yourself in that dress?"
+        },
+        {
+          "full": "Se gusta más desde que empezó a hacer ejercicio.",
+          "blanked": "____ más desde que empezó a hacer ejercicio.",
+          "subject": "él",
+          "english": "He likes himself more since he started exercising."
+        },
+        {
+          "full": "Nos gustamos más cuando nos vestimos con colores vivos.",
+          "blanked": "____ más cuando nos vestimos con colores vivos.",
+          "subject": "nosotros",
+          "english": "We like ourselves more when we dress in bright colors."
+        },
+        {
+          "full": "¿Se gustan con sus nuevos cortes de pelo?",
+          "blanked": "¿____ con sus nuevos cortes de pelo?",
+          "subject": "Uds.",
+          "english": "Do you all like yourselves with your new haircuts?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me gusté mucho en las fotos de la graduación.",
+          "blanked": "Ayer ____ mucho en las fotos de la graduación.",
+          "subject": "yo",
+          "english": "I really liked how I looked in the graduation photos yesterday."
+        },
+        {
+          "full": "¿Te gustaste en el video de la fiesta?",
+          "blanked": "¿____ en el video de la fiesta?",
+          "subject": "tú",
+          "english": "Did you like how you looked in the party video?"
+        },
+        {
+          "full": "Se gustó con el traje que rentó para la boda.",
+          "blanked": "____ con el traje que rentó para la boda.",
+          "subject": "él",
+          "english": "He liked himself in the suit he rented for the wedding."
+        },
+        {
+          "full": "Nos gustamos más en las fotos que tomó mi hermana.",
+          "blanked": "____ más en las fotos que tomó mi hermana.",
+          "subject": "nosotros",
+          "english": "We liked how we looked more in the photos my sister took."
+        },
+        {
+          "full": "Se gustaron en las fotos de la reunión familiar.",
+          "blanked": "____ en las fotos de la reunión familiar.",
+          "subject": "Uds.",
+          "english": "You all liked yourselves in the family reunion photos."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De adolescente, me gustaba más con el cabello largo.",
+          "blanked": "De adolescente, ____ más con el cabello largo.",
+          "subject": "yo",
+          "english": "As a teenager, I liked myself better with long hair."
+        },
+        {
+          "full": "¿Te gustabas con lentes cuando ibas en la prepa?",
+          "blanked": "¿____ con lentes cuando ibas en la prepa?",
+          "subject": "tú",
+          "english": "Did you like yourself in glasses when you were in high school?"
+        },
+        {
+          "full": "Se gustaba más cuando estaba más joven.",
+          "blanked": "____ más cuando estaba más joven.",
+          "subject": "él",
+          "english": "He liked himself more when he was younger."
+        },
+        {
+          "full": "Nos gustábamos más antes de cambiar de estilo.",
+          "blanked": "____ más antes de cambiar de estilo.",
+          "subject": "nosotros",
+          "english": "We liked ourselves more before changing our style."
+        },
+        {
+          "full": "Se gustaban con sus uniformes de la escuela.",
+          "blanked": "____ con sus uniformes de la escuela.",
+          "subject": "Uds.",
+          "english": "You all liked yourselves in your school uniforms."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me gustaré más cuando me sienta con más confianza.",
+          "blanked": "____ más cuando me sienta con más confianza.",
+          "subject": "yo",
+          "english": "I'll like myself more when I feel more confident."
+        },
+        {
+          "full": "¿Te gustarás con el nuevo corte?",
+          "blanked": "¿____ con el nuevo corte?",
+          "subject": "tú",
+          "english": "Will you like yourself with the new haircut?"
+        },
+        {
+          "full": "Se gustará más cuando vea las fotos retocadas.",
+          "blanked": "____ más cuando vea las fotos retocadas.",
+          "subject": "él",
+          "english": "He'll like himself more when he sees the retouched photos."
+        },
+        {
+          "full": "Nos gustaremos más cuando encontremos un estilo que nos quede.",
+          "blanked": "____ más cuando encontremos un estilo que nos quede.",
+          "subject": "nosotros",
+          "english": "We'll like ourselves more when we find a style that suits us."
+        },
+        {
+          "full": "Se gustarán más después de probarse los trajes nuevos.",
+          "blanked": "____ más después de probarse los trajes nuevos.",
+          "subject": "Uds.",
+          "english": "You'll all like yourselves more after trying on the new suits."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me gustaría más si durmiera mejor.",
+          "blanked": "____ más si durmiera mejor.",
+          "subject": "yo",
+          "english": "I'd like myself more if I slept better."
+        },
+        {
+          "full": "¿Te gustarías con el cabello teñido?",
+          "blanked": "¿____ con el cabello teñido?",
+          "subject": "tú",
+          "english": "Would you like yourself with dyed hair?"
+        },
+        {
+          "full": "Se gustaría más si dejara de compararse con los demás.",
+          "blanked": "____ más si dejara de compararse con los demás.",
+          "subject": "él",
+          "english": "He'd like himself more if he stopped comparing himself to others."
+        },
+        {
+          "full": "Nos gustaríamos más si dejáramos de criticarnos tanto.",
+          "blanked": "____ más si dejáramos de criticarnos tanto.",
+          "subject": "nosotros",
+          "english": "We'd like ourselves more if we stopped criticizing ourselves so much."
+        },
+        {
+          "full": "Se gustarían más con un cambio de look.",
+          "blanked": "____ más con un cambio de look.",
+          "subject": "Uds.",
+          "english": "You all would like yourselves more with a new look."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me guste mi nuevo corte de pelo.",
+          "blanked": "Espero que ____ mi nuevo corte de pelo.",
+          "subject": "yo",
+          "english": "I hope I like my new haircut."
+        },
+        {
+          "full": "Ojalá que te gustes más después de descansar.",
+          "blanked": "Ojalá que ____ más después de descansar.",
+          "subject": "tú",
+          "english": "I hope you like yourself more after getting some rest."
+        },
+        {
+          "full": "Mi mamá quiere que se guste tal como es.",
+          "blanked": "Mi mamá quiere que ____ tal como es.",
+          "subject": "él",
+          "english": "My mom wants him to like himself just as he is."
+        },
+        {
+          "full": "Es importante que nos gustemos como somos.",
+          "blanked": "Es importante que ____ como somos.",
+          "subject": "nosotros",
+          "english": "It's important that we like ourselves as we are."
+        },
+        {
+          "full": "Espero que se gusten con sus nuevos lentes.",
+          "blanked": "Espero que ____ con sus nuevos lentes.",
+          "subject": "Uds.",
+          "english": "I hope you all like yourselves in your new glasses."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi terapeuta quería que me gustara más.",
+          "blanked": "Mi terapeuta quería que ____ más.",
+          "subject": "yo",
+          "english": "My therapist wanted me to like myself more."
+        },
+        {
+          "full": "Mi amiga esperaba que te gustaras en las fotos.",
+          "blanked": "Mi amiga esperaba que ____ en las fotos.",
+          "subject": "tú",
+          "english": "My friend hoped you'd like how you looked in the photos."
+        },
+        {
+          "full": "Su familia quería que se gustara como era.",
+          "blanked": "Su familia quería que ____ como era.",
+          "subject": "él",
+          "english": "His family wanted him to like himself as he was."
+        },
+        {
+          "full": "La psicóloga recomendó que nos gustáramos sin compararnos con nadie.",
+          "blanked": "La psicóloga recomendó que ____ sin compararnos con nadie.",
+          "subject": "nosotros",
+          "english": "The psychologist recommended that we like ourselves without comparing ourselves to anyone."
+        },
+        {
+          "full": "Su mamá deseaba que se gustaran con su ropa nueva.",
+          "blanked": "Su mamá deseaba que ____ con su ropa nueva.",
+          "subject": "Uds.",
+          "english": "Their mom wanted you all to like yourselves in your new clothes."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "gustándome",
+    "tú": "gustándote",
+    "él": "gustándose",
+    "nosotros": "gustándonos",
+    "Uds.": "gustándose"
+  }
+}

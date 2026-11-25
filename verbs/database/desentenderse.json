@@ -1,0 +1,367 @@
+{
+  "infinitive": "desentenderse",
+  "english": [
+    "to wash one's hands of",
+    "to disengage from",
+    "to distance oneself from"
+  ],
+  "conjugations": {
+    "gerund": "desentendiendo",
+    "participle": "desentendido",
+    "indicative": {
+      "present": {
+        "yo": "me desentiendo",
+        "tú": "te desentiendes",
+        "él": "se desentiende",
+        "nosotros": "nos desentendemos",
+        "Uds.": "se desentienden"
+      },
+      "preterite": {
+        "yo": "me desentendí",
+        "tú": "te desentendiste",
+        "él": "se desentendió",
+        "nosotros": "nos desentendimos",
+        "Uds.": "se desentendieron"
+      },
+      "imperfect": {
+        "yo": "me desentendía",
+        "tú": "te desentendías",
+        "él": "se desentendía",
+        "nosotros": "nos desentendíamos",
+        "Uds.": "se desentendían"
+      },
+      "future": {
+        "yo": "me desentenderé",
+        "tú": "te desentenderás",
+        "él": "se desentenderá",
+        "nosotros": "nos desentenderemos",
+        "Uds.": "se desentenderán"
+      },
+      "conditional": {
+        "yo": "me desentendería",
+        "tú": "te desentenderías",
+        "él": "se desentendería",
+        "nosotros": "nos desentenderíamos",
+        "Uds.": "se desentenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desentienda",
+        "tú": "te desentiendas",
+        "él": "se desentienda",
+        "nosotros": "nos desentendamos",
+        "Uds.": "se desentiendan"
+      },
+      "imperfect": {
+        "yo": "me desentendiera",
+        "tú": "te desentendieras",
+        "él": "se desentendiera",
+        "nosotros": "nos desentendiéramos",
+        "Uds.": "se desentendieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy desentendiéndome del problema y ya no quiero intervenir",
+        "blanked": "Estoy ____ del problema y ya no quiero intervenir",
+        "subject": "yo",
+        "english": "I'm washing my hands of the problem, and I don't want to get involved anymore."
+      },
+      {
+        "full": "Estás desentendiéndote de tus responsabilidades en la casa",
+        "blanked": "Estás ____ de tus responsabilidades en la casa",
+        "subject": "tú",
+        "english": "You're shirking your responsibilities at home."
+      },
+      {
+        "full": "Mi hermano sigue desentendiéndose de los gastos de sus hijos",
+        "blanked": "Mi hermano sigue ____ de los gastos de sus hijos",
+        "subject": "él",
+        "english": "My brother keeps washing his hands of his children's expenses."
+      },
+      {
+        "full": "Estamos desentendiéndonos del asunto para evitar más problemas",
+        "blanked": "Estamos ____ del asunto para evitar más problemas",
+        "subject": "nosotros",
+        "english": "We're distancing ourselves from the matter to avoid more problems."
+      },
+      {
+        "full": "Ustedes están desentendiéndose de lo que prometieron",
+        "blanked": "Ustedes están ____ de lo que prometieron",
+        "subject": "Uds.",
+        "english": "You all are backing away from what you promised."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he desentendido de ese conflicto desde el principio",
+        "blanked": "Me he ____ de ese conflicto desde el principio",
+        "subject": "yo",
+        "english": "I've stayed out of that conflict from the beginning."
+      },
+      {
+        "full": "Espero que te hayas desentendido de esos chismes",
+        "blanked": "Espero que te hayas ____ de esos chismes",
+        "subject": "tú",
+        "english": "I hope you've stopped involving yourself in that gossip."
+      },
+      {
+        "full": "Mi jefe se ha desentendido de las quejas de los vecinos",
+        "blanked": "Mi jefe se ha ____ de las quejas de los vecinos",
+        "subject": "él",
+        "english": "My boss has ignored the neighbors' complaints."
+      },
+      {
+        "full": "Nos hemos desentendido de la organización de la fiesta",
+        "blanked": "Nos hemos ____ de la organización de la fiesta",
+        "subject": "nosotros",
+        "english": "We've left the party planning to others."
+      },
+      {
+        "full": "Los funcionarios se habían desentendido de las necesidades de la comunidad",
+        "blanked": "Los funcionarios se habían ____ de las necesidades de la comunidad",
+        "subject": "ellos",
+        "english": "The officials had neglected the community's needs."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me desentiendo de los pleitos familiares para no empeorar las cosas",
+          "blanked": "Yo ____ de los pleitos familiares para no empeorar las cosas",
+          "subject": "yo",
+          "english": "I stay out of family disputes so I don't make things worse."
+        },
+        {
+          "full": "Tú te desentiendes de tus pendientes cuando te vas de vacaciones",
+          "blanked": "Tú ____ de tus pendientes cuando te vas de vacaciones",
+          "subject": "tú",
+          "english": "You leave your outstanding tasks behind when you go on vacation."
+        },
+        {
+          "full": "Mi primo se desentiende de sus hijos y nunca paga la pensión",
+          "blanked": "Mi primo ____ de sus hijos y nunca paga la pensión",
+          "subject": "él",
+          "english": "My cousin neglects his children and never pays child support."
+        },
+        {
+          "full": "Nosotros nos desentendemos de ese asunto porque no nos corresponde",
+          "blanked": "Nosotros ____ de ese asunto porque no nos corresponde",
+          "subject": "nosotros",
+          "english": "We stay out of that matter because it isn't our responsibility."
+        },
+        {
+          "full": "¿Ustedes se desentienden de las quejas de los clientes?",
+          "blanked": "¿Ustedes ____ de las quejas de los clientes?",
+          "subject": "Uds.",
+          "english": "Do you all ignore the customers' complaints?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me desentendí del problema y dejé que ellos lo resolvieran",
+          "blanked": "Ayer ____ del problema y dejé que ellos lo resolvieran",
+          "subject": "yo",
+          "english": "Yesterday I washed my hands of the problem and let them solve it."
+        },
+        {
+          "full": "Tú te desentendiste de la deuda después de vender el coche",
+          "blanked": "Tú ____ de la deuda después de vender el coche",
+          "subject": "tú",
+          "english": "You walked away from the debt after selling the car."
+        },
+        {
+          "full": "El encargado se desentendió del accidente y no llamó a nadie",
+          "blanked": "El encargado ____ del accidente y no llamó a nadie",
+          "subject": "él",
+          "english": "The person in charge washed his hands of the accident and didn't call anyone."
+        },
+        {
+          "full": "Nosotros nos desentendimos de la discusión para no meternos en problemas",
+          "blanked": "Nosotros ____ de la discusión para no meternos en problemas",
+          "subject": "nosotros",
+          "english": "We stayed out of the argument so we wouldn't get into trouble."
+        },
+        {
+          "full": "Los vecinos se desentendieron del ruido hasta que llegó la policía",
+          "blanked": "Los vecinos ____ del ruido hasta que llegó la policía",
+          "subject": "ellos",
+          "english": "The neighbors ignored the noise until the police arrived."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me desentendía de las noticias y casi no veía la tele",
+          "blanked": "De joven, ____ de las noticias y casi no veía la tele",
+          "subject": "yo",
+          "english": "When I was young, I used to tune out the news and hardly ever watched TV."
+        },
+        {
+          "full": "Tú te desentendías de las tareas cuando venían tus amigos",
+          "blanked": "Tú ____ de las tareas cuando venían tus amigos",
+          "subject": "tú",
+          "english": "You used to shirk your chores when your friends came over."
+        },
+        {
+          "full": "Mi tío se desentendía de los problemas del negocio",
+          "blanked": "Mi tío ____ de los problemas del negocio",
+          "subject": "él",
+          "english": "My uncle used to ignore the business's problems."
+        },
+        {
+          "full": "Nosotros nos desentendíamos de ese tema porque siempre acababa en pleito",
+          "blanked": "Nosotros ____ de ese tema porque siempre acababa en pleito",
+          "subject": "nosotros",
+          "english": "We used to avoid that topic because it always ended in an argument."
+        },
+        {
+          "full": "Mis compañeros se desentendían de las reglas cuando el maestro salía del salón",
+          "blanked": "Mis compañeros ____ de las reglas cuando el maestro salía del salón",
+          "subject": "ellos",
+          "english": "My classmates used to disregard the rules when the teacher left the classroom."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me desentenderé de ese trámite si no me dan una respuesta clara",
+          "blanked": "____ de ese trámite si no me dan una respuesta clara",
+          "subject": "yo",
+          "english": "I'll walk away from that process if they don't give me a clear answer."
+        },
+        {
+          "full": "Tú te desentenderás del proyecto cuando encuentres otro trabajo",
+          "blanked": "Tú ____ del proyecto cuando encuentres otro trabajo",
+          "subject": "tú",
+          "english": "You'll disengage from the project when you find another job."
+        },
+        {
+          "full": "La empresa se desentenderá de los daños causados por el retraso",
+          "blanked": "La empresa ____ de los daños causados por el retraso",
+          "subject": "ella",
+          "english": "The company will disclaim responsibility for the damage caused by the delay."
+        },
+        {
+          "full": "Nosotros nos desentenderemos de la organización si nadie coopera",
+          "blanked": "Nosotros ____ de la organización si nadie coopera",
+          "subject": "nosotros",
+          "english": "We'll back away from organizing it if nobody cooperates."
+        },
+        {
+          "full": "Los directivos se desentenderán de las quejas si no hacemos presión",
+          "blanked": "Los directivos ____ de las quejas si no hacemos presión",
+          "subject": "ellos",
+          "english": "The executives will ignore the complaints if we don't put pressure on them."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me desentendería del asunto si no fuera mi responsabilidad",
+          "blanked": "Yo ____ del asunto si no fuera mi responsabilidad",
+          "subject": "yo",
+          "english": "I'd stay out of the matter if it weren't my responsibility."
+        },
+        {
+          "full": "Tú te desentenderías de la deuda si tuvieras otra opción",
+          "blanked": "Tú ____ de la deuda si tuvieras otra opción",
+          "subject": "tú",
+          "english": "You'd walk away from the debt if you had another option."
+        },
+        {
+          "full": "Mi hermana se desentendería de ese problema, pero quiere ayudar",
+          "blanked": "Mi hermana ____ de ese problema, pero quiere ayudar",
+          "subject": "ella",
+          "english": "My sister would wash her hands of that problem, but she wants to help."
+        },
+        {
+          "full": "Nosotros nos desentenderíamos de la cuenta si no fuera nuestra",
+          "blanked": "Nosotros ____ de la cuenta si no fuera nuestra",
+          "subject": "nosotros",
+          "english": "We'd disclaim responsibility for the bill if it weren't ours."
+        },
+        {
+          "full": "Ustedes se desentenderían de las consecuencias si nadie los conociera",
+          "blanked": "Ustedes ____ de las consecuencias si nadie los conociera",
+          "subject": "Uds.",
+          "english": "You all would avoid the consequences if nobody knew you."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te desentiendas de esos comentarios y sigas con tu día",
+          "blanked": "Espero que ____ de esos comentarios y sigas con tu día",
+          "subject": "tú",
+          "english": "I hope you brush off those comments and get on with your day."
+        },
+        {
+          "full": "Es mejor que nos desentendamos del chisme antes de que crezca",
+          "blanked": "Es mejor que ____ del chisme antes de que crezca",
+          "subject": "nosotros",
+          "english": "It's better for us to stay out of the gossip before it grows."
+        },
+        {
+          "full": "Mi mamá quiere que me desentienda de ese pleito",
+          "blanked": "Mi mamá quiere que ____ de ese pleito",
+          "subject": "yo",
+          "english": "My mom wants me to stay out of that fight."
+        },
+        {
+          "full": "El director pide que su asistente se desentienda de las quejas anónimas",
+          "blanked": "El director pide que su asistente ____ de las quejas anónimas",
+          "subject": "él",
+          "english": "The principal asks his assistant to disregard the anonymous complaints."
+        },
+        {
+          "full": "Les recomendamos que se desentiendan de ese asunto por ahora",
+          "blanked": "Les recomendamos que ____ de ese asunto por ahora",
+          "subject": "Uds.",
+          "english": "We recommend that you all stay out of that matter for now."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me desentendiera de los pleitos de mis primos",
+          "blanked": "Mi papá quería que ____ de los pleitos de mis primos",
+          "subject": "yo",
+          "english": "My dad wanted me to stay out of my cousins' arguments."
+        },
+        {
+          "full": "Si te desentendieras de todo, nadie podría contar contigo",
+          "blanked": "Si ____ de todo, nadie podría contar contigo",
+          "subject": "tú",
+          "english": "If you washed your hands of everything, no one could count on you."
+        },
+        {
+          "full": "La maestra prefería que su alumno se desentendiera de las provocaciones",
+          "blanked": "La maestra prefería que su alumno ____ de las provocaciones",
+          "subject": "él",
+          "english": "The teacher preferred that her student ignore the provocations."
+        },
+        {
+          "full": "Nos pidieron que nos desentendiéramos de los detalles y descansáramos",
+          "blanked": "Nos pidieron que ____ de los detalles y descansáramos",
+          "subject": "nosotros",
+          "english": "They asked us to leave the details to others and rest."
+        },
+        {
+          "full": "El abogado sugirió que sus clientes se desentendieran de las declaraciones falsas",
+          "blanked": "El abogado sugirió que sus clientes ____ de las declaraciones falsas",
+          "subject": "ellos",
+          "english": "The lawyer suggested that his clients disavow the false statements."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desentendiéndome",
+    "tú": "desentendiéndote",
+    "él": "desentendiéndose",
+    "nosotros": "desentendiéndonos",
+    "Uds.": "desentendiéndose"
+  }
+}

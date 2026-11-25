@@ -1,0 +1,359 @@
+{
+  "infinitive": "tomar",
+  "english": [
+    "to take",
+    "to drink",
+    "to have (a drink)"
+  ],
+  "conjugations": {
+    "gerund": "tomando",
+    "participle": "tomado",
+    "indicative": {
+      "present": {
+        "yo": "tomo",
+        "tú": "tomas",
+        "él": "toma",
+        "nosotros": "tomamos",
+        "Uds.": "toman"
+      },
+      "preterite": {
+        "yo": "tomé",
+        "tú": "tomaste",
+        "él": "tomó",
+        "nosotros": "tomamos",
+        "Uds.": "tomaron"
+      },
+      "imperfect": {
+        "yo": "tomaba",
+        "tú": "tomabas",
+        "él": "tomaba",
+        "nosotros": "tomábamos",
+        "Uds.": "tomaban"
+      },
+      "future": {
+        "yo": "tomaré",
+        "tú": "tomarás",
+        "él": "tomará",
+        "nosotros": "tomaremos",
+        "Uds.": "tomarán"
+      },
+      "conditional": {
+        "yo": "tomaría",
+        "tú": "tomarías",
+        "él": "tomaría",
+        "nosotros": "tomaríamos",
+        "Uds.": "tomarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "tome",
+        "tú": "tomes",
+        "él": "tome",
+        "nosotros": "tomemos",
+        "Uds.": "tomen"
+      },
+      "imperfect": {
+        "yo": "tomara",
+        "tú": "tomaras",
+        "él": "tomara",
+        "nosotros": "tomáramos",
+        "Uds.": "tomaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy tomando café antes de ir al trabajo.",
+        "blanked": "Estoy ____ café antes de ir al trabajo.",
+        "subject": "yo",
+        "english": "I'm having coffee before going to work."
+      },
+      {
+        "full": "¿Estás tomando agua suficiente con este calor?",
+        "blanked": "¿Estás ____ agua suficiente con este calor?",
+        "subject": "tú",
+        "english": "Are you drinking enough water in this heat?"
+      },
+      {
+        "full": "Mi hermana está tomando fotos en el centro.",
+        "blanked": "Mi hermana está ____ fotos en el centro.",
+        "subject": "ella",
+        "english": "My sister is taking pictures downtown."
+      },
+      {
+        "full": "Estamos tomando el camión para llegar al centro.",
+        "blanked": "Estamos ____ el camión para llegar al centro.",
+        "subject": "nosotros",
+        "english": "We're taking the bus to get downtown."
+      },
+      {
+        "full": "Los niños siguen tomando clases de natación en la unidad deportiva.",
+        "blanked": "Los niños siguen ____ clases de natación en la unidad deportiva.",
+        "subject": "ellos",
+        "english": "The kids are still taking swimming lessons at the sports complex."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he tomado café, gracias.",
+        "blanked": "Ya he ____ café, gracias.",
+        "subject": "yo",
+        "english": "I've already had coffee, thanks."
+      },
+      {
+        "full": "¿Has tomado tus medicinas hoy?",
+        "blanked": "¿Has ____ tus medicinas hoy?",
+        "subject": "tú",
+        "english": "Have you taken your medicine today?"
+      },
+      {
+        "full": "Mi papá ha tomado fotos de toda la familia.",
+        "blanked": "Mi papá ha ____ fotos de toda la familia.",
+        "subject": "él",
+        "english": "My dad has taken pictures of the whole family."
+      },
+      {
+        "full": "Hemos tomado el camión equivocado.",
+        "blanked": "Hemos ____ el camión equivocado.",
+        "subject": "nosotros",
+        "english": "We've taken the wrong bus."
+      },
+      {
+        "full": "¿Ustedes ya habían tomado algo antes de la comida?",
+        "blanked": "¿Ustedes ya habían ____ algo antes de la comida?",
+        "subject": "Uds.",
+        "english": "Had you all already had something to drink before the meal?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Tomo café de olla todas las mañanas.",
+          "blanked": "____ café de olla todas las mañanas.",
+          "subject": "yo",
+          "english": "I have café de olla every morning."
+        },
+        {
+          "full": "¿Tomas el metro para ir a la escuela?",
+          "blanked": "¿____ el metro para ir a la escuela?",
+          "subject": "tú",
+          "english": "Do you take the subway to school?"
+        },
+        {
+          "full": "Mi mamá toma una pastilla después de cenar.",
+          "blanked": "Mi mamá ____ una pastilla después de cenar.",
+          "subject": "ella",
+          "english": "My mom takes a pill after dinner."
+        },
+        {
+          "full": "Tomamos el camión en la esquina de la avenida.",
+          "blanked": "____ el camión en la esquina de la avenida.",
+          "subject": "nosotros",
+          "english": "We take the bus at the corner of the avenue."
+        },
+        {
+          "full": "¿Ustedes toman agua fresca con la comida?",
+          "blanked": "¿Ustedes ____ agua fresca con la comida?",
+          "subject": "Uds.",
+          "english": "Do you all drink agua fresca with your meal?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer tomé un taxi para llegar a tiempo.",
+          "blanked": "Ayer ____ un taxi para llegar a tiempo.",
+          "subject": "yo",
+          "english": "I took a taxi yesterday to arrive on time."
+        },
+        {
+          "full": "¿Tomaste el último boleto?",
+          "blanked": "¿____ el último boleto?",
+          "subject": "tú",
+          "english": "Did you take the last ticket?"
+        },
+        {
+          "full": "Mi hermano tomó una cerveza con sus amigos.",
+          "blanked": "Mi hermano ____ una cerveza con sus amigos.",
+          "subject": "él",
+          "english": "My brother had a beer with his friends."
+        },
+        {
+          "full": "Tomamos fotos en el Zócalo durante el viaje.",
+          "blanked": "____ fotos en el Zócalo durante el viaje.",
+          "subject": "nosotros",
+          "english": "We took pictures in the Zócalo during the trip."
+        },
+        {
+          "full": "Los vecinos tomaron agua de jamaica en la comida.",
+          "blanked": "Los vecinos ____ agua de jamaica en la comida.",
+          "subject": "ellos",
+          "english": "The neighbors drank hibiscus water at lunch."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, tomaba leche con chocolate antes de dormir.",
+          "blanked": "De niña, ____ leche con chocolate antes de dormir.",
+          "subject": "yo",
+          "english": "As a girl, I used to drink chocolate milk before bed."
+        },
+        {
+          "full": "¿Tomabas clases de guitarra en la secundaria?",
+          "blanked": "¿____ clases de guitarra en la secundaria?",
+          "subject": "tú",
+          "english": "Did you used to take guitar lessons in middle school?"
+        },
+        {
+          "full": "Mi abuelo tomaba café en el patio todas las tardes.",
+          "blanked": "Mi abuelo ____ café en el patio todas las tardes.",
+          "subject": "él",
+          "english": "My grandfather used to drink coffee on the patio every afternoon."
+        },
+        {
+          "full": "Tomábamos el camión a la escuela cuando llovía.",
+          "blanked": "____ el camión a la escuela cuando llovía.",
+          "subject": "nosotros",
+          "english": "We used to take the bus to school when it rained."
+        },
+        {
+          "full": "Mis primos tomaban fotos de los partidos de futbol.",
+          "blanked": "Mis primos ____ fotos de los partidos de futbol.",
+          "subject": "ellos",
+          "english": "My cousins used to take pictures of the soccer games."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana tomaré el primer vuelo a Guadalajara.",
+          "blanked": "Mañana ____ el primer vuelo a Guadalajara.",
+          "subject": "yo",
+          "english": "I'll take the first flight to Guadalajara tomorrow."
+        },
+        {
+          "full": "¿Tomarás agua antes de salir?",
+          "blanked": "¿____ agua antes de salir?",
+          "subject": "tú",
+          "english": "Will you drink some water before you leave?"
+        },
+        {
+          "full": "Mi tía tomará un curso de cocina el próximo mes.",
+          "blanked": "Mi tía ____ un curso de cocina el próximo mes.",
+          "subject": "ella",
+          "english": "My aunt will take a cooking class next month."
+        },
+        {
+          "full": "Tomaremos un taxi afuera del hotel.",
+          "blanked": "____ un taxi afuera del hotel.",
+          "subject": "nosotros",
+          "english": "We'll take a taxi outside the hotel."
+        },
+        {
+          "full": "Ustedes tomarán fotos después de la ceremonia.",
+          "blanked": "Ustedes ____ fotos después de la ceremonia.",
+          "subject": "Uds.",
+          "english": "You all will take pictures after the ceremony."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo tomaría un café si tuviera tiempo.",
+          "blanked": "Yo ____ un café si tuviera tiempo.",
+          "subject": "yo",
+          "english": "I'd have a coffee if I had time."
+        },
+        {
+          "full": "¿Tomarías el metro si no hubiera tráfico?",
+          "blanked": "¿____ el metro si no hubiera tráfico?",
+          "subject": "tú",
+          "english": "Would you take the subway if there weren't any traffic?"
+        },
+        {
+          "full": "Mi hermana tomaría clases de baile si fueran más cerca.",
+          "blanked": "Mi hermana ____ clases de baile si fueran más cerca.",
+          "subject": "ella",
+          "english": "My sister would take dance classes if they were closer."
+        },
+        {
+          "full": "Tomaríamos otra ruta si la avenida estuviera cerrada.",
+          "blanked": "____ otra ruta si la avenida estuviera cerrada.",
+          "subject": "nosotros",
+          "english": "We'd take another route if the avenue were closed."
+        },
+        {
+          "full": "Los invitados tomarían tequila después de la cena.",
+          "blanked": "Los invitados ____ tequila después de la cena.",
+          "subject": "ellos",
+          "english": "The guests would have tequila after dinner."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que tomes suficiente agua durante el partido.",
+          "blanked": "Espero que ____ suficiente agua durante el partido.",
+          "subject": "tú",
+          "english": "I hope you drink enough water during the game."
+        },
+        {
+          "full": "Es importante que tomemos el camión temprano.",
+          "blanked": "Es importante que ____ el camión temprano.",
+          "subject": "nosotros",
+          "english": "It's important that we take the bus early."
+        },
+        {
+          "full": "Mi mamá quiere que tome la medicina con comida.",
+          "blanked": "Mi mamá quiere que ____ la medicina con comida.",
+          "subject": "yo",
+          "english": "My mom wants me to take the medicine with food."
+        },
+        {
+          "full": "El doctor recomienda que ella tome más agua.",
+          "blanked": "El doctor recomienda que ella ____ más agua.",
+          "subject": "ella",
+          "english": "The doctor recommends that she drink more water."
+        },
+        {
+          "full": "Les sugiero que tomen un taxi al aeropuerto.",
+          "blanked": "Les sugiero que ____ un taxi al aeropuerto.",
+          "subject": "Uds.",
+          "english": "I suggest you all take a taxi to the airport."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que tomara un descanso después del trabajo.",
+          "blanked": "Mi papá quería que ____ un descanso después del trabajo.",
+          "subject": "yo",
+          "english": "My dad wanted me to take a break after work."
+        },
+        {
+          "full": "Si tomaras el camión, gastarías menos en transporte.",
+          "blanked": "Si ____ el camión, gastarías menos en transporte.",
+          "subject": "tú",
+          "english": "If you took the bus, you'd spend less on transportation."
+        },
+        {
+          "full": "La maestra pidió que él tomara apuntes durante la clase.",
+          "blanked": "La maestra pidió que él ____ apuntes durante la clase.",
+          "subject": "él",
+          "english": "The teacher asked him to take notes during class."
+        },
+        {
+          "full": "Preferíamos que tomáramos el camino de la sierra.",
+          "blanked": "Preferíamos que ____ el camino de la sierra.",
+          "subject": "nosotros",
+          "english": "We preferred that we take the mountain route."
+        },
+        {
+          "full": "La anfitriona quería que ustedes tomaran café después de cenar.",
+          "blanked": "La anfitriona quería que ustedes ____ café después de cenar.",
+          "subject": "Uds.",
+          "english": "The host wanted you all to have coffee after dinner."
+        }
+      ]
+    }
+  }
+}

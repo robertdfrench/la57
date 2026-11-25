@@ -1,0 +1,359 @@
+{
+  "infinitive": "lograr",
+  "english": [
+    "to achieve",
+    "to accomplish",
+    "to manage to"
+  ],
+  "conjugations": {
+    "gerund": "logrando",
+    "participle": "logrado",
+    "indicative": {
+      "present": {
+        "yo": "logro",
+        "tú": "logras",
+        "él": "logra",
+        "nosotros": "logramos",
+        "Uds.": "logran"
+      },
+      "preterite": {
+        "yo": "logré",
+        "tú": "lograste",
+        "él": "logró",
+        "nosotros": "logramos",
+        "Uds.": "lograron"
+      },
+      "imperfect": {
+        "yo": "lograba",
+        "tú": " lograbas",
+        "él": "lograba",
+        "nosotros": "lográbamos",
+        "Uds.": "lograban"
+      },
+      "future": {
+        "yo": "lograré",
+        "tú": "lograrás",
+        "él": "logrará",
+        "nosotros": "lograremos",
+        "Uds.": "lograrán"
+      },
+      "conditional": {
+        "yo": "lograría",
+        "tú": "lograrías",
+        "él": "lograría",
+        "nosotros": "lograríamos",
+        "Uds.": "lograrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "logre",
+        "tú": "logres",
+        "él": "logre",
+        "nosotros": "logremos",
+        "Uds.": "logren"
+      },
+      "imperfect": {
+        "yo": "lograra",
+        "tú": "lograras",
+        "él": "lograra",
+        "nosotros": "lográramos",
+        "Uds.": "lograran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy logrando terminar el reporte a tiempo",
+        "blanked": "Estoy ____ terminar el reporte a tiempo",
+        "subject": "yo",
+        "english": "I'm managing to finish the report on time."
+      },
+      {
+        "full": "Mi hermana está logrando ahorrar para su viaje",
+        "blanked": "Mi hermana está ____ ahorrar para su viaje",
+        "subject": "ella",
+        "english": "My sister is managing to save for her trip."
+      },
+      {
+        "full": "Estamos logrando mejores resultados con este método",
+        "blanked": "Estamos ____ mejores resultados con este método",
+        "subject": "nosotros",
+        "english": "We're achieving better results with this method."
+      },
+      {
+        "full": "¿Estás logrando entender las instrucciones?",
+        "blanked": "¿Estás ____ entender las instrucciones?",
+        "subject": "tú",
+        "english": "Are you managing to understand the instructions?"
+      },
+      {
+        "full": "Los vecinos están logrando organizarse para arreglar el parque",
+        "blanked": "Los vecinos están ____ organizarse para arreglar el parque",
+        "subject": "ellos",
+        "english": "The neighbors are managing to organize themselves to fix up the park."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He logrado terminar el trámite hoy",
+        "blanked": "He ____ terminar el trámite hoy",
+        "subject": "yo",
+        "english": "I've managed to finish the paperwork today."
+      },
+      {
+        "full": "Por fin has logrado hablar con el doctor",
+        "blanked": "Por fin has ____ hablar con el doctor",
+        "subject": "tú",
+        "english": "You've finally managed to talk to the doctor."
+      },
+      {
+        "full": "Hemos logrado ponernos de acuerdo",
+        "blanked": "Hemos ____ ponernos de acuerdo",
+        "subject": "nosotros",
+        "english": "We've managed to reach an agreement."
+      },
+      {
+        "full": "La empresa ha logrado reducir sus gastos",
+        "blanked": "La empresa ha ____ reducir sus gastos",
+        "subject": "ella",
+        "english": "The company has managed to reduce its expenses."
+      },
+      {
+        "full": "¿Ustedes han logrado conseguir boletos para el concierto?",
+        "blanked": "¿Ustedes han ____ conseguir boletos para el concierto?",
+        "subject": "Uds.",
+        "english": "Have you all managed to get tickets for the concert?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Logro levantarme temprano entre semana",
+          "blanked": "____ levantarme temprano entre semana",
+          "subject": "yo",
+          "english": "I manage to get up early on weekdays."
+        },
+        {
+          "full": "¿Logras acabar la tarea antes de cenar?",
+          "blanked": "¿____ acabar la tarea antes de cenar?",
+          "subject": "tú",
+          "english": "Do you manage to finish your homework before dinner?"
+        },
+        {
+          "full": "Mi papá logra reparar casi cualquier cosa",
+          "blanked": "Mi papá ____ reparar casi cualquier cosa",
+          "subject": "él",
+          "english": "My dad can fix almost anything."
+        },
+        {
+          "full": "Logramos llegar a tiempo aunque había tráfico",
+          "blanked": "____ llegar a tiempo aunque había tráfico",
+          "subject": "nosotros",
+          "english": "We manage to arrive on time even though there was traffic."
+        },
+        {
+          "full": "¿Ustedes logran ponerse de acuerdo en las reuniones?",
+          "blanked": "¿Ustedes ____ ponerse de acuerdo en las reuniones?",
+          "subject": "Uds.",
+          "english": "Do you all manage to reach an agreement in meetings?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer logré terminar todo antes de las seis",
+          "blanked": "Ayer ____ terminar todo antes de las seis",
+          "subject": "yo",
+          "english": "I managed to finish everything before six yesterday."
+        },
+        {
+          "full": "¿Lograste encontrar estacionamiento cerca del mercado?",
+          "blanked": "¿____ encontrar estacionamiento cerca del mercado?",
+          "subject": "tú",
+          "english": "Did you manage to find parking near the market?"
+        },
+        {
+          "full": "Mi prima logró conseguir una beca para la universidad",
+          "blanked": "Mi prima ____ conseguir una beca para la universidad",
+          "subject": "ella",
+          "english": "My cousin managed to get a university scholarship."
+        },
+        {
+          "full": "Logramos ahorrar suficiente para comprar la lavadora",
+          "blanked": "____ ahorrar suficiente para comprar la lavadora",
+          "subject": "nosotros",
+          "english": "We managed to save enough to buy the washing machine."
+        },
+        {
+          "full": "Los bomberos lograron sacar a todos del edificio",
+          "blanked": "Los bomberos ____ sacar a todos del edificio",
+          "subject": "ellos",
+          "english": "The firefighters managed to get everyone out of the building."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, lograba dormirme con música",
+          "blanked": "De niño, ____ dormirme con música",
+          "subject": "yo",
+          "english": "As a child, I used to manage to fall asleep with music."
+        },
+        {
+          "full": "Antes lograbas convencer a tu hermano muy rápido",
+          "blanked": "Antes ____ convencer a tu hermano muy rápido",
+          "subject": "tú",
+          "english": "You used to manage to convince your brother very quickly."
+        },
+        {
+          "full": "Mi abuelo lograba hacer tortillas a mano",
+          "blanked": "Mi abuelo ____ hacer tortillas a mano",
+          "subject": "él",
+          "english": "My grandfather could make tortillas by hand."
+        },
+        {
+          "full": "Con paciencia, lográbamos resolver esos problemas",
+          "blanked": "Con paciencia, ____ resolver esos problemas",
+          "subject": "nosotros",
+          "english": "With patience, we used to manage to solve those problems."
+        },
+        {
+          "full": "Los estudiantes lograban terminar el examen en una hora",
+          "blanked": "Los estudiantes ____ terminar el examen en una hora",
+          "subject": "ellos",
+          "english": "The students used to manage to finish the exam in an hour."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana lograré entregar el proyecto",
+          "blanked": "Mañana ____ entregar el proyecto",
+          "subject": "yo",
+          "english": "I'll manage to turn in the project tomorrow."
+        },
+        {
+          "full": "¿Lograrás llegar antes de que cierre el banco?",
+          "blanked": "¿____ llegar antes de que cierre el banco?",
+          "subject": "tú",
+          "english": "Will you manage to get there before the bank closes?"
+        },
+        {
+          "full": "Mi mamá logrará descansar cuando termine el trabajo",
+          "blanked": "Mi mamá ____ descansar cuando termine el trabajo",
+          "subject": "ella",
+          "english": "My mom will be able to rest when she finishes work."
+        },
+        {
+          "full": "Con más práctica, lograremos tocar la canción completa",
+          "blanked": "Con más práctica, ____ tocar la canción completa",
+          "subject": "nosotros",
+          "english": "With more practice, we'll manage to play the whole song."
+        },
+        {
+          "full": "Ustedes lograrán resolverlo con un poco de ayuda",
+          "blanked": "Ustedes ____ resolverlo con un poco de ayuda",
+          "subject": "Uds.",
+          "english": "You all will manage to solve it with a little help."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo lograría terminar hoy si tuviera más tiempo",
+          "blanked": "Yo ____ terminar hoy si tuviera más tiempo",
+          "subject": "yo",
+          "english": "I'd manage to finish today if I had more time."
+        },
+        {
+          "full": "¿Lograrías aprenderte el discurso para mañana?",
+          "blanked": "¿____ aprenderte el discurso para mañana?",
+          "subject": "tú",
+          "english": "Would you manage to memorize the speech by tomorrow?"
+        },
+        {
+          "full": "Mi hermano lograría correr cinco kilómetros si entrenara",
+          "blanked": "Mi hermano ____ correr cinco kilómetros si entrenara",
+          "subject": "él",
+          "english": "My brother would be able to run five kilometers if he trained."
+        },
+        {
+          "full": "Lograríamos ahorrar más si cocináramos en casa",
+          "blanked": "____ ahorrar más si cocináramos en casa",
+          "subject": "nosotros",
+          "english": "We'd manage to save more if we cooked at home."
+        },
+        {
+          "full": "Los alumnos lograrían mejorar sus calificaciones con más apoyo",
+          "blanked": "Los alumnos ____ mejorar sus calificaciones con más apoyo",
+          "subject": "ellos",
+          "english": "The students would manage to improve their grades with more support."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que logres descansar este fin de semana",
+          "blanked": "Espero que ____ descansar este fin de semana",
+          "subject": "tú",
+          "english": "I hope you manage to get some rest this weekend."
+        },
+        {
+          "full": "Es importante que logremos terminar antes del viernes",
+          "blanked": "Es importante que ____ terminar antes del viernes",
+          "subject": "nosotros",
+          "english": "It's important that we manage to finish before Friday."
+        },
+        {
+          "full": "Mi jefa quiere que logre resolverlo hoy",
+          "blanked": "Mi jefa quiere que ____ resolverlo hoy",
+          "subject": "yo",
+          "english": "My boss wants me to manage to solve it today."
+        },
+        {
+          "full": "Ojalá que su equipo logre clasificar a la final",
+          "blanked": "Ojalá que su equipo ____ clasificar a la final",
+          "subject": "él",
+          "english": "I hope his team manages to qualify for the final."
+        },
+        {
+          "full": "Les damos más tiempo para que ustedes logren acabar el examen",
+          "blanked": "Les damos más tiempo para que ustedes ____ acabar el examen",
+          "subject": "Uds.",
+          "english": "We're giving you all more time so you can manage to finish the exam."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que yo lograra ahorrar un poco cada mes",
+          "blanked": "Mi mamá quería que yo ____ ahorrar un poco cada mes",
+          "subject": "yo",
+          "english": "My mom wanted me to manage to save a little each month."
+        },
+        {
+          "full": "Si lograras dormir más, tendrías más energía",
+          "blanked": "Si ____ dormir más, tendrías más energía",
+          "subject": "tú",
+          "english": "If you managed to sleep more, you'd have more energy."
+        },
+        {
+          "full": "El doctor esperaba que él lograra bajar la presión",
+          "blanked": "El doctor esperaba que él ____ bajar la presión",
+          "subject": "él",
+          "english": "The doctor hoped he would manage to lower his blood pressure."
+        },
+        {
+          "full": "Nos pidieron que lográramos terminar el trabajo esa semana",
+          "blanked": "Nos pidieron que ____ terminar el trabajo esa semana",
+          "subject": "nosotros",
+          "english": "They asked us to manage to finish the work that week."
+        },
+        {
+          "full": "La maestra quería que ustedes lograran leer el capítulo completo",
+          "blanked": "La maestra quería que ustedes ____ leer el capítulo completo",
+          "subject": "Uds.",
+          "english": "The teacher wanted you all to manage to read the entire chapter."
+        }
+      ]
+    }
+  }
+}

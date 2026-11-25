@@ -1,0 +1,358 @@
+{
+  "infinitive": "mostrar",
+  "english": [
+    "to show",
+    "to display"
+  ],
+  "conjugations": {
+    "gerund": "mostrando",
+    "participle": "mostrado",
+    "indicative": {
+      "present": {
+        "yo": "muestro",
+        "tú": "muestras",
+        "él": "muestra",
+        "nosotros": "mostramos",
+        "Uds.": "muestran"
+      },
+      "preterite": {
+        "yo": "mostré",
+        "tú": "mostraste",
+        "él": "mostró",
+        "nosotros": "mostramos",
+        "Uds.": "mostraron"
+      },
+      "imperfect": {
+        "yo": "mostraba",
+        "tú": "mostrabas",
+        "él": "mostraba",
+        "nosotros": "mostrábamos",
+        "Uds.": "mostraban"
+      },
+      "future": {
+        "yo": "mostraré",
+        "tú": "mostrarás",
+        "él": "mostrará",
+        "nosotros": "mostraremos",
+        "Uds.": "mostrarán"
+      },
+      "conditional": {
+        "yo": "mostraría",
+        "tú": "mostrarías",
+        "él": "mostraría",
+        "nosotros": "mostraríamos",
+        "Uds.": "mostrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "muestre",
+        "tú": "muestres",
+        "él": "muestre",
+        "nosotros": "mostremos",
+        "Uds.": "muestren"
+      },
+      "imperfect": {
+        "yo": "mostrara",
+        "tú": "mostraras",
+        "él": "mostrara",
+        "nosotros": "mostráramos",
+        "Uds.": "mostraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy mostrando las fotos de mis vacaciones",
+        "blanked": "Estoy ____ las fotos de mis vacaciones",
+        "subject": "yo",
+        "english": "I'm showing the photos from my vacation."
+      },
+      {
+        "full": "Mi hermana está mostrando su nueva casa",
+        "blanked": "Mi hermana está ____ su nueva casa",
+        "subject": "ella",
+        "english": "My sister is showing her new house."
+      },
+      {
+        "full": "Estamos mostrando nuestras identificaciones en la entrada",
+        "blanked": "Estamos ____ nuestras identificaciones en la entrada",
+        "subject": "nosotros",
+        "english": "We're showing our IDs at the entrance."
+      },
+      {
+        "full": "¿Estás mostrando el mensaje a tus amigos?",
+        "blanked": "¿Estás ____ el mensaje a tus amigos?",
+        "subject": "tú",
+        "english": "Are you showing the message to your friends?"
+      },
+      {
+        "full": "Ustedes están mostrando los resultados en la pantalla",
+        "blanked": "Ustedes están ____ los resultados en la pantalla",
+        "subject": "Uds.",
+        "english": "You all are displaying the results on the screen."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he mostrado mi credencial en la recepción",
+        "blanked": "Ya he ____ mi credencial en la recepción",
+        "subject": "yo",
+        "english": "I've already shown my ID at the front desk."
+      },
+      {
+        "full": "¿Les has mostrado el camino al mercado?",
+        "blanked": "¿Les has ____ el camino al mercado?",
+        "subject": "tú",
+        "english": "Have you shown them the way to the market?"
+      },
+      {
+        "full": "Hemos mostrado nuestras propuestas al equipo",
+        "blanked": "Hemos ____ nuestras propuestas al equipo",
+        "subject": "nosotros",
+        "english": "We've shown our proposals to the team."
+      },
+      {
+        "full": "La directora ha mostrado los avances del proyecto",
+        "blanked": "La directora ha ____ los avances del proyecto",
+        "subject": "ella",
+        "english": "The director has shown the project's progress."
+      },
+      {
+        "full": "Ustedes han mostrado mucha paciencia",
+        "blanked": "Ustedes han ____ mucha paciencia",
+        "subject": "Uds.",
+        "english": "You all have shown a lot of patience."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Muestro mi boleto al entrar al estadio",
+          "blanked": "____ mi boleto al entrar al estadio",
+          "subject": "yo",
+          "english": "I show my ticket when I enter the stadium."
+        },
+        {
+          "full": "¿Muestras tus fotos del viaje?",
+          "blanked": "¿____ tus fotos del viaje?",
+          "subject": "tú",
+          "english": "Do you show your travel photos?"
+        },
+        {
+          "full": "Mi vecino muestra sus plantas con orgullo",
+          "blanked": "Mi vecino ____ sus plantas con orgullo",
+          "subject": "él",
+          "english": "My neighbor proudly shows off his plants."
+        },
+        {
+          "full": "Mostramos nuestras identificaciones en la caseta",
+          "blanked": "____ nuestras identificaciones en la caseta",
+          "subject": "nosotros",
+          "english": "We show our IDs at the checkpoint."
+        },
+        {
+          "full": "¿Ustedes muestran la tarjeta al pagar?",
+          "blanked": "¿Ustedes ____ la tarjeta al pagar?",
+          "subject": "Uds.",
+          "english": "Do you all show the card when you pay?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer mostré mi recibo en la oficina",
+          "blanked": "Ayer ____ mi recibo en la oficina",
+          "subject": "yo",
+          "english": "I showed my receipt at the office yesterday."
+        },
+        {
+          "full": "¿Mostraste las fotos de la fiesta?",
+          "blanked": "¿____ las fotos de la fiesta?",
+          "subject": "tú",
+          "english": "Did you show the party photos?"
+        },
+        {
+          "full": "Mi papá mostró cómo arreglar la llave",
+          "blanked": "Mi papá ____ cómo arreglar la llave",
+          "subject": "él",
+          "english": "My dad showed how to fix the faucet."
+        },
+        {
+          "full": "Mostramos el departamento a la familia",
+          "blanked": "____ el departamento a la familia",
+          "subject": "nosotros",
+          "english": "We showed the apartment to the family."
+        },
+        {
+          "full": "Ustedes mostraron sus boletos en la entrada",
+          "blanked": "Ustedes ____ sus boletos en la entrada",
+          "subject": "Uds.",
+          "english": "You all showed your tickets at the entrance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, mostraba mis dibujos a mi abuela",
+          "blanked": "De niña, ____ mis dibujos a mi abuela",
+          "subject": "yo",
+          "english": "When I was a girl, I used to show my drawings to my grandmother."
+        },
+        {
+          "full": "Antes mostrabas tus tareas al maestro",
+          "blanked": "Antes ____ tus tareas al maestro",
+          "subject": "tú",
+          "english": "You used to show your homework to the teacher."
+        },
+        {
+          "full": "Mi hermano siempre mostraba sus trucos de magia",
+          "blanked": "Mi hermano siempre ____ sus trucos de magia",
+          "subject": "él",
+          "english": "My brother always showed his magic tricks."
+        },
+        {
+          "full": "Mostrábamos las credenciales al guardia cada mañana",
+          "blanked": "____ las credenciales al guardia cada mañana",
+          "subject": "nosotros",
+          "english": "We used to show our IDs to the guard every morning."
+        },
+        {
+          "full": "Ustedes mostraban los productos en el tianguis",
+          "blanked": "Ustedes ____ los productos en el tianguis",
+          "subject": "Uds.",
+          "english": "You all used to display the products at the street market."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana mostraré los documentos en la junta",
+          "blanked": "Mañana ____ los documentos en la junta",
+          "subject": "yo",
+          "english": "I'll show the documents at the meeting tomorrow."
+        },
+        {
+          "full": "¿Mostrarás tu identificación en la entrada?",
+          "blanked": "¿____ tu identificación en la entrada?",
+          "subject": "tú",
+          "english": "Will you show your ID at the entrance?"
+        },
+        {
+          "full": "La doctora mostrará los resultados por la tarde",
+          "blanked": "La doctora ____ los resultados por la tarde",
+          "subject": "ella",
+          "english": "The doctor will show the results in the afternoon."
+        },
+        {
+          "full": "Mostraremos el nuevo diseño al cliente",
+          "blanked": "____ el nuevo diseño al cliente",
+          "subject": "nosotros",
+          "english": "We'll show the new design to the client."
+        },
+        {
+          "full": "Ustedes mostrarán sus boletos antes de subir",
+          "blanked": "Ustedes ____ sus boletos antes de subir",
+          "subject": "Uds.",
+          "english": "You all will show your tickets before boarding."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo mostraría el recibo si me lo pidieran",
+          "blanked": "Yo ____ el recibo si me lo pidieran",
+          "subject": "yo",
+          "english": "I'd show the receipt if they asked me for it."
+        },
+        {
+          "full": "¿Mostrarías tus fotos en la reunión?",
+          "blanked": "¿____ tus fotos en la reunión?",
+          "subject": "tú",
+          "english": "Would you show your photos at the meeting?"
+        },
+        {
+          "full": "Mi mamá mostraría la receta si se la pidieran",
+          "blanked": "Mi mamá ____ la receta si se la pidieran",
+          "subject": "ella",
+          "english": "My mom would show the recipe if they asked her for it."
+        },
+        {
+          "full": "Mostraríamos el proyecto a la directora si tuviera tiempo",
+          "blanked": "____ el proyecto a la directora si tuviera tiempo",
+          "subject": "nosotros",
+          "english": "We'd show the project to the director if she had time."
+        },
+        {
+          "full": "Ustedes mostrarían su apoyo con una donación",
+          "blanked": "Ustedes ____ su apoyo con una donación",
+          "subject": "Uds.",
+          "english": "You all would show your support with a donation."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que muestres tu identificación al guardia",
+          "blanked": "Espero que ____ tu identificación al guardia",
+          "subject": "tú",
+          "english": "I hope you show your ID to the guard."
+        },
+        {
+          "full": "Es importante que mostremos los documentos originales",
+          "blanked": "Es importante que ____ los documentos originales",
+          "subject": "nosotros",
+          "english": "It's important that we show the original documents."
+        },
+        {
+          "full": "Mi jefe quiere que muestre los resultados hoy",
+          "blanked": "Mi jefe quiere que ____ los resultados hoy",
+          "subject": "yo",
+          "english": "My boss wants me to show the results today."
+        },
+        {
+          "full": "La maestra pide que su alumno muestre su trabajo",
+          "blanked": "La maestra pide que su alumno ____ su trabajo",
+          "subject": "él",
+          "english": "The teacher asks her student to show his work."
+        },
+        {
+          "full": "Les recomiendo que muestren sus boletos en la entrada",
+          "blanked": "Les recomiendo que ____ sus boletos en la entrada",
+          "subject": "Uds.",
+          "english": "I recommend that you all show your tickets at the entrance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que mostrara mi cuarto limpio",
+          "blanked": "Mi mamá quería que ____ mi cuarto limpio",
+          "subject": "yo",
+          "english": "My mom wanted me to show her my clean room."
+        },
+        {
+          "full": "Si mostraras tu credencial, te dejarían pasar",
+          "blanked": "Si ____ tu credencial, te dejarían pasar",
+          "subject": "tú",
+          "english": "If you showed your ID, they'd let you in."
+        },
+        {
+          "full": "El director pidió que mostráramos el avance del proyecto",
+          "blanked": "El director pidió que ____ el avance del proyecto",
+          "subject": "nosotros",
+          "english": "The director asked us to show the project's progress."
+        },
+        {
+          "full": "La doctora esperaba que su paciente mostrara los estudios",
+          "blanked": "La doctora esperaba que su paciente ____ los estudios",
+          "subject": "él",
+          "english": "The doctor hoped her patient would show the test results."
+        },
+        {
+          "full": "Les pidieron que mostraran sus boletos al abordar",
+          "blanked": "Les pidieron que ____ sus boletos al abordar",
+          "subject": "Uds.",
+          "english": "They asked you all to show your tickets when boarding."
+        }
+      ]
+    }
+  }
+}

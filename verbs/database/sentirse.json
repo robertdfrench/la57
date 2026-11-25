@@ -1,0 +1,366 @@
+{
+  "infinitive": "sentirse",
+  "english": [
+    "to feel",
+    "to feel oneself"
+  ],
+  "conjugations": {
+    "gerund": "sintiendo",
+    "participle": "sentido",
+    "indicative": {
+      "present": {
+        "yo": "me siento",
+        "tú": "te sientes",
+        "él": "se siente",
+        "nosotros": "nos sentimos",
+        "Uds.": "se sienten"
+      },
+      "preterite": {
+        "yo": "me sentí",
+        "tú": "te sentiste",
+        "él": "se sintió",
+        "nosotros": "nos sentimos",
+        "Uds.": "se sintieron"
+      },
+      "imperfect": {
+        "yo": "me sentía",
+        "tú": "te sentías",
+        "él": "se sentía",
+        "nosotros": "nos sentíamos",
+        "Uds.": "se sentían"
+      },
+      "future": {
+        "yo": "me sentiré",
+        "tú": "te sentirás",
+        "él": "se sentirá",
+        "nosotros": "nos sentiremos",
+        "Uds.": "se sentirán"
+      },
+      "conditional": {
+        "yo": "me sentiría",
+        "tú": "te sentirías",
+        "él": "se sentiría",
+        "nosotros": "nos sentiríamos",
+        "Uds.": "se sentirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me sienta",
+        "tú": "te sientas",
+        "él": "se sienta",
+        "nosotros": "nos sintamos",
+        "Uds.": "se sientan"
+      },
+      "imperfect": {
+        "yo": "me sintiera",
+        "tú": "te sintieras",
+        "él": "se sintiera",
+        "nosotros": "nos sintiéramos",
+        "Uds.": "se sintieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy sintiéndome mucho mejor después de descansar",
+        "blanked": "Estoy ____ mucho mejor después de descansar",
+        "subject": "yo",
+        "english": "I'm feeling much better after resting."
+      },
+      {
+        "full": "¿Estás sintiéndote cómodo en tu nuevo trabajo?",
+        "blanked": "¿Estás ____ cómodo en tu nuevo trabajo?",
+        "subject": "tú",
+        "english": "Are you feeling comfortable at your new job?"
+      },
+      {
+        "full": "Mi hermana está sintiéndose más tranquila desde que habló con su amiga",
+        "blanked": "Mi hermana está ____ más tranquila desde que habló con su amiga",
+        "subject": "ella",
+        "english": "My sister is feeling calmer since she talked with her friend."
+      },
+      {
+        "full": "Estamos sintiéndonos muy a gusto en esta casa",
+        "blanked": "Estamos ____ muy a gusto en esta casa",
+        "subject": "nosotros",
+        "english": "We're feeling very comfortable in this house."
+      },
+      {
+        "full": "Ustedes siguen sintiéndose cansados después del viaje",
+        "blanked": "Ustedes siguen ____ cansados después del viaje",
+        "subject": "Uds.",
+        "english": "You all are still feeling tired after the trip."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he sentido muy bien desde que empecé a dormir más",
+        "blanked": "Me he ____ muy bien desde que empecé a dormir más",
+        "subject": "yo",
+        "english": "I've felt really good since I started getting more sleep."
+      },
+      {
+        "full": "Espero que te hayas sentido bienvenido en la reunión",
+        "blanked": "Espero que te hayas ____ bienvenido en la reunión",
+        "subject": "tú",
+        "english": "I hope you felt welcome at the meeting."
+      },
+      {
+        "full": "Mi papá se ha sentido orgulloso de nosotros",
+        "blanked": "Mi papá se ha ____ orgulloso de nosotros",
+        "subject": "él",
+        "english": "My dad has felt proud of us."
+      },
+      {
+        "full": "Nos hemos sentido como en casa con nuestros vecinos",
+        "blanked": "Nos hemos ____ como en casa con nuestros vecinos",
+        "subject": "nosotros",
+        "english": "We've felt at home with our neighbors."
+      },
+      {
+        "full": "Ustedes se han sentido muy apoyados por su familia",
+        "blanked": "Ustedes se han ____ muy apoyados por su familia",
+        "subject": "Uds.",
+        "english": "You all have felt very supported by your family."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me siento feliz cuando toda mi familia viene a comer",
+          "blanked": "____ feliz cuando toda mi familia viene a comer",
+          "subject": "yo",
+          "english": "I feel happy when my whole family comes over to eat."
+        },
+        {
+          "full": "¿Te sientes mejor después de tomar agua?",
+          "blanked": "¿____ mejor después de tomar agua?",
+          "subject": "tú",
+          "english": "Do you feel better after drinking some water?"
+        },
+        {
+          "full": "Mi hermano se siente nervioso antes de los exámenes",
+          "blanked": "Mi hermano ____ nervioso antes de los exámenes",
+          "subject": "él",
+          "english": "My brother feels nervous before exams."
+        },
+        {
+          "full": "Nos sentimos muy orgullosos de nuestra ciudad",
+          "blanked": "____ muy orgullosos de nuestra ciudad",
+          "subject": "nosotros",
+          "english": "We feel very proud of our city."
+        },
+        {
+          "full": "¿Ustedes se sienten cómodos aquí?",
+          "blanked": "¿Ustedes ____ cómodos aquí?",
+          "subject": "Uds.",
+          "english": "Do you all feel comfortable here?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me sentí mal después de la comida",
+          "blanked": "Ayer ____ mal después de la comida",
+          "subject": "yo",
+          "english": "I felt sick yesterday after the meal."
+        },
+        {
+          "full": "¿Te sentiste tranquilo durante el vuelo?",
+          "blanked": "¿____ tranquilo durante el vuelo?",
+          "subject": "tú",
+          "english": "Did you feel calm during the flight?"
+        },
+        {
+          "full": "Mi mamá se sintió muy agradecida por la ayuda",
+          "blanked": "Mi mamá ____ muy agradecida por la ayuda",
+          "subject": "ella",
+          "english": "My mom felt very grateful for the help."
+        },
+        {
+          "full": "Nos sentimos como en casa en Oaxaca",
+          "blanked": "____ como en casa en Oaxaca",
+          "subject": "nosotros",
+          "english": "We felt at home in Oaxaca."
+        },
+        {
+          "full": "Ustedes se sintieron orgullosos de su equipo después del partido",
+          "blanked": "Ustedes ____ orgullosos de su equipo después del partido",
+          "subject": "Uds.",
+          "english": "You all felt proud of your team after the game."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me sentía feliz cuando visitaba a mis abuelos",
+          "blanked": "De niña, ____ feliz cuando visitaba a mis abuelos",
+          "subject": "yo",
+          "english": "As a girl, I used to feel happy when I visited my grandparents."
+        },
+        {
+          "full": "¿Te sentías cómoda en esa escuela?",
+          "blanked": "¿____ cómoda en esa escuela?",
+          "subject": "tú",
+          "english": "Did you feel comfortable at that school?"
+        },
+        {
+          "full": "Mi abuelo se sentía orgulloso de su jardín",
+          "blanked": "Mi abuelo ____ orgulloso de su jardín",
+          "subject": "él",
+          "english": "My grandfather felt proud of his garden."
+        },
+        {
+          "full": "Nos sentíamos muy cansados al final de la semana",
+          "blanked": "____ muy cansados al final de la semana",
+          "subject": "nosotros",
+          "english": "We used to feel very tired at the end of the week."
+        },
+        {
+          "full": "Ustedes se sentían seguros caminando por esa colonia",
+          "blanked": "Ustedes ____ seguros caminando por esa colonia",
+          "subject": "Uds.",
+          "english": "You all felt safe walking around that neighborhood."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me sentiré con más energía después de descansar",
+          "blanked": "Mañana ____ con más energía después de descansar",
+          "subject": "yo",
+          "english": "I'll feel more energetic tomorrow after resting."
+        },
+        {
+          "full": "¿Te sentirás listo para la entrevista?",
+          "blanked": "¿____ listo para la entrevista?",
+          "subject": "tú",
+          "english": "Will you feel ready for the interview?"
+        },
+        {
+          "full": "Mi hija se sentirá feliz cuando vea su regalo",
+          "blanked": "Mi hija ____ feliz cuando vea su regalo",
+          "subject": "ella",
+          "english": "My daughter will feel happy when she sees her present."
+        },
+        {
+          "full": "Nos sentiremos más tranquilos cuando lleguemos a casa",
+          "blanked": "____ más tranquilos cuando lleguemos a casa",
+          "subject": "nosotros",
+          "english": "We'll feel calmer when we get home."
+        },
+        {
+          "full": "Ustedes se sentirán como en casa en nuestra reunión",
+          "blanked": "Ustedes ____ como en casa en nuestra reunión",
+          "subject": "Uds.",
+          "english": "You all will feel at home at our get-together."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me sentiría mejor si pudiera dormir una siesta",
+          "blanked": "____ mejor si pudiera dormir una siesta",
+          "subject": "yo",
+          "english": "I'd feel better if I could take a nap."
+        },
+        {
+          "full": "¿Te sentirías cómodo hablando frente al grupo?",
+          "blanked": "¿____ cómodo hablando frente al grupo?",
+          "subject": "tú",
+          "english": "Would you feel comfortable speaking in front of the group?"
+        },
+        {
+          "full": "Mi amiga se sentiría feliz de verte",
+          "blanked": "Mi amiga ____ feliz de verte",
+          "subject": "ella",
+          "english": "My friend would be happy to see you."
+        },
+        {
+          "full": "Nos sentiríamos más seguros con las ventanas cerradas",
+          "blanked": "____ más seguros con las ventanas cerradas",
+          "subject": "nosotros",
+          "english": "We'd feel safer with the windows closed."
+        },
+        {
+          "full": "Ustedes se sentirían orgullosos de su trabajo",
+          "blanked": "Ustedes ____ orgullosos de su trabajo",
+          "subject": "Uds.",
+          "english": "You all would feel proud of your work."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te sientas mejor pronto",
+          "blanked": "Espero que ____ mejor pronto",
+          "subject": "tú",
+          "english": "I hope you feel better soon."
+        },
+        {
+          "full": "Es importante que nos sintamos cómodos durante la reunión",
+          "blanked": "Es importante que ____ cómodos durante la reunión",
+          "subject": "nosotros",
+          "english": "It's important that we feel comfortable during the meeting."
+        },
+        {
+          "full": "Mi mamá quiere que me sienta tranquilo antes del viaje",
+          "blanked": "Mi mamá quiere que ____ tranquilo antes del viaje",
+          "subject": "yo",
+          "english": "My mom wants me to feel calm before the trip."
+        },
+        {
+          "full": "El doctor recomienda que su paciente se sienta acompañado",
+          "blanked": "El doctor recomienda que su paciente ____ acompañado",
+          "subject": "él",
+          "english": "The doctor recommends that his patient feel supported."
+        },
+        {
+          "full": "Espero que ustedes se sientan bien en su nueva casa",
+          "blanked": "Espero que ustedes ____ bien en su nueva casa",
+          "subject": "Uds.",
+          "english": "I hope you all feel good in your new house."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que me sintiera mejor antes de salir",
+          "blanked": "Mi abuela quería que ____ mejor antes de salir",
+          "subject": "yo",
+          "english": "My grandmother wanted me to feel better before leaving."
+        },
+        {
+          "full": "Si nos sintiéramos más descansados, iríamos al centro",
+          "blanked": "Si ____ más descansados, iríamos al centro",
+          "subject": "nosotros",
+          "english": "If we felt more rested, we'd go downtown."
+        },
+        {
+          "full": "Te hablé para que te sintieras acompañado",
+          "blanked": "Te hablé para que ____ acompañado",
+          "subject": "tú",
+          "english": "I called you so you'd feel supported."
+        },
+        {
+          "full": "Mi papá esperaba que mi hermana se sintiera cómoda en la escuela nueva",
+          "blanked": "Mi papá esperaba que mi hermana ____ cómoda en la escuela nueva",
+          "subject": "ella",
+          "english": "My dad hoped my sister would feel comfortable at her new school."
+        },
+        {
+          "full": "Les preparamos café para que ustedes se sintieran como en casa",
+          "blanked": "Les preparamos café para que ustedes ____ como en casa",
+          "subject": "Uds.",
+          "english": "We made you all coffee so you would feel at home."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "sintiéndome",
+    "tú": "sintiéndote",
+    "él": "sintiéndose",
+    "nosotros": "sintiéndonos",
+    "Uds.": "sintiéndose"
+  }
+}

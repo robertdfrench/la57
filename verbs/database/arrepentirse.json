@@ -1,0 +1,366 @@
+{
+  "infinitive": "arrepentirse",
+  "english": [
+    "to regret",
+    "to repent"
+  ],
+  "conjugations": {
+    "gerund": "arrepintiendo",
+    "participle": "arrepentido",
+    "indicative": {
+      "present": {
+        "yo": "me arrepiento",
+        "tú": "te arrepientes",
+        "él": "se arrepiente",
+        "nosotros": "nos arrepentimos",
+        "Uds.": "se arrepienten"
+      },
+      "preterite": {
+        "yo": "me arrepentí",
+        "tú": "te arrepentiste",
+        "él": "se arrepintió",
+        "nosotros": "nos arrepentimos",
+        "Uds.": "se arrepintieron"
+      },
+      "imperfect": {
+        "yo": "me arrepentía",
+        "tú": "te arrepentías",
+        "él": "se arrepentía",
+        "nosotros": "nos arrepentíamos",
+        "Uds.": "se arrepentían"
+      },
+      "future": {
+        "yo": "me arrepentiré",
+        "tú": "te arrepentirás",
+        "él": "se arrepentirá",
+        "nosotros": "nos arrepentiremos",
+        "Uds.": "se arrepentirán"
+      },
+      "conditional": {
+        "yo": "me arrepentiría",
+        "tú": "te arrepentirías",
+        "él": "se arrepentiría",
+        "nosotros": "nos arrepentiríamos",
+        "Uds.": "se arrepentirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me arrepienta",
+        "tú": "te arrepientas",
+        "él": "se arrepienta",
+        "nosotros": "nos arrepintamos",
+        "Uds.": "se arrepientan"
+      },
+      "imperfect": {
+        "yo": "me arrepintiera",
+        "tú": "te arrepintieras",
+        "él": "se arrepintiera",
+        "nosotros": "nos arrepintiéramos",
+        "Uds.": "se arrepintieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy arrepintiéndome de haber comprado esos zapatos",
+        "blanked": "Estoy ____ de haber comprado esos zapatos",
+        "subject": "yo",
+        "english": "I'm regretting having bought those shoes."
+      },
+      {
+        "full": "Estás arrepintiéndote de no haber ido a la fiesta",
+        "blanked": "Estás ____ de no haber ido a la fiesta",
+        "subject": "tú",
+        "english": "You're regretting not having gone to the party."
+      },
+      {
+        "full": "Mi hermano está arrepintiéndose de lo que dijo",
+        "blanked": "Mi hermano está ____ de lo que dijo",
+        "subject": "él",
+        "english": "My brother is regretting what he said."
+      },
+      {
+        "full": "Estamos arrepintiéndonos de haber salido tan tarde",
+        "blanked": "Estamos ____ de haber salido tan tarde",
+        "subject": "nosotros",
+        "english": "We're regretting having left so late."
+      },
+      {
+        "full": "Ustedes están arrepintiéndose de haber vendido la casa",
+        "blanked": "Ustedes están ____ de haber vendido la casa",
+        "subject": "Uds.",
+        "english": "You all are regretting having sold the house."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he arrepentido de contestarle así a mi mamá",
+        "blanked": "Me he ____ de contestarle así a mi mamá",
+        "subject": "yo",
+        "english": "I've regretted answering my mom like that."
+      },
+      {
+        "full": "¿Te has arrepentido de cambiarte de trabajo?",
+        "blanked": "¿Te has ____ de cambiarte de trabajo?",
+        "subject": "tú",
+        "english": "Have you regretted changing jobs?"
+      },
+      {
+        "full": "Mi hermana se ha arrepentido de dejar la escuela",
+        "blanked": "Mi hermana se ha ____ de dejar la escuela",
+        "subject": "ella",
+        "english": "My sister has regretted leaving school."
+      },
+      {
+        "full": "Nos hemos arrepentido de no visitar a nuestros abuelos",
+        "blanked": "Nos hemos ____ de no visitar a nuestros abuelos",
+        "subject": "nosotros",
+        "english": "We've regretted not visiting our grandparents."
+      },
+      {
+        "full": "Ustedes se han arrepentido de comprar ese carro usado",
+        "blanked": "Ustedes se han ____ de comprar ese carro usado",
+        "subject": "Uds.",
+        "english": "You all have regretted buying that used car."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me arrepiento de haber gastado tanto en la fiesta",
+          "blanked": "____ de haber gastado tanto en la fiesta",
+          "subject": "yo",
+          "english": "I regret spending so much on the party."
+        },
+        {
+          "full": "¿Te arrepientes de haberte cambiado de ciudad?",
+          "blanked": "¿____ de haberte cambiado de ciudad?",
+          "subject": "tú",
+          "english": "Do you regret moving to another city?"
+        },
+        {
+          "full": "Mi primo se arrepiente de no haber estudiado más",
+          "blanked": "Mi primo ____ de no haber estudiado más",
+          "subject": "él",
+          "english": "My cousin regrets not having studied more."
+        },
+        {
+          "full": "Nos arrepentimos de haber llegado tarde a la boda",
+          "blanked": "____ de haber llegado tarde a la boda",
+          "subject": "nosotros",
+          "english": "We regret arriving late to the wedding."
+        },
+        {
+          "full": "¿Ustedes se arrepienten de haber rentado ese departamento?",
+          "blanked": "¿Ustedes ____ de haber rentado ese departamento?",
+          "subject": "Uds.",
+          "english": "Do you all regret renting that apartment?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me arrepentí de haberle hablado tan golpeado a mi papá",
+          "blanked": "____ de haberle hablado tan golpeado a mi papá",
+          "subject": "yo",
+          "english": "I regretted speaking so harshly to my dad."
+        },
+        {
+          "full": "Te arrepentiste de mandar ese mensaje enojado",
+          "blanked": "____ de mandar ese mensaje enojado",
+          "subject": "tú",
+          "english": "You regretted sending that angry message."
+        },
+        {
+          "full": "Mi tía se arrepintió de vender su terreno",
+          "blanked": "Mi tía ____ de vender su terreno",
+          "subject": "ella",
+          "english": "My aunt regretted selling her plot of land."
+        },
+        {
+          "full": "Nos arrepentimos de no llevar chamarra al partido",
+          "blanked": "____ de no llevar chamarra al partido",
+          "subject": "nosotros",
+          "english": "We regretted not bringing a jacket to the game."
+        },
+        {
+          "full": "Mis vecinos se arrepintieron de adoptar un perro tan grande",
+          "blanked": "Mis vecinos ____ de adoptar un perro tan grande",
+          "subject": "ellos",
+          "english": "My neighbors regretted adopting such a big dog."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me arrepentía de hacer travesuras cuando me regañaban",
+          "blanked": "De niño, ____ de hacer travesuras cuando me regañaban",
+          "subject": "yo",
+          "english": "When I was a kid, I used to regret getting into mischief when I got scolded."
+        },
+        {
+          "full": "Antes te arrepentías cada vez que le contestabas mal a tu mamá",
+          "blanked": "Antes ____ cada vez que le contestabas mal a tu mamá",
+          "subject": "tú",
+          "english": "You used to regret it every time you answered your mom rudely."
+        },
+        {
+          "full": "Mi abuelo se arrepentía de no haber aprendido a manejar",
+          "blanked": "Mi abuelo ____ de no haber aprendido a manejar",
+          "subject": "él",
+          "english": "My grandfather regretted not having learned to drive."
+        },
+        {
+          "full": "Nos arrepentíamos de comprar comida de más para las reuniones",
+          "blanked": "____ de comprar comida de más para las reuniones",
+          "subject": "nosotros",
+          "english": "We used to regret buying too much food for get-togethers."
+        },
+        {
+          "full": "Ustedes se arrepentían de dejar todo para el último día",
+          "blanked": "Ustedes ____ de dejar todo para el último día",
+          "subject": "Uds.",
+          "english": "You all used to regret leaving everything until the last day."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me arrepentiré si no aprovecho esta oportunidad",
+          "blanked": "____ si no aprovecho esta oportunidad",
+          "subject": "yo",
+          "english": "I'll regret it if I don't take advantage of this opportunity."
+        },
+        {
+          "full": "Te arrepentirás de no probar los tacos de canasta",
+          "blanked": "____ de no probar los tacos de canasta",
+          "subject": "tú",
+          "english": "You'll regret not trying the basket tacos."
+        },
+        {
+          "full": "Mi hermana se arrepentirá de renunciar sin tener otro trabajo",
+          "blanked": "Mi hermana ____ de renunciar sin tener otro trabajo",
+          "subject": "ella",
+          "english": "My sister will regret quitting without having another job."
+        },
+        {
+          "full": "Nos arrepentiremos de no comprar boletos con tiempo",
+          "blanked": "____ de no comprar boletos con tiempo",
+          "subject": "nosotros",
+          "english": "We'll regret not buying tickets ahead of time."
+        },
+        {
+          "full": "Ustedes se arrepentirán de tirar esos muebles",
+          "blanked": "Ustedes ____ de tirar esos muebles",
+          "subject": "Uds.",
+          "english": "You all will regret throwing out that furniture."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me arrepentiría de aceptar el trabajo si tuviera que mudarme",
+          "blanked": "____ de aceptar el trabajo si tuviera que mudarme",
+          "subject": "yo",
+          "english": "I'd regret taking the job if I had to move."
+        },
+        {
+          "full": "Te arrepentirías de faltar al concierto de tu banda favorita",
+          "blanked": "____ de faltar al concierto de tu banda favorita",
+          "subject": "tú",
+          "english": "You'd regret missing your favorite band's concert."
+        },
+        {
+          "full": "Mi hermano se arrepentiría de vender la moto por tan poco",
+          "blanked": "Mi hermano ____ de vender la moto por tan poco",
+          "subject": "él",
+          "english": "My brother would regret selling the motorcycle for so little."
+        },
+        {
+          "full": "Nos arrepentiríamos de mudarnos tan lejos de la familia",
+          "blanked": "____ de mudarnos tan lejos de la familia",
+          "subject": "nosotros",
+          "english": "We'd regret moving so far away from the family."
+        },
+        {
+          "full": "Ustedes se arrepentirían de cancelar el viaje a Oaxaca",
+          "blanked": "Ustedes ____ de cancelar el viaje a Oaxaca",
+          "subject": "Uds.",
+          "english": "You all would regret canceling the trip to Oaxaca."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que no te arrepientas de decirle la verdad",
+          "blanked": "Espero que no ____ de decirle la verdad",
+          "subject": "tú",
+          "english": "I hope you don't regret telling them the truth."
+        },
+        {
+          "full": "Es mejor que nos arrepintamos ahora y corrijamos el error",
+          "blanked": "Es mejor que ____ ahora y corrijamos el error",
+          "subject": "nosotros",
+          "english": "It's better that we regret it now and correct the mistake."
+        },
+        {
+          "full": "Mi mamá quiere que me arrepienta de esa decisión",
+          "blanked": "Mi mamá quiere que ____ de esa decisión",
+          "subject": "yo",
+          "english": "My mom wants me to regret that decision."
+        },
+        {
+          "full": "Ojalá que mi primo se arrepienta de irse sin despedirse",
+          "blanked": "Ojalá que mi primo ____ de irse sin despedirse",
+          "subject": "él",
+          "english": "I hope my cousin regrets leaving without saying goodbye."
+        },
+        {
+          "full": "Espero que ustedes no se arrepientan de venir a la reunión",
+          "blanked": "Espero que ustedes no ____ de venir a la reunión",
+          "subject": "Uds.",
+          "english": "I hope you all don't regret coming to the get-together."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me arrepintiera de haberle mentido",
+          "blanked": "Mi papá quería que ____ de haberle mentido",
+          "subject": "yo",
+          "english": "My dad wanted me to regret having lied to him."
+        },
+        {
+          "full": "Si te arrepintieras, podrías pedirle una disculpa",
+          "blanked": "Si ____, podrías pedirle una disculpa",
+          "subject": "tú",
+          "english": "If you regretted it, you could apologize to them."
+        },
+        {
+          "full": "La maestra esperaba que el alumno se arrepintiera de copiar en el examen",
+          "blanked": "La maestra esperaba que el alumno ____ de copiar en el examen",
+          "subject": "él",
+          "english": "The teacher hoped the student would regret cheating on the exam."
+        },
+        {
+          "full": "Si nos arrepintiéramos de cada error, nunca avanzaríamos",
+          "blanked": "Si ____ de cada error, nunca avanzaríamos",
+          "subject": "nosotros",
+          "english": "If we regretted every mistake, we'd never move forward."
+        },
+        {
+          "full": "Mi abuela quería que ustedes se arrepintieran de hablarle así a su hermana",
+          "blanked": "Mi abuela quería que ustedes ____ de hablarle así a su hermana",
+          "subject": "Uds.",
+          "english": "My grandmother wanted you all to regret speaking to your sister that way."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "arrepintiéndome",
+    "tú": "arrepintiéndote",
+    "él": "arrepintiéndose",
+    "nosotros": "arrepintiéndonos",
+    "Uds.": "arrepintiéndose"
+  }
+}

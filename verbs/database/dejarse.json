@@ -1,0 +1,367 @@
+{
+  "infinitive": "dejarse",
+  "english": [
+    "to let oneself",
+    "to allow oneself",
+    "to leave oneself (in a situation)"
+  ],
+  "conjugations": {
+    "gerund": "dejando",
+    "participle": "dejado",
+    "indicative": {
+      "present": {
+        "yo": "me dejo",
+        "tú": "te dejas",
+        "él": "se deja",
+        "nosotros": "nos dejamos",
+        "Uds.": "se dejan"
+      },
+      "preterite": {
+        "yo": "me dejé",
+        "tú": "te dejaste",
+        "él": "se dejó",
+        "nosotros": "nos dejamos",
+        "Uds.": "se dejaron"
+      },
+      "imperfect": {
+        "yo": "me dejaba",
+        "tú": "te dejabas",
+        "él": "se dejaba",
+        "nosotros": "nos dejábamos",
+        "Uds.": "se dejaban"
+      },
+      "future": {
+        "yo": "me dejaré",
+        "tú": "te dejarás",
+        "él": "se dejará",
+        "nosotros": "nos dejaremos",
+        "Uds.": "se dejarán"
+      },
+      "conditional": {
+        "yo": "me dejaría",
+        "tú": "te dejarías",
+        "él": "se dejaría",
+        "nosotros": "nos dejaríamos",
+        "Uds.": "se dejarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me deje",
+        "tú": "te dejes",
+        "él": "se deje",
+        "nosotros": "nos dejemos",
+        "Uds.": "se dejen"
+      },
+      "imperfect": {
+        "yo": "me dejara",
+        "tú": "te dejaras",
+        "él": "se dejara",
+        "nosotros": "nos dejáramos",
+        "Uds.": "se dejaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy dejándome crecer el cabello",
+        "blanked": "Estoy ____ crecer el cabello",
+        "subject": "yo",
+        "english": "I'm letting my hair grow."
+      },
+      {
+        "full": "Estás dejándote llevar por los nervios",
+        "blanked": "Estás ____ llevar por los nervios",
+        "subject": "tú",
+        "english": "You're letting your nerves get the better of you."
+      },
+      {
+        "full": "Está dejándose ayudar por sus amigos",
+        "blanked": "Está ____ ayudar por sus amigos",
+        "subject": "él",
+        "english": "He's letting his friends help him."
+      },
+      {
+        "full": "Estamos dejándonos llevar por la música",
+        "blanked": "Estamos ____ llevar por la música",
+        "subject": "nosotros",
+        "english": "We're letting ourselves get carried away by the music."
+      },
+      {
+        "full": "Están dejándose convencer por el vendedor",
+        "blanked": "Están ____ convencer por el vendedor",
+        "subject": "Uds.",
+        "english": "You're all letting the salesperson convince you."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he dejado las llaves en la oficina",
+        "blanked": "Me he ____ las llaves en la oficina",
+        "subject": "yo",
+        "english": "I've left my keys at the office."
+      },
+      {
+        "full": "Espero que ya te hayas dejado de preocupar",
+        "blanked": "Espero que ya te hayas ____ de preocupar",
+        "subject": "tú",
+        "english": "I hope you've already stopped worrying."
+      },
+      {
+        "full": "Se ha dejado crecer la barba",
+        "blanked": "Se ha ____ crecer la barba",
+        "subject": "él",
+        "english": "He's let his beard grow."
+      },
+      {
+        "full": "Nos hemos dejado llevar por la emoción",
+        "blanked": "Nos hemos ____ llevar por la emoción",
+        "subject": "nosotros",
+        "english": "We've let ourselves get carried away by the excitement."
+      },
+      {
+        "full": "¿Se han dejado convencer por la propuesta?",
+        "blanked": "¿Se han ____ convencer por la propuesta?",
+        "subject": "Uds.",
+        "english": "Have you all let yourselves be convinced by the proposal?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me dejo llevar por la música cuando manejo",
+          "blanked": "____ llevar por la música cuando manejo",
+          "subject": "yo",
+          "english": "I let myself get carried away by the music when I drive."
+        },
+        {
+          "full": "¿Te dejas ayudar cuando tienes mucho trabajo?",
+          "blanked": "¿____ ayudar cuando tienes mucho trabajo?",
+          "subject": "tú",
+          "english": "Do you let people help you when you have a lot of work?"
+        },
+        {
+          "full": "Mi hermano se deja convencer fácilmente",
+          "blanked": "Mi hermano ____ convencer fácilmente",
+          "subject": "él",
+          "english": "My brother lets himself be convinced easily."
+        },
+        {
+          "full": "Nos dejamos llevar por el ambiente de la fiesta",
+          "blanked": "____ llevar por el ambiente de la fiesta",
+          "subject": "nosotros",
+          "english": "We let ourselves get carried away by the party atmosphere."
+        },
+        {
+          "full": "¿Ustedes se dejan influir por los comentarios en redes?",
+          "blanked": "¿Ustedes ____ influir por los comentarios en redes?",
+          "subject": "Uds.",
+          "english": "Do you all let yourselves be influenced by comments on social media?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me dejé las llaves en el coche",
+          "blanked": "Ayer ____ las llaves en el coche",
+          "subject": "yo",
+          "english": "I left my keys in the car yesterday."
+        },
+        {
+          "full": "¿Te dejaste llevar por la emoción?",
+          "blanked": "¿____ llevar por la emoción?",
+          "subject": "tú",
+          "english": "Did you let yourself get carried away by the excitement?"
+        },
+        {
+          "full": "Mi hermana se dejó convencer y compró el boleto",
+          "blanked": "Mi hermana ____ convencer y compró el boleto",
+          "subject": "ella",
+          "english": "My sister let herself be convinced and bought the ticket."
+        },
+        {
+          "full": "Nos dejamos de hablar después de la discusión",
+          "blanked": "____ de hablar después de la discusión",
+          "subject": "nosotros",
+          "english": "We stopped talking to each other after the argument."
+        },
+        {
+          "full": "Ustedes se dejaron las chamarras en la sala",
+          "blanked": "Ustedes ____ las chamarras en la sala",
+          "subject": "Uds.",
+          "english": "You all left your jackets in the living room."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me dejaba llevar por cualquier aventura",
+          "blanked": "De niño, ____ llevar por cualquier aventura",
+          "subject": "yo",
+          "english": "As a kid, I used to let myself get carried away by any adventure."
+        },
+        {
+          "full": "Antes te dejabas el celular en la casa seguido",
+          "blanked": "Antes ____ el celular en la casa seguido",
+          "subject": "tú",
+          "english": "You used to leave your phone at home a lot."
+        },
+        {
+          "full": "Mi primo se dejaba crecer el pelo",
+          "blanked": "Mi primo ____ crecer el pelo",
+          "subject": "él",
+          "english": "My cousin used to let his hair grow."
+        },
+        {
+          "full": "Nos dejábamos llevar por lo que decían los demás",
+          "blanked": "____ llevar por lo que decían los demás",
+          "subject": "nosotros",
+          "english": "We used to let ourselves be swayed by what other people said."
+        },
+        {
+          "full": "Ustedes se dejaban convencer muy rápido",
+          "blanked": "Ustedes ____ convencer muy rápido",
+          "subject": "Uds.",
+          "english": "You all used to let yourselves be convinced very quickly."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me dejaré ayudar con la mudanza",
+          "blanked": "____ ayudar con la mudanza",
+          "subject": "yo",
+          "english": "I'll let people help me with the move."
+        },
+        {
+          "full": "¿Te dejarás llevar por la presión?",
+          "blanked": "¿____ llevar por la presión?",
+          "subject": "tú",
+          "english": "Will you let yourself be pressured?"
+        },
+        {
+          "full": "Mi papá se dejará cuidar después de la operación",
+          "blanked": "Mi papá ____ cuidar después de la operación",
+          "subject": "él",
+          "english": "My dad will let people take care of him after the surgery."
+        },
+        {
+          "full": "Nos dejaremos sorprender por el menú del día",
+          "blanked": "____ sorprender por el menú del día",
+          "subject": "nosotros",
+          "english": "We'll let ourselves be surprised by the daily menu."
+        },
+        {
+          "full": "Ustedes se dejarán guiar por la gente del lugar",
+          "blanked": "Ustedes ____ guiar por la gente del lugar",
+          "subject": "Uds.",
+          "english": "You'll let the locals guide you."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me dejaría ayudar si de verdad lo necesitara",
+          "blanked": "____ ayudar si de verdad lo necesitara",
+          "subject": "yo",
+          "english": "I'd let people help me if I really needed it."
+        },
+        {
+          "full": "¿Te dejarías cuidar si te enfermaras?",
+          "blanked": "¿____ cuidar si te enfermaras?",
+          "subject": "tú",
+          "english": "Would you let people take care of you if you got sick?"
+        },
+        {
+          "full": "Mi hermana se dejaría convencer si le explicaran bien",
+          "blanked": "Mi hermana ____ convencer si le explicaran bien",
+          "subject": "ella",
+          "english": "My sister would let herself be convinced if they explained it well to her."
+        },
+        {
+          "full": "Nos dejaríamos llevar por la emoción si ganáramos",
+          "blanked": "____ llevar por la emoción si ganáramos",
+          "subject": "nosotros",
+          "english": "We'd let ourselves get carried away by the excitement if we won."
+        },
+        {
+          "full": "Ustedes se dejarían guiar por un experto",
+          "blanked": "Ustedes ____ guiar por un experto",
+          "subject": "Uds.",
+          "english": "You all would let an expert guide you."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me deje ayudarte",
+          "blanked": "Espero que ____ ayudarte",
+          "subject": "yo",
+          "english": "I hope you'll let me help you."
+        },
+        {
+          "full": "No creo que te dejes llevar por esos rumores",
+          "blanked": "No creo que ____ llevar por esos rumores",
+          "subject": "tú",
+          "english": "I don't think you'll let yourself be swayed by those rumors."
+        },
+        {
+          "full": "Mi mamá quiere que mi hermano se deje cuidar",
+          "blanked": "Mi mamá quiere que mi hermano ____ cuidar",
+          "subject": "él",
+          "english": "My mom wants my brother to let people take care of him."
+        },
+        {
+          "full": "Es mejor que nos dejemos ayudar con las cajas",
+          "blanked": "Es mejor que ____ ayudar con las cajas",
+          "subject": "nosotros",
+          "english": "It's better for us to let people help us with the boxes."
+        },
+        {
+          "full": "Les recomiendo que se dejen guiar por el mapa",
+          "blanked": "Les recomiendo que ____ guiar por el mapa",
+          "subject": "Uds.",
+          "english": "I recommend that you all let yourselves be guided by the map."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me dejara ayudarlo",
+          "blanked": "Mi papá quería que ____ ayudarlo",
+          "subject": "yo",
+          "english": "My dad wanted me to let him help me."
+        },
+        {
+          "full": "Te pidió que te dejaras llevar por la música",
+          "blanked": "Te pidió que ____ llevar por la música",
+          "subject": "tú",
+          "english": "He asked you to let yourself get carried away by the music."
+        },
+        {
+          "full": "La doctora esperaba que él se dejara cuidar en casa",
+          "blanked": "La doctora esperaba que él ____ cuidar en casa",
+          "subject": "él",
+          "english": "The doctor hoped he would let people take care of him at home."
+        },
+        {
+          "full": "Querían que nos dejáramos sorprender por el recorrido",
+          "blanked": "Querían que ____ sorprender por el recorrido",
+          "subject": "nosotros",
+          "english": "They wanted us to let ourselves be surprised by the tour."
+        },
+        {
+          "full": "El guía pidió que ustedes se dejaran guiar por las señales",
+          "blanked": "El guía pidió que ustedes ____ guiar por las señales",
+          "subject": "Uds.",
+          "english": "The guide asked you all to let yourselves be guided by the signs."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "dejándome",
+    "tú": "dejándote",
+    "él": "dejándose",
+    "nosotros": "dejándonos",
+    "Uds.": "dejándose"
+  }
+}

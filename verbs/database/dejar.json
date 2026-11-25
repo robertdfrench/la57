@@ -1,0 +1,360 @@
+{
+  "infinitive": "dejar",
+  "english": [
+    "to leave",
+    "to let",
+    "to allow",
+    "to quit"
+  ],
+  "conjugations": {
+    "gerund": "dejando",
+    "participle": "dejado",
+    "indicative": {
+      "present": {
+        "yo": "dejo",
+        "tú": "dejas",
+        "él": "deja",
+        "nosotros": "dejamos",
+        "Uds.": "dejan"
+      },
+      "preterite": {
+        "yo": "dejé",
+        "tú": "dejaste",
+        "él": "dejó",
+        "nosotros": "dejamos",
+        "Uds.": "dejaron"
+      },
+      "imperfect": {
+        "yo": "dejaba",
+        "tú": "dejabas",
+        "él": "dejaba",
+        "nosotros": "dejábamos",
+        "Uds.": "dejaban"
+      },
+      "future": {
+        "yo": "dejaré",
+        "tú": "dejarás",
+        "él": "dejará",
+        "nosotros": "dejaremos",
+        "Uds.": "dejarán"
+      },
+      "conditional": {
+        "yo": "dejaría",
+        "tú": "dejarías",
+        "él": "dejaría",
+        "nosotros": "dejaríamos",
+        "Uds.": "dejarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "deje",
+        "tú": "dejes",
+        "él": "deje",
+        "nosotros": "dejemos",
+        "Uds.": "dejen"
+      },
+      "imperfect": {
+        "yo": "dejara",
+        "tú": "dejaras",
+        "él": "dejara",
+        "nosotros": "dejáramos",
+        "Uds.": "dejaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy dejando las llaves en la mesa",
+        "blanked": "Estoy ____ las llaves en la mesa",
+        "subject": "yo",
+        "english": "I'm leaving the keys on the table."
+      },
+      {
+        "full": "¿Estás dejando tu carro afuera toda la noche?",
+        "blanked": "¿Estás ____ tu carro afuera toda la noche?",
+        "subject": "tú",
+        "english": "Are you leaving your car outside all night?"
+      },
+      {
+        "full": "Mi hermana está dejando su trabajo para estudiar",
+        "blanked": "Mi hermana está ____ su trabajo para estudiar",
+        "subject": "ella",
+        "english": "My sister is quitting her job to study."
+      },
+      {
+        "full": "Estamos dejando comida para la reunión",
+        "blanked": "Estamos ____ comida para la reunión",
+        "subject": "nosotros",
+        "english": "We're leaving food for the get-together."
+      },
+      {
+        "full": "Los niños están dejando sus mochilas en la entrada",
+        "blanked": "Los niños están ____ sus mochilas en la entrada",
+        "subject": "ellos",
+        "english": "The kids are leaving their backpacks by the entrance."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He dejado mi chamarra en el coche",
+        "blanked": "He ____ mi chamarra en el coche",
+        "subject": "yo",
+        "english": "I've left my jacket in the car."
+      },
+      {
+        "full": "¿Ya has dejado de fumar?",
+        "blanked": "¿Ya has ____ de fumar?",
+        "subject": "tú",
+        "english": "Have you quit smoking yet?"
+      },
+      {
+        "full": "La puerta está dejada abierta",
+        "blanked": "La puerta está ____ abierta",
+        "subject": "ella",
+        "english": "The door has been left open."
+      },
+      {
+        "full": "Hemos dejado todo listo para la fiesta",
+        "blanked": "Hemos ____ todo listo para la fiesta",
+        "subject": "nosotros",
+        "english": "We've left everything ready for the party."
+      },
+      {
+        "full": "Los documentos fueron dejados en recepción",
+        "blanked": "Los documentos fueron ____ en recepción",
+        "subject": "ellos",
+        "english": "The documents were left at the front desk."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Dejo las llaves con mi vecino cuando salgo",
+          "blanked": "____ las llaves con mi vecino cuando salgo",
+          "subject": "yo",
+          "english": "I leave the keys with my neighbor when I go out."
+        },
+        {
+          "full": "¿Dejas que tus hijos vean la tele entre semana?",
+          "blanked": "¿____ que tus hijos vean la tele entre semana?",
+          "subject": "tú",
+          "english": "Do you let your kids watch TV during the week?"
+        },
+        {
+          "full": "Mi papá deja el coche en la calle",
+          "blanked": "Mi papá ____ el coche en la calle",
+          "subject": "él",
+          "english": "My dad leaves the car on the street."
+        },
+        {
+          "full": "Dejamos los zapatos en la entrada",
+          "blanked": "____ los zapatos en la entrada",
+          "subject": "nosotros",
+          "english": "We leave our shoes by the entrance."
+        },
+        {
+          "full": "¿Ustedes dejan propina en esta taquería?",
+          "blanked": "¿Ustedes ____ propina en esta taquería?",
+          "subject": "Uds.",
+          "english": "Do you all leave a tip at this taco place?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer dejé mi celular en la oficina",
+          "blanked": "Ayer ____ mi celular en la oficina",
+          "subject": "yo",
+          "english": "I left my phone at the office yesterday."
+        },
+        {
+          "full": "¿Dejaste las llaves con el portero?",
+          "blanked": "¿____ las llaves con el portero?",
+          "subject": "tú",
+          "english": "Did you leave the keys with the doorman?"
+        },
+        {
+          "full": "Mi hermana dejó la universidad el año pasado",
+          "blanked": "Mi hermana ____ la universidad el año pasado",
+          "subject": "ella",
+          "english": "My sister left college last year."
+        },
+        {
+          "full": "Dejamos el coche en el estacionamiento del centro",
+          "blanked": "____ el coche en el estacionamiento del centro",
+          "subject": "nosotros",
+          "english": "We left the car in the downtown parking lot."
+        },
+        {
+          "full": "Los vecinos dejaron la puerta abierta",
+          "blanked": "Los vecinos ____ la puerta abierta",
+          "subject": "ellos",
+          "english": "The neighbors left the door open."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, dejaba mis juguetes por toda la sala",
+          "blanked": "De niño, ____ mis juguetes por toda la sala",
+          "subject": "yo",
+          "english": "As a kid, I used to leave my toys all over the living room."
+        },
+        {
+          "full": "¿Dejabas que tu perro durmiera en la cama?",
+          "blanked": "¿____ que tu perro durmiera en la cama?",
+          "subject": "tú",
+          "english": "Did you used to let your dog sleep in the bed?"
+        },
+        {
+          "full": "Mi abuelo dejaba café preparado cada mañana",
+          "blanked": "Mi abuelo ____ café preparado cada mañana",
+          "subject": "él",
+          "english": "My grandfather used to leave coffee ready every morning."
+        },
+        {
+          "full": "Dejábamos la ventana abierta durante el día",
+          "blanked": "____ la ventana abierta durante el día",
+          "subject": "nosotros",
+          "english": "We used to leave the window open during the day."
+        },
+        {
+          "full": "Mis tíos dejaban a sus hijos con mi abuela",
+          "blanked": "Mis tíos ____ a sus hijos con mi abuela",
+          "subject": "ellos",
+          "english": "My aunt and uncle used to leave their kids with my grandmother."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana dejaré el paquete en tu casa",
+          "blanked": "Mañana ____ el paquete en tu casa",
+          "subject": "yo",
+          "english": "I'll leave the package at your house tomorrow."
+        },
+        {
+          "full": "¿Dejarás que te ayude con la mudanza?",
+          "blanked": "¿____ que te ayude con la mudanza?",
+          "subject": "tú",
+          "english": "Will you let me help you move?"
+        },
+        {
+          "full": "Mi mamá dejará la llave con la vecina",
+          "blanked": "Mi mamá ____ la llave con la vecina",
+          "subject": "ella",
+          "english": "My mom will leave the key with the neighbor."
+        },
+        {
+          "full": "Dejaremos el coche cerca del metro",
+          "blanked": "____ el coche cerca del metro",
+          "subject": "nosotros",
+          "english": "We'll leave the car near the subway."
+        },
+        {
+          "full": "Los alumnos dejarán sus trabajos en la mesa",
+          "blanked": "Los alumnos ____ sus trabajos en la mesa",
+          "subject": "ellos",
+          "english": "The students will leave their assignments on the table."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Dejaría mi trabajo si encontrara algo mejor",
+          "blanked": "____ mi trabajo si encontrara algo mejor",
+          "subject": "yo",
+          "english": "I'd quit my job if I found something better."
+        },
+        {
+          "full": "¿Dejarías que te acompañara al doctor?",
+          "blanked": "¿____ que te acompañara al doctor?",
+          "subject": "tú",
+          "english": "Would you let me go with you to the doctor?"
+        },
+        {
+          "full": "Mi papá dejaría el coche aquí si hubiera espacio",
+          "blanked": "Mi papá ____ el coche aquí si hubiera espacio",
+          "subject": "él",
+          "english": "My dad would leave the car here if there were room."
+        },
+        {
+          "full": "Dejaríamos las cajas en la bodega",
+          "blanked": "____ las cajas en la bodega",
+          "subject": "nosotros",
+          "english": "We'd leave the boxes in the storage room."
+        },
+        {
+          "full": "Mis primos dejarían de jugar si se los pidieras",
+          "blanked": "Mis primos ____ de jugar si se los pidieras",
+          "subject": "ellos",
+          "english": "My cousins would stop playing if you asked them to."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que dejes el paquete con el portero",
+          "blanked": "Espero que ____ el paquete con el portero",
+          "subject": "tú",
+          "english": "I hope you leave the package with the doorman."
+        },
+        {
+          "full": "Es importante que dejemos todo limpio",
+          "blanked": "Es importante que ____ todo limpio",
+          "subject": "nosotros",
+          "english": "It's important that we leave everything clean."
+        },
+        {
+          "full": "Mi mamá quiere que deje el celular en la cocina",
+          "blanked": "Mi mamá quiere que ____ el celular en la cocina",
+          "subject": "yo",
+          "english": "My mom wants me to leave my phone in the kitchen."
+        },
+        {
+          "full": "El jefe prefiere que su asistente deje los documentos en recepción",
+          "blanked": "El jefe prefiere que su asistente ____ los documentos en recepción",
+          "subject": "ella",
+          "english": "The boss prefers that his assistant leave the documents at the front desk."
+        },
+        {
+          "full": "Les recomiendo que dejen sus cosas en el coche",
+          "blanked": "Les recomiendo que ____ sus cosas en el coche",
+          "subject": "Uds.",
+          "english": "I recommend that you all leave your things in the car."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que dejara el celular en la cocina",
+          "blanked": "Mi mamá quería que ____ el celular en la cocina",
+          "subject": "yo",
+          "english": "My mom wanted me to leave my phone in the kitchen."
+        },
+        {
+          "full": "Si dejaras de fumar, te sentirías mejor",
+          "blanked": "Si ____ de fumar, te sentirías mejor",
+          "subject": "tú",
+          "english": "If you quit smoking, you'd feel better."
+        },
+        {
+          "full": "Era necesario que dejáramos el lugar limpio",
+          "blanked": "Era necesario que ____ el lugar limpio",
+          "subject": "nosotros",
+          "english": "It was necessary for us to leave the place clean."
+        },
+        {
+          "full": "Mi jefe pidió que su asistente dejara los documentos en recepción",
+          "blanked": "Mi jefe pidió que su asistente ____ los documentos en recepción",
+          "subject": "ella",
+          "english": "My boss asked that his assistant leave the documents at the front desk."
+        },
+        {
+          "full": "Les dije que dejaran sus mochilas en la entrada",
+          "blanked": "Les dije que ____ sus mochilas en la entrada",
+          "subject": "Uds.",
+          "english": "I told you all to leave your backpacks by the entrance."
+        }
+      ]
+    }
+  }
+}

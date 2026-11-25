@@ -1,0 +1,366 @@
+{
+  "infinitive": "observarse",
+  "english": [
+    "to observe oneself",
+    "to be observed"
+  ],
+  "conjugations": {
+    "gerund": "observando",
+    "participle": "observado",
+    "indicative": {
+      "present": {
+        "yo": "me observo",
+        "tú": "te observas",
+        "él": "se observa",
+        "nosotros": "nos observamos",
+        "Uds.": "se observan"
+      },
+      "preterite": {
+        "yo": "me observé",
+        "tú": "te observaste",
+        "él": "se observó",
+        "nosotros": "nos observamos",
+        "Uds.": "se observaron"
+      },
+      "imperfect": {
+        "yo": "me observaba",
+        "tú": "te observabas",
+        "él": "se observaba",
+        "nosotros": "nos observábamos",
+        "Uds.": "se observaban"
+      },
+      "future": {
+        "yo": "me observaré",
+        "tú": "te observarás",
+        "él": "se observará",
+        "nosotros": "nos observaremos",
+        "Uds.": "se observarán"
+      },
+      "conditional": {
+        "yo": "me observaría",
+        "tú": "te observarías",
+        "él": "se observaría",
+        "nosotros": "nos observaríamos",
+        "Uds.": "se observarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me observe",
+        "tú": "te observes",
+        "él": "se observe",
+        "nosotros": "nos observemos",
+        "Uds.": "se observen"
+      },
+      "imperfect": {
+        "yo": "me observara",
+        "tú": "te observaras",
+        "él": "se observara",
+        "nosotros": "nos observáramos",
+        "Uds.": "se observaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy observándome en el espejo para corregir mi postura",
+        "blanked": "Estoy ____ en el espejo para corregir mi postura",
+        "subject": "yo",
+        "english": "I'm watching myself in the mirror to correct my posture."
+      },
+      {
+        "full": "Estás observándote demasiado en la cámara del celular",
+        "blanked": "Estás ____ demasiado en la cámara del celular",
+        "subject": "tú",
+        "english": "You're watching yourself too much on your phone camera."
+      },
+      {
+        "full": "Mi hermano sigue observándose en las fotos que tomó en la playa",
+        "blanked": "Mi hermano sigue ____ en las fotos que tomó en la playa",
+        "subject": "él",
+        "english": "My brother keeps looking at himself in the photos he took at the beach."
+      },
+      {
+        "full": "Estamos observándonos para ver si hacemos bien el ejercicio",
+        "blanked": "Estamos ____ para ver si hacemos bien el ejercicio",
+        "subject": "nosotros",
+        "english": "We're watching ourselves to see if we're doing the exercise correctly."
+      },
+      {
+        "full": "Ustedes están observándose desde el escenario en el monitor",
+        "blanked": "Ustedes están ____ desde el escenario en el monitor",
+        "subject": "Uds.",
+        "english": "You all are watching yourselves on the monitor from the stage."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he observado con más calma desde que empecé terapia",
+        "blanked": "Me he ____ con más calma desde que empecé terapia",
+        "subject": "yo",
+        "english": "I've observed myself more calmly since I started therapy."
+      },
+      {
+        "full": "¿Te has observado al hablar frente al grupo?",
+        "blanked": "¿Te has ____ al hablar frente al grupo?",
+        "subject": "tú",
+        "english": "Have you observed yourself while speaking in front of the group?"
+      },
+      {
+        "full": "Mi hermana se ha observado en los videos de su presentación",
+        "blanked": "Mi hermana se ha ____ en los videos de su presentación",
+        "subject": "ella",
+        "english": "My sister has watched herself in the videos of her presentation."
+      },
+      {
+        "full": "Nos hemos observado en las grabaciones del partido",
+        "blanked": "Nos hemos ____ en las grabaciones del partido",
+        "subject": "nosotros",
+        "english": "We've watched ourselves in the game recordings."
+      },
+      {
+        "full": "Ustedes se han observado en el espejo antes de salir",
+        "blanked": "Ustedes se han ____ en el espejo antes de salir",
+        "subject": "Uds.",
+        "english": "You all have looked at yourselves in the mirror before leaving."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me observo en el espejo antes de salir de casa",
+          "blanked": "____ en el espejo antes de salir de casa",
+          "subject": "yo",
+          "english": "I look at myself in the mirror before leaving home."
+        },
+        {
+          "full": "¿Te observas cuando hablas en público?",
+          "blanked": "¿____ cuando hablas en público?",
+          "subject": "tú",
+          "english": "Do you observe yourself when you speak in public?"
+        },
+        {
+          "full": "Mi prima se observa en las fotos para elegir cuál subir",
+          "blanked": "Mi prima ____ en las fotos para elegir cuál subir",
+          "subject": "ella",
+          "english": "My cousin looks at herself in the photos to choose which one to post."
+        },
+        {
+          "full": "Nos observamos en el video para mejorar la coreografía",
+          "blanked": "____ en el video para mejorar la coreografía",
+          "subject": "nosotros",
+          "english": "We watch ourselves in the video to improve the choreography."
+        },
+        {
+          "full": "¿Ustedes se observan antes de grabar el tutorial?",
+          "blanked": "¿Ustedes ____ antes de grabar el tutorial?",
+          "subject": "Uds.",
+          "english": "Do you all watch yourselves before recording the tutorial?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me observé en el espejo y noté que traía el cabello despeinado",
+          "blanked": "Ayer ____ en el espejo y noté que traía el cabello despeinado",
+          "subject": "yo",
+          "english": "Yesterday I looked at myself in the mirror and noticed my hair was messy."
+        },
+        {
+          "full": "¿Te observaste en el video de la fiesta?",
+          "blanked": "¿____ en el video de la fiesta?",
+          "subject": "tú",
+          "english": "Did you see yourself in the party video?"
+        },
+        {
+          "full": "Mi papá se observó en las fotos del viaje",
+          "blanked": "Mi papá ____ en las fotos del viaje",
+          "subject": "él",
+          "english": "My dad looked at himself in the travel photos."
+        },
+        {
+          "full": "Nos observamos en la grabación para corregir los pasos",
+          "blanked": "____ en la grabación para corregir los pasos",
+          "subject": "nosotros",
+          "english": "We watched ourselves in the recording to correct the steps."
+        },
+        {
+          "full": "Ustedes se observaron en el monitor después de la presentación",
+          "blanked": "Ustedes ____ en el monitor después de la presentación",
+          "subject": "Uds.",
+          "english": "You all watched yourselves on the monitor after the presentation."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De adolescente, me observaba mucho en el espejo antes de salir",
+          "blanked": "De adolescente, ____ mucho en el espejo antes de salir",
+          "subject": "yo",
+          "english": "As a teenager, I used to look at myself in the mirror a lot before going out."
+        },
+        {
+          "full": "Te observabas en las fotos para ver cómo te quedaba la ropa",
+          "blanked": "____ en las fotos para ver cómo te quedaba la ropa",
+          "subject": "tú",
+          "english": "You used to look at yourself in the photos to see how the clothes fit you."
+        },
+        {
+          "full": "Mi hermano se observaba en los videos para mejorar su técnica",
+          "blanked": "Mi hermano ____ en los videos para mejorar su técnica",
+          "subject": "él",
+          "english": "My brother used to watch himself in the videos to improve his technique."
+        },
+        {
+          "full": "Nos observábamos en el espejo mientras practicábamos la rutina",
+          "blanked": "____ en el espejo mientras practicábamos la rutina",
+          "subject": "nosotros",
+          "english": "We used to watch ourselves in the mirror while practicing the routine."
+        },
+        {
+          "full": "Ustedes se observaban en las grabaciones después de cada ensayo",
+          "blanked": "Ustedes ____ en las grabaciones después de cada ensayo",
+          "subject": "Uds.",
+          "english": "You all used to watch yourselves in the recordings after every rehearsal."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me observaré en el video para revisar mi exposición",
+          "blanked": "Mañana ____ en el video para revisar mi exposición",
+          "subject": "yo",
+          "english": "Tomorrow I'll watch myself in the video to review my presentation."
+        },
+        {
+          "full": "¿Te observarás en el espejo antes de la entrevista?",
+          "blanked": "¿____ en el espejo antes de la entrevista?",
+          "subject": "tú",
+          "english": "Will you look at yourself in the mirror before the interview?"
+        },
+        {
+          "full": "Mi mamá se observará en las fotos antes de escoger una para su perfil",
+          "blanked": "Mi mamá ____ en las fotos antes de escoger una para su perfil",
+          "subject": "ella",
+          "english": "My mom will look at herself in the photos before choosing one for her profile."
+        },
+        {
+          "full": "Nos observaremos en la grabación para ver qué podemos mejorar",
+          "blanked": "____ en la grabación para ver qué podemos mejorar",
+          "subject": "nosotros",
+          "english": "We'll watch ourselves in the recording to see what we can improve."
+        },
+        {
+          "full": "Ustedes se observarán en el monitor durante la prueba de sonido",
+          "blanked": "Ustedes ____ en el monitor durante la prueba de sonido",
+          "subject": "Uds.",
+          "english": "You all will watch yourselves on the monitor during the sound check."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me observaría en el video si alguien me lo mandara",
+          "blanked": "____ en el video si alguien me lo mandara",
+          "subject": "yo",
+          "english": "I'd watch myself in the video if someone sent it to me."
+        },
+        {
+          "full": "¿Te observarías en el espejo antes de cambiarte de corte?",
+          "blanked": "¿____ en el espejo antes de cambiarte de corte?",
+          "subject": "tú",
+          "english": "Would you look at yourself in the mirror before changing your hairstyle?"
+        },
+        {
+          "full": "Mi hermana se observaría en las fotos si tuviera tiempo",
+          "blanked": "Mi hermana ____ en las fotos si tuviera tiempo",
+          "subject": "ella",
+          "english": "My sister would look at herself in the photos if she had time."
+        },
+        {
+          "full": "Nos observaríamos en la grabación para identificar los errores",
+          "blanked": "____ en la grabación para identificar los errores",
+          "subject": "nosotros",
+          "english": "We would watch ourselves in the recording to identify the mistakes."
+        },
+        {
+          "full": "Ustedes se observarían en el espejo si hubiera uno en el camerino",
+          "blanked": "Ustedes ____ en el espejo si hubiera uno en el camerino",
+          "subject": "Uds.",
+          "english": "You all would look at yourselves in the mirror if there were one in the dressing room."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te observes en el video antes de subirlo",
+          "blanked": "Espero que ____ en el video antes de subirlo",
+          "subject": "tú",
+          "english": "I hope you watch yourself in the video before posting it."
+        },
+        {
+          "full": "Es importante que nos observemos con atención durante la práctica",
+          "blanked": "Es importante que ____ con atención durante la práctica",
+          "subject": "nosotros",
+          "english": "It's important that we observe ourselves carefully during practice."
+        },
+        {
+          "full": "Mi mamá quiere que me observe en el espejo antes de salir",
+          "blanked": "Mi mamá quiere que ____ en el espejo antes de salir",
+          "subject": "yo",
+          "english": "My mom wants me to look at myself in the mirror before going out."
+        },
+        {
+          "full": "El entrenador pide que él se observe en la grabación",
+          "blanked": "El entrenador pide que él ____ en la grabación",
+          "subject": "él",
+          "english": "The coach asks him to watch himself in the recording."
+        },
+        {
+          "full": "La directora recomienda que ustedes se observen en el monitor",
+          "blanked": "La directora recomienda que ustedes ____ en el monitor",
+          "subject": "Uds.",
+          "english": "The director recommends that you all watch yourselves on the monitor."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi maestra quería que me observara en la grabación",
+          "blanked": "Mi maestra quería que ____ en la grabación",
+          "subject": "yo",
+          "english": "My teacher wanted me to watch myself in the recording."
+        },
+        {
+          "full": "Si te observaras en el video, notarías el error",
+          "blanked": "Si ____ en el video, notarías el error",
+          "subject": "tú",
+          "english": "If you watched yourself in the video, you'd notice the mistake."
+        },
+        {
+          "full": "El entrenador pidió que él se observara durante el ejercicio",
+          "blanked": "El entrenador pidió que él ____ durante el ejercicio",
+          "subject": "él",
+          "english": "The coach asked him to watch himself during the exercise."
+        },
+        {
+          "full": "Nos recomendaron que nos observáramos en el espejo mientras bailábamos",
+          "blanked": "Nos recomendaron que ____ en el espejo mientras bailábamos",
+          "subject": "nosotros",
+          "english": "They recommended that we watch ourselves in the mirror while dancing."
+        },
+        {
+          "full": "La maestra pidió que ustedes se observaran en la grabación",
+          "blanked": "La maestra pidió que ustedes ____ en la grabación",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to watch yourselves in the recording."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "observándome",
+    "tú": "observándote",
+    "él": "observándose",
+    "nosotros": "observándonos",
+    "Uds.": "observándose"
+  }
+}

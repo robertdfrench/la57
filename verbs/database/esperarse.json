@@ -1,0 +1,367 @@
+{
+  "infinitive": "esperarse",
+  "english": [
+    "to wait",
+    "to expect",
+    "to hope"
+  ],
+  "conjugations": {
+    "gerund": "esperando",
+    "participle": "esperado",
+    "indicative": {
+      "present": {
+        "yo": "me espero",
+        "tú": "te esperas",
+        "él": "se espera",
+        "nosotros": "nos esperamos",
+        "Uds.": "se esperan"
+      },
+      "preterite": {
+        "yo": "me esperé",
+        "tú": "te esperaste",
+        "él": "se esperó",
+        "nosotros": "nos esperamos",
+        "Uds.": "se esperaron"
+      },
+      "imperfect": {
+        "yo": "me esperaba",
+        "tú": "te esperabas",
+        "él": "se esperaba",
+        "nosotros": "nos esperábamos",
+        "Uds.": "se esperaban"
+      },
+      "future": {
+        "yo": "me esperaré",
+        "tú": "te esperarás",
+        "él": "se esperará",
+        "nosotros": "nos esperaremos",
+        "Uds.": "se esperarán"
+      },
+      "conditional": {
+        "yo": "me esperaría",
+        "tú": "te esperarías",
+        "él": "se esperaría",
+        "nosotros": "nos esperaríamos",
+        "Uds.": "se esperarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me espere",
+        "tú": "te esperes",
+        "él": "se espere",
+        "nosotros": "nos esperemos",
+        "Uds.": "se esperen"
+      },
+      "imperfect": {
+        "yo": "me esperara",
+        "tú": "te esperaras",
+        "él": "se esperara",
+        "nosotros": "nos esperáramos",
+        "Uds.": "se esperaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy esperándome afuera de la escuela",
+        "blanked": "Estoy ____ afuera de la escuela",
+        "subject": "yo",
+        "english": "I'm waiting outside the school."
+      },
+      {
+        "full": "Estás esperándote en la fila de las tortillas",
+        "blanked": "Estás ____ en la fila de las tortillas",
+        "subject": "tú",
+        "english": "You're waiting in line at the tortilla shop."
+      },
+      {
+        "full": "Está esperándose a que abran la tienda",
+        "blanked": "Está ____ a que abran la tienda",
+        "subject": "él",
+        "english": "He's waiting for the store to open."
+      },
+      {
+        "full": "Estamos esperándonos junto al Metro",
+        "blanked": "Estamos ____ junto al Metro",
+        "subject": "nosotros",
+        "english": "We're waiting for each other by the Metro."
+      },
+      {
+        "full": "Están esperándose afuera del estadio",
+        "blanked": "Están ____ afuera del estadio",
+        "subject": "Uds.",
+        "english": "You're all waiting outside the stadium."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he esperado hasta que llegue el camión",
+        "blanked": "Me he ____ hasta que llegue el camión",
+        "subject": "yo",
+        "english": "I've waited until the bus arrives."
+      },
+      {
+        "full": "Te has esperado toda la tarde por una respuesta",
+        "blanked": "Te has ____ toda la tarde por una respuesta",
+        "subject": "tú",
+        "english": "You've waited all afternoon for an answer."
+      },
+      {
+        "full": "Se ha esperado a que todos estén listos",
+        "blanked": "Se ha ____ a que todos estén listos",
+        "subject": "ella",
+        "english": "She's waited for everyone to be ready."
+      },
+      {
+        "full": "Nos hemos esperado para entrar juntos",
+        "blanked": "Nos hemos ____ para entrar juntos",
+        "subject": "nosotros",
+        "english": "We've waited so we can go in together."
+      },
+      {
+        "full": "Se han esperado hasta el final de la película",
+        "blanked": "Se han ____ hasta el final de la película",
+        "subject": "Uds.",
+        "english": "You've all waited until the end of the movie."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me espero a que termine la junta",
+          "blanked": "____ a que termine la junta",
+          "subject": "yo",
+          "english": "I wait for the meeting to end."
+        },
+        {
+          "full": "¿Te esperas aquí mientras compro los boletos?",
+          "blanked": "¿____ aquí mientras compro los boletos?",
+          "subject": "tú",
+          "english": "Will you wait here while I buy the tickets?"
+        },
+        {
+          "full": "Mi hermana se espera afuera del consultorio",
+          "blanked": "Mi hermana ____ afuera del consultorio",
+          "subject": "ella",
+          "english": "My sister waits outside the doctor's office."
+        },
+        {
+          "full": "Nos esperamos en la entrada del mercado",
+          "blanked": "____ en la entrada del mercado",
+          "subject": "nosotros",
+          "english": "We wait for each other at the market entrance."
+        },
+        {
+          "full": "¿Ustedes se esperan hasta que llegue el gerente?",
+          "blanked": "¿Ustedes ____ hasta que llegue el gerente?",
+          "subject": "Uds.",
+          "english": "Are you all waiting until the manager arrives?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me esperé media hora afuera del banco",
+          "blanked": "____ media hora afuera del banco",
+          "subject": "yo",
+          "english": "I waited half an hour outside the bank."
+        },
+        {
+          "full": "¿Te esperaste a que acabara el partido?",
+          "blanked": "¿____ a que acabara el partido?",
+          "subject": "tú",
+          "english": "Did you wait for the game to end?"
+        },
+        {
+          "full": "Mi papá se esperó en la camioneta",
+          "blanked": "Mi papá ____ en la camioneta",
+          "subject": "él",
+          "english": "My dad waited in the pickup truck."
+        },
+        {
+          "full": "Nos esperamos hasta que dejaron de llover",
+          "blanked": "____ hasta que dejaron de llover",
+          "subject": "nosotros",
+          "english": "We waited until it stopped raining."
+        },
+        {
+          "full": "Los invitados se esperaron en el patio",
+          "blanked": "Los invitados ____ en el patio",
+          "subject": "ellos",
+          "english": "The guests waited in the courtyard."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me esperaba a que mi mamá saliera del trabajo",
+          "blanked": "De niña, ____ a que mi mamá saliera del trabajo",
+          "subject": "yo",
+          "english": "When I was a girl, I used to wait for my mom to get off work."
+        },
+        {
+          "full": "¿Te esperabas afuera de la escuela todos los días?",
+          "blanked": "¿____ afuera de la escuela todos los días?",
+          "subject": "tú",
+          "english": "Did you used to wait outside the school every day?"
+        },
+        {
+          "full": "Mi primo se esperaba en la parada del camión",
+          "blanked": "Mi primo ____ en la parada del camión",
+          "subject": "él",
+          "english": "My cousin used to wait at the bus stop."
+        },
+        {
+          "full": "Nos esperábamos junto al kiosco de la plaza",
+          "blanked": "____ junto al kiosco de la plaza",
+          "subject": "nosotros",
+          "english": "We used to wait for each other by the plaza kiosk."
+        },
+        {
+          "full": "Ustedes se esperaban hasta que cerrara la tienda",
+          "blanked": "Ustedes ____ hasta que cerrara la tienda",
+          "subject": "Uds.",
+          "english": "You all used to wait until the store closed."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me esperaré en la entrada del cine",
+          "blanked": "____ en la entrada del cine",
+          "subject": "yo",
+          "english": "I'll wait at the movie theater entrance."
+        },
+        {
+          "full": "¿Te esperarás en la esquina de siempre?",
+          "blanked": "¿____ en la esquina de siempre?",
+          "subject": "tú",
+          "english": "Will you wait at the usual corner?"
+        },
+        {
+          "full": "Mi hermano se esperará afuera del restaurante",
+          "blanked": "Mi hermano ____ afuera del restaurante",
+          "subject": "él",
+          "english": "My brother will wait outside the restaurant."
+        },
+        {
+          "full": "Nos esperaremos junto a la fuente",
+          "blanked": "____ junto a la fuente",
+          "subject": "nosotros",
+          "english": "We'll wait for each other by the fountain."
+        },
+        {
+          "full": "Ustedes se esperarán en la sala de llegadas",
+          "blanked": "Ustedes ____ en la sala de llegadas",
+          "subject": "Uds.",
+          "english": "You all will wait in the arrivals hall."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me esperaría un rato más si no tuviera prisa",
+          "blanked": "____ un rato más si no tuviera prisa",
+          "subject": "yo",
+          "english": "I'd wait a little longer if I weren't in a hurry."
+        },
+        {
+          "full": "¿Te esperarías hasta que abrieran la taquilla?",
+          "blanked": "¿____ hasta que abrieran la taquilla?",
+          "subject": "tú",
+          "english": "Would you wait until the ticket window opened?"
+        },
+        {
+          "full": "Mi tía se esperaría afuera si hubiera lugar",
+          "blanked": "Mi tía ____ afuera si hubiera lugar",
+          "subject": "ella",
+          "english": "My aunt would wait outside if there were room."
+        },
+        {
+          "full": "Nos esperaríamos en la cafetería si hiciera frío",
+          "blanked": "____ en la cafetería si hiciera frío",
+          "subject": "nosotros",
+          "english": "We'd wait in the café if it were cold."
+        },
+        {
+          "full": "Ustedes se esperarían hasta mañana por una respuesta",
+          "blanked": "Ustedes ____ hasta mañana por una respuesta",
+          "subject": "Uds.",
+          "english": "You all would wait until tomorrow for an answer."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te esperes tantito aquí",
+          "blanked": "Espero que ____ tantito aquí",
+          "subject": "tú",
+          "english": "I hope you wait here for a little bit."
+        },
+        {
+          "full": "Es mejor que nos esperemos afuera",
+          "blanked": "Es mejor que ____ afuera",
+          "subject": "nosotros",
+          "english": "It's better for us to wait outside."
+        },
+        {
+          "full": "Mi mamá quiere que me espere en la sala",
+          "blanked": "Mi mamá quiere que ____ en la sala",
+          "subject": "yo",
+          "english": "My mom wants me to wait in the living room."
+        },
+        {
+          "full": "Ojalá que él se espere hasta que llegue el doctor",
+          "blanked": "Ojalá que él ____ hasta que llegue el doctor",
+          "subject": "él",
+          "english": "Hopefully he'll wait until the doctor arrives."
+        },
+        {
+          "full": "Les pido que se esperen en la recepción",
+          "blanked": "Les pido que ____ en la recepción",
+          "subject": "Uds.",
+          "english": "I'm asking you all to wait at reception."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me esperara en la puerta",
+          "blanked": "Mi papá quería que ____ en la puerta",
+          "subject": "yo",
+          "english": "My dad wanted me to wait at the door."
+        },
+        {
+          "full": "Si nos esperáramos diez minutos, alcanzaríamos el siguiente camión",
+          "blanked": "Si ____ diez minutos, alcanzaríamos el siguiente camión",
+          "subject": "nosotros",
+          "english": "If we waited ten minutes, we'd catch the next bus."
+        },
+        {
+          "full": "Te pedí que te esperaras hasta que llegara",
+          "blanked": "Te pedí que ____ hasta que llegara",
+          "subject": "tú",
+          "english": "I asked you to wait until I arrived."
+        },
+        {
+          "full": "Mi hermana prefería que su hijo se esperara en casa",
+          "blanked": "Mi hermana prefería que su hijo ____ en casa",
+          "subject": "él",
+          "english": "My sister preferred that her son wait at home."
+        },
+        {
+          "full": "Les sugerí que se esperaran junto a la entrada",
+          "blanked": "Les sugerí que ____ junto a la entrada",
+          "subject": "Uds.",
+          "english": "I suggested that you all wait by the entrance."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "esperándome",
+    "tú": "esperándote",
+    "él": "esperándose",
+    "nosotros": "esperándonos",
+    "Uds.": "esperándose"
+  }
+}

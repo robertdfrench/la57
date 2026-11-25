@@ -1,0 +1,366 @@
+{
+  "infinitive": "enseñarse",
+  "english": [
+    "to learn",
+    "to teach oneself"
+  ],
+  "conjugations": {
+    "gerund": "enseñando",
+    "participle": "enseñado",
+    "indicative": {
+      "present": {
+        "yo": "me enseño",
+        "tú": "te enseñas",
+        "él": "se enseña",
+        "nosotros": "nos enseñamos",
+        "Uds.": "se enseñan"
+      },
+      "preterite": {
+        "yo": "me enseñé",
+        "tú": "te enseñaste",
+        "él": "se enseñó",
+        "nosotros": "nos enseñamos",
+        "Uds.": "se enseñaron"
+      },
+      "imperfect": {
+        "yo": "me enseñaba",
+        "tú": "te enseñabas",
+        "él": "se enseñaba",
+        "nosotros": "nos enseñábamos",
+        "Uds.": "se enseñaban"
+      },
+      "future": {
+        "yo": "me enseñaré",
+        "tú": "te enseñarás",
+        "él": "se enseñará",
+        "nosotros": "nos enseñaremos",
+        "Uds.": "se enseñarán"
+      },
+      "conditional": {
+        "yo": "me enseñaría",
+        "tú": "te enseñarías",
+        "él": "se enseñaría",
+        "nosotros": "nos enseñaríamos",
+        "Uds.": "se enseñarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me enseñe",
+        "tú": "te enseñes",
+        "él": "se enseñe",
+        "nosotros": "nos enseñemos",
+        "Uds.": "se enseñen"
+      },
+      "imperfect": {
+        "yo": "me enseñara",
+        "tú": "te enseñaras",
+        "él": "se enseñara",
+        "nosotros": "nos enseñáramos",
+        "Uds.": "se enseñaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy enseñándome a manejar estándar",
+        "blanked": "Estoy ____ a manejar estándar",
+        "subject": "yo",
+        "english": "I'm teaching myself to drive a stick shift."
+      },
+      {
+        "full": "Estás enseñándote a cocinar con videos",
+        "blanked": "Estás ____ a cocinar con videos",
+        "subject": "tú",
+        "english": "You're teaching yourself to cook with videos."
+      },
+      {
+        "full": "Mi hermano está enseñándose a tocar la guitarra",
+        "blanked": "Mi hermano está ____ a tocar la guitarra",
+        "subject": "él",
+        "english": "My brother is teaching himself to play guitar."
+      },
+      {
+        "full": "Estamos enseñándonos a usar la aplicación",
+        "blanked": "Estamos ____ a usar la aplicación",
+        "subject": "nosotros",
+        "english": "We're teaching ourselves to use the app."
+      },
+      {
+        "full": "Ustedes están enseñándose palabras nuevas en español",
+        "blanked": "Ustedes están ____ palabras nuevas en español",
+        "subject": "Uds.",
+        "english": "You all are teaching yourselves new words in Spanish."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he enseñado a preparar café de olla",
+        "blanked": "Me he ____ a preparar café de olla",
+        "subject": "yo",
+        "english": "I've taught myself to make café de olla."
+      },
+      {
+        "full": "¿Te has enseñado a usar la computadora?",
+        "blanked": "¿Te has ____ a usar la computadora?",
+        "subject": "tú",
+        "english": "Have you taught yourself to use the computer?"
+      },
+      {
+        "full": "Mi prima se ha enseñado a hacer uñas acrílicas",
+        "blanked": "Mi prima se ha ____ a hacer uñas acrílicas",
+        "subject": "ella",
+        "english": "My cousin has taught herself to do acrylic nails."
+      },
+      {
+        "full": "Nos hemos enseñado a resolverlo sin ayuda",
+        "blanked": "Nos hemos ____ a resolverlo sin ayuda",
+        "subject": "nosotros",
+        "english": "We've taught ourselves to figure it out without help."
+      },
+      {
+        "full": "Ustedes se han enseñado muchas cosas con tutoriales",
+        "blanked": "Ustedes se han ____ muchas cosas con tutoriales",
+        "subject": "Uds.",
+        "english": "You all have taught yourselves a lot with tutorials."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me enseño a usar la bici en el parque",
+          "blanked": "____ a usar la bici en el parque",
+          "subject": "yo",
+          "english": "I teach myself to ride the bike at the park."
+        },
+        {
+          "full": "¿Te enseñas a hablar inglés con una aplicación?",
+          "blanked": "¿____ a hablar inglés con una aplicación?",
+          "subject": "tú",
+          "english": "Are you teaching yourself to speak English with an app?"
+        },
+        {
+          "full": "Mi hijo se enseña a nadar en la alberca",
+          "blanked": "Mi hijo ____ a nadar en la alberca",
+          "subject": "él",
+          "english": "My son is teaching himself to swim in the pool."
+        },
+        {
+          "full": "Nos enseñamos a preparar salsa en casa",
+          "blanked": "____ a preparar salsa en casa",
+          "subject": "nosotros",
+          "english": "We teach ourselves to make salsa at home."
+        },
+        {
+          "full": "Ustedes se enseñan trucos nuevos para el trabajo",
+          "blanked": "Ustedes ____ trucos nuevos para el trabajo",
+          "subject": "Uds.",
+          "english": "You all teach yourselves new tricks for work."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me enseñé a usar el metro cuando llegué a la ciudad",
+          "blanked": "____ a usar el metro cuando llegué a la ciudad",
+          "subject": "yo",
+          "english": "I taught myself to use the subway when I arrived in the city."
+        },
+        {
+          "full": "Te enseñaste a hacer tamales con tu abuela",
+          "blanked": "____ a hacer tamales con tu abuela",
+          "subject": "tú",
+          "english": "You taught yourself to make tamales with your grandmother."
+        },
+        {
+          "full": "Mi hermana se enseñó a manejar el año pasado",
+          "blanked": "Mi hermana ____ a manejar el año pasado",
+          "subject": "ella",
+          "english": "My sister taught herself to drive last year."
+        },
+        {
+          "full": "Nos enseñamos a usar la máquina nueva",
+          "blanked": "____ a usar la máquina nueva",
+          "subject": "nosotros",
+          "english": "We taught ourselves to use the new machine."
+        },
+        {
+          "full": "Ustedes se enseñaron a bailar cumbia en la fiesta",
+          "blanked": "Ustedes ____ a bailar cumbia en la fiesta",
+          "subject": "Uds.",
+          "english": "You all taught yourselves to dance cumbia at the party."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De adolescente, me enseñaba canciones de memoria",
+          "blanked": "De adolescente, ____ canciones de memoria",
+          "subject": "yo",
+          "english": "As a teenager, I used to teach myself songs by heart."
+        },
+        {
+          "full": "Antes te enseñabas palabras nuevas cada semana",
+          "blanked": "Antes ____ palabras nuevas cada semana",
+          "subject": "tú",
+          "english": "You used to teach yourself new words every week."
+        },
+        {
+          "full": "Mi papá se enseñaba recetas viendo programas de cocina",
+          "blanked": "Mi papá ____ recetas viendo programas de cocina",
+          "subject": "él",
+          "english": "My dad used to teach himself recipes by watching cooking shows."
+        },
+        {
+          "full": "Nos enseñábamos a arreglar cosas de la casa",
+          "blanked": "____ a arreglar cosas de la casa",
+          "subject": "nosotros",
+          "english": "We used to teach ourselves to fix things around the house."
+        },
+        {
+          "full": "Ustedes se enseñaban frases en inglés para el viaje",
+          "blanked": "Ustedes ____ frases en inglés para el viaje",
+          "subject": "Uds.",
+          "english": "You all used to teach yourselves English phrases for the trip."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me enseñaré a reparar la bicicleta este fin de semana",
+          "blanked": "____ a reparar la bicicleta este fin de semana",
+          "subject": "yo",
+          "english": "I'll teach myself to repair the bike this weekend."
+        },
+        {
+          "full": "¿Te enseñarás a tocar el ukulele?",
+          "blanked": "¿____ a tocar el ukulele?",
+          "subject": "tú",
+          "english": "Will you teach yourself to play the ukulele?"
+        },
+        {
+          "full": "Mi prima se enseñará a usar el programa nuevo",
+          "blanked": "Mi prima ____ a usar el programa nuevo",
+          "subject": "ella",
+          "english": "My cousin will teach herself to use the new program."
+        },
+        {
+          "full": "Nos enseñaremos los pasos antes del ensayo",
+          "blanked": "____ los pasos antes del ensayo",
+          "subject": "nosotros",
+          "english": "We'll teach ourselves the steps before rehearsal."
+        },
+        {
+          "full": "Ustedes se enseñarán a preparar café como en la cafetería",
+          "blanked": "Ustedes ____ a preparar café como en la cafetería",
+          "subject": "Uds.",
+          "english": "You all will teach yourselves to make coffee like they do at the café."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me enseñaría a coser si tuviera una máquina",
+          "blanked": "____ a coser si tuviera una máquina",
+          "subject": "yo",
+          "english": "I'd teach myself to sew if I had a machine."
+        },
+        {
+          "full": "Te enseñarías más rápido con práctica diaria",
+          "blanked": "____ más rápido con práctica diaria",
+          "subject": "tú",
+          "english": "You'd teach yourself faster with daily practice."
+        },
+        {
+          "full": "Mi hermano se enseñaría a editar videos si tuviera tiempo",
+          "blanked": "Mi hermano ____ a editar videos si tuviera tiempo",
+          "subject": "él",
+          "english": "My brother would teach himself to edit videos if he had time."
+        },
+        {
+          "full": "Nos enseñaríamos otra receta si consiguiéramos los ingredientes",
+          "blanked": "____ otra receta si consiguiéramos los ingredientes",
+          "subject": "nosotros",
+          "english": "We'd teach ourselves another recipe if we could get the ingredients."
+        },
+        {
+          "full": "Ustedes se enseñarían a usar la cámara con ese curso",
+          "blanked": "Ustedes ____ a usar la cámara con ese curso",
+          "subject": "Uds.",
+          "english": "You all would teach yourselves to use the camera with that course."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me enseñe a usar el taladro",
+          "blanked": "Espero que ____ a usar el taladro",
+          "subject": "yo",
+          "english": "I hope I teach myself to use the drill."
+        },
+        {
+          "full": "Quiero que te enseñes a descansar también",
+          "blanked": "Quiero que ____ a descansar también",
+          "subject": "tú",
+          "english": "I want you to teach yourself to rest too."
+        },
+        {
+          "full": "Es bueno que mi hijo se enseñe a ser paciente",
+          "blanked": "Es bueno que mi hijo ____ a ser paciente",
+          "subject": "él",
+          "english": "It's good that my son teach himself to be patient."
+        },
+        {
+          "full": "Ojalá nos enseñemos a escuchar con calma",
+          "blanked": "Ojalá ____ a escuchar con calma",
+          "subject": "nosotros",
+          "english": "I hope we teach ourselves to listen calmly."
+        },
+        {
+          "full": "La maestra quiere que ustedes se enseñen las reglas del juego",
+          "blanked": "La maestra quiere que ustedes ____ las reglas del juego",
+          "subject": "Uds.",
+          "english": "The teacher wants you all to teach yourselves the rules of the game."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me enseñara a cocinar",
+          "blanked": "Mi mamá quería que ____ a cocinar",
+          "subject": "yo",
+          "english": "My mom wanted me to teach myself to cook."
+        },
+        {
+          "full": "Te recomendé que te enseñaras a usar la aplicación",
+          "blanked": "Te recomendé que ____ a usar la aplicación",
+          "subject": "tú",
+          "english": "I recommended that you teach yourself to use the app."
+        },
+        {
+          "full": "Mi jefe prefería que se enseñara el sistema antes de entrar",
+          "blanked": "Mi jefe prefería que ____ el sistema antes de entrar",
+          "subject": "él",
+          "english": "My boss preferred that he teach himself the system before starting."
+        },
+        {
+          "full": "Queríamos que nos enseñáramos los pasos con tiempo",
+          "blanked": "Queríamos que ____ los pasos con tiempo",
+          "subject": "nosotros",
+          "english": "We wanted to teach ourselves the steps ahead of time."
+        },
+        {
+          "full": "Les pedí que se enseñaran las instrucciones antes del taller",
+          "blanked": "Les pedí que ____ las instrucciones antes del taller",
+          "subject": "Uds.",
+          "english": "I asked you all to teach yourselves the instructions before the workshop."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "enseñándome",
+    "tú": "enseñándote",
+    "él": "enseñándose",
+    "nosotros": "enseñándonos",
+    "Uds.": "enseñándose"
+  }
+}

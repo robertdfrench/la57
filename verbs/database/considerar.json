@@ -1,0 +1,359 @@
+{
+  "infinitive": "considerar",
+  "english": [
+    "to consider",
+    "to think about",
+    "to regard as"
+  ],
+  "conjugations": {
+    "gerund": "considerando",
+    "participle": "considerado",
+    "indicative": {
+      "present": {
+        "yo": "considero",
+        "tú": "consideras",
+        "él": "considera",
+        "nosotros": "consideramos",
+        "Uds.": "consideran"
+      },
+      "preterite": {
+        "yo": "consideré",
+        "tú": "consideraste",
+        "él": "consideró",
+        "nosotros": "consideramos",
+        "Uds.": "consideraron"
+      },
+      "imperfect": {
+        "yo": "consideraba",
+        "tú": "considerabas",
+        "él": "consideraba",
+        "nosotros": "considerábamos",
+        "Uds.": "consideraban"
+      },
+      "future": {
+        "yo": "consideraré",
+        "tú": "considerarás",
+        "él": "considerará",
+        "nosotros": "consideraremos",
+        "Uds.": "considerarán"
+      },
+      "conditional": {
+        "yo": "consideraría",
+        "tú": "considerarías",
+        "él": "consideraría",
+        "nosotros": "consideraríamos",
+        "Uds.": "considerarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "considere",
+        "tú": "consideres",
+        "él": "considere",
+        "nosotros": "consideremos",
+        "Uds.": "consideren"
+      },
+      "imperfect": {
+        "yo": "considerara",
+        "tú": "consideraras",
+        "él": "considerara",
+        "nosotros": "consideráramos",
+        "Uds.": "consideraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy considerando cambiar de trabajo",
+        "blanked": "Estoy ____ cambiar de trabajo",
+        "subject": "yo",
+        "english": "I'm considering changing jobs."
+      },
+      {
+        "full": "¿Estás considerando la propuesta de tu jefe?",
+        "blanked": "¿Estás ____ la propuesta de tu jefe?",
+        "subject": "tú",
+        "english": "Are you considering your boss's proposal?"
+      },
+      {
+        "full": "Estamos considerando varias opciones para las vacaciones",
+        "blanked": "Estamos ____ varias opciones para las vacaciones",
+        "subject": "nosotros",
+        "english": "We're considering several options for the vacation."
+      },
+      {
+        "full": "Mi hermana está considerando estudiar en Guadalajara",
+        "blanked": "Mi hermana está ____ estudiar en Guadalajara",
+        "subject": "ella",
+        "english": "My sister is considering studying in Guadalajara."
+      },
+      {
+        "full": "Los vecinos están considerando mudarse a otra colonia",
+        "blanked": "Los vecinos están ____ mudarse a otra colonia",
+        "subject": "ellos",
+        "english": "The neighbors are considering moving to another neighborhood."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He considerado todas las posibilidades antes de decidir",
+        "blanked": "He ____ todas las posibilidades antes de decidir",
+        "subject": "yo",
+        "english": "I've considered all the possibilities before deciding."
+      },
+      {
+        "full": "¿Has considerado pedir una segunda opinión?",
+        "blanked": "¿Has ____ pedir una segunda opinión?",
+        "subject": "tú",
+        "english": "Have you considered getting a second opinion?"
+      },
+      {
+        "full": "Hemos considerado tu propuesta con mucho cuidado",
+        "blanked": "Hemos ____ tu propuesta con mucho cuidado",
+        "subject": "nosotros",
+        "english": "We've considered your proposal very carefully."
+      },
+      {
+        "full": "La directora ha considerado las quejas de los alumnos",
+        "blanked": "La directora ha ____ las quejas de los alumnos",
+        "subject": "ella",
+        "english": "The principal has taken the students' complaints into consideration."
+      },
+      {
+        "full": "Ustedes habían considerado esa posibilidad desde el principio",
+        "blanked": "Ustedes habían ____ esa posibilidad desde el principio",
+        "subject": "Uds.",
+        "english": "You all had considered that possibility from the beginning."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Considero que este plan sí puede funcionar",
+          "blanked": "____ que este plan sí puede funcionar",
+          "subject": "yo",
+          "english": "I think this plan can work."
+        },
+        {
+          "full": "¿Consideras importante ahorrar para emergencias?",
+          "blanked": "¿____ importante ahorrar para emergencias?",
+          "subject": "tú",
+          "english": "Do you consider it important to save for emergencies?"
+        },
+        {
+          "full": "Mi papá considera a sus vecinos como parte de la familia",
+          "blanked": "Mi papá ____ a sus vecinos como parte de la familia",
+          "subject": "él",
+          "english": "My dad regards his neighbors as part of the family."
+        },
+        {
+          "full": "Consideramos que la reunión debería empezar más temprano",
+          "blanked": "____ que la reunión debería empezar más temprano",
+          "subject": "nosotros",
+          "english": "We think the meeting should start earlier."
+        },
+        {
+          "full": "¿Ustedes consideran esta zona segura para caminar de noche?",
+          "blanked": "¿Ustedes ____ esta zona segura para caminar de noche?",
+          "subject": "Uds.",
+          "english": "Do you all consider this area safe to walk in at night?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Consideré la oferta, pero al final decidí quedarme",
+          "blanked": "____ la oferta, pero al final decidí quedarme",
+          "subject": "yo",
+          "english": "I considered the offer, but in the end I decided to stay."
+        },
+        {
+          "full": "¿Consideraste la opinión de tu hermana?",
+          "blanked": "¿____ la opinión de tu hermana?",
+          "subject": "tú",
+          "english": "Did you consider your sister's opinion?"
+        },
+        {
+          "full": "El comité consideró todas las solicitudes",
+          "blanked": "El comité ____ todas las solicitudes",
+          "subject": "él",
+          "english": "The committee considered all the applications."
+        },
+        {
+          "full": "Consideramos varias rutas antes de salir a carretera",
+          "blanked": "____ varias rutas antes de salir a carretera",
+          "subject": "nosotros",
+          "english": "We considered several routes before hitting the road."
+        },
+        {
+          "full": "Ustedes consideraron el presupuesto antes de hacer la compra",
+          "blanked": "Ustedes ____ el presupuesto antes de hacer la compra",
+          "subject": "Uds.",
+          "english": "You all considered the budget before making the purchase."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, consideraba estudiar medicina",
+          "blanked": "De joven, ____ estudiar medicina",
+          "subject": "yo",
+          "english": "When I was young, I used to consider studying medicine."
+        },
+        {
+          "full": "¿Considerabas mudarte a otra ciudad?",
+          "blanked": "¿____ mudarte a otra ciudad?",
+          "subject": "tú",
+          "english": "Were you considering moving to another city?"
+        },
+        {
+          "full": "Mi abuelo consideraba ese parque su lugar favorito",
+          "blanked": "Mi abuelo ____ ese parque su lugar favorito",
+          "subject": "él",
+          "english": "My grandfather considered that park his favorite place."
+        },
+        {
+          "full": "Considerábamos que el proyecto necesitaba más tiempo",
+          "blanked": "____ que el proyecto necesitaba más tiempo",
+          "subject": "nosotros",
+          "english": "We thought the project needed more time."
+        },
+        {
+          "full": "Los maestros consideraban que el grupo estaba listo",
+          "blanked": "Los maestros ____ que el grupo estaba listo",
+          "subject": "ellos",
+          "english": "The teachers thought the group was ready."
+        }
+      ],
+      "future": [
+        {
+          "full": "Consideraré tu propuesta después de hablar con el equipo",
+          "blanked": "____ tu propuesta después de hablar con el equipo",
+          "subject": "yo",
+          "english": "I'll consider your proposal after talking with the team."
+        },
+        {
+          "full": "¿Considerarás tomar el metro para evitar el tráfico?",
+          "blanked": "¿____ tomar el metro para evitar el tráfico?",
+          "subject": "tú",
+          "english": "Will you consider taking the subway to avoid traffic?"
+        },
+        {
+          "full": "La jueza considerará las pruebas antes de dictar sentencia",
+          "blanked": "La jueza ____ las pruebas antes de dictar sentencia",
+          "subject": "ella",
+          "english": "The judge will consider the evidence before issuing a ruling."
+        },
+        {
+          "full": "Consideraremos otras opciones si no baja el precio",
+          "blanked": "____ otras opciones si no baja el precio",
+          "subject": "nosotros",
+          "english": "We'll consider other options if the price doesn't come down."
+        },
+        {
+          "full": "Ustedes considerarán la invitación cuando tengan más información",
+          "blanked": "Ustedes ____ la invitación cuando tengan más información",
+          "subject": "Uds.",
+          "english": "You all will consider the invitation once you have more information."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Consideraría aceptar el puesto si el sueldo fuera mejor",
+          "blanked": "____ aceptar el puesto si el sueldo fuera mejor",
+          "subject": "yo",
+          "english": "I would consider taking the position if the salary were better."
+        },
+        {
+          "full": "¿Considerarías vivir en Querétaro?",
+          "blanked": "¿____ vivir en Querétaro?",
+          "subject": "tú",
+          "english": "Would you consider living in Querétaro?"
+        },
+        {
+          "full": "Mi mamá consideraría vender el coche si ya no lo necesitara",
+          "blanked": "Mi mamá ____ vender el coche si ya no lo necesitara",
+          "subject": "ella",
+          "english": "My mom would consider selling the car if she no longer needed it."
+        },
+        {
+          "full": "Consideraríamos cambiar de proveedor si hubiera una opción más barata",
+          "blanked": "____ cambiar de proveedor si hubiera una opción más barata",
+          "subject": "nosotros",
+          "english": "We would consider switching suppliers if there were a cheaper option."
+        },
+        {
+          "full": "Los vecinos considerarían apoyar la propuesta con más detalles",
+          "blanked": "Los vecinos ____ apoyar la propuesta con más detalles",
+          "subject": "ellos",
+          "english": "The neighbors would consider supporting the proposal with more details."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que consideres todas las opciones antes de decidir",
+          "blanked": "Espero que ____ todas las opciones antes de decidir",
+          "subject": "tú",
+          "english": "I hope you consider all the options before deciding."
+        },
+        {
+          "full": "Es importante que consideremos el impacto en las familias",
+          "blanked": "Es importante que ____ el impacto en las familias",
+          "subject": "nosotros",
+          "english": "It's important that we consider the impact on families."
+        },
+        {
+          "full": "Mi jefe quiere que considere la propuesta hoy",
+          "blanked": "Mi jefe quiere que ____ la propuesta hoy",
+          "subject": "yo",
+          "english": "My boss wants me to consider the proposal today."
+        },
+        {
+          "full": "La directora pide que su equipo considere otras alternativas",
+          "blanked": "La directora pide que su equipo ____ otras alternativas",
+          "subject": "él",
+          "english": "The principal asks that her team consider other alternatives."
+        },
+        {
+          "full": "Les recomiendo que consideren reservar con anticipación",
+          "blanked": "Les recomiendo que ____ reservar con anticipación",
+          "subject": "Uds.",
+          "english": "I recommend that you all consider booking in advance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que considerara estudiar en la universidad",
+          "blanked": "Mi papá quería que ____ estudiar en la universidad",
+          "subject": "yo",
+          "english": "My dad wanted me to consider going to college."
+        },
+        {
+          "full": "Si consideráramos todas las consecuencias, tomaríamos otra decisión",
+          "blanked": "Si ____ todas las consecuencias, tomaríamos otra decisión",
+          "subject": "nosotros",
+          "english": "If we considered all the consequences, we'd make a different decision."
+        },
+        {
+          "full": "Te sugerí que consideraras hablar con la maestra",
+          "blanked": "Te sugerí que ____ hablar con la maestra",
+          "subject": "tú",
+          "english": "I suggested that you consider talking to the teacher."
+        },
+        {
+          "full": "La jueza pidió que el acusado considerara el acuerdo",
+          "blanked": "La jueza pidió que el acusado ____ el acuerdo",
+          "subject": "él",
+          "english": "The judge asked that the defendant consider the agreement."
+        },
+        {
+          "full": "Les pedimos que consideraran nuestra propuesta antes de votar",
+          "blanked": "Les pedimos que ____ nuestra propuesta antes de votar",
+          "subject": "Uds.",
+          "english": "We asked you all to consider our proposal before voting."
+        }
+      ]
+    }
+  }
+}

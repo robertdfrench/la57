@@ -1,0 +1,367 @@
+{
+  "infinitive": "preguntarse",
+  "english": [
+    "to wonder",
+    "to ask oneself",
+    "to question oneself"
+  ],
+  "conjugations": {
+    "gerund": "preguntando",
+    "participle": "preguntado",
+    "indicative": {
+      "present": {
+        "yo": "me pregunto",
+        "tú": "te preguntas",
+        "él": "se pregunta",
+        "nosotros": "nos preguntamos",
+        "Uds.": "se preguntan"
+      },
+      "preterite": {
+        "yo": "me pregunté",
+        "tú": "te preguntaste",
+        "él": "se preguntó",
+        "nosotros": "nos preguntamos",
+        "Uds.": "se preguntaron"
+      },
+      "imperfect": {
+        "yo": "me preguntaba",
+        "tú": "te preguntabas",
+        "él": "se preguntaba",
+        "nosotros": "nos preguntábamos",
+        "Uds.": "se preguntaban"
+      },
+      "future": {
+        "yo": "me preguntaré",
+        "tú": "te preguntarás",
+        "él": "se preguntará",
+        "nosotros": "nos preguntaremos",
+        "Uds.": "se preguntarán"
+      },
+      "conditional": {
+        "yo": "me preguntaría",
+        "tú": "te preguntarías",
+        "él": "se preguntaría",
+        "nosotros": "nos preguntaríamos",
+        "Uds.": "se preguntarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pregunte",
+        "tú": "te preguntes",
+        "él": "se pregunte",
+        "nosotros": "nos preguntemos",
+        "Uds.": "se pregunten"
+      },
+      "imperfect": {
+        "yo": "me preguntara",
+        "tú": "te preguntaras",
+        "él": "se preguntara",
+        "nosotros": "nos preguntáramos",
+        "Uds.": "se preguntaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy preguntándome si ya cerraron la farmacia",
+        "blanked": "Estoy ____ si ya cerraron la farmacia",
+        "subject": "yo",
+        "english": "I'm wondering whether the pharmacy has closed yet."
+      },
+      {
+        "full": "Estás preguntándote qué vamos a hacer el fin de semana",
+        "blanked": "Estás ____ qué vamos a hacer el fin de semana",
+        "subject": "tú",
+        "english": "You're wondering what we're going to do this weekend."
+      },
+      {
+        "full": "Mi hermano está preguntándose dónde dejó las llaves",
+        "blanked": "Mi hermano está ____ dónde dejó las llaves",
+        "subject": "él",
+        "english": "My brother is wondering where he left his keys."
+      },
+      {
+        "full": "Estamos preguntándonos si conviene tomar el metro",
+        "blanked": "Estamos ____ si conviene tomar el metro",
+        "subject": "nosotros",
+        "english": "We're wondering whether it's a good idea to take the subway."
+      },
+      {
+        "full": "Ustedes están preguntándose cuánto cuesta la entrada",
+        "blanked": "Ustedes están ____ cuánto cuesta la entrada",
+        "subject": "Uds.",
+        "english": "You all are wondering how much admission costs."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he preguntado muchas veces por qué se fue tan temprano",
+        "blanked": "Me he ____ muchas veces por qué se fue tan temprano",
+        "subject": "yo",
+        "english": "I've wondered many times why he left so early."
+      },
+      {
+        "full": "¿Te has preguntado si vale la pena comprarlo?",
+        "blanked": "¿Te has ____ si vale la pena comprarlo?",
+        "subject": "tú",
+        "english": "Have you wondered whether it's worth buying?"
+      },
+      {
+        "full": "Mi hermana se ha preguntado qué habrá pasado con el paquete",
+        "blanked": "Mi hermana se ha ____ qué habrá pasado con el paquete",
+        "subject": "ella",
+        "english": "My sister has wondered what might have happened to the package."
+      },
+      {
+        "full": "Nos hemos preguntado cómo llegar al centro desde aquí",
+        "blanked": "Nos hemos ____ cómo llegar al centro desde aquí",
+        "subject": "nosotros",
+        "english": "We've wondered how to get downtown from here."
+      },
+      {
+        "full": "Ustedes se han preguntado por qué subió tanto la renta",
+        "blanked": "Ustedes se han ____ por qué subió tanto la renta",
+        "subject": "Uds.",
+        "english": "You all have wondered why the rent went up so much."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me pregunto si todavía hay boletos para el concierto",
+          "blanked": "____ si todavía hay boletos para el concierto",
+          "subject": "yo",
+          "english": "I wonder if there are still tickets for the concert."
+        },
+        {
+          "full": "¿Te preguntas por qué no contestó el mensaje?",
+          "blanked": "¿____ por qué no contestó el mensaje?",
+          "subject": "tú",
+          "english": "Are you wondering why they didn't reply to the message?"
+        },
+        {
+          "full": "Mi mamá se pregunta cuándo van a arreglar la calle",
+          "blanked": "Mi mamá ____ cuándo van a arreglar la calle",
+          "subject": "ella",
+          "english": "My mom wonders when they're going to fix the street."
+        },
+        {
+          "full": "Nos preguntamos si alcanzará el tiempo para pasar al mercado",
+          "blanked": "____ si alcanzará el tiempo para pasar al mercado",
+          "subject": "nosotros",
+          "english": "We wonder whether there will be enough time to stop by the market."
+        },
+        {
+          "full": "¿Ustedes se preguntan quién organizó la fiesta?",
+          "blanked": "¿Ustedes ____ quién organizó la fiesta?",
+          "subject": "Uds.",
+          "english": "Are you all wondering who organized the party?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me pregunté si había dejado la estufa prendida",
+          "blanked": "____ si había dejado la estufa prendida",
+          "subject": "yo",
+          "english": "I wondered whether I had left the stove on."
+        },
+        {
+          "full": "¿Te preguntaste cuánto tardaría el camión?",
+          "blanked": "¿____ cuánto tardaría el camión?",
+          "subject": "tú",
+          "english": "Did you wonder how long the bus would take?"
+        },
+        {
+          "full": "Mi primo se preguntó por qué estaba tan lleno el restaurante",
+          "blanked": "Mi primo ____ por qué estaba tan lleno el restaurante",
+          "subject": "él",
+          "english": "My cousin wondered why the restaurant was so crowded."
+        },
+        {
+          "full": "Nos preguntamos si debíamos llevar algo para la comida",
+          "blanked": "____ si debíamos llevar algo para la comida",
+          "subject": "nosotros",
+          "english": "We wondered whether we should bring something for the meal."
+        },
+        {
+          "full": "Los vecinos se preguntaron quién dejó la puerta abierta",
+          "blanked": "Los vecinos ____ quién dejó la puerta abierta",
+          "subject": "ellos",
+          "english": "The neighbors wondered who left the door open."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me preguntaba por qué llovía tanto en verano",
+          "blanked": "De niña, ____ por qué llovía tanto en verano",
+          "subject": "yo",
+          "english": "As a girl, I used to wonder why it rained so much in the summer."
+        },
+        {
+          "full": "Antes te preguntabas si algún día vivirías en otra ciudad",
+          "blanked": "Antes ____ si algún día vivirías en otra ciudad",
+          "subject": "tú",
+          "english": "You used to wonder if you would ever live in another city."
+        },
+        {
+          "full": "Mi abuelo se preguntaba cómo funcionaba el internet",
+          "blanked": "Mi abuelo ____ cómo funcionaba el internet",
+          "subject": "él",
+          "english": "My grandfather used to wonder how the internet worked."
+        },
+        {
+          "full": "Nos preguntábamos si habría lugar para todos en el coche",
+          "blanked": "____ si habría lugar para todos en el coche",
+          "subject": "nosotros",
+          "english": "We used to wonder whether there would be room for everyone in the car."
+        },
+        {
+          "full": "Ustedes se preguntaban por qué cerraban tan temprano la tienda",
+          "blanked": "Ustedes ____ por qué cerraban tan temprano la tienda",
+          "subject": "Uds.",
+          "english": "You all used to wonder why the store closed so early."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me preguntaré si tomé la decisión correcta",
+          "blanked": "____ si tomé la decisión correcta",
+          "subject": "yo",
+          "english": "I'll wonder whether I made the right decision."
+        },
+        {
+          "full": "¿Te preguntarás qué pasó con los demás?",
+          "blanked": "¿____ qué pasó con los demás?",
+          "subject": "tú",
+          "english": "Will you wonder what happened to the others?"
+        },
+        {
+          "full": "Mi jefe se preguntará por qué llegamos tarde",
+          "blanked": "Mi jefe ____ por qué llegamos tarde",
+          "subject": "él",
+          "english": "My boss will wonder why we arrived late."
+        },
+        {
+          "full": "Nos preguntaremos si fue buena idea salir tan tarde",
+          "blanked": "____ si fue buena idea salir tan tarde",
+          "subject": "nosotros",
+          "english": "We'll wonder whether it was a good idea to leave so late."
+        },
+        {
+          "full": "Ustedes se preguntarán dónde pueden estacionarse",
+          "blanked": "Ustedes ____ dónde pueden estacionarse",
+          "subject": "Uds.",
+          "english": "You all will wonder where you can park."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me preguntaría si tuviera más tiempo",
+          "blanked": "____ si tuviera más tiempo",
+          "subject": "yo",
+          "english": "I'd wonder if I had more time."
+        },
+        {
+          "full": "¿Te preguntarías lo mismo en mi lugar?",
+          "blanked": "¿____ lo mismo en mi lugar?",
+          "subject": "tú",
+          "english": "Would you wonder the same thing in my place?"
+        },
+        {
+          "full": "Mi hermana se preguntaría por qué nadie avisó",
+          "blanked": "Mi hermana ____ por qué nadie avisó",
+          "subject": "ella",
+          "english": "My sister would wonder why nobody gave us a heads-up."
+        },
+        {
+          "full": "Nos preguntaríamos si conviene esperar un poco más",
+          "blanked": "____ si conviene esperar un poco más",
+          "subject": "nosotros",
+          "english": "We'd wonder whether it's a good idea to wait a little longer."
+        },
+        {
+          "full": "Ustedes se preguntarían qué hacer en una situación así",
+          "blanked": "Ustedes ____ qué hacer en una situación así",
+          "subject": "Uds.",
+          "english": "You all would wonder what to do in a situation like that."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te preguntes todo lo que necesites antes de firmar",
+          "blanked": "Espero que ____ todo lo que necesites antes de firmar",
+          "subject": "tú",
+          "english": "I hope you ask yourself everything you need to before signing."
+        },
+        {
+          "full": "Es importante que nos preguntemos qué podemos mejorar",
+          "blanked": "Es importante que ____ qué podemos mejorar",
+          "subject": "nosotros",
+          "english": "It's important that we ask ourselves what we can improve."
+        },
+        {
+          "full": "Mi papá quiere que me pregunte si de verdad necesito otro celular",
+          "blanked": "Mi papá quiere que ____ si de verdad necesito otro celular",
+          "subject": "yo",
+          "english": "My dad wants me to ask myself if I really need another phone."
+        },
+        {
+          "full": "La maestra pide que su alumno se pregunte qué aprendió hoy",
+          "blanked": "La maestra pide que su alumno ____ qué aprendió hoy",
+          "subject": "él",
+          "english": "The teacher asks her student to ask himself what he learned today."
+        },
+        {
+          "full": "Ojalá que ustedes se pregunten cómo pueden ayudar a la comunidad",
+          "blanked": "Ojalá que ustedes ____ cómo pueden ayudar a la comunidad",
+          "subject": "Uds.",
+          "english": "I hope you all ask yourselves how you can help the community."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me preguntara si ya había comido",
+          "blanked": "Mi mamá quería que ____ si ya había comido",
+          "subject": "yo",
+          "english": "My mom wanted me to ask myself if I had eaten yet."
+        },
+        {
+          "full": "Si te preguntaras antes de comprarlo, ahorrarías dinero",
+          "blanked": "Si ____ antes de comprarlo, ahorrarías dinero",
+          "subject": "tú",
+          "english": "If you asked yourself before buying it, you'd save money."
+        },
+        {
+          "full": "El doctor recomendó que mi hermano se preguntara si necesitaba descansar",
+          "blanked": "El doctor recomendó que mi hermano ____ si necesitaba descansar",
+          "subject": "él",
+          "english": "The doctor recommended that my brother ask himself whether he needed to rest."
+        },
+        {
+          "full": "Nos sugirieron que nos preguntáramos qué queríamos lograr",
+          "blanked": "Nos sugirieron que ____ qué queríamos lograr",
+          "subject": "nosotros",
+          "english": "They suggested that we ask ourselves what we wanted to accomplish."
+        },
+        {
+          "full": "La directora pidió que ustedes se preguntaran por qué era importante llegar a tiempo",
+          "blanked": "La directora pidió que ustedes ____ por qué era importante llegar a tiempo",
+          "subject": "Uds.",
+          "english": "The principal asked you all to wonder why it was important to arrive on time."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "preguntándome",
+    "tú": "preguntándote",
+    "él": "preguntándose",
+    "nosotros": "preguntándonos",
+    "Uds.": "preguntándose"
+  }
+}

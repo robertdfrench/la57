@@ -1,0 +1,367 @@
+{
+  "infinitive": "entenderse",
+  "english": [
+    "to understand each other",
+    "to get along",
+    "to understand oneself"
+  ],
+  "conjugations": {
+    "gerund": "entendiendo",
+    "participle": "entendido",
+    "indicative": {
+      "present": {
+        "yo": "me entiendo",
+        "tú": "te entiendes",
+        "él": "se entiende",
+        "nosotros": "nos entendemos",
+        "Uds.": "se entienden"
+      },
+      "preterite": {
+        "yo": "me entendí",
+        "tú": "te entendiste",
+        "él": "se entendió",
+        "nosotros": "nos entendimos",
+        "Uds.": "se entendieron"
+      },
+      "imperfect": {
+        "yo": "me entendía",
+        "tú": "te entendías",
+        "él": "se entendía",
+        "nosotros": "nos entendíamos",
+        "Uds.": "se entendían"
+      },
+      "future": {
+        "yo": "me entenderé",
+        "tú": "te entenderás",
+        "él": "se entenderá",
+        "nosotros": "nos entenderemos",
+        "Uds.": "se entenderán"
+      },
+      "conditional": {
+        "yo": "me entendería",
+        "tú": "te entenderías",
+        "él": "se entendería",
+        "nosotros": "nos entenderíamos",
+        "Uds.": "se entenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me entienda",
+        "tú": "te entiendas",
+        "él": "se entienda",
+        "nosotros": "nos entendamos",
+        "Uds.": "se entiendan"
+      },
+      "imperfect": {
+        "yo": "me entendiera",
+        "tú": "te entendieras",
+        "él": "se entendiera",
+        "nosotros": "nos entendiéramos",
+        "Uds.": "se entendieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy entendiéndome mejor con mi jefe",
+        "blanked": "Estoy ____ mejor con mi jefe",
+        "subject": "yo",
+        "english": "I'm getting along better with my boss."
+      },
+      {
+        "full": "Estás entendiéndote mejor con tus compañeros",
+        "blanked": "Estás ____ mejor con tus compañeros",
+        "subject": "tú",
+        "english": "You're getting along better with your coworkers."
+      },
+      {
+        "full": "Mi hermano está entendiéndose con su vecino",
+        "blanked": "Mi hermano está ____ con su vecino",
+        "subject": "él",
+        "english": "My brother is getting along with his neighbor."
+      },
+      {
+        "full": "Estamos entendiéndonos mejor desde que hablamos con calma",
+        "blanked": "Estamos ____ mejor desde que hablamos con calma",
+        "subject": "nosotros",
+        "english": "We're understanding each other better since we started talking calmly."
+      },
+      {
+        "full": "Ustedes están entendiéndose muy bien",
+        "blanked": "Ustedes están ____ muy bien",
+        "subject": "Uds.",
+        "english": "You all are getting along very well."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he entendido bien con mis compañeros de trabajo",
+        "blanked": "Me he ____ bien con mis compañeros de trabajo",
+        "subject": "yo",
+        "english": "I've gotten along well with my coworkers."
+      },
+      {
+        "full": "Espero que ya te hayas entendido con tu hermana",
+        "blanked": "Espero que ya te hayas ____ con tu hermana",
+        "subject": "tú",
+        "english": "I hope you've already worked things out with your sister."
+      },
+      {
+        "full": "Mi primo se ha entendido muy bien con su nuevo equipo",
+        "blanked": "Mi primo se ha ____ muy bien con su nuevo equipo",
+        "subject": "él",
+        "english": "My cousin has gotten along very well with his new team."
+      },
+      {
+        "full": "Nos hemos entendido desde la primera vez que hablamos",
+        "blanked": "Nos hemos ____ desde la primera vez que hablamos",
+        "subject": "nosotros",
+        "english": "We've understood each other since the first time we talked."
+      },
+      {
+        "full": "Ustedes se habían entendido antes de que llegáramos",
+        "blanked": "Ustedes se habían ____ antes de que llegáramos",
+        "subject": "Uds.",
+        "english": "You all had understood each other before we arrived."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me entiendo muy bien con mis vecinos",
+          "blanked": "Yo ____ muy bien con mis vecinos",
+          "subject": "yo",
+          "english": "I get along very well with my neighbors."
+        },
+        {
+          "full": "¿Tú te entiendes con tu nuevo jefe?",
+          "blanked": "¿Tú ____ con tu nuevo jefe?",
+          "subject": "tú",
+          "english": "Do you get along with your new boss?"
+        },
+        {
+          "full": "Mi hija se entiende mejor con su maestra",
+          "blanked": "Mi hija ____ mejor con su maestra",
+          "subject": "ella",
+          "english": "My daughter understands her teacher better."
+        },
+        {
+          "full": "Nos entendemos mejor cuando hablamos con calma",
+          "blanked": "____ mejor cuando hablamos con calma",
+          "subject": "nosotros",
+          "english": "We understand each other better when we talk calmly."
+        },
+        {
+          "full": "¿Ustedes se entienden bien con sus compañeros de casa?",
+          "blanked": "¿Ustedes ____ bien con sus compañeros de casa?",
+          "subject": "Uds.",
+          "english": "Do you all get along with your roommates?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me entendí con mi hermana y arreglamos el problema",
+          "blanked": "Ayer ____ con mi hermana y arreglamos el problema",
+          "subject": "yo",
+          "english": "Yesterday I worked things out with my sister, and we fixed the problem."
+        },
+        {
+          "full": "¿Te entendiste con el técnico sobre la reparación?",
+          "blanked": "¿____ con el técnico sobre la reparación?",
+          "subject": "tú",
+          "english": "Did you come to an understanding with the technician about the repair?"
+        },
+        {
+          "full": "Mi papá se entendió con el vecino después de la junta",
+          "blanked": "Mi papá ____ con el vecino después de la junta",
+          "subject": "él",
+          "english": "My dad came to an understanding with the neighbor after the meeting."
+        },
+        {
+          "full": "Nos entendimos desde la primera llamada",
+          "blanked": "____ desde la primera llamada",
+          "subject": "nosotros",
+          "english": "We understood each other from the first call."
+        },
+        {
+          "full": "Ustedes se entendieron muy bien durante el proyecto",
+          "blanked": "Ustedes ____ muy bien durante el proyecto",
+          "subject": "Uds.",
+          "english": "You all worked very well together during the project."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me entendía muy bien con mis primas",
+          "blanked": "De niña, ____ muy bien con mis primas",
+          "subject": "yo",
+          "english": "When I was a girl, I got along very well with my cousins."
+        },
+        {
+          "full": "Antes te entendías mejor con tus compañeros",
+          "blanked": "Antes ____ mejor con tus compañeros",
+          "subject": "tú",
+          "english": "You used to get along better with your coworkers."
+        },
+        {
+          "full": "Mi abuelo se entendía con todos en el pueblo",
+          "blanked": "Mi abuelo ____ con todos en el pueblo",
+          "subject": "él",
+          "english": "My grandfather got along with everyone in town."
+        },
+        {
+          "full": "Nos entendíamos sin tener que explicarlo todo",
+          "blanked": "____ sin tener que explicarlo todo",
+          "subject": "nosotros",
+          "english": "We understood each other without having to explain everything."
+        },
+        {
+          "full": "Ustedes se entendían muy bien cuando trabajaban juntos",
+          "blanked": "Ustedes ____ muy bien cuando trabajaban juntos",
+          "subject": "Uds.",
+          "english": "You all got along very well when you worked together."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me entenderé con mi equipo en la reunión",
+          "blanked": "Mañana ____ con mi equipo en la reunión",
+          "subject": "yo",
+          "english": "Tomorrow I'll come to an understanding with my team at the meeting."
+        },
+        {
+          "full": "¿Te entenderás con tu nueva compañera?",
+          "blanked": "¿____ con tu nueva compañera?",
+          "subject": "tú",
+          "english": "Will you get along with your new coworker?"
+        },
+        {
+          "full": "Mi hermano se entenderá con el administrador del edificio",
+          "blanked": "Mi hermano ____ con el administrador del edificio",
+          "subject": "él",
+          "english": "My brother will come to an understanding with the building manager."
+        },
+        {
+          "full": "Nos entenderemos mejor después de hablarlo",
+          "blanked": "____ mejor después de hablarlo",
+          "subject": "nosotros",
+          "english": "We'll understand each other better after we talk it through."
+        },
+        {
+          "full": "Ustedes se entenderán con los organizadores antes del evento",
+          "blanked": "Ustedes ____ con los organizadores antes del evento",
+          "subject": "Uds.",
+          "english": "You all will come to an understanding with the organizers before the event."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me entendería mejor con mi hermana si la escuchara más",
+          "blanked": "Yo ____ mejor con mi hermana si la escuchara más",
+          "subject": "yo",
+          "english": "I'd get along better with my sister if I listened to her more."
+        },
+        {
+          "full": "¿Te entenderías con ellos si hablaran con más claridad?",
+          "blanked": "¿____ con ellos si hablaran con más claridad?",
+          "subject": "tú",
+          "english": "Would you understand them if they spoke more clearly?"
+        },
+        {
+          "full": "Mi papá se entendería con el dueño si negociara el precio",
+          "blanked": "Mi papá ____ con el dueño si negociara el precio",
+          "subject": "él",
+          "english": "My dad would come to an understanding with the owner if he negotiated the price."
+        },
+        {
+          "full": "Nos entenderíamos mejor si todos dijéramos lo que pensamos",
+          "blanked": "____ mejor si todos dijéramos lo que pensamos",
+          "subject": "nosotros",
+          "english": "We'd understand each other better if we all said what we thought."
+        },
+        {
+          "full": "Ustedes se entenderían con la directora si le explicaran el plan",
+          "blanked": "Ustedes ____ con la directora si le explicaran el plan",
+          "subject": "Uds.",
+          "english": "You all would come to an understanding with the principal if you explained the plan to her."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te entiendas con tus nuevos compañeros",
+          "blanked": "Espero que ____ con tus nuevos compañeros",
+          "subject": "tú",
+          "english": "I hope you get along with your new coworkers."
+        },
+        {
+          "full": "Es importante que nos entendamos antes de tomar una decisión",
+          "blanked": "Es importante que ____ antes de tomar una decisión",
+          "subject": "nosotros",
+          "english": "It's important that we understand each other before making a decision."
+        },
+        {
+          "full": "Mi mamá quiere que me entienda mejor con mi hermano",
+          "blanked": "Mi mamá quiere que ____ mejor con mi hermano",
+          "subject": "yo",
+          "english": "My mom wants me to get along better with my brother."
+        },
+        {
+          "full": "La maestra espera que su alumno se entienda con sus compañeros",
+          "blanked": "La maestra espera que su alumno ____ con sus compañeros",
+          "subject": "él",
+          "english": "The teacher hopes her student will get along with his classmates."
+        },
+        {
+          "full": "Ojalá que ustedes se entiendan con los vecinos",
+          "blanked": "Ojalá que ustedes ____ con los vecinos",
+          "subject": "Uds.",
+          "english": "I hope you all get along with the neighbors."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me entendiera con mi hermana",
+          "blanked": "Mi mamá quería que ____ con mi hermana",
+          "subject": "yo",
+          "english": "My mom wanted me to get along with my sister."
+        },
+        {
+          "full": "Si nos entendiéramos mejor, habría menos discusiones",
+          "blanked": "Si ____ mejor, habría menos discusiones",
+          "subject": "nosotros",
+          "english": "If we understood each other better, there would be fewer arguments."
+        },
+        {
+          "full": "Te pedí que te entendieras con el entrenador",
+          "blanked": "Te pedí que ____ con el entrenador",
+          "subject": "tú",
+          "english": "I asked you to come to an understanding with the coach."
+        },
+        {
+          "full": "La directora quería que su alumno se entendiera con sus compañeros",
+          "blanked": "La directora quería que su alumno ____ con sus compañeros",
+          "subject": "él",
+          "english": "The principal wanted her student to get along with his classmates."
+        },
+        {
+          "full": "Les pedimos que se entendieran con los organizadores",
+          "blanked": "Les pedimos que ____ con los organizadores",
+          "subject": "Uds.",
+          "english": "We asked you all to come to an understanding with the organizers."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "entendiéndome",
+    "tú": "entendiéndote",
+    "él": "entendiéndose",
+    "nosotros": "entendiéndonos",
+    "Uds.": "entendiéndose"
+  }
+}

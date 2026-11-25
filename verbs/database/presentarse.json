@@ -1,0 +1,367 @@
+{
+  "infinitive": "presentarse",
+  "english": [
+    "to introduce oneself",
+    "to present oneself",
+    "to show up"
+  ],
+  "conjugations": {
+    "gerund": "presentando",
+    "participle": "presentado",
+    "indicative": {
+      "present": {
+        "yo": "me presento",
+        "tú": "te presentas",
+        "él": "se presenta",
+        "nosotros": "nos presentamos",
+        "Uds.": "se presentan"
+      },
+      "preterite": {
+        "yo": "me presenté",
+        "tú": "te presentaste",
+        "él": "se presentó",
+        "nosotros": "nos presentamos",
+        "Uds.": "se presentaron"
+      },
+      "imperfect": {
+        "yo": "me presentaba",
+        "tú": "te presentabas",
+        "él": "se presentaba",
+        "nosotros": "nos presentábamos",
+        "Uds.": "se presentaban"
+      },
+      "future": {
+        "yo": "me presentaré",
+        "tú": "te presentarás",
+        "él": "se presentará",
+        "nosotros": "nos presentaremos",
+        "Uds.": "se presentarán"
+      },
+      "conditional": {
+        "yo": "me presentaría",
+        "tú": "te presentarías",
+        "él": "se presentaría",
+        "nosotros": "nos presentaríamos",
+        "Uds.": "se presentarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me presente",
+        "tú": "te presentes",
+        "él": "se presente",
+        "nosotros": "nos presentemos",
+        "Uds.": "se presenten"
+      },
+      "imperfect": {
+        "yo": "me presentara",
+        "tú": "te presentaras",
+        "él": "se presentara",
+        "nosotros": "nos presentáramos",
+        "Uds.": "se presentaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy presentándome con los vecinos nuevos",
+        "blanked": "Estoy ____ con los vecinos nuevos",
+        "subject": "yo",
+        "english": "I'm introducing myself to the new neighbors."
+      },
+      {
+        "full": "Estás presentándote con la directora antes de la junta",
+        "blanked": "Estás ____ con la directora antes de la junta",
+        "subject": "tú",
+        "english": "You're introducing yourself to the principal before the meeting."
+      },
+      {
+        "full": "Está presentándose con sus compañeros de trabajo",
+        "blanked": "Está ____ con sus compañeros de trabajo",
+        "subject": "él",
+        "english": "He's introducing himself to his coworkers."
+      },
+      {
+        "full": "Estamos presentándonos uno por uno en el taller",
+        "blanked": "Estamos ____ uno por uno en el taller",
+        "subject": "nosotros",
+        "english": "We're introducing ourselves one by one at the workshop."
+      },
+      {
+        "full": "Están presentándose con los invitados en la entrada",
+        "blanked": "Están ____ con los invitados en la entrada",
+        "subject": "Uds.",
+        "english": "You're introducing yourselves to the guests at the entrance."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he presentado con la nueva jefa",
+        "blanked": "Me he ____ con la nueva jefa",
+        "subject": "yo",
+        "english": "I've introduced myself to the new boss."
+      },
+      {
+        "full": "Te has presentado con todos los vecinos",
+        "blanked": "Te has ____ con todos los vecinos",
+        "subject": "tú",
+        "english": "You've introduced yourself to all the neighbors."
+      },
+      {
+        "full": "Se ha presentado a tiempo para la entrevista",
+        "blanked": "Se ha ____ a tiempo para la entrevista",
+        "subject": "ella",
+        "english": "She has shown up on time for the interview."
+      },
+      {
+        "full": "Nos hemos presentado con el equipo antes del partido",
+        "blanked": "Nos hemos ____ con el equipo antes del partido",
+        "subject": "nosotros",
+        "english": "We've introduced ourselves to the team before the game."
+      },
+      {
+        "full": "Se han presentado en la oficina desde temprano",
+        "blanked": "Se han ____ en la oficina desde temprano",
+        "subject": "Uds.",
+        "english": "You've all shown up at the office early."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me presento con los papás de mis alumnos al inicio del ciclo",
+          "blanked": "____ con los papás de mis alumnos al inicio del ciclo",
+          "subject": "yo",
+          "english": "I introduce myself to my students' parents at the beginning of the school year."
+        },
+        {
+          "full": "¿Te presentas con la gente nueva del equipo?",
+          "blanked": "¿____ con la gente nueva del equipo?",
+          "subject": "tú",
+          "english": "Do you introduce yourself to the new people on the team?"
+        },
+        {
+          "full": "Mi hermana se presenta con los clientes antes de empezar la reunión",
+          "blanked": "Mi hermana ____ con los clientes antes de empezar la reunión",
+          "subject": "ella",
+          "english": "My sister introduces herself to the clients before the meeting starts."
+        },
+        {
+          "full": "Nos presentamos con la maestra después de la clase",
+          "blanked": "____ con la maestra después de la clase",
+          "subject": "nosotros",
+          "english": "We introduce ourselves to the teacher after class."
+        },
+        {
+          "full": "¿Ustedes se presentan con el anfitrión al llegar?",
+          "blanked": "¿Ustedes ____ con el anfitrión al llegar?",
+          "subject": "Uds.",
+          "english": "Do you all introduce yourselves to the host when you arrive?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me presenté con la doctora antes de la consulta",
+          "blanked": "____ con la doctora antes de la consulta",
+          "subject": "yo",
+          "english": "I introduced myself to the doctor before the appointment."
+        },
+        {
+          "full": "¿Te presentaste con los organizadores del evento?",
+          "blanked": "¿____ con los organizadores del evento?",
+          "subject": "tú",
+          "english": "Did you introduce yourself to the event organizers?"
+        },
+        {
+          "full": "Mi primo se presentó en la recepción a las ocho",
+          "blanked": "Mi primo ____ en la recepción a las ocho",
+          "subject": "él",
+          "english": "My cousin showed up at the reception desk at eight."
+        },
+        {
+          "full": "Nos presentamos con la familia de Ana durante la comida",
+          "blanked": "____ con la familia de Ana durante la comida",
+          "subject": "nosotros",
+          "english": "We introduced ourselves to Ana's family during lunch."
+        },
+        {
+          "full": "Mis compañeras se presentaron con el nuevo director",
+          "blanked": "Mis compañeras ____ con el nuevo director",
+          "subject": "ellas",
+          "english": "My coworkers introduced themselves to the new director."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me presentaba con cada vecino de la cuadra",
+          "blanked": "De niña, ____ con cada vecino de la cuadra",
+          "subject": "yo",
+          "english": "When I was a girl, I used to introduce myself to every neighbor on the block."
+        },
+        {
+          "full": "Antes te presentabas con todos los clientes en persona",
+          "blanked": "Antes ____ con todos los clientes en persona",
+          "subject": "tú",
+          "english": "You used to introduce yourself to all the clients in person."
+        },
+        {
+          "full": "Mi abuelo se presentaba temprano en la oficina",
+          "blanked": "Mi abuelo ____ temprano en la oficina",
+          "subject": "él",
+          "english": "My grandfather used to show up early at the office."
+        },
+        {
+          "full": "Nos presentábamos con los vecinos cada vez que nos mudábamos",
+          "blanked": "____ con los vecinos cada vez que nos mudábamos",
+          "subject": "nosotros",
+          "english": "We used to introduce ourselves to the neighbors every time we moved."
+        },
+        {
+          "full": "Los candidatos se presentaban con el comité antes de la entrevista",
+          "blanked": "Los candidatos ____ con el comité antes de la entrevista",
+          "subject": "ellos",
+          "english": "The candidates used to introduce themselves to the committee before the interview."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me presentaré con la nueva directora mañana",
+          "blanked": "____ con la nueva directora mañana",
+          "subject": "yo",
+          "english": "I'll introduce myself to the new principal tomorrow."
+        },
+        {
+          "full": "¿Te presentarás con la familia de tu pareja este fin de semana?",
+          "blanked": "¿____ con la familia de tu pareja este fin de semana?",
+          "subject": "tú",
+          "english": "Will you introduce yourself to your partner's family this weekend?"
+        },
+        {
+          "full": "Mi hermano se presentará en el juzgado a las nueve",
+          "blanked": "Mi hermano ____ en el juzgado a las nueve",
+          "subject": "él",
+          "english": "My brother will show up at the courthouse at nine."
+        },
+        {
+          "full": "Nos presentaremos con el equipo antes del torneo",
+          "blanked": "____ con el equipo antes del torneo",
+          "subject": "nosotros",
+          "english": "We'll introduce ourselves to the team before the tournament."
+        },
+        {
+          "full": "Ustedes se presentarán con la coordinadora al llegar",
+          "blanked": "Ustedes ____ con la coordinadora al llegar",
+          "subject": "Uds.",
+          "english": "You'll introduce yourselves to the coordinator when you arrive."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me presentaría con tus papás si me invitaras a cenar",
+          "blanked": "____ con tus papás si me invitaras a cenar",
+          "subject": "yo",
+          "english": "I'd introduce myself to your parents if you invited me to dinner."
+        },
+        {
+          "full": "¿Te presentarías con los vecinos si los vieras en el parque?",
+          "blanked": "¿____ con los vecinos si los vieras en el parque?",
+          "subject": "tú",
+          "english": "Would you introduce yourself to the neighbors if you saw them at the park?"
+        },
+        {
+          "full": "Mi hermana se presentaría en la oficina más temprano si pudiera",
+          "blanked": "Mi hermana ____ en la oficina más temprano si pudiera",
+          "subject": "ella",
+          "english": "My sister would show up at the office earlier if she could."
+        },
+        {
+          "full": "Nos presentaríamos con la directora después de la ceremonia",
+          "blanked": "____ con la directora después de la ceremonia",
+          "subject": "nosotros",
+          "english": "We would introduce ourselves to the principal after the ceremony."
+        },
+        {
+          "full": "Los voluntarios se presentarían con los coordinadores antes de empezar",
+          "blanked": "Los voluntarios ____ con los coordinadores antes de empezar",
+          "subject": "ellos",
+          "english": "The volunteers would introduce themselves to the coordinators before starting."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me presente con tu familia pronto",
+          "blanked": "Espero que ____ con tu familia pronto",
+          "subject": "yo",
+          "english": "I hope I introduce myself to your family soon."
+        },
+        {
+          "full": "Quiero que te presentes con mis amigos en la fiesta",
+          "blanked": "Quiero que ____ con mis amigos en la fiesta",
+          "subject": "tú",
+          "english": "I want you to introduce yourself to my friends at the party."
+        },
+        {
+          "full": "Es mejor que se presente con la encargada antes de entrar",
+          "blanked": "Es mejor que ____ con la encargada antes de entrar",
+          "subject": "Ud",
+          "english": "It's best for you to introduce yourself to the person in charge before going in."
+        },
+        {
+          "full": "La maestra pide que nos presentemos al grupo",
+          "blanked": "La maestra pide que ____ al grupo",
+          "subject": "nosotros",
+          "english": "The teacher asks us to introduce ourselves to the group."
+        },
+        {
+          "full": "Es importante que se presenten con el personal de seguridad",
+          "blanked": "Es importante que ____ con el personal de seguridad",
+          "subject": "Uds.",
+          "english": "It's important that you all introduce yourselves to security staff."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me presentara con sus amigas",
+          "blanked": "Mi mamá quería que ____ con sus amigas",
+          "subject": "yo",
+          "english": "My mom wanted me to introduce myself to her friends."
+        },
+        {
+          "full": "Te pedí que te presentaras con el nuevo vecino",
+          "blanked": "Te pedí que ____ con el nuevo vecino",
+          "subject": "tú",
+          "english": "I asked you to introduce yourself to the new neighbor."
+        },
+        {
+          "full": "El abogado insistió en que se presentara ante el juez",
+          "blanked": "El abogado insistió en que ____ ante el juez",
+          "subject": "él",
+          "english": "The lawyer insisted that he appear before the judge."
+        },
+        {
+          "full": "Era necesario que nos presentáramos con la directora",
+          "blanked": "Era necesario que ____ con la directora",
+          "subject": "nosotros",
+          "english": "It was necessary for us to introduce ourselves to the principal."
+        },
+        {
+          "full": "La coordinadora pidió que se presentaran con los invitados",
+          "blanked": "La coordinadora pidió que ____ con los invitados",
+          "subject": "Uds.",
+          "english": "The coordinator asked you all to introduce yourselves to the guests."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "presentándome",
+    "tú": "presentándote",
+    "él": "presentándose",
+    "nosotros": "presentándonos",
+    "Uds.": "presentándose"
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "infinitive": "caerse",
+  "english": [
+    "to fall",
+    "to fall down"
+  ],
+  "conjugations": {
+    "gerund": "cayendo",
+    "participle": "caído",
+    "indicative": {
+      "present": {
+        "yo": "me caigo",
+        "tú": "te caes",
+        "él": "se cae",
+        "nosotros": "nos caemos",
+        "Uds.": "se caen"
+      },
+      "preterite": {
+        "yo": "me caí",
+        "tú": "te caíste",
+        "él": "se cayó",
+        "nosotros": "nos caímos",
+        "Uds.": "se cayeron"
+      },
+      "imperfect": {
+        "yo": "me caía",
+        "tú": "te caías",
+        "él": "se caía",
+        "nosotros": "nos caíamos",
+        "Uds.": "se caían"
+      },
+      "future": {
+        "yo": "me caeré",
+        "tú": "te caerás",
+        "él": "se caerá",
+        "nosotros": "nos caeremos",
+        "Uds.": "se caerán"
+      },
+      "conditional": {
+        "yo": "me caería",
+        "tú": "te caerías",
+        "él": "se caería",
+        "nosotros": "nos caeríamos",
+        "Uds.": "se caerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me caiga",
+        "tú": "te caigas",
+        "él": "se caiga",
+        "nosotros": "nos caigamos",
+        "Uds.": "se caigan"
+      },
+      "imperfect": {
+        "yo": "me cayera",
+        "tú": "te cayeras",
+        "él": "se cayera",
+        "nosotros": "nos cayéramos",
+        "Uds.": "se cayeran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy cayéndome de sueño después de la guardia",
+        "blanked": "Estoy ____ de sueño después de la guardia",
+        "subject": "yo",
+        "english": "I'm falling asleep after my shift."
+      },
+      {
+        "full": "Estás cayéndote de la bici; agárrate bien",
+        "blanked": "Estás ____ de la bici; agárrate bien",
+        "subject": "tú",
+        "english": "You're falling off the bike; hold on tight."
+      },
+      {
+        "full": "El niño está cayéndose en el patio porque el piso está mojado",
+        "blanked": "El niño está ____ en el patio porque el piso está mojado",
+        "subject": "él",
+        "english": "The boy is falling in the yard because the ground is wet."
+      },
+      {
+        "full": "Estamos cayéndonos de risa con ese video",
+        "blanked": "Estamos ____ de risa con ese video",
+        "subject": "nosotros",
+        "english": "We're cracking up at that video."
+      },
+      {
+        "full": "Ustedes están cayéndose de cansancio después del viaje",
+        "blanked": "Ustedes están ____ de cansancio después del viaje",
+        "subject": "Uds.",
+        "english": "You all are practically collapsing from exhaustion after the trip."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he caído en la banqueta y me raspé la rodilla",
+        "blanked": "Me he ____ en la banqueta y me raspé la rodilla",
+        "subject": "yo",
+        "english": "I've fallen on the sidewalk and scraped my knee."
+      },
+      {
+        "full": "¿Te has caído alguna vez en el Metro?",
+        "blanked": "¿Te has ____ alguna vez en el Metro?",
+        "subject": "tú",
+        "english": "Have you ever fallen in the subway?"
+      },
+      {
+        "full": "Mi hermano se ha caído varias veces de la patineta",
+        "blanked": "Mi hermano se ha ____ varias veces de la patineta",
+        "subject": "él",
+        "english": "My brother has fallen off his skateboard several times."
+      },
+      {
+        "full": "Nos hemos caído en esa cancha por lo resbaloso del piso",
+        "blanked": "Nos hemos ____ en esa cancha por lo resbaloso del piso",
+        "subject": "nosotros",
+        "english": "We've fallen on that court because the floor is so slippery."
+      },
+      {
+        "full": "Ustedes se habían caído antes de que llegara la ambulancia",
+        "blanked": "Ustedes se habían ____ antes de que llegara la ambulancia",
+        "subject": "Uds.",
+        "english": "You all had fallen before the ambulance arrived."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me caigo seguido cuando corro con estos tenis",
+          "blanked": "Yo ____ seguido cuando corro con estos tenis",
+          "subject": "yo",
+          "english": "I fall a lot when I run in these sneakers."
+        },
+        {
+          "full": "¿Te caes de la risa con los memes de tu primo?",
+          "blanked": "¿____ de la risa con los memes de tu primo?",
+          "subject": "tú",
+          "english": "Do you crack up at your cousin's memes?"
+        },
+        {
+          "full": "Mi abuela se cae si camina sin su bastón",
+          "blanked": "Mi abuela ____ si camina sin su bastón",
+          "subject": "ella",
+          "english": "My grandmother falls if she walks without her cane."
+        },
+        {
+          "full": "Nos caemos de sueño después de comer",
+          "blanked": "____ de sueño después de comer",
+          "subject": "nosotros",
+          "english": "We get really sleepy after eating."
+        },
+        {
+          "full": "¿Ustedes se caen bien desde que se conocieron?",
+          "blanked": "¿Ustedes ____ bien desde que se conocieron?",
+          "subject": "Uds.",
+          "english": "Have you all liked each other since you met?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me caí en la entrada de la escuela",
+          "blanked": "Ayer ____ en la entrada de la escuela",
+          "subject": "yo",
+          "english": "I fell at the school entrance yesterday."
+        },
+        {
+          "full": "¿Te caíste en el partido del sábado?",
+          "blanked": "¿____ en el partido del sábado?",
+          "subject": "tú",
+          "english": "Did you fall during Saturday's game?"
+        },
+        {
+          "full": "Mi tío se cayó de la escalera mientras pintaba",
+          "blanked": "Mi tío ____ de la escalera mientras pintaba",
+          "subject": "él",
+          "english": "My uncle fell off the ladder while he was painting."
+        },
+        {
+          "full": "Nos caímos en la calle por el hielo",
+          "blanked": "____ en la calle por el hielo",
+          "subject": "nosotros",
+          "english": "We fell in the street because of the ice."
+        },
+        {
+          "full": "Los turistas se cayeron al bajar del camión",
+          "blanked": "Los turistas ____ al bajar del camión",
+          "subject": "ellos",
+          "english": "The tourists fell while getting off the bus."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me caía mucho cuando aprendía a patinar",
+          "blanked": "De niña, ____ mucho cuando aprendía a patinar",
+          "subject": "yo",
+          "english": "When I was a girl, I used to fall a lot while learning to skate."
+        },
+        {
+          "full": "De chicos, ¿se caían jugando en el parque?",
+          "blanked": "De chicos, ¿____ jugando en el parque?",
+          "subject": "Uds.",
+          "english": "When you all were kids, did you used to fall while playing in the park?"
+        },
+        {
+          "full": "Mi hermana se caía de la cama cuando era bebé",
+          "blanked": "Mi hermana ____ de la cama cuando era bebé",
+          "subject": "ella",
+          "english": "My sister used to fall out of bed when she was a baby."
+        },
+        {
+          "full": "Nos caíamos de risa con las historias de mi abuelo",
+          "blanked": "____ de risa con las historias de mi abuelo",
+          "subject": "nosotros",
+          "english": "We used to crack up at my grandfather's stories."
+        },
+        {
+          "full": "Mis primos se caían en esa cancha cada rato",
+          "blanked": "Mis primos ____ en esa cancha cada rato",
+          "subject": "ellos",
+          "english": "My cousins used to fall on that court all the time."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me caeré temprano porque entro a trabajar a las seis",
+          "blanked": "Mañana ____ temprano porque entro a trabajar a las seis",
+          "subject": "yo",
+          "english": "I'll go to bed early tomorrow because I start work at six."
+        },
+        {
+          "full": "¿Te caerás de la bici si vas tan rápido?",
+          "blanked": "¿____ de la bici si vas tan rápido?",
+          "subject": "tú",
+          "english": "Will you fall off the bike if you go that fast?"
+        },
+        {
+          "full": "El señor se caerá si no le ayudan a cruzar",
+          "blanked": "El señor ____ si no le ayudan a cruzar",
+          "subject": "él",
+          "english": "The man will fall if they don't help him cross."
+        },
+        {
+          "full": "Nos caeremos de sueño si no dormimos bien hoy",
+          "blanked": "____ de sueño si no dormimos bien hoy",
+          "subject": "nosotros",
+          "english": "We'll be exhausted if we don't sleep well tonight."
+        },
+        {
+          "full": "Ustedes se caerán bien cuando convivan más",
+          "blanked": "Ustedes ____ bien cuando convivan más",
+          "subject": "Uds.",
+          "english": "You all will get along once you spend more time together."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me caería si caminara con esos zapatos",
+          "blanked": "Yo ____ si caminara con esos zapatos",
+          "subject": "yo",
+          "english": "I'd fall if I walked in those shoes."
+        },
+        {
+          "full": "¿Te caerías al agua si te acercaras más?",
+          "blanked": "¿____ al agua si te acercaras más?",
+          "subject": "tú",
+          "english": "Would you fall into the water if you got any closer?"
+        },
+        {
+          "full": "Mi papá se caería de la silla si se quedara dormido sentado",
+          "blanked": "Mi papá ____ de la silla si se quedara dormido sentado",
+          "subject": "él",
+          "english": "My dad would fall out of the chair if he fell asleep sitting up."
+        },
+        {
+          "full": "Nos caeríamos de risa si viéramos esa película juntos",
+          "blanked": "____ de risa si viéramos esa película juntos",
+          "subject": "nosotros",
+          "english": "We'd crack up if we watched that movie together."
+        },
+        {
+          "full": "Ustedes se caerían bien si tuvieran oportunidad de platicar",
+          "blanked": "Ustedes ____ bien si tuvieran oportunidad de platicar",
+          "subject": "Uds.",
+          "english": "You all would get along if you had a chance to talk."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Me preocupa que me caiga otra vez en la escalera",
+          "blanked": "Me preocupa que ____ otra vez en la escalera",
+          "subject": "yo",
+          "english": "I'm worried that I'll fall on the stairs again."
+        },
+        {
+          "full": "Espero que no te caigas en el camino",
+          "blanked": "Espero que no ____ en el camino",
+          "subject": "tú",
+          "english": "I hope you don't fall along the way."
+        },
+        {
+          "full": "El doctor insiste en que se caiga con cuidado para probar la pierna",
+          "blanked": "El doctor insiste en que ____ con cuidado para probar la pierna",
+          "subject": "él",
+          "english": "The doctor insists that he fall carefully to test his leg."
+        },
+        {
+          "full": "Es mejor que nos caigamos sobre el pasto y no en el cemento",
+          "blanked": "Es mejor que ____ sobre el pasto y no en el cemento",
+          "subject": "nosotros",
+          "english": "It's better for us to fall on the grass and not on the concrete."
+        },
+        {
+          "full": "Les pido que no se caigan al bajar del camión",
+          "blanked": "Les pido que no ____ al bajar del camión",
+          "subject": "Uds.",
+          "english": "I'm asking you all not to fall while getting off the bus."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá temía que me cayera en la calle",
+          "blanked": "Mi mamá temía que ____ en la calle",
+          "subject": "yo",
+          "english": "My mom was afraid I'd fall in the street."
+        },
+        {
+          "full": "Te dije que te cayeras sobre la colchoneta",
+          "blanked": "Te dije que ____ sobre la colchoneta",
+          "subject": "tú",
+          "english": "I told you to fall onto the mat."
+        },
+        {
+          "full": "Mi abuelo quería que se cayera en el sillón para descansar",
+          "blanked": "Mi abuelo quería que ____ en el sillón para descansar",
+          "subject": "él",
+          "english": "My grandfather wanted him to lie down in the armchair to rest."
+        },
+        {
+          "full": "Si nos cayéramos de la lancha, nos mojaríamos todos",
+          "blanked": "Si ____ de la lancha, nos mojaríamos todos",
+          "subject": "nosotros",
+          "english": "If we fell out of the boat, we'd all get wet."
+        },
+        {
+          "full": "La maestra pidió que ustedes no se cayeran en el patio",
+          "blanked": "La maestra pidió que ustedes no ____ en el patio",
+          "subject": "Uds.",
+          "english": "The teacher asked you all not to fall in the yard."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "cayéndome",
+    "tú": "cayéndote",
+    "él": "cayéndose",
+    "nosotros": "cayéndonos",
+    "Uds.": "cayéndose"
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "infinitive": "desgañitarse",
+  "english": [
+    "to strain one's voice",
+    "to shout oneself hoarse"
+  ],
+  "conjugations": {
+    "gerund": "desgañitando",
+    "participle": "desgañitado",
+    "indicative": {
+      "present": {
+        "yo": "me desgañito",
+        "tú": "te desgañitas",
+        "él": "se desgañita",
+        "nosotros": "nos desgañitamos",
+        "Uds.": "se desgañitan"
+      },
+      "preterite": {
+        "yo": "me desgañité",
+        "tú": "te desgañitaste",
+        "él": "se desgañitó",
+        "nosotros": "nos desgañitamos",
+        "Uds.": "se desgañitaron"
+      },
+      "imperfect": {
+        "yo": "me desgañitaba",
+        "tú": "te desgañitabas",
+        "él": "se desgañitaba",
+        "nosotros": "nos desgañitábamos",
+        "Uds.": "se desgañitaban"
+      },
+      "future": {
+        "yo": "me desgañitaré",
+        "tú": "te desgañitarás",
+        "él": "se desgañitará",
+        "nosotros": "nos desgañitaremos",
+        "Uds.": "se desgañitarán"
+      },
+      "conditional": {
+        "yo": "me desgañitaría",
+        "tú": "te desgañitarías",
+        "él": "se desgañitaría",
+        "nosotros": "nos desgañitaríamos",
+        "Uds.": "se desgañitarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desgañite",
+        "tú": "te desgañites",
+        "él": "se desgañite",
+        "nosotros": "nos desgañitemos",
+        "Uds.": "se desgañiten"
+      },
+      "imperfect": {
+        "yo": "me desgañitara",
+        "tú": "te desgañitaras",
+        "él": "se desgañitara",
+        "nosotros": "nos desgañitáramos",
+        "Uds.": "se desgañitaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy desgañitándome para que me escuchen desde el fondo",
+        "blanked": "Estoy ____ para que me escuchen desde el fondo",
+        "subject": "yo",
+        "english": "I'm shouting myself hoarse so they can hear me from the back."
+      },
+      {
+        "full": "Te pasaste la tarde desgañitándote en el estadio",
+        "blanked": "Te pasaste la tarde ____ en el estadio",
+        "subject": "tú",
+        "english": "You spent the afternoon shouting yourself hoarse at the stadium."
+      },
+      {
+        "full": "Mi hermano está desgañitándose para animar al equipo",
+        "blanked": "Mi hermano está ____ para animar al equipo",
+        "subject": "él",
+        "english": "My brother is shouting himself hoarse to cheer on the team."
+      },
+      {
+        "full": "Nos quedamos desgañitándonos en el concierto",
+        "blanked": "Nos quedamos ____ en el concierto",
+        "subject": "nosotros",
+        "english": "We ended up shouting ourselves hoarse at the concert."
+      },
+      {
+        "full": "Ustedes llevan horas desgañitándose para vender sus productos",
+        "blanked": "Ustedes llevan horas ____ para vender sus productos",
+        "subject": "Uds.",
+        "english": "You all have been shouting yourselves hoarse for hours to sell your products."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he desgañitado tratando de llamar al plomero",
+        "blanked": "Me he ____ tratando de llamar al plomero",
+        "subject": "yo",
+        "english": "I've strained my voice trying to call the plumber."
+      },
+      {
+        "full": "¿Te has desgañitado en los partidos de tu hijo?",
+        "blanked": "¿Te has ____ en los partidos de tu hijo?",
+        "subject": "tú",
+        "english": "Have you shouted yourself hoarse at your son's games?"
+      },
+      {
+        "full": "Mi papá se ha desgañitado discutiendo con el vecino",
+        "blanked": "Mi papá se ha ____ discutiendo con el vecino",
+        "subject": "él",
+        "english": "My dad has strained his voice arguing with the neighbor."
+      },
+      {
+        "full": "Nos hemos desgañitado para que nos hagan caso",
+        "blanked": "Nos hemos ____ para que nos hagan caso",
+        "subject": "nosotros",
+        "english": "We've shouted ourselves hoarse to get them to listen to us."
+      },
+      {
+        "full": "Los locutores se han desgañitado durante la transmisión",
+        "blanked": "Los locutores se han ____ durante la transmisión",
+        "subject": "ellos",
+        "english": "The announcers have strained their voices during the broadcast."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me desgañito cada domingo en la tribuna",
+          "blanked": "____ cada domingo en la tribuna",
+          "subject": "yo",
+          "english": "I shout myself hoarse in the stands every Sunday."
+        },
+        {
+          "full": "¿Te desgañitas cuando canta tu banda favorita?",
+          "blanked": "¿____ cuando canta tu banda favorita?",
+          "subject": "tú",
+          "english": "Do you shout yourself hoarse when your favorite band plays?"
+        },
+        {
+          "full": "Mi tía se desgañita para que la oigan sus nietos",
+          "blanked": "Mi tía ____ para que la oigan sus nietos",
+          "subject": "ella",
+          "english": "My aunt raises her voice so her grandchildren can hear her."
+        },
+        {
+          "full": "Nos desgañitamos para animar a los jugadores",
+          "blanked": "____ para animar a los jugadores",
+          "subject": "nosotros",
+          "english": "We shout ourselves hoarse cheering on the players."
+        },
+        {
+          "full": "Ustedes se desgañitan en cada partido de la selección",
+          "blanked": "Ustedes ____ en cada partido de la selección",
+          "subject": "Uds.",
+          "english": "You all shout yourselves hoarse at every national team game."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me desgañité en el concierto de la plaza",
+          "blanked": "Ayer ____ en el concierto de la plaza",
+          "subject": "yo",
+          "english": "I shouted myself hoarse at the concert in the plaza yesterday."
+        },
+        {
+          "full": "¿Te desgañitaste para pedir ayuda?",
+          "blanked": "¿____ para pedir ayuda?",
+          "subject": "tú",
+          "english": "Did you shout yourself hoarse calling for help?"
+        },
+        {
+          "full": "Mi hermana se desgañitó durante todo el partido",
+          "blanked": "Mi hermana ____ durante todo el partido",
+          "subject": "ella",
+          "english": "My sister shouted herself hoarse throughout the whole game."
+        },
+        {
+          "full": "Nos desgañitamos desde la porra hasta el último minuto",
+          "blanked": "____ desde la porra hasta el último minuto",
+          "subject": "nosotros",
+          "english": "We shouted ourselves hoarse from the supporters' section until the final minute."
+        },
+        {
+          "full": "Los vendedores se desgañitaron en el tianguis",
+          "blanked": "Los vendedores ____ en el tianguis",
+          "subject": "ellos",
+          "english": "The vendors shouted themselves hoarse at the street market."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me desgañitaba jugando futbol en la calle",
+          "blanked": "De niño, ____ jugando futbol en la calle",
+          "subject": "yo",
+          "english": "As a kid, I used to shout myself hoarse playing soccer in the street."
+        },
+        {
+          "full": "Antes te desgañitabas para que te escucharan en la casa",
+          "blanked": "Antes ____ para que te escucharan en la casa",
+          "subject": "tú",
+          "english": "You used to raise your voice so people at home would hear you."
+        },
+        {
+          "full": "Mi abuelo se desgañitaba contando sus historias en las reuniones",
+          "blanked": "Mi abuelo ____ contando sus historias en las reuniones",
+          "subject": "él",
+          "english": "My grandfather would strain his voice telling his stories at family gatherings."
+        },
+        {
+          "full": "Nos desgañitábamos cantando en los camiones de la caravana",
+          "blanked": "____ cantando en los camiones de la caravana",
+          "subject": "nosotros",
+          "english": "We used to shout ourselves hoarse singing on the caravan trucks."
+        },
+        {
+          "full": "Los niños se desgañitaban en el recreo",
+          "blanked": "Los niños ____ en el recreo",
+          "subject": "ellos",
+          "english": "The kids used to shout themselves hoarse during recess."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me desgañitaré apoyando a mi equipo",
+          "blanked": "Mañana ____ apoyando a mi equipo",
+          "subject": "yo",
+          "english": "I'll shout myself hoarse cheering on my team tomorrow."
+        },
+        {
+          "full": "¿Te desgañitarás en la marcha?",
+          "blanked": "¿____ en la marcha?",
+          "subject": "tú",
+          "english": "Will you shout yourself hoarse at the march?"
+        },
+        {
+          "full": "La porra se desgañitará en la final",
+          "blanked": "La porra ____ en la final",
+          "subject": "ella",
+          "english": "The supporters' group will shout itself hoarse in the final."
+        },
+        {
+          "full": "Nos desgañitaremos para que el árbitro nos escuche",
+          "blanked": "____ para que el árbitro nos escuche",
+          "subject": "nosotros",
+          "english": "We'll shout ourselves hoarse so the referee hears us."
+        },
+        {
+          "full": "Ustedes se desgañitarán si el equipo mete gol",
+          "blanked": "Ustedes ____ si el equipo mete gol",
+          "subject": "Uds.",
+          "english": "You all will shout yourselves hoarse if the team scores."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me desgañitaría si supiera que alguien me oye",
+          "blanked": "____ si supiera que alguien me oye",
+          "subject": "yo",
+          "english": "I'd shout myself hoarse if I knew someone could hear me."
+        },
+        {
+          "full": "¿Te desgañitarías por una causa así?",
+          "blanked": "¿____ por una causa así?",
+          "subject": "tú",
+          "english": "Would you shout yourself hoarse for a cause like that?"
+        },
+        {
+          "full": "Mi mamá se desgañitaría para defender a sus hijos",
+          "blanked": "Mi mamá ____ para defender a sus hijos",
+          "subject": "ella",
+          "english": "My mom would raise her voice to defend her children."
+        },
+        {
+          "full": "Nos desgañitaríamos en la protesta si hiciera falta",
+          "blanked": "____ en la protesta si hiciera falta",
+          "subject": "nosotros",
+          "english": "We would shout ourselves hoarse at the protest if necessary."
+        },
+        {
+          "full": "Los aficionados se desgañitarían con otro gol",
+          "blanked": "Los aficionados ____ con otro gol",
+          "subject": "ellos",
+          "english": "The fans would shout themselves hoarse if there were another goal."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que no te desgañites en la reunión",
+          "blanked": "Espero que no ____ en la reunión",
+          "subject": "tú",
+          "english": "I hope you don't strain your voice at the meeting."
+        },
+        {
+          "full": "Es mejor que nos desgañitemos desde aquí",
+          "blanked": "Es mejor que ____ desde aquí",
+          "subject": "nosotros",
+          "english": "It's better for us to shout from here."
+        },
+        {
+          "full": "Mi jefe quiere que me desgañite para explicar el anuncio",
+          "blanked": "Mi jefe quiere que ____ para explicar el anuncio",
+          "subject": "yo",
+          "english": "My boss wants me to raise my voice to explain the announcement."
+        },
+        {
+          "full": "Mi hermano prefiere que ella no se desgañite",
+          "blanked": "Mi hermano prefiere que ella no ____",
+          "subject": "ella",
+          "english": "My brother would rather she not strain her voice."
+        },
+        {
+          "full": "Les pedimos que se desgañiten para que los oigan",
+          "blanked": "Les pedimos que ____ para que los oigan",
+          "subject": "Uds.",
+          "english": "We asked you all to shout so they could hear you."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me desgañitara menos",
+          "blanked": "Mi mamá quería que ____ menos",
+          "subject": "yo",
+          "english": "My mom wanted me to strain my voice less."
+        },
+        {
+          "full": "Si te desgañitaras menos, no acabarías ronco",
+          "blanked": "Si ____ menos, no acabarías ronco",
+          "subject": "tú",
+          "english": "If you shouted yourself hoarse less, you wouldn't end up hoarse."
+        },
+        {
+          "full": "El doctor recomendó que se desgañitara lo menos posible",
+          "blanked": "El doctor recomendó que ____ lo menos posible",
+          "subject": "él",
+          "english": "The doctor recommended that he strain his voice as little as possible."
+        },
+        {
+          "full": "Nos pidieron que nos desgañitáramos para animar al equipo",
+          "blanked": "Nos pidieron que ____ para animar al equipo",
+          "subject": "nosotros",
+          "english": "They asked us to shout ourselves hoarse to cheer on the team."
+        },
+        {
+          "full": "La directora quería que ustedes se desgañitaran menos durante el ensayo",
+          "blanked": "La directora quería que ustedes ____ menos durante el ensayo",
+          "subject": "Uds.",
+          "english": "The principal wanted you all to strain your voices less during rehearsal."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desgañitándome",
+    "tú": "desgañitándote",
+    "él": "desgañitándose",
+    "nosotros": "desgañitándonos",
+    "Uds.": "desgañitándose"
+  }
+}

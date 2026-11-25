@@ -1,0 +1,359 @@
+{
+  "infinitive": "observar",
+  "english": [
+    "to observe",
+    "to watch",
+    "to notice"
+  ],
+  "conjugations": {
+    "gerund": "observando",
+    "participle": "observado",
+    "indicative": {
+      "present": {
+        "yo": "observo",
+        "tú": "observas",
+        "él": "observa",
+        "nosotros": "observamos",
+        "Uds.": "observan"
+      },
+      "preterite": {
+        "yo": "observé",
+        "tú": "observaste",
+        "él": "observó",
+        "nosotros": "observamos",
+        "Uds.": "observaron"
+      },
+      "imperfect": {
+        "yo": "observaba",
+        "tú": "observabas",
+        "él": "observaba",
+        "nosotros": "observábamos",
+        "Uds.": "observaban"
+      },
+      "future": {
+        "yo": "observaré",
+        "tú": "observarás",
+        "él": "observará",
+        "nosotros": "observaremos",
+        "Uds.": "observarán"
+      },
+      "conditional": {
+        "yo": "observaría",
+        "tú": "observarías",
+        "él": "observaría",
+        "nosotros": "observaríamos",
+        "Uds.": "observarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "observe",
+        "tú": "observes",
+        "él": "observe",
+        "nosotros": "observemos",
+        "Uds.": "observen"
+      },
+      "imperfect": {
+        "yo": "observara",
+        "tú": "observaras",
+        "él": "observara",
+        "nosotros": "observáramos",
+        "Uds.": "observaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy observando las aves en el parque",
+        "blanked": "Estoy ____ las aves en el parque",
+        "subject": "yo",
+        "english": "I'm watching the birds in the park."
+      },
+      {
+        "full": "¿Estás observando cómo prepara la salsa?",
+        "blanked": "¿Estás ____ cómo prepara la salsa?",
+        "subject": "tú",
+        "english": "Are you watching how she makes the salsa?"
+      },
+      {
+        "full": "Estamos observando las estrellas desde la azotea",
+        "blanked": "Estamos ____ las estrellas desde la azotea",
+        "subject": "nosotros",
+        "english": "We're observing the stars from the rooftop."
+      },
+      {
+        "full": "La doctora está observando la reacción del paciente",
+        "blanked": "La doctora está ____ la reacción del paciente",
+        "subject": "ella",
+        "english": "The doctor is observing the patient's reaction."
+      },
+      {
+        "full": "Los vecinos siguen observando la obra desde la banqueta",
+        "blanked": "Los vecinos siguen ____ la obra desde la banqueta",
+        "subject": "ellos",
+        "english": "The neighbors are still watching the construction from the sidewalk."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He observado cambios en su manera de hablar",
+        "blanked": "He ____ cambios en su manera de hablar",
+        "subject": "yo",
+        "english": "I've noticed changes in the way he speaks."
+      },
+      {
+        "full": "¿Has observado que ya no pasa el camión por aquí?",
+        "blanked": "¿Has ____ que ya no pasa el camión por aquí?",
+        "subject": "tú",
+        "english": "Have you noticed that the bus doesn't come by here anymore?"
+      },
+      {
+        "full": "Hemos observado varias especies de mariposas en el jardín",
+        "blanked": "Hemos ____ varias especies de mariposas en el jardín",
+        "subject": "nosotros",
+        "english": "We've observed several species of butterflies in the garden."
+      },
+      {
+        "full": "La maestra ha observado un avance en el grupo",
+        "blanked": "La maestra ha ____ un avance en el grupo",
+        "subject": "ella",
+        "english": "The teacher has noticed progress in the class."
+      },
+      {
+        "full": "Ustedes habían observado el problema desde el principio",
+        "blanked": "Ustedes habían ____ el problema desde el principio",
+        "subject": "Uds.",
+        "english": "You all had noticed the problem from the start."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Observo que la calle está más tranquila por las mañanas",
+          "blanked": "____ que la calle está más tranquila por las mañanas",
+          "subject": "yo",
+          "english": "I notice that the street is quieter in the mornings."
+        },
+        {
+          "full": "¿Observas las nubes antes de salir de viaje?",
+          "blanked": "¿____ las nubes antes de salir de viaje?",
+          "subject": "tú",
+          "english": "Do you watch the clouds before leaving on a trip?"
+        },
+        {
+          "full": "Mi hermano observa los partidos desde la sala",
+          "blanked": "Mi hermano ____ los partidos desde la sala",
+          "subject": "él",
+          "english": "My brother watches the games from the living room."
+        },
+        {
+          "full": "Observamos el comportamiento de las abejas en el jardín",
+          "blanked": "____ el comportamiento de las abejas en el jardín",
+          "subject": "nosotros",
+          "english": "We observe the bees' behavior in the garden."
+        },
+        {
+          "full": "¿Ustedes observan las indicaciones antes de llenar el formato?",
+          "blanked": "¿Ustedes ____ las indicaciones antes de llenar el formato?",
+          "subject": "Uds.",
+          "english": "Do you all read the instructions before filling out the form?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer observé una fila larguísima afuera del banco",
+          "blanked": "Ayer ____ una fila larguísima afuera del banco",
+          "subject": "yo",
+          "english": "Yesterday I noticed a really long line outside the bank."
+        },
+        {
+          "full": "¿Observaste el eclipse desde tu casa?",
+          "blanked": "¿____ el eclipse desde tu casa?",
+          "subject": "tú",
+          "english": "Did you watch the eclipse from your house?"
+        },
+        {
+          "full": "El guardia observó a un hombre cerca de la entrada",
+          "blanked": "El guardia ____ a un hombre cerca de la entrada",
+          "subject": "él",
+          "english": "The guard noticed a man near the entrance."
+        },
+        {
+          "full": "Observamos varias aves durante la caminata",
+          "blanked": "____ varias aves durante la caminata",
+          "subject": "nosotros",
+          "english": "We observed several birds during the hike."
+        },
+        {
+          "full": "Los técnicos observaron una falla en el sistema",
+          "blanked": "Los técnicos ____ una falla en el sistema",
+          "subject": "ellos",
+          "english": "The technicians noticed a malfunction in the system."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, observaba los trenes desde el puente",
+          "blanked": "De niña, ____ los trenes desde el puente",
+          "subject": "yo",
+          "english": "As a girl, I used to watch the trains from the bridge."
+        },
+        {
+          "full": "Antes observabas todo con mucha atención",
+          "blanked": "Antes ____ todo con mucha atención",
+          "subject": "tú",
+          "english": "You used to observe everything very carefully."
+        },
+        {
+          "full": "Mi abuelo observaba las estrellas cada noche",
+          "blanked": "Mi abuelo ____ las estrellas cada noche",
+          "subject": "él",
+          "english": "My grandfather used to watch the stars every night."
+        },
+        {
+          "full": "Observábamos el río mientras esperábamos el autobús",
+          "blanked": "____ el río mientras esperábamos el autobús",
+          "subject": "nosotros",
+          "english": "We used to watch the river while we waited for the bus."
+        },
+        {
+          "full": "Los niños observaban a las mariposas en el patio",
+          "blanked": "Los niños ____ a las mariposas en el patio",
+          "subject": "ellos",
+          "english": "The kids watched the butterflies in the yard."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana observaré las aves en la reserva",
+          "blanked": "Mañana ____ las aves en la reserva",
+          "subject": "yo",
+          "english": "Tomorrow I'll observe the birds at the preserve."
+        },
+        {
+          "full": "¿Observarás cómo cambia el color del cielo al atardecer?",
+          "blanked": "¿____ cómo cambia el color del cielo al atardecer?",
+          "subject": "tú",
+          "english": "Will you watch how the color of the sky changes at sunset?"
+        },
+        {
+          "full": "La especialista observará los resultados con cuidado",
+          "blanked": "La especialista ____ los resultados con cuidado",
+          "subject": "ella",
+          "english": "The specialist will examine the results carefully."
+        },
+        {
+          "full": "Observaremos el desfile desde el balcón",
+          "blanked": "____ el desfile desde el balcón",
+          "subject": "nosotros",
+          "english": "We'll watch the parade from the balcony."
+        },
+        {
+          "full": "Los estudiantes observarán las muestras en el laboratorio",
+          "blanked": "Los estudiantes ____ las muestras en el laboratorio",
+          "subject": "ellos",
+          "english": "The students will observe the samples in the lab."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Observaría mejor las estrellas si no hubiera tantas luces",
+          "blanked": "____ mejor las estrellas si no hubiera tantas luces",
+          "subject": "yo",
+          "english": "I'd see the stars better if there weren't so many lights."
+        },
+        {
+          "full": "¿Observarías a los niños mientras voy por las tortillas?",
+          "blanked": "¿____ a los niños mientras voy por las tortillas?",
+          "subject": "tú",
+          "english": "Would you keep an eye on the kids while I go get tortillas?"
+        },
+        {
+          "full": "Mi papá observaría el partido con nosotros si llegara temprano",
+          "blanked": "Mi papá ____ el partido con nosotros si llegara temprano",
+          "subject": "él",
+          "english": "My dad would watch the game with us if he got here early."
+        },
+        {
+          "full": "Observaríamos el fenómeno desde un lugar más seguro",
+          "blanked": "____ el fenómeno desde un lugar más seguro",
+          "subject": "nosotros",
+          "english": "We would observe the phenomenon from a safer place."
+        },
+        {
+          "full": "Los investigadores observarían a las ballenas desde el barco",
+          "blanked": "Los investigadores ____ a las ballenas desde el barco",
+          "subject": "ellos",
+          "english": "The researchers would observe the whales from the boat."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que observes bien las señales en la carretera",
+          "blanked": "Espero que ____ bien las señales en la carretera",
+          "subject": "tú",
+          "english": "I hope you watch the road signs carefully."
+        },
+        {
+          "full": "Es importante que observemos el cielo antes de salir",
+          "blanked": "Es importante que ____ el cielo antes de salir",
+          "subject": "nosotros",
+          "english": "It's important that we observe the sky before heading out."
+        },
+        {
+          "full": "La doctora quiere que observe la herida otra vez",
+          "blanked": "La doctora quiere que ____ la herida otra vez",
+          "subject": "yo",
+          "english": "The doctor wants me to examine the wound again."
+        },
+        {
+          "full": "Mi mamá prefiere que su hijo observe las reglas del edificio",
+          "blanked": "Mi mamá prefiere que su hijo ____ las reglas del edificio",
+          "subject": "él",
+          "english": "My mom prefers that her son follow the building rules."
+        },
+        {
+          "full": "Les pido que observen el silencio durante la presentación",
+          "blanked": "Les pido que ____ el silencio durante la presentación",
+          "subject": "Uds.",
+          "english": "I'm asking you all to keep quiet during the presentation."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi maestro quería que observara el experimento con atención",
+          "blanked": "Mi maestro quería que ____ el experimento con atención",
+          "subject": "yo",
+          "english": "My teacher wanted me to observe the experiment carefully."
+        },
+        {
+          "full": "Si observaras con calma, notarías el detalle",
+          "blanked": "Si ____ con calma, notarías el detalle",
+          "subject": "tú",
+          "english": "If you observed carefully, you'd notice the detail."
+        },
+        {
+          "full": "La bióloga esperaba que él observara las tortugas desde lejos",
+          "blanked": "La bióloga esperaba que él ____ las tortugas desde lejos",
+          "subject": "él",
+          "english": "The biologist hoped he would observe the turtles from a distance."
+        },
+        {
+          "full": "Nos recomendaron que observáramos el cielo durante la lluvia",
+          "blanked": "Nos recomendaron que ____ el cielo durante la lluvia",
+          "subject": "nosotros",
+          "english": "They recommended that we observe the sky during the rain."
+        },
+        {
+          "full": "El guía pidió que ustedes observaran las pinturas en silencio",
+          "blanked": "El guía pidió que ustedes ____ las pinturas en silencio",
+          "subject": "Uds.",
+          "english": "The guide asked you all to look at the paintings quietly."
+        }
+      ]
+    }
+  }
+}

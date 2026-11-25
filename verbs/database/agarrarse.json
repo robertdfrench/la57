@@ -1,0 +1,368 @@
+{
+  "infinitive": "agarrarse",
+  "english": [
+    "to grab onto",
+    "to hold on",
+    "to get a grip",
+    "to get caught (on/in)"
+  ],
+  "conjugations": {
+    "gerund": "agarrando",
+    "participle": "agarrado",
+    "indicative": {
+      "present": {
+        "yo": "me agarro",
+        "tú": "te agarras",
+        "él": "se agarra",
+        "nosotros": "nos agarramos",
+        "Uds.": "se agarran"
+      },
+      "preterite": {
+        "yo": "me agarré",
+        "tú": "te agarraste",
+        "él": "se agarró",
+        "nosotros": "nos agarramos",
+        "Uds.": "se agarraron"
+      },
+      "imperfect": {
+        "yo": "me agarraba",
+        "tú": "te agarrabas",
+        "él": "se agarraba",
+        "nosotros": "nos agarrábamos",
+        "Uds.": "se agarraban"
+      },
+      "future": {
+        "yo": "me agarraré",
+        "tú": "te agarrarás",
+        "él": "se agarrará",
+        "nosotros": "nos agarraremos",
+        "Uds.": "se agarrarán"
+      },
+      "conditional": {
+        "yo": "me agarraría",
+        "tú": "te agarrarías",
+        "él": "se agarraría",
+        "nosotros": "nos agarraríamos",
+        "Uds.": "se agarrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me agarre",
+        "tú": "te agarres",
+        "él": "se agarre",
+        "nosotros": "nos agarremos",
+        "Uds.": "se agarren"
+      },
+      "imperfect": {
+        "yo": "me agarrara",
+        "tú": "te agarraras",
+        "él": "se agarrara",
+        "nosotros": "nos agarráramos",
+        "Uds.": "se agarraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy agarrándome del tubo para no caerme",
+        "blanked": "Estoy ____ del tubo para no caerme",
+        "subject": "yo",
+        "english": "I'm holding onto the bar so I don't fall."
+      },
+      {
+        "full": "Estás agarrándote fuerte de la cuerda",
+        "blanked": "Estás ____ fuerte de la cuerda",
+        "subject": "tú",
+        "english": "You're holding tightly onto the rope."
+      },
+      {
+        "full": "Estamos agarrándonos de las manos para cruzar la calle",
+        "blanked": "Estamos ____ de las manos para cruzar la calle",
+        "subject": "nosotros",
+        "english": "We're holding hands to cross the street."
+      },
+      {
+        "full": "Mi hermano está agarrándose de la rama",
+        "blanked": "Mi hermano está ____ de la rama",
+        "subject": "él",
+        "english": "My brother is holding onto the branch."
+      },
+      {
+        "full": "Los niños están agarrándose del barandal en el camión",
+        "blanked": "Los niños están ____ del barandal en el camión",
+        "subject": "ellos",
+        "english": "The kids are holding onto the handrail on the bus."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he agarrado de la mochila para no resbalarme",
+        "blanked": "Me he ____ de la mochila para no resbalarme",
+        "subject": "yo",
+        "english": "I've grabbed onto the backpack so I don't slip."
+      },
+      {
+        "full": "Espero que ya te hayas agarrado de algo",
+        "blanked": "Espero que ya te hayas ____ de algo",
+        "subject": "tú",
+        "english": "I hope you've already grabbed onto something."
+      },
+      {
+        "full": "Nos hemos agarrado del pasamanos durante la bajada",
+        "blanked": "Nos hemos ____ del pasamanos durante la bajada",
+        "subject": "nosotros",
+        "english": "We've held onto the handrail on the way down."
+      },
+      {
+        "full": "Mi hermana se había agarrado de la puerta cuando frenó el camión",
+        "blanked": "Mi hermana se había ____ de la puerta cuando frenó el camión",
+        "subject": "ella",
+        "english": "My sister had grabbed onto the door when the bus braked."
+      },
+      {
+        "full": "¿Te has agarrado alguna vez de una liana?",
+        "blanked": "¿Te has ____ alguna vez de una liana?",
+        "subject": "tú",
+        "english": "Have you ever grabbed onto a vine?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me agarro del tubo cuando el camión frena",
+          "blanked": "Yo ____ del tubo cuando el camión frena",
+          "subject": "yo",
+          "english": "I grab onto the bar when the bus brakes."
+        },
+        {
+          "full": "Nos agarramos de la mesa para moverla",
+          "blanked": "____ de la mesa para moverla",
+          "subject": "nosotros",
+          "english": "We grab onto the table to move it."
+        },
+        {
+          "full": "¿Te agarras bien del pasamanos?",
+          "blanked": "¿____ bien del pasamanos?",
+          "subject": "tú",
+          "english": "Are you holding tightly onto the handrail?"
+        },
+        {
+          "full": "Mi papá se agarra de la escalera para subir al techo",
+          "blanked": "Mi papá ____ de la escalera para subir al techo",
+          "subject": "él",
+          "english": "My dad grabs onto the ladder to climb onto the roof."
+        },
+        {
+          "full": "¿Ustedes se agarran de la cuerda cuando suben?",
+          "blanked": "¿Ustedes ____ de la cuerda cuando suben?",
+          "subject": "Uds.",
+          "english": "Do you all hold onto the rope when you climb?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me agarré de la baranda para no caerme",
+          "blanked": "Ayer ____ de la baranda para no caerme",
+          "subject": "yo",
+          "english": "Yesterday I grabbed onto the railing so I wouldn't fall."
+        },
+        {
+          "full": "Ellos se agarraron de la rama cuando se resbaló el suelo",
+          "blanked": "Ellos ____ de la rama cuando se resbaló el suelo",
+          "subject": "ellos",
+          "english": "They grabbed onto the branch when the ground got slippery."
+        },
+        {
+          "full": "¿Te agarraste de mi brazo al bajar del camión?",
+          "blanked": "¿____ de mi brazo al bajar del camión?",
+          "subject": "tú",
+          "english": "Did you hold onto my arm when you got off the bus?"
+        },
+        {
+          "full": "Mi hermana se agarró de la puerta para no caerse",
+          "blanked": "Mi hermana ____ de la puerta para no caerse",
+          "subject": "ella",
+          "english": "My sister grabbed onto the door so she wouldn't fall."
+        },
+        {
+          "full": "Nos agarramos de la cuerda y cruzamos el arroyo",
+          "blanked": "____ de la cuerda y cruzamos el arroyo",
+          "subject": "nosotros",
+          "english": "We grabbed onto the rope and crossed the stream."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me agarraba del barandal al bajar las escaleras",
+          "blanked": "De niño, ____ del barandal al bajar las escaleras",
+          "subject": "yo",
+          "english": "As a kid, I used to hold onto the handrail when going downstairs."
+        },
+        {
+          "full": "Antes nos agarrábamos de la mesa para bailar",
+          "blanked": "Antes ____ de la mesa para bailar",
+          "subject": "nosotros",
+          "english": "We used to grab onto the table to dance."
+        },
+        {
+          "full": "De chico, ¿te agarrabas de la mano de tu mamá en el mercado?",
+          "blanked": "De chico, ¿____ de la mano de tu mamá en el mercado?",
+          "subject": "tú",
+          "english": "When you were little, did you hold your mom's hand at the market?"
+        },
+        {
+          "full": "Mi abuelo se agarraba del árbol para estirar la espalda",
+          "blanked": "Mi abuelo ____ del árbol para estirar la espalda",
+          "subject": "él",
+          "english": "My grandfather used to hold onto the tree to stretch his back."
+        },
+        {
+          "full": "Los niños se agarraban del asiento cuando el camión daba vueltas",
+          "blanked": "Los niños ____ del asiento cuando el camión daba vueltas",
+          "subject": "ellos",
+          "english": "The kids used to hold onto the seat when the bus turned."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me agarraré del pasamanos al bajar",
+          "blanked": "Mañana ____ del pasamanos al bajar",
+          "subject": "yo",
+          "english": "Tomorrow I'll hold onto the handrail when I go down."
+        },
+        {
+          "full": "Nos agarraremos de la cuerda para cruzar el río",
+          "blanked": "____ de la cuerda para cruzar el río",
+          "subject": "nosotros",
+          "english": "We'll hold onto the rope to cross the river."
+        },
+        {
+          "full": "¿Te agarrarás de mi brazo en la caminata?",
+          "blanked": "¿____ de mi brazo en la caminata?",
+          "subject": "tú",
+          "english": "Will you hold onto my arm on the hike?"
+        },
+        {
+          "full": "Mi hija se agarrará de la baranda para subir",
+          "blanked": "Mi hija ____ de la baranda para subir",
+          "subject": "ella",
+          "english": "My daughter will hold onto the railing to climb up."
+        },
+        {
+          "full": "Los pasajeros se agarrarán de los tubos si el camión va rápido",
+          "blanked": "Los pasajeros ____ de los tubos si el camión va rápido",
+          "subject": "ellos",
+          "english": "The passengers will hold onto the bars if the bus goes fast."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me agarraría de la cuerda si estuviera más cerca",
+          "blanked": "Yo ____ de la cuerda si estuviera más cerca",
+          "subject": "yo",
+          "english": "I'd grab onto the rope if it were closer."
+        },
+        {
+          "full": "Nos agarraríamos de la mesa si temblara otra vez",
+          "blanked": "____ de la mesa si temblara otra vez",
+          "subject": "nosotros",
+          "english": "We'd grab onto the table if it shook again."
+        },
+        {
+          "full": "¿Te agarrarías de mi mano si te diera miedo?",
+          "blanked": "¿____ de mi mano si te diera miedo?",
+          "subject": "tú",
+          "english": "Would you hold my hand if you got scared?"
+        },
+        {
+          "full": "Mi hermano se agarraría del barandal si estuviera flojo",
+          "blanked": "Mi hermano ____ del barandal si estuviera flojo",
+          "subject": "él",
+          "english": "My brother would hold onto the railing if it were loose."
+        },
+        {
+          "full": "Mis primas se agarrarían de la cuerda para bajar con cuidado",
+          "blanked": "Mis primas ____ de la cuerda para bajar con cuidado",
+          "subject": "ellas",
+          "english": "My cousins would hold onto the rope to climb down carefully."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te agarres bien del pasamanos",
+          "blanked": "Espero que ____ bien del pasamanos",
+          "subject": "tú",
+          "english": "I hope you hold tightly onto the handrail."
+        },
+        {
+          "full": "Es importante que nos agarremos de la cuerda",
+          "blanked": "Es importante que ____ de la cuerda",
+          "subject": "nosotros",
+          "english": "It's important that we hold onto the rope."
+        },
+        {
+          "full": "Mi mamá quiere que me agarre de su brazo",
+          "blanked": "Mi mamá quiere que ____ de su brazo",
+          "subject": "yo",
+          "english": "My mom wants me to hold onto her arm."
+        },
+        {
+          "full": "Mi tía prefiere que su hijo se agarre del barandal",
+          "blanked": "Mi tía prefiere que su hijo ____ del barandal",
+          "subject": "él",
+          "english": "My aunt prefers that her son hold onto the handrail."
+        },
+        {
+          "full": "Les recomiendo que se agarren de los tubos del camión",
+          "blanked": "Les recomiendo que ____ de los tubos del camión",
+          "subject": "Uds.",
+          "english": "I recommend that you all hold onto the bars on the bus."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que me agarrara de su mano",
+          "blanked": "Mi abuela quería que ____ de su mano",
+          "subject": "yo",
+          "english": "My grandmother wanted me to hold her hand."
+        },
+        {
+          "full": "Si nos agarráramos de la cuerda, cruzaríamos más fácil",
+          "blanked": "Si ____ de la cuerda, cruzaríamos más fácil",
+          "subject": "nosotros",
+          "english": "If we held onto the rope, we'd cross more easily."
+        },
+        {
+          "full": "Te traje una lámpara para que te agarraras de la baranda",
+          "blanked": "Te traje una lámpara para que ____ de la baranda",
+          "subject": "tú",
+          "english": "I brought you a flashlight so you could hold onto the railing."
+        },
+        {
+          "full": "Mi tía quería que su hijo se agarrara del pasamanos",
+          "blanked": "Mi tía quería que su hijo ____ del pasamanos",
+          "subject": "él",
+          "english": "My aunt wanted her son to hold onto the handrail."
+        },
+        {
+          "full": "Les pedimos que se agarraran de la cuerda antes de cruzar",
+          "blanked": "Les pedimos que ____ de la cuerda antes de cruzar",
+          "subject": "Uds.",
+          "english": "We asked you all to hold onto the rope before crossing."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "agarrándome",
+    "tú": "agarrándote",
+    "él": "agarrándose",
+    "nosotros": "agarrándonos",
+    "Uds.": "agarrándose"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "infinitive": "tratar",
+  "english": [
+    "to treat",
+    "to deal with",
+    "to try"
+  ],
+  "conjugations": {
+    "gerund": "tratando",
+    "participle": "tratado",
+    "indicative": {
+      "present": {
+        "yo": "trato",
+        "tú": "tratas",
+        "él": "trata",
+        "nosotros": "tratamos",
+        "Uds.": "tratan"
+      },
+      "preterite": {
+        "yo": "traté",
+        "tú": "trataste",
+        "él": "trató",
+        "nosotros": "tratamos",
+        "Uds.": "trataron"
+      },
+      "imperfect": {
+        "yo": "trataba",
+        "tú": "tratabas",
+        "él": "trataba",
+        "nosotros": "tratábamos",
+        "Uds.": "trataban"
+      },
+      "future": {
+        "yo": "trataré",
+        "tú": "tratarás",
+        "él": "tratará",
+        "nosotros": "trataremos",
+        "Uds.": "tratarán"
+      },
+      "conditional": {
+        "yo": "trataría",
+        "tú": "tratarías",
+        "él": "trataría",
+        "nosotros": "trataríamos",
+        "Uds.": "tratarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "trate",
+        "tú": "trates",
+        "él": "trate",
+        "nosotros": "tratemos",
+        "Uds.": "traten"
+      },
+      "imperfect": {
+        "yo": "tratara",
+        "tú": "trataras",
+        "él": "tratara",
+        "nosotros": "tratáramos",
+        "Uds.": "trataran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy tratando de arreglar la llave del baño",
+        "blanked": "Estoy ____ de arreglar la llave del baño",
+        "subject": "yo",
+        "english": "I'm trying to fix the bathroom faucet."
+      },
+      {
+        "full": "Mi hermana está tratando a todos con mucha paciencia",
+        "blanked": "Mi hermana está ____ a todos con mucha paciencia",
+        "subject": "ella",
+        "english": "My sister is treating everyone with a lot of patience."
+      },
+      {
+        "full": "Estamos tratando de llegar antes de que empiece el partido",
+        "blanked": "Estamos ____ de llegar antes de que empiece el partido",
+        "subject": "nosotros",
+        "english": "We're trying to arrive before the game starts."
+      },
+      {
+        "full": "¿Estás tratando el tema con tu jefe?",
+        "blanked": "¿Estás ____ el tema con tu jefe?",
+        "subject": "tú",
+        "english": "Are you dealing with the issue with your boss?"
+      },
+      {
+        "full": "Los doctores siguen tratando a los pacientes en la clínica",
+        "blanked": "Los doctores siguen ____ a los pacientes en la clínica",
+        "subject": "ellos",
+        "english": "The doctors are still treating patients at the clinic."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he tratado de hablar con la directora",
+        "blanked": "Ya he ____ de hablar con la directora",
+        "subject": "yo",
+        "english": "I've already tried to talk to the principal."
+      },
+      {
+        "full": "¿Has tratado esta salsa antes?",
+        "blanked": "¿Has ____ esta salsa antes?",
+        "subject": "tú",
+        "english": "Have you tried this salsa before?"
+      },
+      {
+        "full": "Hemos tratado el asunto con discreción",
+        "blanked": "Hemos ____ el asunto con discreción",
+        "subject": "nosotros",
+        "english": "We've handled the matter discreetly."
+      },
+      {
+        "full": "Los pacientes habían sido tratados en esa clínica",
+        "blanked": "Los pacientes habían sido ____ en esa clínica",
+        "subject": "ellos",
+        "english": "The patients had been treated at that clinic."
+      },
+      {
+        "full": "La propuesta fue tratada en la junta de ayer",
+        "blanked": "La propuesta fue ____ en la junta de ayer",
+        "subject": "ella",
+        "english": "The proposal was discussed at yesterday's meeting."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Trato de salir temprano para evitar el tráfico",
+          "blanked": "____ de salir temprano para evitar el tráfico",
+          "subject": "yo",
+          "english": "I try to leave early to avoid traffic."
+        },
+        {
+          "full": "Tú tratas muy bien a tus vecinos",
+          "blanked": "Tú ____ muy bien a tus vecinos",
+          "subject": "tú",
+          "english": "You treat your neighbors very well."
+        },
+        {
+          "full": "Mi doctor trata a muchos niños en esta clínica",
+          "blanked": "Mi doctor ____ a muchos niños en esta clínica",
+          "subject": "él",
+          "english": "My doctor treats many children at this clinic."
+        },
+        {
+          "full": "Tratamos de comprar todo en el mercado local",
+          "blanked": "____ de comprar todo en el mercado local",
+          "subject": "nosotros",
+          "english": "We try to buy everything at the local market."
+        },
+        {
+          "full": "¿Ustedes tratan este tema en la clase de historia?",
+          "blanked": "¿Ustedes ____ este tema en la clase de historia?",
+          "subject": "Uds.",
+          "english": "Do you all cover this topic in history class?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer traté de llamar a mi mamá varias veces",
+          "blanked": "Ayer ____ de llamar a mi mamá varias veces",
+          "subject": "yo",
+          "english": "I tried to call my mom several times yesterday."
+        },
+        {
+          "full": "¿Trataste bien al mesero en la taquería?",
+          "blanked": "¿____ bien al mesero en la taquería?",
+          "subject": "tú",
+          "english": "Did you treat the waiter at the taquería well?"
+        },
+        {
+          "full": "Mi hermana trató el tema con la maestra después de clase",
+          "blanked": "Mi hermana ____ el tema con la maestra después de clase",
+          "subject": "ella",
+          "english": "My sister discussed the issue with the teacher after class."
+        },
+        {
+          "full": "Tratamos de llegar a tiempo, pero había mucho tráfico",
+          "blanked": "____ de llegar a tiempo, pero había mucho tráfico",
+          "subject": "nosotros",
+          "english": "We tried to get there on time, but there was a lot of traffic."
+        },
+        {
+          "full": "Los médicos trataron a los heridos en el lugar del accidente",
+          "blanked": "Los médicos ____ a los heridos en el lugar del accidente",
+          "subject": "ellos",
+          "english": "The doctors treated the injured people at the accident scene."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, trataba de ayudar en la casa",
+          "blanked": "De niño, ____ de ayudar en la casa",
+          "subject": "yo",
+          "english": "As a kid, I used to try to help around the house."
+        },
+        {
+          "full": "Tú tratabas a todos con mucho respeto",
+          "blanked": "Tú ____ a todos con mucho respeto",
+          "subject": "tú",
+          "english": "You used to treat everyone with a lot of respect."
+        },
+        {
+          "full": "Mi abuelo trataba de caminar todos los días",
+          "blanked": "Mi abuelo ____ de caminar todos los días",
+          "subject": "él",
+          "english": "My grandfather used to try to walk every day."
+        },
+        {
+          "full": "Tratábamos de ahorrar para comprar un carro",
+          "blanked": "____ de ahorrar para comprar un carro",
+          "subject": "nosotros",
+          "english": "We used to try to save up to buy a car."
+        },
+        {
+          "full": "Ustedes trataban ese tema en cada reunión",
+          "blanked": "Ustedes ____ ese tema en cada reunión",
+          "subject": "Uds.",
+          "english": "You all used to discuss that topic at every meeting."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana trataré de llegar más temprano",
+          "blanked": "Mañana ____ de llegar más temprano",
+          "subject": "yo",
+          "english": "I'll try to arrive earlier tomorrow."
+        },
+        {
+          "full": "¿Tratarás de hablar con el encargado?",
+          "blanked": "¿____ de hablar con el encargado?",
+          "subject": "tú",
+          "english": "Will you try to talk to the manager?"
+        },
+        {
+          "full": "El doctor tratará a mi papá en el consultorio nuevo",
+          "blanked": "El doctor ____ a mi papá en el consultorio nuevo",
+          "subject": "él",
+          "english": "The doctor will treat my dad at the new office."
+        },
+        {
+          "full": "Trataremos de terminar el trabajo antes del viernes",
+          "blanked": "____ de terminar el trabajo antes del viernes",
+          "subject": "nosotros",
+          "english": "We'll try to finish the work before Friday."
+        },
+        {
+          "full": "Ustedes tratarán el tema con la directora mañana",
+          "blanked": "Ustedes ____ el tema con la directora mañana",
+          "subject": "Uds.",
+          "english": "You all will discuss the issue with the principal tomorrow."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo trataría de ir, pero tengo que trabajar",
+          "blanked": "Yo ____ de ir, pero tengo que trabajar",
+          "subject": "yo",
+          "english": "I'd try to go, but I have to work."
+        },
+        {
+          "full": "¿Tratarías a tu hermana con más paciencia?",
+          "blanked": "¿____ a tu hermana con más paciencia?",
+          "subject": "tú",
+          "english": "Would you treat your sister with more patience?"
+        },
+        {
+          "full": "Mi jefe trataría el problema si tuviera tiempo",
+          "blanked": "Mi jefe ____ el problema si tuviera tiempo",
+          "subject": "él",
+          "english": "My boss would address the problem if he had time."
+        },
+        {
+          "full": "Trataríamos de ir al partido si consiguiéramos boletos",
+          "blanked": "____ de ir al partido si consiguiéramos boletos",
+          "subject": "nosotros",
+          "english": "We'd try to go to the game if we could get tickets."
+        },
+        {
+          "full": "Ustedes tratarían mejor a los clientes con más personal",
+          "blanked": "Ustedes ____ mejor a los clientes con más personal",
+          "subject": "Uds.",
+          "english": "You all would treat customers better with more staff."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que trates a mi abuela con cariño",
+          "blanked": "Espero que ____ a mi abuela con cariño",
+          "subject": "tú",
+          "english": "I hope you treat my grandma with affection."
+        },
+        {
+          "full": "Es importante que tratemos de llegar temprano",
+          "blanked": "Es importante que ____ de llegar temprano",
+          "subject": "nosotros",
+          "english": "It's important that we try to arrive early."
+        },
+        {
+          "full": "Mi mamá quiere que trate de dormir más",
+          "blanked": "Mi mamá quiere que ____ de dormir más",
+          "subject": "yo",
+          "english": "My mom wants me to try to sleep more."
+        },
+        {
+          "full": "El doctor recomienda que él trate la infección pronto",
+          "blanked": "El doctor recomienda que él ____ la infección pronto",
+          "subject": "él",
+          "english": "The doctor recommends that he treat the infection soon."
+        },
+        {
+          "full": "La maestra pide que ustedes traten el tema con respeto",
+          "blanked": "La maestra pide que ustedes ____ el tema con respeto",
+          "subject": "Uds.",
+          "english": "The teacher asks you all to discuss the topic respectfully."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que tratara de manejar con cuidado",
+          "blanked": "Mi papá quería que ____ de manejar con cuidado",
+          "subject": "yo",
+          "english": "My dad wanted me to try to drive carefully."
+        },
+        {
+          "full": "Si trataras a la gente con respeto, tendrías menos problemas",
+          "blanked": "Si ____ a la gente con respeto, tendrías menos problemas",
+          "subject": "tú",
+          "english": "If you treated people with respect, you'd have fewer problems."
+        },
+        {
+          "full": "La doctora pidió que él tratara la herida con cuidado",
+          "blanked": "La doctora pidió que él ____ la herida con cuidado",
+          "subject": "él",
+          "english": "The doctor asked him to treat the wound carefully."
+        },
+        {
+          "full": "Queríamos que tratáramos el asunto en privado",
+          "blanked": "Queríamos que ____ el asunto en privado",
+          "subject": "nosotros",
+          "english": "We wanted us to handle the matter privately."
+        },
+        {
+          "full": "Les pedí que trataran de llegar antes de las ocho",
+          "blanked": "Les pedí que ____ de llegar antes de las ocho",
+          "subject": "Uds.",
+          "english": "I asked you all to try to arrive before eight."
+        }
+      ]
+    }
+  }
+}

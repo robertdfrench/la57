@@ -1,0 +1,358 @@
+{
+  "infinitive": "usar",
+  "english": [
+    "to use",
+    "to wear (clothing)"
+  ],
+  "conjugations": {
+    "gerund": "usando",
+    "participle": "usado",
+    "indicative": {
+      "present": {
+        "yo": "uso",
+        "tú": "usas",
+        "él": "usa",
+        "nosotros": "usamos",
+        "Uds.": "usan"
+      },
+      "preterite": {
+        "yo": "usé",
+        "tú": "usaste",
+        "él": "usó",
+        "nosotros": "usamos",
+        "Uds.": "usaron"
+      },
+      "imperfect": {
+        "yo": "usaba",
+        "tú": "usabas",
+        "él": "usaba",
+        "nosotros": "usábamos",
+        "Uds.": "usaban"
+      },
+      "future": {
+        "yo": "usaré",
+        "tú": "usarás",
+        "él": "usará",
+        "nosotros": "usaremos",
+        "Uds.": "usarán"
+      },
+      "conditional": {
+        "yo": "usaría",
+        "tú": "usarías",
+        "él": "usaría",
+        "nosotros": "usaríamos",
+        "Uds.": "usarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "use",
+        "tú": "uses",
+        "él": "use",
+        "nosotros": "usemos",
+        "Uds.": "usen"
+      },
+      "imperfect": {
+        "yo": "usara",
+        "tú": " usaras",
+        "él": "usara",
+        "nosotros": "usáramos",
+        "Uds.": "usaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy usando la computadora para hacer la tarea",
+        "blanked": "Estoy ____ la computadora para hacer la tarea",
+        "subject": "yo",
+        "english": "I'm using the computer to do my homework."
+      },
+      {
+        "full": "¿Estás usando la chamarra que te regalé?",
+        "blanked": "¿Estás ____ la chamarra que te regalé?",
+        "subject": "tú",
+        "english": "Are you wearing the jacket I gave you?"
+      },
+      {
+        "full": "Estamos usando el metro para llegar al centro",
+        "blanked": "Estamos ____ el metro para llegar al centro",
+        "subject": "nosotros",
+        "english": "We're taking the subway to get downtown."
+      },
+      {
+        "full": "Mi hermana está usando una aplicación para aprender inglés",
+        "blanked": "Mi hermana está ____ una aplicación para aprender inglés",
+        "subject": "ella",
+        "english": "My sister is using an app to learn English."
+      },
+      {
+        "full": "Los trabajadores siguen usando herramientas antiguas",
+        "blanked": "Los trabajadores siguen ____ herramientas antiguas",
+        "subject": "ellos",
+        "english": "The workers are still using old tools."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He usado esta receta muchas veces",
+        "blanked": "He ____ esta receta muchas veces",
+        "subject": "yo",
+        "english": "I've used this recipe many times."
+      },
+      {
+        "full": "¿Has usado la tarjeta para pagar?",
+        "blanked": "¿Has ____ la tarjeta para pagar?",
+        "subject": "tú",
+        "english": "Have you used the card to pay?"
+      },
+      {
+        "full": "Ya hemos usado todas las servilletas",
+        "blanked": "Ya hemos ____ todas las servilletas",
+        "subject": "nosotros",
+        "english": "We've already used all the napkins."
+      },
+      {
+        "full": "Los vecinos habían usado el salón antes de la reunión",
+        "blanked": "Los vecinos habían ____ el salón antes de la reunión",
+        "subject": "ellos",
+        "english": "The neighbors had used the room before the meeting."
+      },
+      {
+        "full": "¿Ustedes han usado esta herramienta antes?",
+        "blanked": "¿Ustedes han ____ esta herramienta antes?",
+        "subject": "Uds.",
+        "english": "Have you all used this tool before?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Uso el celular para escuchar música",
+          "blanked": "____ el celular para escuchar música",
+          "subject": "yo",
+          "english": "I use my phone to listen to music."
+        },
+        {
+          "full": "¿Usas bloqueador solar cuando vas a la playa?",
+          "blanked": "¿____ bloqueador solar cuando vas a la playa?",
+          "subject": "tú",
+          "english": "Do you use sunscreen when you go to the beach?"
+        },
+        {
+          "full": "Mi papá usa lentes para leer",
+          "blanked": "Mi papá ____ lentes para leer",
+          "subject": "él",
+          "english": "My dad wears glasses to read."
+        },
+        {
+          "full": "Usamos el camión para ir al trabajo",
+          "blanked": "____ el camión para ir al trabajo",
+          "subject": "nosotros",
+          "english": "We take the bus to get to work."
+        },
+        {
+          "full": "¿Ustedes usan efectivo o tarjeta?",
+          "blanked": "¿Ustedes ____ efectivo o tarjeta?",
+          "subject": "Uds.",
+          "english": "Do you all use cash or a card?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer usé la computadora de la oficina",
+          "blanked": "Ayer ____ la computadora de la oficina",
+          "subject": "yo",
+          "english": "I used the office computer yesterday."
+        },
+        {
+          "full": "Usaste mi taza sin preguntarme",
+          "blanked": "____ mi taza sin preguntarme",
+          "subject": "tú",
+          "english": "You used my mug without asking me."
+        },
+        {
+          "full": "Mi prima usó un vestido azul en la boda",
+          "blanked": "Mi prima ____ un vestido azul en la boda",
+          "subject": "ella",
+          "english": "My cousin wore a blue dress to the wedding."
+        },
+        {
+          "full": "Usamos el mapa para encontrar la dirección",
+          "blanked": "____ el mapa para encontrar la dirección",
+          "subject": "nosotros",
+          "english": "We used the map to find the address."
+        },
+        {
+          "full": "Los estudiantes usaron diccionarios durante el examen",
+          "blanked": "Los estudiantes ____ diccionarios durante el examen",
+          "subject": "ellos",
+          "english": "The students used dictionaries during the exam."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, usaba botas para jugar en el lodo",
+          "blanked": "De niño, ____ botas para jugar en el lodo",
+          "subject": "yo",
+          "english": "When I was a kid, I used to wear boots to play in the mud."
+        },
+        {
+          "full": "Antes usabas el teléfono de tu mamá para llamar",
+          "blanked": "Antes ____ el teléfono de tu mamá para llamar",
+          "subject": "tú",
+          "english": "You used to use your mom's phone to call."
+        },
+        {
+          "full": "Mi abuelo usaba sombrero todos los días",
+          "blanked": "Mi abuelo ____ sombrero todos los días",
+          "subject": "él",
+          "english": "My grandfather used to wear a hat every day."
+        },
+        {
+          "full": "Usábamos una libreta para anotar los pedidos",
+          "blanked": "____ una libreta para anotar los pedidos",
+          "subject": "nosotros",
+          "english": "We used to use a notebook to write down the orders."
+        },
+        {
+          "full": "Mis tías usaban el mismo camino para llegar al mercado",
+          "blanked": "Mis tías ____ el mismo camino para llegar al mercado",
+          "subject": "ellas",
+          "english": "My aunts used to take the same route to get to the market."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana usaré el coche para ir al aeropuerto",
+          "blanked": "Mañana ____ el coche para ir al aeropuerto",
+          "subject": "yo",
+          "english": "I'll use the car to go to the airport tomorrow."
+        },
+        {
+          "full": "Usarás uniforme durante la capacitación",
+          "blanked": "____ uniforme durante la capacitación",
+          "subject": "tú",
+          "english": "You'll wear a uniform during training."
+        },
+        {
+          "full": "Mi hermana usará una aplicación para organizar sus gastos",
+          "blanked": "Mi hermana ____ una aplicación para organizar sus gastos",
+          "subject": "ella",
+          "english": "My sister will use an app to organize her expenses."
+        },
+        {
+          "full": "Usaremos el salón para la reunión de mañana",
+          "blanked": "____ el salón para la reunión de mañana",
+          "subject": "nosotros",
+          "english": "We'll use the room for tomorrow's meeting."
+        },
+        {
+          "full": "Los técnicos usarán equipo de seguridad",
+          "blanked": "Los técnicos ____ equipo de seguridad",
+          "subject": "ellos",
+          "english": "The technicians will use safety equipment."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo usaría menos plástico si fuera más fácil evitarlo",
+          "blanked": "Yo ____ menos plástico si fuera más fácil evitarlo",
+          "subject": "yo",
+          "english": "I'd use less plastic if it were easier to avoid."
+        },
+        {
+          "full": "¿Usarías mi computadora mientras arreglan la tuya?",
+          "blanked": "¿____ mi computadora mientras arreglan la tuya?",
+          "subject": "tú",
+          "english": "Would you use my computer while yours is being fixed?"
+        },
+        {
+          "full": "Mi mamá usaría el transporte público si hubiera una parada cerca",
+          "blanked": "Mi mamá ____ el transporte público si hubiera una parada cerca",
+          "subject": "ella",
+          "english": "My mom would use public transportation if there were a stop nearby."
+        },
+        {
+          "full": "Usaríamos otra ruta si hubiera menos tráfico",
+          "blanked": "____ otra ruta si hubiera menos tráfico",
+          "subject": "nosotros",
+          "english": "We'd take another route if there were less traffic."
+        },
+        {
+          "full": "Los alumnos usarían la biblioteca si estuviera abierta",
+          "blanked": "Los alumnos ____ la biblioteca si estuviera abierta",
+          "subject": "ellos",
+          "english": "The students would use the library if it were open."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que uses el cinturón de seguridad",
+          "blanked": "Espero que ____ el cinturón de seguridad",
+          "subject": "tú",
+          "english": "I hope you wear your seat belt."
+        },
+        {
+          "full": "Es importante que usemos menos agua",
+          "blanked": "Es importante que ____ menos agua",
+          "subject": "nosotros",
+          "english": "It's important that we use less water."
+        },
+        {
+          "full": "Mi jefe quiere que use la sala de juntas",
+          "blanked": "Mi jefe quiere que ____ la sala de juntas",
+          "subject": "yo",
+          "english": "My boss wants me to use the conference room."
+        },
+        {
+          "full": "Mi tía prefiere que su hijo use ropa cómoda",
+          "blanked": "Mi tía prefiere que su hijo ____ ropa cómoda",
+          "subject": "él",
+          "english": "My aunt prefers that her son wear comfortable clothes."
+        },
+        {
+          "full": "Les recomiendo que usen una contraseña segura",
+          "blanked": "Les recomiendo que ____ una contraseña segura",
+          "subject": "Uds.",
+          "english": "I recommend that you all use a secure password."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que usara su camioneta",
+          "blanked": "Mi papá quería que ____ su camioneta",
+          "subject": "yo",
+          "english": "My dad wanted me to use his pickup truck."
+        },
+        {
+          "full": "Si usaras menos el celular, dormirías mejor",
+          "blanked": "Si ____ menos el celular, dormirías mejor",
+          "subject": "tú",
+          "english": "If you used your phone less, you'd sleep better."
+        },
+        {
+          "full": "La maestra pidió que su alumno usara una regla",
+          "blanked": "La maestra pidió que su alumno ____ una regla",
+          "subject": "él",
+          "english": "The teacher asked her student to use a ruler."
+        },
+        {
+          "full": "Nos convenía que usáramos el estacionamiento de atrás",
+          "blanked": "Nos convenía que ____ el estacionamiento de atrás",
+          "subject": "nosotros",
+          "english": "It worked better for us to use the back parking lot."
+        },
+        {
+          "full": "El gerente pidió que usaran el uniforme nuevo",
+          "blanked": "El gerente pidió que ____ el uniforme nuevo",
+          "subject": "Uds.",
+          "english": "The manager asked you all to wear the new uniform."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "infinitive": "hacerse",
+  "english": [
+    "to become",
+    "to make oneself",
+    "to get (in a change of state)"
+  ],
+  "conjugations": {
+    "gerund": "haciendo",
+    "participle": "hecho",
+    "indicative": {
+      "present": {
+        "yo": "me hago",
+        "tú": "te haces",
+        "él": "se hace",
+        "nosotros": "nos hacemos",
+        "Uds.": "se hacen"
+      },
+      "preterite": {
+        "yo": "me hice",
+        "tú": "te hiciste",
+        "él": "se hizo",
+        "nosotros": "nos hicimos",
+        "Uds.": "se hicieron"
+      },
+      "imperfect": {
+        "yo": "me hacía",
+        "tú": "te hacías",
+        "él": "se hacía",
+        "nosotros": "nos hacíamos",
+        "Uds.": "se hacían"
+      },
+      "future": {
+        "yo": "me haré",
+        "tú": "te harás",
+        "él": "se hará",
+        "nosotros": "nos haremos",
+        "Uds.": "se harán"
+      },
+      "conditional": {
+        "yo": "me haría",
+        "tú": "te harías",
+        "él": "se haría",
+        "nosotros": "nos haríamos",
+        "Uds.": "se harían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me haga",
+        "tú": "te hagas",
+        "él": "se haga",
+        "nosotros": "nos hagamos",
+        "Uds.": "se hagan"
+      },
+      "imperfect": {
+        "yo": "me hiciera",
+        "tú": "te hicieras",
+        "él": "se hiciera",
+        "nosotros": "nos hiciéramos",
+        "Uds.": "se hicieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy haciéndome más paciente con los años",
+        "blanked": "Estoy ____ más paciente con los años",
+        "subject": "yo",
+        "english": "I'm becoming more patient with the years."
+      },
+      {
+        "full": "Estás haciéndote muy bueno para cocinar",
+        "blanked": "Estás ____ muy bueno para cocinar",
+        "subject": "tú",
+        "english": "You're getting really good at cooking."
+      },
+      {
+        "full": "Mi hermano sigue haciéndose el dormido cuando le piden ayuda",
+        "blanked": "Mi hermano sigue ____ el dormido cuando le piden ayuda",
+        "subject": "él",
+        "english": "My brother keeps pretending to be asleep when people ask him for help."
+      },
+      {
+        "full": "Estamos haciéndonos amigos de los vecinos",
+        "blanked": "Estamos ____ amigos de los vecinos",
+        "subject": "nosotros",
+        "english": "We're becoming friends with the neighbors."
+      },
+      {
+        "full": "Ustedes están haciéndose bolas con tantas instrucciones",
+        "blanked": "Ustedes están ____ bolas con tantas instrucciones",
+        "subject": "Uds.",
+        "english": "You all are getting confused by all those instructions."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he hecho más organizado desde que uso una agenda",
+        "blanked": "Me he ____ más organizado desde que uso una agenda",
+        "subject": "yo",
+        "english": "I've become more organized since I started using a planner."
+      },
+      {
+        "full": "¿Te has hecho amigo de tus compañeros de trabajo?",
+        "blanked": "¿Te has ____ amigo de tus compañeros de trabajo?",
+        "subject": "tú",
+        "english": "Have you become friends with your coworkers?"
+      },
+      {
+        "full": "Mi prima se ha hecho famosa por sus videos de cocina",
+        "blanked": "Mi prima se ha ____ famosa por sus videos de cocina",
+        "subject": "ella",
+        "english": "My cousin has become famous for her cooking videos."
+      },
+      {
+        "full": "Nos hemos hecho cargo de la comida para la reunión",
+        "blanked": "Nos hemos ____ cargo de la comida para la reunión",
+        "subject": "nosotros",
+        "english": "We've taken charge of the food for the get-together."
+      },
+      {
+        "full": "Ustedes se han hecho bolas con el horario del camión",
+        "blanked": "Ustedes se han ____ bolas con el horario del camión",
+        "subject": "Uds.",
+        "english": "You all have gotten confused about the bus schedule."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me hago un café antes de empezar a trabajar",
+          "blanked": "Yo ____ un café antes de empezar a trabajar",
+          "subject": "yo",
+          "english": "I make myself a coffee before I start work."
+        },
+        {
+          "full": "¿Te haces un taco de frijoles para el camino?",
+          "blanked": "¿____ un taco de frijoles para el camino?",
+          "subject": "tú",
+          "english": "Are you making yourself a bean taco for the road?"
+        },
+        {
+          "full": "Mi sobrino se hace el fuerte, pero sí le da miedo",
+          "blanked": "Mi sobrino ____ el fuerte, pero sí le da miedo",
+          "subject": "él",
+          "english": "My nephew acts tough, but he really is scared."
+        },
+        {
+          "full": "Nos hacemos bolas con las cuentas si no las apuntamos",
+          "blanked": "____ bolas con las cuentas si no las apuntamos",
+          "subject": "nosotros",
+          "english": "We get confused about the bills if we don't write them down."
+        },
+        {
+          "full": "¿Ustedes se hacen cargo de recoger a los niños?",
+          "blanked": "¿Ustedes ____ cargo de recoger a los niños?",
+          "subject": "Uds.",
+          "english": "Are you all taking responsibility for picking up the kids?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me hice un corte nuevo en el pelo",
+          "blanked": "Ayer ____ un corte nuevo en el pelo",
+          "subject": "yo",
+          "english": "I got a new haircut yesterday."
+        },
+        {
+          "full": "Te hiciste amigo de todos en la fiesta",
+          "blanked": "____ amigo de todos en la fiesta",
+          "subject": "tú",
+          "english": "You became friends with everyone at the party."
+        },
+        {
+          "full": "Mi hermana se hizo la que no sabía nada",
+          "blanked": "Mi hermana ____ la que no sabía nada",
+          "subject": "ella",
+          "english": "My sister acted like she didn't know anything."
+        },
+        {
+          "full": "Nos hicimos responsables de organizar la posada",
+          "blanked": "____ responsables de organizar la posada",
+          "subject": "nosotros",
+          "english": "We took responsibility for organizing the posada."
+        },
+        {
+          "full": "Ustedes se hicieron bolas con las indicaciones",
+          "blanked": "Ustedes ____ bolas con las indicaciones",
+          "subject": "Uds.",
+          "english": "You all got confused by the directions."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me hacía el dormido para no ayudar a lavar los trastes",
+          "blanked": "De niño, ____ el dormido para no ayudar a lavar los trastes",
+          "subject": "yo",
+          "english": "As a kid, I used to pretend to be asleep so I wouldn't help wash the dishes."
+        },
+        {
+          "full": "Antes te hacías un licuado de plátano todas las mañanas",
+          "blanked": "Antes ____ un licuado de plátano todas las mañanas",
+          "subject": "tú",
+          "english": "You used to make yourself a banana smoothie every morning."
+        },
+        {
+          "full": "Mi abuelo se hacía amigo de todos en el barrio",
+          "blanked": "Mi abuelo ____ amigo de todos en el barrio",
+          "subject": "él",
+          "english": "My grandfather used to become friends with everyone in the neighborhood."
+        },
+        {
+          "full": "Nos hacíamos bolas con los horarios del metro",
+          "blanked": "____ bolas con los horarios del metro",
+          "subject": "nosotros",
+          "english": "We used to get confused about the subway schedules."
+        },
+        {
+          "full": "Ustedes se hacían cargo de cerrar el puesto por las noches",
+          "blanked": "Ustedes ____ cargo de cerrar el puesto por las noches",
+          "subject": "Uds.",
+          "english": "You all used to be responsible for closing the stand at night."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me haré un espacio para ir al mercado",
+          "blanked": "Mañana ____ un espacio para ir al mercado",
+          "subject": "yo",
+          "english": "Tomorrow I'll make time to go to the market."
+        },
+        {
+          "full": "Te harás más fuerte con la práctica",
+          "blanked": "____ más fuerte con la práctica",
+          "subject": "tú",
+          "english": "You'll get stronger with practice."
+        },
+        {
+          "full": "Mi hijo se hará cargo de alimentar al perro",
+          "blanked": "Mi hijo ____ cargo de alimentar al perro",
+          "subject": "él",
+          "english": "My son will take responsibility for feeding the dog."
+        },
+        {
+          "full": "Nos haremos amigos de los nuevos vecinos",
+          "blanked": "____ amigos de los nuevos vecinos",
+          "subject": "nosotros",
+          "english": "We'll become friends with the new neighbors."
+        },
+        {
+          "full": "Ustedes se harán bolas si intentan leer todo de golpe",
+          "blanked": "Ustedes ____ bolas si intentan leer todo de golpe",
+          "subject": "Uds.",
+          "english": "You all will get confused if you try to read everything all at once."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me haría un té si tuviera tiempo",
+          "blanked": "Yo ____ un té si tuviera tiempo",
+          "subject": "yo",
+          "english": "I'd make myself some tea if I had time."
+        },
+        {
+          "full": "Te harías más popular si dejaras de presumir",
+          "blanked": "____ más popular si dejaras de presumir",
+          "subject": "tú",
+          "english": "You'd become more popular if you stopped showing off."
+        },
+        {
+          "full": "Mi tío se haría cargo del negocio si mi papá se lo pidiera",
+          "blanked": "Mi tío ____ cargo del negocio si mi papá se lo pidiera",
+          "subject": "él",
+          "english": "My uncle would take charge of the business if my dad asked him to."
+        },
+        {
+          "full": "Nos haríamos socios si el plan saliera bien",
+          "blanked": "____ socios si el plan saliera bien",
+          "subject": "nosotros",
+          "english": "We'd become business partners if the plan worked out."
+        },
+        {
+          "full": "Ustedes se harían bolas con el mapa sin señal",
+          "blanked": "Ustedes ____ bolas con el mapa sin señal",
+          "subject": "Uds.",
+          "english": "You all would get confused by the map without a signal."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te hagas amigo de mis primos",
+          "blanked": "Espero que ____ amigo de mis primos",
+          "subject": "tú",
+          "english": "I hope you become friends with my cousins."
+        },
+        {
+          "full": "Es mejor que nos hagamos cargo de la reservación",
+          "blanked": "Es mejor que ____ cargo de la reservación",
+          "subject": "nosotros",
+          "english": "It's better if we take care of the reservation."
+        },
+        {
+          "full": "Mi mamá quiere que me haga un chequeo médico",
+          "blanked": "Mi mamá quiere que ____ un chequeo médico",
+          "subject": "yo",
+          "english": "My mom wants me to get a medical checkup."
+        },
+        {
+          "full": "La maestra espera que su alumno se haga responsable de la tarea",
+          "blanked": "La maestra espera que su alumno ____ responsable de la tarea",
+          "subject": "él",
+          "english": "The teacher hopes her student takes responsibility for the homework."
+        },
+        {
+          "full": "Les recomiendo que se hagan una cuenta antes de comprar",
+          "blanked": "Les recomiendo que ____ una cuenta antes de comprar",
+          "subject": "Uds.",
+          "english": "I recommend that you all create an account before buying."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me hiciera cargo de las llaves",
+          "blanked": "Mi papá quería que ____ cargo de las llaves",
+          "subject": "yo",
+          "english": "My dad wanted me to take charge of the keys."
+        },
+        {
+          "full": "Si te hicieras un presupuesto, ahorrarías más",
+          "blanked": "Si ____ un presupuesto, ahorrarías más",
+          "subject": "tú",
+          "english": "If you made yourself a budget, you'd save more."
+        },
+        {
+          "full": "La directora quería que su asistente se hiciera responsable del informe",
+          "blanked": "La directora quería que su asistente ____ responsable del informe",
+          "subject": "él",
+          "english": "The principal wanted her assistant to take responsibility for the report."
+        },
+        {
+          "full": "Si nos hiciéramos socios, podríamos rentar un local",
+          "blanked": "Si ____ socios, podríamos rentar un local",
+          "subject": "nosotros",
+          "english": "If we became partners, we could rent a storefront."
+        },
+        {
+          "full": "El guía pidió que ustedes se hicieran a un lado para dejar pasar a la gente",
+          "blanked": "El guía pidió que ustedes ____ a un lado para dejar pasar a la gente",
+          "subject": "Uds.",
+          "english": "The guide asked you all to move aside to let people through."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "haciéndome",
+    "tú": "haciéndote",
+    "él": "haciéndose",
+    "nosotros": "haciéndonos",
+    "Uds.": "haciéndose"
+  }
+}

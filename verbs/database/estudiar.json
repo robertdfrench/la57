@@ -1,0 +1,357 @@
+{
+  "infinitive": "estudiar",
+  "english": [
+    "to study"
+  ],
+  "conjugations": {
+    "gerund": "estudiando",
+    "participle": "estudiado",
+    "indicative": {
+      "present": {
+        "yo": "estudio",
+        "tú": "estudias",
+        "él": "estudia",
+        "nosotros": "estudiamos",
+        "Uds.": "estudian"
+      },
+      "preterite": {
+        "yo": "estudié",
+        "tú": "estuviste",
+        "él": "estudió",
+        "nosotros": "estudiamos",
+        "Uds.": "estudiaron"
+      },
+      "imperfect": {
+        "yo": "estudiaba",
+        "tú": "estudiabas",
+        "él": "estudiaba",
+        "nosotros": "estudiábamos",
+        "Uds.": "estudiaban"
+      },
+      "future": {
+        "yo": "estudiaré",
+        "tú": "estudiarás",
+        "él": "estudiará",
+        "nosotros": "estudiaremos",
+        "Uds.": "estudiarán"
+      },
+      "conditional": {
+        "yo": "estudiaría",
+        "tú": "estudiarías",
+        "él": "estudiaría",
+        "nosotros": "estudiaríamos",
+        "Uds.": "estudiarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "estudie",
+        "tú": "estudies",
+        "él": "estudie",
+        "nosotros": "estudiemos",
+        "Uds.": "estudien"
+      },
+      "imperfect": {
+        "yo": "estudiara",
+        "tú": "estudiaras",
+        "él": "estudiara",
+        "nosotros": "estudiáramos",
+        "Uds.": "estudiaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy estudiando para el examen de mañana",
+        "blanked": "Estoy ____ para el examen de mañana",
+        "subject": "yo",
+        "english": "I'm studying for tomorrow's exam."
+      },
+      {
+        "full": "Mi hermana está estudiando en la biblioteca",
+        "blanked": "Mi hermana está ____ en la biblioteca",
+        "subject": "ella",
+        "english": "My sister is studying at the library."
+      },
+      {
+        "full": "Estamos estudiando español en la universidad",
+        "blanked": "Estamos ____ español en la universidad",
+        "subject": "nosotros",
+        "english": "We're studying Spanish at the university."
+      },
+      {
+        "full": "¿Sigues estudiando para tu examen de manejo?",
+        "blanked": "¿Sigues ____ para tu examen de manejo?",
+        "subject": "tú",
+        "english": "Are you still studying for your driver's license test?"
+      },
+      {
+        "full": "Los chavos están estudiando en casa de Diego",
+        "blanked": "Los chavos están ____ en casa de Diego",
+        "subject": "ellos",
+        "english": "The young people are studying at Diego's house."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He estudiado mucho para este examen",
+        "blanked": "He ____ mucho para este examen",
+        "subject": "yo",
+        "english": "I've studied a lot for this exam."
+      },
+      {
+        "full": "¿Ya has estudiado para la prueba?",
+        "blanked": "¿Ya has ____ para la prueba?",
+        "subject": "tú",
+        "english": "Have you studied for the test yet?"
+      },
+      {
+        "full": "Mi hermano ha estudiado ingeniería en la UNAM",
+        "blanked": "Mi hermano ha ____ ingeniería en la UNAM",
+        "subject": "él",
+        "english": "My brother has studied engineering at UNAM."
+      },
+      {
+        "full": "Hemos estudiado juntos desde la prepa",
+        "blanked": "Hemos ____ juntos desde la prepa",
+        "subject": "nosotros",
+        "english": "We've studied together since high school."
+      },
+      {
+        "full": "Ustedes habían estudiado las instrucciones antes de empezar",
+        "blanked": "Ustedes habían ____ las instrucciones antes de empezar",
+        "subject": "Uds.",
+        "english": "You all had studied the instructions before starting."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Estudio en la UNAM y vivo cerca del campus",
+          "blanked": "____ en la UNAM y vivo cerca del campus",
+          "subject": "yo",
+          "english": "I study at UNAM and live near campus."
+        },
+        {
+          "full": "¿Estudias en la mañana o en la tarde?",
+          "blanked": "¿____ en la mañana o en la tarde?",
+          "subject": "tú",
+          "english": "Do you study in the morning or in the afternoon?"
+        },
+        {
+          "full": "Mi prima estudia medicina en Guadalajara",
+          "blanked": "Mi prima ____ medicina en Guadalajara",
+          "subject": "ella",
+          "english": "My cousin studies medicine in Guadalajara."
+        },
+        {
+          "full": "Estudiamos juntos en la cafetería después de clases",
+          "blanked": "____ juntos en la cafetería después de clases",
+          "subject": "nosotros",
+          "english": "We study together in the cafeteria after class."
+        },
+        {
+          "full": "¿Ustedes estudian para el examen de admisión?",
+          "blanked": "¿Ustedes ____ para el examen de admisión?",
+          "subject": "Uds.",
+          "english": "Are you all studying for the entrance exam?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer estudié tres horas en la biblioteca",
+          "blanked": "Ayer ____ tres horas en la biblioteca",
+          "subject": "yo",
+          "english": "I studied for three hours at the library yesterday."
+        },
+        {
+          "full": "¿Estudiaste para el examen de matemáticas?",
+          "blanked": "¿____ para el examen de matemáticas?",
+          "subject": "tú",
+          "english": "Did you study for the math test?"
+        },
+        {
+          "full": "Mi hermano estudió arquitectura en Monterrey",
+          "blanked": "Mi hermano ____ arquitectura en Monterrey",
+          "subject": "él",
+          "english": "My brother studied architecture in Monterrey."
+        },
+        {
+          "full": "Estudiamos para el examen toda la semana pasada",
+          "blanked": "____ para el examen toda la semana pasada",
+          "subject": "nosotros",
+          "english": "We studied for the exam all last week."
+        },
+        {
+          "full": "Mis primas estudiaron juntas en la casa de mi abuela",
+          "blanked": "Mis primas ____ juntas en la casa de mi abuela",
+          "subject": "ellas",
+          "english": "My cousins studied together at my grandmother's house."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, estudiaba en la mesa de la cocina",
+          "blanked": "De niña, ____ en la mesa de la cocina",
+          "subject": "yo",
+          "english": "When I was a girl, I used to study at the kitchen table."
+        },
+        {
+          "full": "¿Estudiabas con tus amigas después de clases?",
+          "blanked": "¿____ con tus amigas después de clases?",
+          "subject": "tú",
+          "english": "Did you used to study with your friends after class?"
+        },
+        {
+          "full": "Mi papá estudiaba de noche cuando era joven",
+          "blanked": "Mi papá ____ de noche cuando era joven",
+          "subject": "él",
+          "english": "My dad used to study at night when he was young."
+        },
+        {
+          "full": "Estudiábamos en la biblioteca del centro los sábados",
+          "blanked": "____ en la biblioteca del centro los sábados",
+          "subject": "nosotros",
+          "english": "We used to study at the downtown library on Saturdays."
+        },
+        {
+          "full": "Mis sobrinos estudiaban inglés en la escuela",
+          "blanked": "Mis sobrinos ____ inglés en la escuela",
+          "subject": "ellos",
+          "english": "My nephews used to study English at school."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana estudiaré en casa porque tengo mucho que leer",
+          "blanked": "Mañana ____ en casa porque tengo mucho que leer",
+          "subject": "yo",
+          "english": "I'll study at home tomorrow because I have a lot to read."
+        },
+        {
+          "full": "¿Estudiarás con nosotros después de comer?",
+          "blanked": "¿____ con nosotros después de comer?",
+          "subject": "tú",
+          "english": "Will you study with us after lunch?"
+        },
+        {
+          "full": "Mi hija estudiará diseño en la universidad",
+          "blanked": "Mi hija ____ diseño en la universidad",
+          "subject": "ella",
+          "english": "My daughter will study design at the university."
+        },
+        {
+          "full": "Estudiaremos en la sala para no hacer ruido",
+          "blanked": "____ en la sala para no hacer ruido",
+          "subject": "nosotros",
+          "english": "We'll study in the living room so we don't make noise."
+        },
+        {
+          "full": "Ustedes estudiarán para el examen el fin de semana",
+          "blanked": "Ustedes ____ para el examen el fin de semana",
+          "subject": "Uds.",
+          "english": "You all will study for the exam over the weekend."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Estudiaría más si tuviera más tiempo",
+          "blanked": "____ más si tuviera más tiempo",
+          "subject": "yo",
+          "english": "I'd study more if I had more time."
+        },
+        {
+          "full": "¿Estudiarías en la biblioteca conmigo?",
+          "blanked": "¿____ en la biblioteca conmigo?",
+          "subject": "tú",
+          "english": "Would you study at the library with me?"
+        },
+        {
+          "full": "Mi hermano estudiaría medicina si consiguiera una beca",
+          "blanked": "Mi hermano ____ medicina si consiguiera una beca",
+          "subject": "él",
+          "english": "My brother would study medicine if he got a scholarship."
+        },
+        {
+          "full": "Estudiaríamos en casa de Ana si sus papás nos dejaran",
+          "blanked": "____ en casa de Ana si sus papás nos dejaran",
+          "subject": "nosotros",
+          "english": "We'd study at Ana's house if her parents let us."
+        },
+        {
+          "full": "Mis amigos estudiarían juntos si vivieran más cerca",
+          "blanked": "Mis amigos ____ juntos si vivieran más cerca",
+          "subject": "ellos",
+          "english": "My friends would study together if they lived closer."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que estudies para el examen de mañana",
+          "blanked": "Espero que ____ para el examen de mañana",
+          "subject": "tú",
+          "english": "I hope you study for tomorrow's exam."
+        },
+        {
+          "full": "Es importante que estudiemos antes de la clase",
+          "blanked": "Es importante que ____ antes de la clase",
+          "subject": "nosotros",
+          "english": "It's important that we study before class."
+        },
+        {
+          "full": "Mi mamá quiere que estudie en la casa",
+          "blanked": "Mi mamá quiere que ____ en la casa",
+          "subject": "yo",
+          "english": "My mom wants me to study at home."
+        },
+        {
+          "full": "La maestra recomienda que su hija estudie medicina",
+          "blanked": "La maestra recomienda que su hija ____ medicina",
+          "subject": "ella",
+          "english": "The teacher recommends that her daughter study medicine."
+        },
+        {
+          "full": "Les recomiendo que estudien un poco cada día",
+          "blanked": "Les recomiendo que ____ un poco cada día",
+          "subject": "Uds.",
+          "english": "I recommend that you all study a little every day."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que estudiara más para el examen",
+          "blanked": "Mi papá quería que ____ más para el examen",
+          "subject": "yo",
+          "english": "My dad wanted me to study more for the exam."
+        },
+        {
+          "full": "Si estudiaras con tiempo, no te desvelarías",
+          "blanked": "Si ____ con tiempo, no te desvelarías",
+          "subject": "tú",
+          "english": "If you studied ahead of time, you wouldn't have to stay up late."
+        },
+        {
+          "full": "La maestra pidió que estudiara en la biblioteca",
+          "blanked": "La maestra pidió que ____ en la biblioteca",
+          "subject": "él",
+          "english": "The teacher asked him to study at the library."
+        },
+        {
+          "full": "Nos aconsejaron que estudiáramos para la entrevista",
+          "blanked": "Nos aconsejaron que ____ para la entrevista",
+          "subject": "nosotros",
+          "english": "They advised us to study for the interview."
+        },
+        {
+          "full": "El director quería que estudiaran antes de presentar el examen",
+          "blanked": "El director quería que ____ antes de presentar el examen",
+          "subject": "Uds.",
+          "english": "The principal wanted you all to study before taking the test."
+        }
+      ]
+    }
+  }
+}

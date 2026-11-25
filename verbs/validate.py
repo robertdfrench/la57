@@ -60,8 +60,33 @@ def main(source, schema_path, infinitive):
     validate(value, schema, schema["$defs"])
     if value["infinitive"] != infinitive:
         raise ValueError(f"infinitive must match the filename stem {infinitive!r}")
+    examples = value["examples"]
+    groups = [
+        ("gerund", examples["gerundo"]),
+        ("participle", examples["participle"]),
+    ]
+    for mood in ("indicative", "subjunctive"):
+        groups.extend((f"{mood} {tense}", group) for tense, group in examples[mood].items())
+    for label, group in groups:
+        for index, example in enumerate(group, 1):
+            try:
+                blanked_answer(example)
+            except ValueError as error:
+                raise ValueError(f"{label} example {index}: {error}") from error
     if value.get("kind") == "pronominal":
         validate_pronominal(value)
+
+
+def blanked_answer(example):
+    before, blank, after = example["blanked"].partition("____")
+    if not blank or "____" in after:
+        raise ValueError("blanked sentence must contain exactly one ____")
+    full = example["full"]
+    if full.startswith(before) and full.endswith(after):
+        answer = full[len(before):len(full) - len(after)]
+        if answer.strip():
+            return answer
+    raise ValueError("full and blanked sentences must match outside a nonempty answer")
 
 
 def validate_pronominal(verb):
@@ -75,14 +100,7 @@ def validate_pronominal(verb):
         for index, example in enumerate(group, 1):
             subject = example["subject"]
             expected = forms[subjects.get(subject, subject)]
-            parts = example["blanked"].split("____")
-            full = example["full"]
-            if (
-                len(parts) != 2
-                or not full.startswith(parts[0])
-                or not full.endswith(parts[1])
-                or full[len(parts[0]):len(full) - len(parts[1])].casefold() != expected.casefold()
-            ):
+            if blanked_answer(example).casefold() != expected.casefold():
                 raise ValueError(f"{label} example {index} must blank {expected!r} for {subject}")
 
     for subject, gerund in gerunds.items():

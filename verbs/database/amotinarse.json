@@ -1,0 +1,367 @@
+{
+  "infinitive": "amotinarse",
+  "english": [
+    "to mutiny",
+    "to riot",
+    "to revolt"
+  ],
+  "conjugations": {
+    "gerund": "amotinando",
+    "participle": "amotinado",
+    "indicative": {
+      "present": {
+        "yo": "me amotino",
+        "tú": "te amotinas",
+        "él": "se amotina",
+        "nosotros": "nos amotinamos",
+        "Uds.": "se amotinan"
+      },
+      "preterite": {
+        "yo": "me amotiné",
+        "tú": "te amotinaste",
+        "él": "se amotinó",
+        "nosotros": "nos amotinamos",
+        "Uds.": "se amotinaron"
+      },
+      "imperfect": {
+        "yo": "me amotinaba",
+        "tú": "te amotinabas",
+        "él": "se amotinaba",
+        "nosotros": "nos amotinábamos",
+        "Uds.": "se amotinaban"
+      },
+      "future": {
+        "yo": "me amotinaré",
+        "tú": "te amotinarás",
+        "él": "se amotinará",
+        "nosotros": "nos amotinaremos",
+        "Uds.": "se amotinarán"
+      },
+      "conditional": {
+        "yo": "me amotinaría",
+        "tú": "te amotinarías",
+        "él": "se amotinaría",
+        "nosotros": "nos amotinaríamos",
+        "Uds.": "se amotinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me amotine",
+        "tú": "te amotines",
+        "él": "se amotine",
+        "nosotros": "nos amotinemos",
+        "Uds.": "se amotinen"
+      },
+      "imperfect": {
+        "yo": "me amotinara",
+        "tú": "te amotinaras",
+        "él": "se amotinara",
+        "nosotros": "nos amotináramos",
+        "Uds.": "se amotinaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Los presos están amotinándose en el patio",
+        "blanked": "Los presos están ____ en el patio",
+        "subject": "ellos",
+        "english": "The prisoners are rioting in the courtyard."
+      },
+      {
+        "full": "Los marineros siguen amotinándose contra el capitán",
+        "blanked": "Los marineros siguen ____ contra el capitán",
+        "subject": "ellos",
+        "english": "The sailors keep mutinying against the captain."
+      },
+      {
+        "full": "La tripulación está amotinándose por las malas condiciones",
+        "blanked": "La tripulación está ____ por las malas condiciones",
+        "subject": "ella",
+        "english": "The crew is revolting over the poor conditions."
+      },
+      {
+        "full": "Ustedes están amotinándose en lugar de negociar",
+        "blanked": "Ustedes están ____ en lugar de negociar",
+        "subject": "Uds.",
+        "english": "You all are rioting instead of negotiating."
+      },
+      {
+        "full": "Estamos amotinándonos porque no nos dejan salir",
+        "blanked": "Estamos ____ porque no nos dejan salir",
+        "subject": "nosotros",
+        "english": "We're revolting because they won't let us leave."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Los soldados se han amotinado en la base",
+        "blanked": "Los soldados se han ____ en la base",
+        "subject": "ellos",
+        "english": "The soldiers have mutinied on the base."
+      },
+      {
+        "full": "Me he amotinado contra las órdenes injustas",
+        "blanked": "Me he ____ contra las órdenes injustas",
+        "subject": "yo",
+        "english": "I've rebelled against the unjust orders."
+      },
+      {
+        "full": "¿Te has amotinado alguna vez durante una protesta?",
+        "blanked": "¿Te has ____ alguna vez durante una protesta?",
+        "subject": "tú",
+        "english": "Have you ever rioted during a protest?"
+      },
+      {
+        "full": "La tripulación se había amotinado antes de que llegara ayuda",
+        "blanked": "La tripulación se había ____ antes de que llegara ayuda",
+        "subject": "ella",
+        "english": "The crew had mutinied before help arrived."
+      },
+      {
+        "full": "Nos hemos amotinado para exigir mejores condiciones",
+        "blanked": "Nos hemos ____ para exigir mejores condiciones",
+        "subject": "nosotros",
+        "english": "We've revolted to demand better conditions."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me amotino cuando abusan de mis compañeros",
+          "blanked": "Yo ____ cuando abusan de mis compañeros",
+          "subject": "yo",
+          "english": "I revolt when they abuse my coworkers."
+        },
+        {
+          "full": "¿Te amotinas si el capitán no escucha?",
+          "blanked": "¿____ si el capitán no escucha?",
+          "subject": "tú",
+          "english": "Do you mutiny if the captain doesn't listen?"
+        },
+        {
+          "full": "El grupo se amotina por la falta de agua",
+          "blanked": "El grupo ____ por la falta de agua",
+          "subject": "él",
+          "english": "The group revolts over the lack of water."
+        },
+        {
+          "full": "Nos amotinamos cuando cambian las reglas sin avisar",
+          "blanked": "____ cuando cambian las reglas sin avisar",
+          "subject": "nosotros",
+          "english": "We rebel when they change the rules without warning."
+        },
+        {
+          "full": "Los trabajadores se amotinan frente a la fábrica",
+          "blanked": "Los trabajadores ____ frente a la fábrica",
+          "subject": "ellos",
+          "english": "The workers riot outside the factory."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me amotiné contra el trato injusto",
+          "blanked": "Ayer ____ contra el trato injusto",
+          "subject": "yo",
+          "english": "Yesterday I revolted against the unfair treatment."
+        },
+        {
+          "full": "Los marineros se amotinaron durante la noche",
+          "blanked": "Los marineros ____ durante la noche",
+          "subject": "ellos",
+          "english": "The sailors mutinied during the night."
+        },
+        {
+          "full": "¿Te amotinaste con los demás presos?",
+          "blanked": "¿____ con los demás presos?",
+          "subject": "tú",
+          "english": "Did you riot with the other prisoners?"
+        },
+        {
+          "full": "La tripulación se amotinó cuando el capitán los amenazó",
+          "blanked": "La tripulación ____ cuando el capitán los amenazó",
+          "subject": "ella",
+          "english": "The crew mutinied when the captain threatened them."
+        },
+        {
+          "full": "Nos amotinamos para exigir que nos escucharan",
+          "blanked": "____ para exigir que nos escucharan",
+          "subject": "nosotros",
+          "english": "We revolted to demand that they listen to us."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me amotinaba cuando algo me parecía injusto",
+          "blanked": "De joven, ____ cuando algo me parecía injusto",
+          "subject": "yo",
+          "english": "When I was young, I used to rebel whenever something seemed unfair to me."
+        },
+        {
+          "full": "Antes, los soldados se amotinaban cada vez que les retrasaban la paga",
+          "blanked": "Antes, los soldados ____ cada vez que les retrasaban la paga",
+          "subject": "ellos",
+          "english": "The soldiers used to mutiny whenever their pay was delayed."
+        },
+        {
+          "full": "¿Te amotinabas seguido en la escuela?",
+          "blanked": "¿____ seguido en la escuela?",
+          "subject": "tú",
+          "english": "Did you used to rebel often at school?"
+        },
+        {
+          "full": "La tripulación se amotinaba por las jornadas tan largas",
+          "blanked": "La tripulación ____ por las jornadas tan largas",
+          "subject": "ella",
+          "english": "The crew used to revolt over the very long shifts."
+        },
+        {
+          "full": "Nos amotinábamos cuando no respetaban nuestros acuerdos",
+          "blanked": "____ cuando no respetaban nuestros acuerdos",
+          "subject": "nosotros",
+          "english": "We used to rebel when they didn't honor our agreements."
+        }
+      ],
+      "future": [
+        {
+          "full": "Si no cambian las condiciones, me amotinaré mañana",
+          "blanked": "Si no cambian las condiciones, ____ mañana",
+          "subject": "yo",
+          "english": "If conditions don't change, I'll revolt tomorrow."
+        },
+        {
+          "full": "Los marineros se amotinarán si el capitán los abandona",
+          "blanked": "Los marineros ____ si el capitán los abandona",
+          "subject": "ellos",
+          "english": "The sailors will mutiny if the captain abandons them."
+        },
+        {
+          "full": "¿Te amotinarás con nosotros si hace falta?",
+          "blanked": "¿____ con nosotros si hace falta?",
+          "subject": "tú",
+          "english": "Will you revolt with us if necessary?"
+        },
+        {
+          "full": "La tripulación se amotinará si siguen ignorando sus quejas",
+          "blanked": "La tripulación ____ si siguen ignorando sus quejas",
+          "subject": "ella",
+          "english": "The crew will mutiny if they keep ignoring its complaints."
+        },
+        {
+          "full": "Nos amotinaremos si vuelven a recortar nuestros derechos",
+          "blanked": "____ si vuelven a recortar nuestros derechos",
+          "subject": "nosotros",
+          "english": "We'll revolt if they cut our rights again."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me amotinaría si agotaran todas las vías de diálogo",
+          "blanked": "Yo ____ si agotaran todas las vías de diálogo",
+          "subject": "yo",
+          "english": "I would revolt if they exhausted every avenue for dialogue."
+        },
+        {
+          "full": "Los soldados se amotinarían si no recibieran comida",
+          "blanked": "Los soldados ____ si no recibieran comida",
+          "subject": "ellos",
+          "english": "The soldiers would mutiny if they weren't given food."
+        },
+        {
+          "full": "¿Te amotinarías para defender a tus compañeros?",
+          "blanked": "¿____ para defender a tus compañeros?",
+          "subject": "tú",
+          "english": "Would you rebel to defend your coworkers?"
+        },
+        {
+          "full": "La tripulación se amotinaría si el capitán no cambiara de rumbo",
+          "blanked": "La tripulación ____ si el capitán no cambiara de rumbo",
+          "subject": "ella",
+          "english": "The crew would mutiny if the captain didn't change course."
+        },
+        {
+          "full": "Nos amotinaríamos si siguieran imponiendo castigos injustos",
+          "blanked": "____ si siguieran imponiendo castigos injustos",
+          "subject": "nosotros",
+          "english": "We would revolt if they kept imposing unfair punishments."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que no te amotines durante la reunión",
+          "blanked": "Espero que no ____ durante la reunión",
+          "subject": "tú",
+          "english": "I hope you don't rebel during the meeting."
+        },
+        {
+          "full": "Es importante que nos amotinemos solo como último recurso",
+          "blanked": "Es importante que ____ solo como último recurso",
+          "subject": "nosotros",
+          "english": "It's important that we revolt only as a last resort."
+        },
+        {
+          "full": "Mi jefe teme que me amotine contra sus órdenes",
+          "blanked": "Mi jefe teme que ____ contra sus órdenes",
+          "subject": "yo",
+          "english": "My boss is afraid I'll rebel against his orders."
+        },
+        {
+          "full": "La capitana quiere que la tripulación no se amotine",
+          "blanked": "La capitana quiere que la tripulación no ____",
+          "subject": "ella",
+          "english": "The captain wants the crew not to mutiny."
+        },
+        {
+          "full": "El director teme que ustedes se amotinen en el plantel",
+          "blanked": "El director teme que ustedes ____ en el plantel",
+          "subject": "Uds.",
+          "english": "The principal is afraid you all will riot on campus."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi padre temía que me amotinara contra el comandante",
+          "blanked": "Mi padre temía que ____ contra el comandante",
+          "subject": "yo",
+          "english": "My father was afraid I'd rebel against the commander."
+        },
+        {
+          "full": "La jefa quería que nos amotináramos para presionar a la empresa",
+          "blanked": "La jefa quería que ____ para presionar a la empresa",
+          "subject": "nosotros",
+          "english": "The boss wanted us to revolt to pressure the company."
+        },
+        {
+          "full": "¿Te sorprendió que te amotinaras con los demás?",
+          "blanked": "¿Te sorprendió que ____ con los demás?",
+          "subject": "tú",
+          "english": "Did it surprise you that you rebelled with the others?"
+        },
+        {
+          "full": "El capitán dudaba que la tripulación se amotinara",
+          "blanked": "El capitán dudaba que la tripulación ____",
+          "subject": "ella",
+          "english": "The captain doubted that the crew would mutiny."
+        },
+        {
+          "full": "La autoridad temía que ustedes se amotinaran en la plaza",
+          "blanked": "La autoridad temía que ustedes ____ en la plaza",
+          "subject": "Uds.",
+          "english": "The authorities feared you all would riot in the plaza."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "amotinandome",
+    "tú": "amotinándote",
+    "él": "amotinándose",
+    "nosotros": "amotinándonos",
+    "Uds.": "amotinándose"
+  }
+}

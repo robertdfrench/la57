@@ -1,0 +1,358 @@
+{
+  "infinitive": "necesitar",
+  "english": [
+    "to need",
+    "to require"
+  ],
+  "conjugations": {
+    "gerund": "necesitando",
+    "participle": "necesitado",
+    "indicative": {
+      "present": {
+        "yo": "necesito",
+        "tú": "necesitas",
+        "él": "necesita",
+        "nosotros": "necesitamos",
+        "Uds.": "necesitan"
+      },
+      "preterite": {
+        "yo": "necesité",
+        "tú": "necesitaste",
+        "él": "necesitó",
+        "nosotros": "necesitamos",
+        "Uds.": "necesitaron"
+      },
+      "imperfect": {
+        "yo": "necesitaba",
+        "tú": "necesitabas",
+        "él": "necesitaba",
+        "nosotros": "necesitábamos",
+        "Uds.": "necesitaban"
+      },
+      "future": {
+        "yo": "necesitaré",
+        "tú": "necesitarás",
+        "él": "necesitará",
+        "nosotros": "necesitaremos",
+        "Uds.": "necesitarán"
+      },
+      "conditional": {
+        "yo": "necesitaría",
+        "tú": "necesitarías",
+        "él": "necesitaría",
+        "nosotros": "necesitaríamos",
+        "Uds.": "necesitarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "necesite",
+        "tú": "necesites",
+        "él": "necesite",
+        "nosotros": "necesitemos",
+        "Uds.": "necesiten"
+      },
+      "imperfect": {
+        "yo": "necesitara",
+        "tú": "necesitaras",
+        "él": "necesitara",
+        "nosotros": "necesitáramos",
+        "Uds.": "necesitaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy necesitando ayuda con la mudanza",
+        "blanked": "Estoy ____ ayuda con la mudanza",
+        "subject": "yo",
+        "english": "I'm needing help with the move."
+      },
+      {
+        "full": "Mi mamá está necesitando descansar más",
+        "blanked": "Mi mamá está ____ descansar más",
+        "subject": "ella",
+        "english": "My mom is needing more rest."
+      },
+      {
+        "full": "Estamos necesitando más tiempo para terminar el trabajo",
+        "blanked": "Estamos ____ más tiempo para terminar el trabajo",
+        "subject": "nosotros",
+        "english": "We're needing more time to finish the work."
+      },
+      {
+        "full": "Los vecinos siguen necesitando agua después del corte",
+        "blanked": "Los vecinos siguen ____ agua después del corte",
+        "subject": "ellos",
+        "english": "The neighbors still need water after the outage."
+      },
+      {
+        "full": "¿Estás necesitando que te eche la mano?",
+        "blanked": "¿Estás ____ que te eche la mano?",
+        "subject": "tú",
+        "english": "Do you need me to give you a hand?"
+      }
+    ],
+    "participle": [
+      {
+        "full": "He necesitado ayuda para arreglar el coche",
+        "blanked": "He ____ ayuda para arreglar el coche",
+        "subject": "yo",
+        "english": "I've needed help fixing the car."
+      },
+      {
+        "full": "¿Has necesitado una receta para comprar ese medicamento?",
+        "blanked": "¿Has ____ una receta para comprar ese medicamento?",
+        "subject": "tú",
+        "english": "Have you needed a prescription to buy that medicine?"
+      },
+      {
+        "full": "Mi hermana ha necesitado más tiempo para adaptarse",
+        "blanked": "Mi hermana ha ____ más tiempo para adaptarse",
+        "subject": "ella",
+        "english": "My sister has needed more time to adjust."
+      },
+      {
+        "full": "Hemos necesitado varias herramientas para instalar el calentador",
+        "blanked": "Hemos ____ varias herramientas para instalar el calentador",
+        "subject": "nosotros",
+        "english": "We've needed several tools to install the water heater."
+      },
+      {
+        "full": "Los alumnos habían necesitado permiso para salir temprano",
+        "blanked": "Los alumnos habían ____ permiso para salir temprano",
+        "subject": "ellos",
+        "english": "The students had needed permission to leave early."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Necesito comprar tortillas para la cena",
+          "blanked": "____ comprar tortillas para la cena",
+          "subject": "yo",
+          "english": "I need to buy tortillas for dinner."
+        },
+        {
+          "full": "¿Necesitas que te lleve al metro?",
+          "blanked": "¿____ que te lleve al metro?",
+          "subject": "tú",
+          "english": "Do you need me to take you to the subway?"
+        },
+        {
+          "full": "Mi papá necesita descansar después del trabajo",
+          "blanked": "Mi papá ____ descansar después del trabajo",
+          "subject": "él",
+          "english": "My dad needs to rest after work."
+        },
+        {
+          "full": "Necesitamos apartar mesa para el sábado",
+          "blanked": "____ apartar mesa para el sábado",
+          "subject": "nosotros",
+          "english": "We need to reserve a table for Saturday."
+        },
+        {
+          "full": "¿Ustedes necesitan cambio para el camión?",
+          "blanked": "¿Ustedes ____ cambio para el camión?",
+          "subject": "Uds.",
+          "english": "Do you all need change for the bus?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer necesité ayuda para cargar el refri",
+          "blanked": "Ayer ____ ayuda para cargar el refri",
+          "subject": "yo",
+          "english": "Yesterday I needed help moving the refrigerator."
+        },
+        {
+          "full": "¿Necesitaste efectivo para pagar el taxi?",
+          "blanked": "¿____ efectivo para pagar el taxi?",
+          "subject": "tú",
+          "english": "Did you need cash to pay for the taxi?"
+        },
+        {
+          "full": "Mi tía necesitó una cita con el doctor",
+          "blanked": "Mi tía ____ una cita con el doctor",
+          "subject": "ella",
+          "english": "My aunt needed a doctor's appointment."
+        },
+        {
+          "full": "Necesitamos comprar más hielo para la reunión",
+          "blanked": "____ comprar más hielo para la reunión",
+          "subject": "nosotros",
+          "english": "We needed to buy more ice for the get-together."
+        },
+        {
+          "full": "Los vecinos necesitaron apoyo después de la inundación",
+          "blanked": "Los vecinos ____ apoyo después de la inundación",
+          "subject": "ellos",
+          "english": "The neighbors needed support after the flood."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, necesitaba lentes para leer el pizarrón",
+          "blanked": "De niño, ____ lentes para leer el pizarrón",
+          "subject": "yo",
+          "english": "As a kid, I needed glasses to read the board."
+        },
+        {
+          "full": "Antes necesitabas levantarte muy temprano para llegar a tiempo",
+          "blanked": "Antes ____ levantarte muy temprano para llegar a tiempo",
+          "subject": "tú",
+          "english": "You used to need to get up very early to arrive on time."
+        },
+        {
+          "full": "Mi abuela necesitaba que la acompañaran al mercado",
+          "blanked": "Mi abuela ____ que la acompañaran al mercado",
+          "subject": "ella",
+          "english": "My grandmother needed someone to go with her to the market."
+        },
+        {
+          "full": "Necesitábamos más espacio para guardar las cajas",
+          "blanked": "____ más espacio para guardar las cajas",
+          "subject": "nosotros",
+          "english": "We needed more space to store the boxes."
+        },
+        {
+          "full": "Los niños necesitaban ayuda con la tarea",
+          "blanked": "Los niños ____ ayuda con la tarea",
+          "subject": "ellos",
+          "english": "The kids needed help with their homework."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana necesitaré el coche para ir al aeropuerto",
+          "blanked": "Mañana ____ el coche para ir al aeropuerto",
+          "subject": "yo",
+          "english": "Tomorrow I'll need the car to go to the airport."
+        },
+        {
+          "full": "¿Necesitarás dinero para la inscripción?",
+          "blanked": "¿____ dinero para la inscripción?",
+          "subject": "tú",
+          "english": "Will you need money for the registration?"
+        },
+        {
+          "full": "Mi hermano necesitará una chamarra para el viaje",
+          "blanked": "Mi hermano ____ una chamarra para el viaje",
+          "subject": "él",
+          "english": "My brother will need a jacket for the trip."
+        },
+        {
+          "full": "Necesitaremos más sillas para la comida familiar",
+          "blanked": "____ más sillas para la comida familiar",
+          "subject": "nosotros",
+          "english": "We'll need more chairs for the family meal."
+        },
+        {
+          "full": "Los trabajadores necesitarán cascos para entrar a la obra",
+          "blanked": "Los trabajadores ____ cascos para entrar a la obra",
+          "subject": "ellos",
+          "english": "The workers will need helmets to enter the construction site."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo necesitaría unos días más para terminar el reporte",
+          "blanked": "Yo ____ unos días más para terminar el reporte",
+          "subject": "yo",
+          "english": "I would need a few more days to finish the report."
+        },
+        {
+          "full": "¿Necesitarías que te recogiera en la central?",
+          "blanked": "¿____ que te recogiera en la central?",
+          "subject": "tú",
+          "english": "Would you need me to pick you up at the bus station?"
+        },
+        {
+          "full": "Mi mamá necesitaría descansar antes de manejar",
+          "blanked": "Mi mamá ____ descansar antes de manejar",
+          "subject": "ella",
+          "english": "My mom would need to rest before driving."
+        },
+        {
+          "full": "Necesitaríamos permiso para cerrar la calle",
+          "blanked": "____ permiso para cerrar la calle",
+          "subject": "nosotros",
+          "english": "We would need permission to close the street."
+        },
+        {
+          "full": "Los invitados necesitarían indicaciones para llegar al salón",
+          "blanked": "Los invitados ____ indicaciones para llegar al salón",
+          "subject": "ellos",
+          "english": "The guests would need directions to get to the event hall."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que necesites algo de la tienda",
+          "blanked": "Espero que ____ algo de la tienda",
+          "subject": "tú",
+          "english": "I hope you need something from the store."
+        },
+        {
+          "full": "Es importante que necesitemos el recibo para hacer la devolución",
+          "blanked": "Es importante que ____ el recibo para hacer la devolución",
+          "subject": "nosotros",
+          "english": "It's important that we need the receipt to make the return."
+        },
+        {
+          "full": "Mi jefe quiere que necesite apoyo con el proyecto",
+          "blanked": "Mi jefe quiere que ____ apoyo con el proyecto",
+          "subject": "yo",
+          "english": "My boss wants me to need support with the project."
+        },
+        {
+          "full": "Mi papá prefiere que su hijo necesite menos ayuda",
+          "blanked": "Mi papá prefiere que su hijo ____ menos ayuda",
+          "subject": "él",
+          "english": "My dad prefers that his son need less help."
+        },
+        {
+          "full": "Avísenme si ustedes necesitan que les mande la ubicación",
+          "blanked": "Avísenme si ustedes ____ que les mande la ubicación",
+          "subject": "Uds.",
+          "english": "Let me know if you all need me to send you the location."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que necesitara más descanso",
+          "blanked": "Mi mamá quería que ____ más descanso",
+          "subject": "yo",
+          "english": "My mom wanted me to need more rest."
+        },
+        {
+          "full": "Si necesitáramos más tiempo, pediríamos una prórroga",
+          "blanked": "Si ____ más tiempo, pediríamos una prórroga",
+          "subject": "nosotros",
+          "english": "If we needed more time, we'd ask for an extension."
+        },
+        {
+          "full": "Te dije que necesitaras efectivo para el estacionamiento",
+          "blanked": "Te dije que ____ efectivo para el estacionamiento",
+          "subject": "tú",
+          "english": "I told you that you would need cash for parking."
+        },
+        {
+          "full": "El doctor recomendó que el paciente necesitara reposo",
+          "blanked": "El doctor recomendó que el paciente ____ reposo",
+          "subject": "él",
+          "english": "The doctor recommended that the patient need rest."
+        },
+        {
+          "full": "La maestra pidió que los alumnos necesitaran autorización para salir",
+          "blanked": "La maestra pidió que los alumnos ____ autorización para salir",
+          "subject": "ellos",
+          "english": "The teacher asked that the students need authorization to leave."
+        }
+      ]
+    }
+  }
+}

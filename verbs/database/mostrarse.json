@@ -1,0 +1,367 @@
+{
+  "infinitive": "mostrarse",
+  "english": [
+    "to show oneself",
+    "to appear",
+    "to look"
+  ],
+  "conjugations": {
+    "gerund": "mostrando",
+    "participle": "mostrado",
+    "indicative": {
+      "present": {
+        "yo": "me muestro",
+        "tú": "te muestras",
+        "él": "se muestra",
+        "nosotros": "nos mostramos",
+        "Uds.": "se muestran"
+      },
+      "preterite": {
+        "yo": "me mostré",
+        "tú": "te mostraste",
+        "él": "se mostró",
+        "nosotros": "nos mostramos",
+        "Uds.": "se mostraron"
+      },
+      "imperfect": {
+        "yo": "me mostraba",
+        "tú": "te mostrabas",
+        "él": "se mostraba",
+        "nosotros": "nos mostrábamos",
+        "Uds.": "se mostraban"
+      },
+      "future": {
+        "yo": "me mostraré",
+        "tú": "te mostrarás",
+        "él": "se mostrará",
+        "nosotros": "nos mostraremos",
+        "Uds.": "se mostrarán"
+      },
+      "conditional": {
+        "yo": "me mostraría",
+        "tú": "te mostrarías",
+        "él": "se mostraría",
+        "nosotros": "nos mostraríamos",
+        "Uds.": "se mostrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me muestre",
+        "tú": "te muestres",
+        "él": "se muestre",
+        "nosotros": "nos mostremos",
+        "Uds.": "se muestren"
+      },
+      "imperfect": {
+        "yo": "me mostrara",
+        "tú": "te mostraras",
+        "él": "se mostrara",
+        "nosotros": "nos mostráramos",
+        "Uds.": "se mostraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy mostrándome más seguro en las juntas",
+        "blanked": "Estoy ____ más seguro en las juntas",
+        "subject": "yo",
+        "english": "I'm coming across as more confident in meetings."
+      },
+      {
+        "full": "Estás mostrándote muy paciente con los niños",
+        "blanked": "Estás ____ muy paciente con los niños",
+        "subject": "tú",
+        "english": "You're being very patient with the kids."
+      },
+      {
+        "full": "Está mostrándose amable con los clientes",
+        "blanked": "Está ____ amable con los clientes",
+        "subject": "él",
+        "english": "He's being friendly with the customers."
+      },
+      {
+        "full": "Estamos mostrándonos abiertos a nuevas ideas",
+        "blanked": "Estamos ____ abiertos a nuevas ideas",
+        "subject": "nosotros",
+        "english": "We're showing ourselves to be open to new ideas."
+      },
+      {
+        "full": "Ustedes están mostrándose solidarios con sus vecinos",
+        "blanked": "Ustedes están ____ solidarios con sus vecinos",
+        "subject": "Uds.",
+        "english": "You all are showing solidarity with your neighbors."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he mostrado dispuesto a ayudar",
+        "blanked": "Me he ____ dispuesto a ayudar",
+        "subject": "yo",
+        "english": "I've shown myself willing to help."
+      },
+      {
+        "full": "Espero que ya te hayas mostrado ante el comité",
+        "blanked": "Espero que ya te hayas ____ ante el comité",
+        "subject": "tú",
+        "english": "I hope you've already presented yourself to the committee."
+      },
+      {
+        "full": "Él se ha mostrado tranquilo durante la entrevista",
+        "blanked": "Él se ha ____ tranquilo durante la entrevista",
+        "subject": "él",
+        "english": "He has remained calm during the interview."
+      },
+      {
+        "full": "Nos hemos mostrado agradecidos por el apoyo",
+        "blanked": "Nos hemos ____ agradecidos por el apoyo",
+        "subject": "nosotros",
+        "english": "We've shown ourselves to be grateful for the support."
+      },
+      {
+        "full": "Ustedes se han mostrado muy atentos",
+        "blanked": "Ustedes se han ____ muy atentos",
+        "subject": "Uds.",
+        "english": "You all have been very attentive."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me muestro más tranquilo cuando preparo todo con tiempo",
+          "blanked": "____ más tranquilo cuando preparo todo con tiempo",
+          "subject": "yo",
+          "english": "I seem calmer when I prepare everything ahead of time."
+        },
+        {
+          "full": "¿Te muestras disponible para la reunión de mañana?",
+          "blanked": "¿____ disponible para la reunión de mañana?",
+          "subject": "tú",
+          "english": "Are you available for tomorrow's meeting?"
+        },
+        {
+          "full": "Mi hermano se muestra muy seguro al hablar en público",
+          "blanked": "Mi hermano ____ muy seguro al hablar en público",
+          "subject": "él",
+          "english": "My brother seems very confident when speaking in public."
+        },
+        {
+          "full": "Nos mostramos agradecidos con quienes nos echan la mano",
+          "blanked": "____ agradecidos con quienes nos echan la mano",
+          "subject": "nosotros",
+          "english": "We show our appreciation to the people who lend us a hand."
+        },
+        {
+          "full": "Ustedes se muestran contentos con el resultado",
+          "blanked": "Ustedes ____ contentos con el resultado",
+          "subject": "Uds.",
+          "english": "You all seem happy with the result."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me mostré nervioso antes de la entrevista",
+          "blanked": "____ nervioso antes de la entrevista",
+          "subject": "yo",
+          "english": "I looked nervous before the interview."
+        },
+        {
+          "full": "¿Te mostraste con tu identificación en la entrada?",
+          "blanked": "¿____ con tu identificación en la entrada?",
+          "subject": "tú",
+          "english": "Did you show your ID at the entrance?"
+        },
+        {
+          "full": "El candidato se mostró dispuesto a negociar",
+          "blanked": "El candidato ____ dispuesto a negociar",
+          "subject": "él",
+          "english": "The candidate showed himself willing to negotiate."
+        },
+        {
+          "full": "Nos mostramos muy contentos con la noticia",
+          "blanked": "____ muy contentos con la noticia",
+          "subject": "nosotros",
+          "english": "We were very happy about the news."
+        },
+        {
+          "full": "Los vecinos se mostraron preocupados por el apagón",
+          "blanked": "Los vecinos ____ preocupados por el apagón",
+          "subject": "ellos",
+          "english": "The neighbors seemed worried about the power outage."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me mostraba tímida con la gente nueva",
+          "blanked": "De niña, ____ tímida con la gente nueva",
+          "subject": "yo",
+          "english": "As a girl, I used to seem shy around new people."
+        },
+        {
+          "full": "Antes te mostrabas más paciente con tus hermanos",
+          "blanked": "Antes ____ más paciente con tus hermanos",
+          "subject": "tú",
+          "english": "You used to be more patient with your siblings."
+        },
+        {
+          "full": "Mi papá se mostraba tranquilo aunque hubiera problemas",
+          "blanked": "Mi papá ____ tranquilo aunque hubiera problemas",
+          "subject": "él",
+          "english": "My dad seemed calm even when there were problems."
+        },
+        {
+          "full": "Nos mostrábamos optimistas antes de cada partido",
+          "blanked": "____ optimistas antes de cada partido",
+          "subject": "nosotros",
+          "english": "We used to be optimistic before every game."
+        },
+        {
+          "full": "Mis compañeras se mostraban interesadas en el proyecto",
+          "blanked": "Mis compañeras ____ interesadas en el proyecto",
+          "subject": "ellas",
+          "english": "My classmates seemed interested in the project."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me mostraré más seguro en la presentación",
+          "blanked": "____ más seguro en la presentación",
+          "subject": "yo",
+          "english": "I'll come across as more confident in the presentation."
+        },
+        {
+          "full": "¿Te mostrarás en la oficina el lunes?",
+          "blanked": "¿____ en la oficina el lunes?",
+          "subject": "tú",
+          "english": "Will you show up at the office on Monday?"
+        },
+        {
+          "full": "La directora se mostrará disponible después de comer",
+          "blanked": "La directora ____ disponible después de comer",
+          "subject": "ella",
+          "english": "The director will be available after lunch."
+        },
+        {
+          "full": "Nos mostraremos agradecidos por su apoyo",
+          "blanked": "____ agradecidos por su apoyo",
+          "subject": "nosotros",
+          "english": "We'll show our appreciation for your support."
+        },
+        {
+          "full": "Ustedes se mostrarán ante el público al final del evento",
+          "blanked": "Ustedes ____ ante el público al final del evento",
+          "subject": "Uds.",
+          "english": "You all will appear before the audience at the end of the event."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me mostraría más abierto si confiara en ellos",
+          "blanked": "____ más abierto si confiara en ellos",
+          "subject": "yo",
+          "english": "I'd be more open if I trusted them."
+        },
+        {
+          "full": "¿Te mostrarías en la foto con nosotros?",
+          "blanked": "¿____ en la foto con nosotros?",
+          "subject": "tú",
+          "english": "Would you appear in the photo with us?"
+        },
+        {
+          "full": "Mi jefe se mostraría dispuesto a escuchar otra propuesta",
+          "blanked": "Mi jefe ____ dispuesto a escuchar otra propuesta",
+          "subject": "él",
+          "english": "My boss would be willing to hear another proposal."
+        },
+        {
+          "full": "Nos mostraríamos más tranquilos si supiéramos qué pasó",
+          "blanked": "____ más tranquilos si supiéramos qué pasó",
+          "subject": "nosotros",
+          "english": "We'd seem calmer if we knew what happened."
+        },
+        {
+          "full": "Ellas se mostrarían interesadas si el horario fuera más flexible",
+          "blanked": "Ellas ____ interesadas si el horario fuera más flexible",
+          "subject": "ellas",
+          "english": "They'd show interest if the schedule were more flexible."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te muestres tal como eres",
+          "blanked": "Espero que ____ tal como eres",
+          "subject": "tú",
+          "english": "I hope you show yourself as you are."
+        },
+        {
+          "full": "Es importante que nos mostremos pacientes con los demás",
+          "blanked": "Es importante que ____ pacientes con los demás",
+          "subject": "nosotros",
+          "english": "It's important that we be patient with others."
+        },
+        {
+          "full": "Mi mamá quiere que me muestre más seguro en la entrevista",
+          "blanked": "Mi mamá quiere que ____ más seguro en la entrevista",
+          "subject": "yo",
+          "english": "My mom wants me to seem more confident in the interview."
+        },
+        {
+          "full": "El doctor recomienda que él se muestre en la clínica mañana",
+          "blanked": "El doctor recomienda que él ____ en la clínica mañana",
+          "subject": "él",
+          "english": "The doctor recommends that he show up at the clinic tomorrow."
+        },
+        {
+          "full": "Les pedimos que se muestren antes de las seis",
+          "blanked": "Les pedimos que ____ antes de las seis",
+          "subject": "Uds.",
+          "english": "We asked you all to show up before six."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi maestra quería que me mostrara más participativo",
+          "blanked": "Mi maestra quería que ____ más participativo",
+          "subject": "yo",
+          "english": "My teacher wanted me to be more engaged."
+        },
+        {
+          "full": "Si te mostraras más amable, sería más fácil trabajar contigo",
+          "blanked": "Si ____ más amable, sería más fácil trabajar contigo",
+          "subject": "tú",
+          "english": "If you were friendlier, it would be easier to work with you."
+        },
+        {
+          "full": "Su familia esperaba que él se mostrara en la fiesta",
+          "blanked": "Su familia esperaba que él ____ en la fiesta",
+          "subject": "él",
+          "english": "His family hoped he would show up at the party."
+        },
+        {
+          "full": "El entrenador pidió que nos mostráramos unidos durante el partido",
+          "blanked": "El entrenador pidió que ____ unidos durante el partido",
+          "subject": "nosotros",
+          "english": "The coach asked us to show unity during the game."
+        },
+        {
+          "full": "La jefa quería que ustedes se mostraran más atentos con los clientes",
+          "blanked": "La jefa quería que ustedes ____ más atentos con los clientes",
+          "subject": "Uds.",
+          "english": "The boss wanted you all to be more attentive to the customers."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "mostrándome",
+    "tú": "mostrándote",
+    "él": "mostrándose",
+    "nosotros": "mostrándonos",
+    "Uds.": "mostrándose"
+  }
+}

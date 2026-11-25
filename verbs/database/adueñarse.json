@@ -1,0 +1,367 @@
+{
+  "infinitive": "adueñarse",
+  "english": [
+    "to take possession of",
+    "to seize",
+    "to take over"
+  ],
+  "conjugations": {
+    "gerund": "adueñando",
+    "participle": "adueñado",
+    "indicative": {
+      "present": {
+        "yo": "me adueño",
+        "tú": "te adueñas",
+        "él": "se adueña",
+        "nosotros": "nos adueñamos",
+        "Uds.": "se adueñan"
+      },
+      "preterite": {
+        "yo": "me adueñé",
+        "tú": "te adueñaste",
+        "él": "se adueñó",
+        "nosotros": "nos adueñamos",
+        "Uds.": "se adueñaron"
+      },
+      "imperfect": {
+        "yo": "me adueñaba",
+        "tú": "te adueñabas",
+        "él": "se adueñaba",
+        "nosotros": "nos adueñábamos",
+        "Uds.": "se adueñaban"
+      },
+      "future": {
+        "yo": "me adueñaré",
+        "tú": "te adueñarás",
+        "él": "se adueñará",
+        "nosotros": "nos adueñaremos",
+        "Uds.": "se adueñarán"
+      },
+      "conditional": {
+        "yo": "me adueñaría",
+        "tú": "te adueñarías",
+        "él": "se adueñaría",
+        "nosotros": "nos adueñaríamos",
+        "Uds.": "se adueñarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me adueñe",
+        "tú": "te adueñes",
+        "él": "se adueñe",
+        "nosotros": "nos adueñemos",
+        "Uds.": "se adueñen"
+      },
+      "imperfect": {
+        "yo": "me adueñara",
+        "tú": "te adueñaras",
+        "él": "se adueñara",
+        "nosotros": "nos adueñáramos",
+        "Uds.": "se adueñaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy adueñándome de la situación",
+        "blanked": "Estoy ____ de la situación",
+        "subject": "yo",
+        "english": "I'm taking charge of the situation."
+      },
+      {
+        "full": "Estás adueñándote de todo el espacio en la mesa",
+        "blanked": "Estás ____ de todo el espacio en la mesa",
+        "subject": "tú",
+        "english": "You're taking up all the space on the table."
+      },
+      {
+        "full": "El grupo está adueñándose del terreno junto al río",
+        "blanked": "El grupo está ____ del terreno junto al río",
+        "subject": "ellos",
+        "english": "The group is taking over the land beside the river."
+      },
+      {
+        "full": "Estamos adueñándonos de nuevas herramientas para el taller",
+        "blanked": "Estamos ____ de nuevas herramientas para el taller",
+        "subject": "nosotros",
+        "english": "We're taking possession of new tools for the workshop."
+      },
+      {
+        "full": "Los funcionarios están adueñándose de los recursos públicos",
+        "blanked": "Los funcionarios están ____ de los recursos públicos",
+        "subject": "ellos",
+        "english": "The officials are appropriating public resources."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he adueñado de una parte del terreno",
+        "blanked": "Me he ____ de una parte del terreno",
+        "subject": "yo",
+        "english": "I've taken possession of part of the land."
+      },
+      {
+        "full": "¿Te has adueñado de la cuenta de la oficina?",
+        "blanked": "¿Te has ____ de la cuenta de la oficina?",
+        "subject": "tú",
+        "english": "Have you taken over the office account?"
+      },
+      {
+        "full": "La empresa se ha adueñado de varias marcas mexicanas",
+        "blanked": "La empresa se ha ____ de varias marcas mexicanas",
+        "subject": "ella",
+        "english": "The company has taken over several Mexican brands."
+      },
+      {
+        "full": "Nos hemos adueñado de la cancha para jugar un rato",
+        "blanked": "Nos hemos ____ de la cancha para jugar un rato",
+        "subject": "nosotros",
+        "english": "We've taken over the court to play for a while."
+      },
+      {
+        "full": "Los vecinos se habían adueñado del parqueadero antes de que llegáramos",
+        "blanked": "Los vecinos se habían ____ del parqueadero antes de que llegáramos",
+        "subject": "ellos",
+        "english": "The neighbors had taken over the parking lot before we arrived."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me adueño de la conversación cuando me emociono",
+          "blanked": "____ de la conversación cuando me emociono",
+          "subject": "yo",
+          "english": "I take over the conversation when I get excited."
+        },
+        {
+          "full": "¿Te adueñas de la tele cuando vienes a mi casa?",
+          "blanked": "¿____ de la tele cuando vienes a mi casa?",
+          "subject": "tú",
+          "english": "Do you take over the TV when you come to my house?"
+        },
+        {
+          "full": "Mi hermano se adueña de la cocina los domingos",
+          "blanked": "Mi hermano ____ de la cocina los domingos",
+          "subject": "él",
+          "english": "My brother takes over the kitchen on Sundays."
+        },
+        {
+          "full": "Nos adueñamos del espacio para poner nuestro puesto",
+          "blanked": "____ del espacio para poner nuestro puesto",
+          "subject": "nosotros",
+          "english": "We take over the space to set up our stand."
+        },
+        {
+          "full": "Ustedes se adueñan de la sala cuando vienen de visita",
+          "blanked": "Ustedes ____ de la sala cuando vienen de visita",
+          "subject": "Uds.",
+          "english": "You all take over the living room when you come to visit."
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me adueñé de la última mesa en la fonda",
+          "blanked": "____ de la última mesa en la fonda",
+          "subject": "yo",
+          "english": "I grabbed the last table at the little restaurant."
+        },
+        {
+          "full": "Te adueñaste del micrófono durante toda la fiesta",
+          "blanked": "____ del micrófono durante toda la fiesta",
+          "subject": "tú",
+          "english": "You took over the microphone for the whole party."
+        },
+        {
+          "full": "La compañía se adueñó del edificio después de la compra",
+          "blanked": "La compañía ____ del edificio después de la compra",
+          "subject": "ella",
+          "english": "The company took possession of the building after the purchase."
+        },
+        {
+          "full": "Nos adueñamos de un rincón en la plaza para vender artesanías",
+          "blanked": "____ de un rincón en la plaza para vender artesanías",
+          "subject": "nosotros",
+          "english": "We claimed a corner of the plaza to sell crafts."
+        },
+        {
+          "full": "Los muchachos se adueñaron de la cancha al terminar las clases",
+          "blanked": "Los muchachos ____ de la cancha al terminar las clases",
+          "subject": "ellos",
+          "english": "The boys took over the court after classes ended."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me adueñaba de los controles de la tele",
+          "blanked": "De niña, ____ de los controles de la tele",
+          "subject": "yo",
+          "english": "When I was a girl, I used to take over the TV remote."
+        },
+        {
+          "full": "Antes te adueñabas de todos los proyectos del equipo",
+          "blanked": "Antes ____ de todos los proyectos del equipo",
+          "subject": "tú",
+          "english": "You used to take over all the team's projects."
+        },
+        {
+          "full": "Mi papá se adueñaba de la parrilla en cada reunión familiar",
+          "blanked": "Mi papá ____ de la parrilla en cada reunión familiar",
+          "subject": "él",
+          "english": "My dad used to take over the grill at every family gathering."
+        },
+        {
+          "full": "Nos adueñábamos de la cancha cada tarde después de la escuela",
+          "blanked": "____ de la cancha cada tarde después de la escuela",
+          "subject": "nosotros",
+          "english": "We used to take over the court every afternoon after school."
+        },
+        {
+          "full": "Mis primas se adueñaban de la mesa grande para jugar lotería",
+          "blanked": "Mis primas ____ de la mesa grande para jugar lotería",
+          "subject": "ellas",
+          "english": "My cousins used to claim the big table to play lotería."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me adueñaré de ese espacio para poner mi negocio",
+          "blanked": "____ de ese espacio para poner mi negocio",
+          "subject": "yo",
+          "english": "I'll take over that space to set up my business."
+        },
+        {
+          "full": "Te adueñarás de la computadora nueva cuando llegues",
+          "blanked": "____ de la computadora nueva cuando llegues",
+          "subject": "tú",
+          "english": "You'll take over the new computer when you arrive."
+        },
+        {
+          "full": "La asociación se adueñará del local el próximo mes",
+          "blanked": "La asociación ____ del local el próximo mes",
+          "subject": "ella",
+          "english": "The association will take possession of the premises next month."
+        },
+        {
+          "full": "Nos adueñaremos de una mesa cerca de la ventana",
+          "blanked": "____ de una mesa cerca de la ventana",
+          "subject": "nosotros",
+          "english": "We'll claim a table near the window."
+        },
+        {
+          "full": "Los vendedores se adueñarán de los mejores lugares del tianguis",
+          "blanked": "Los vendedores ____ de los mejores lugares del tianguis",
+          "subject": "ellos",
+          "english": "The vendors will take over the best spots at the street market."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me adueñaría de ese terreno si tuviera dinero",
+          "blanked": "____ de ese terreno si tuviera dinero",
+          "subject": "yo",
+          "english": "I'd take possession of that land if I had the money."
+        },
+        {
+          "full": "¿Te adueñarías del puesto si te lo ofrecieran?",
+          "blanked": "¿____ del puesto si te lo ofrecieran?",
+          "subject": "tú",
+          "english": "Would you take over the stand if they offered it to you?"
+        },
+        {
+          "full": "Mi tía se adueñaría del proyecto si la dejaran",
+          "blanked": "Mi tía ____ del proyecto si la dejaran",
+          "subject": "ella",
+          "english": "My aunt would take over the project if they let her."
+        },
+        {
+          "full": "Nos adueñaríamos de la terraza si no estuviera apartada",
+          "blanked": "____ de la terraza si no estuviera apartada",
+          "subject": "nosotros",
+          "english": "We'd claim the terrace if it weren't reserved."
+        },
+        {
+          "full": "Los vecinos se adueñarían del jardín si nadie lo cuidara",
+          "blanked": "Los vecinos ____ del jardín si nadie lo cuidara",
+          "subject": "ellos",
+          "english": "The neighbors would take over the garden if no one looked after it."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Quiero que te adueñes de tu espacio en la reunión",
+          "blanked": "Quiero que ____ de tu espacio en la reunión",
+          "subject": "tú",
+          "english": "I want you to claim your space in the meeting."
+        },
+        {
+          "full": "Es mejor que nos adueñemos de una mesa antes de que se llene el café",
+          "blanked": "Es mejor que ____ de una mesa antes de que se llene el café",
+          "subject": "nosotros",
+          "english": "We'd better grab a table before the café fills up."
+        },
+        {
+          "full": "Mi jefa espera que me adueñe de la presentación",
+          "blanked": "Mi jefa espera que ____ de la presentación",
+          "subject": "yo",
+          "english": "My boss expects me to take charge of the presentation."
+        },
+        {
+          "full": "La directora quiere que su asistente se adueñe del proyecto",
+          "blanked": "La directora quiere que su asistente ____ del proyecto",
+          "subject": "él",
+          "english": "The director wants her assistant to take over the project."
+        },
+        {
+          "full": "Les recomiendo que se adueñen de los lugares de adelante",
+          "blanked": "Les recomiendo que ____ de los lugares de adelante",
+          "subject": "Uds.",
+          "english": "I recommend that you all claim the seats in front."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me adueñara de mis decisiones",
+          "blanked": "Mi mamá quería que ____ de mis decisiones",
+          "subject": "yo",
+          "english": "My mom wanted me to take ownership of my decisions."
+        },
+        {
+          "full": "Si te adueñaras de la situación, todo sería más fácil",
+          "blanked": "Si ____ de la situación, todo sería más fácil",
+          "subject": "tú",
+          "english": "If you took charge of the situation, everything would be easier."
+        },
+        {
+          "full": "El entrenador pidió que su equipo se adueñara del balón",
+          "blanked": "El entrenador pidió que su equipo ____ del balón",
+          "subject": "él",
+          "english": "The coach asked his team to take control of the ball."
+        },
+        {
+          "full": "Nos convenía que nos adueñáramos del espacio desde temprano",
+          "blanked": "Nos convenía que ____ del espacio desde temprano",
+          "subject": "nosotros",
+          "english": "It was best for us to claim the space early."
+        },
+        {
+          "full": "La maestra pidió que se adueñaran de sus ideas y las defendieran",
+          "blanked": "La maestra pidió que ____ de sus ideas y las defendieran",
+          "subject": "ellos",
+          "english": "The teacher asked them to own their ideas and defend them."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "adueñándome",
+    "tú": "adueñándote",
+    "él": "adueñándose",
+    "nosotros": "adueñándonos",
+    "Uds.": "adueñándose"
+  }
+}

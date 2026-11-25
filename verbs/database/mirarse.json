@@ -1,0 +1,366 @@
+{
+  "infinitive": "mirarse",
+  "english": [
+    "to look at oneself",
+    "to look (a certain way)"
+  ],
+  "conjugations": {
+    "gerund": "mirando",
+    "participle": "mirado",
+    "indicative": {
+      "present": {
+        "yo": "me miro",
+        "tú": "te miras",
+        "él": "se mira",
+        "nosotros": "nos miramos",
+        "Uds.": "se miran"
+      },
+      "preterite": {
+        "yo": "me miré",
+        "tú": "te miraste",
+        "él": "se miró",
+        "nosotros": "nos miramos",
+        "Uds.": "se miraron"
+      },
+      "imperfect": {
+        "yo": "me miraba",
+        "tú": "te mirabas",
+        "él": "se miraba",
+        "nosotros": "nos mirábamos",
+        "Uds.": "se miraban"
+      },
+      "future": {
+        "yo": "me miraré",
+        "tú": "te mirarás",
+        "él": "se mirará",
+        "nosotros": "nos miraremos",
+        "Uds.": "se mirarán"
+      },
+      "conditional": {
+        "yo": "me miraría",
+        "tú": "te mirarías",
+        "él": "se miraría",
+        "nosotros": "nos miraríamos",
+        "Uds.": "se mirarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me mire",
+        "tú": "te mires",
+        "él": "se mire",
+        "nosotros": "nos miremos",
+        "Uds.": "se miren"
+      },
+      "imperfect": {
+        "yo": "me mirara",
+        "tú": "te miraras",
+        "él": "se mirara",
+        "nosotros": "nos miráramos",
+        "Uds.": "se miraran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy mirándome en el espejo antes de salir",
+        "blanked": "Estoy ____ en el espejo antes de salir",
+        "subject": "yo",
+        "english": "I'm looking at myself in the mirror before going out."
+      },
+      {
+        "full": "Estás mirándote el pelo en la cámara del celular",
+        "blanked": "Estás ____ el pelo en la cámara del celular",
+        "subject": "tú",
+        "english": "You're checking your hair on your phone camera."
+      },
+      {
+        "full": "Mi hermano está mirándose la camisa en el aparador",
+        "blanked": "Mi hermano está ____ la camisa en el aparador",
+        "subject": "él",
+        "english": "My brother is checking out his shirt in the shop window."
+      },
+      {
+        "full": "Estamos mirándonos para ver si traemos algo en la cara",
+        "blanked": "Estamos ____ para ver si traemos algo en la cara",
+        "subject": "nosotros",
+        "english": "We're looking at ourselves to see if we have anything on our faces."
+      },
+      {
+        "full": "Mis amigas están mirándose en el espejo del baño",
+        "blanked": "Mis amigas están ____ en el espejo del baño",
+        "subject": "ellas",
+        "english": "My friends are looking at themselves in the bathroom mirror."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he mirado en todos los espejos de la tienda",
+        "blanked": "Me he ____ en todos los espejos de la tienda",
+        "subject": "yo",
+        "english": "I've looked at myself in every mirror in the store."
+      },
+      {
+        "full": "¿Te has mirado bien antes de salir?",
+        "blanked": "¿Te has ____ bien antes de salir?",
+        "subject": "tú",
+        "english": "Have you had a good look at yourself before going out?"
+      },
+      {
+        "full": "Él se ha mirado en el espejo varias veces",
+        "blanked": "Él se ha ____ en el espejo varias veces",
+        "subject": "él",
+        "english": "He's looked at himself in the mirror several times."
+      },
+      {
+        "full": "Nos hemos mirado en las fotos del viaje",
+        "blanked": "Nos hemos ____ en las fotos del viaje",
+        "subject": "nosotros",
+        "english": "We've looked at ourselves in the trip photos."
+      },
+      {
+        "full": "Ustedes se han mirado en el espejo antes de la entrevista",
+        "blanked": "Ustedes se han ____ en el espejo antes de la entrevista",
+        "subject": "Uds.",
+        "english": "You've looked at yourselves in the mirror before the interview."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me miro en el espejo antes de salir de casa",
+          "blanked": "____ en el espejo antes de salir de casa",
+          "subject": "yo",
+          "english": "I look at myself in the mirror before leaving home."
+        },
+        {
+          "full": "¿Te miras al espejo cuando te arreglas?",
+          "blanked": "¿____ al espejo cuando te arreglas?",
+          "subject": "tú",
+          "english": "Do you look at yourself in the mirror when you get ready?"
+        },
+        {
+          "full": "Mi papá se mira en el retrovisor antes de cambiar de carril",
+          "blanked": "Mi papá ____ en el retrovisor antes de cambiar de carril",
+          "subject": "él",
+          "english": "My dad looks in the rearview mirror before changing lanes."
+        },
+        {
+          "full": "Nos miramos en las fotos para ver cómo salimos",
+          "blanked": "____ en las fotos para ver cómo salimos",
+          "subject": "nosotros",
+          "english": "We look at ourselves in the photos to see how we turned out."
+        },
+        {
+          "full": "¿Ustedes se miran en el espejo de la entrada?",
+          "blanked": "¿Ustedes ____ en el espejo de la entrada?",
+          "subject": "Uds.",
+          "english": "Do you all look at yourselves in the mirror by the entrance?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me miré en el espejo de la peluquería",
+          "blanked": "Ayer ____ en el espejo de la peluquería",
+          "subject": "yo",
+          "english": "I looked at myself in the salon mirror yesterday."
+        },
+        {
+          "full": "¿Te miraste en la cámara antes de tomar la foto?",
+          "blanked": "¿____ en la cámara antes de tomar la foto?",
+          "subject": "tú",
+          "english": "Did you look at yourself on camera before taking the picture?"
+        },
+        {
+          "full": "Mi hermana se miró en el aparador de una tienda",
+          "blanked": "Mi hermana ____ en el aparador de una tienda",
+          "subject": "ella",
+          "english": "My sister looked at herself in a store window."
+        },
+        {
+          "full": "Nos miramos en el espejo después de cortarnos el pelo",
+          "blanked": "____ en el espejo después de cortarnos el pelo",
+          "subject": "nosotros",
+          "english": "We looked at ourselves in the mirror after getting our hair cut."
+        },
+        {
+          "full": "Los muchachos se miraron en el espejo del vestidor",
+          "blanked": "Los muchachos ____ en el espejo del vestidor",
+          "subject": "ellos",
+          "english": "The guys looked at themselves in the dressing room mirror."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me miraba en el espejo de mi mamá",
+          "blanked": "De niña, ____ en el espejo de mi mamá",
+          "subject": "yo",
+          "english": "When I was a girl, I used to look at myself in my mom's mirror."
+        },
+        {
+          "full": "Antes te mirabas mucho en las fotos",
+          "blanked": "Antes ____ mucho en las fotos",
+          "subject": "tú",
+          "english": "You used to look at yourself a lot in photos."
+        },
+        {
+          "full": "Mi abuelo se miraba en el espejo antes de salir a trabajar",
+          "blanked": "Mi abuelo ____ en el espejo antes de salir a trabajar",
+          "subject": "él",
+          "english": "My grandfather used to look at himself in the mirror before going to work."
+        },
+        {
+          "full": "De jóvenes, nos mirábamos en el espejo para peinarnos",
+          "blanked": "De jóvenes, ____ en el espejo para peinarnos",
+          "subject": "nosotros",
+          "english": "When we were young, we used to look at ourselves in the mirror to fix our hair."
+        },
+        {
+          "full": "Mis primas se miraban en la cámara del celular antes de cada foto",
+          "blanked": "Mis primas ____ en la cámara del celular antes de cada foto",
+          "subject": "ellas",
+          "english": "My cousins used to look at themselves on their phone camera before every picture."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me miraré en el espejo antes de la entrevista",
+          "blanked": "Mañana ____ en el espejo antes de la entrevista",
+          "subject": "yo",
+          "english": "I'll look at myself in the mirror before the interview tomorrow."
+        },
+        {
+          "full": "¿Te mirarás en la cámara para revisar la iluminación?",
+          "blanked": "¿____ en la cámara para revisar la iluminación?",
+          "subject": "tú",
+          "english": "Will you look at yourself on camera to check the lighting?"
+        },
+        {
+          "full": "Mi hija se mirará en el espejo antes de la fiesta",
+          "blanked": "Mi hija ____ en el espejo antes de la fiesta",
+          "subject": "ella",
+          "english": "My daughter will look at herself in the mirror before the party."
+        },
+        {
+          "full": "Nos miraremos en las fotos cuando nos las manden",
+          "blanked": "____ en las fotos cuando nos las manden",
+          "subject": "nosotros",
+          "english": "We'll look at ourselves in the photos when they send them to us."
+        },
+        {
+          "full": "Ustedes se mirarán en el espejo de cuerpo completo",
+          "blanked": "Ustedes ____ en el espejo de cuerpo completo",
+          "subject": "Uds.",
+          "english": "You'll look at yourselves in the full-length mirror."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me miraría en el espejo si hubiera uno cerca",
+          "blanked": "Yo ____ en el espejo si hubiera uno cerca",
+          "subject": "yo",
+          "english": "I'd look at myself in the mirror if there were one nearby."
+        },
+        {
+          "full": "¿Te mirarías en la cámara antes de conectarte a la junta?",
+          "blanked": "¿____ en la cámara antes de conectarte a la junta?",
+          "subject": "tú",
+          "english": "Would you look at yourself on camera before joining the meeting?"
+        },
+        {
+          "full": "Mi hermano se miraría en el espejo si no tuviera tanta prisa",
+          "blanked": "Mi hermano ____ en el espejo si no tuviera tanta prisa",
+          "subject": "él",
+          "english": "My brother would look at himself in the mirror if he weren't in such a hurry."
+        },
+        {
+          "full": "Nos miraríamos en las fotos si tuviéramos tiempo",
+          "blanked": "____ en las fotos si tuviéramos tiempo",
+          "subject": "nosotros",
+          "english": "We'd look at ourselves in the photos if we had time."
+        },
+        {
+          "full": "Mis amigas se mirarían en el espejo antes de salir",
+          "blanked": "Mis amigas ____ en el espejo antes de salir",
+          "subject": "ellas",
+          "english": "My friends would look at themselves in the mirror before going out."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Quiero que te mires en el espejo antes de salir",
+          "blanked": "Quiero que ____ en el espejo antes de salir",
+          "subject": "tú",
+          "english": "I want you to look at yourself in the mirror before going out."
+        },
+        {
+          "full": "Es importante que nos miremos bien antes de tomar la foto",
+          "blanked": "Es importante que ____ bien antes de tomar la foto",
+          "subject": "nosotros",
+          "english": "It's important that we look at ourselves carefully before taking the picture."
+        },
+        {
+          "full": "Mi mamá quiere que me mire en el espejo",
+          "blanked": "Mi mamá quiere que ____ en el espejo",
+          "subject": "yo",
+          "english": "My mom wants me to look at myself in the mirror."
+        },
+        {
+          "full": "El doctor recomienda que él se mire la garganta con una lámpara",
+          "blanked": "El doctor recomienda que él ____ la garganta con una lámpara",
+          "subject": "él",
+          "english": "The doctor recommends that he look at his throat with a light."
+        },
+        {
+          "full": "Les sugiero que se miren en el espejo antes de la función",
+          "blanked": "Les sugiero que ____ en el espejo antes de la función",
+          "subject": "Uds.",
+          "english": "I suggest you all look at yourselves in the mirror before the show."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me mirara en el espejo antes de salir",
+          "blanked": "Mi mamá quería que ____ en el espejo antes de salir",
+          "subject": "yo",
+          "english": "My mom wanted me to look at myself in the mirror before going out."
+        },
+        {
+          "full": "Si te miraras en el espejo, notarías la mancha",
+          "blanked": "Si ____ en el espejo, notarías la mancha",
+          "subject": "tú",
+          "english": "If you looked at yourself in the mirror, you'd notice the stain."
+        },
+        {
+          "full": "El entrenador quería que él se mirara la rodilla",
+          "blanked": "El entrenador quería que él ____ la rodilla",
+          "subject": "él",
+          "english": "The coach wanted him to check his knee."
+        },
+        {
+          "full": "Nos pidieron que nos miráramos en la cámara antes de empezar",
+          "blanked": "Nos pidieron que ____ en la cámara antes de empezar",
+          "subject": "nosotros",
+          "english": "They asked us to look at ourselves on camera before starting."
+        },
+        {
+          "full": "La directora pidió que ustedes se miraran en el espejo del vestidor",
+          "blanked": "La directora pidió que ustedes ____ en el espejo del vestidor",
+          "subject": "Uds.",
+          "english": "The principal asked you all to look at yourselves in the dressing room mirror."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "mirándome",
+    "tú": "mirándote",
+    "él": "mirándose",
+    "nosotros": "mirándonos",
+    "Uds.": "mirándose"
+  }
+}

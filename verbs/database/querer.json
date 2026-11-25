@@ -1,0 +1,359 @@
+{
+  "infinitive": "querer",
+  "english": [
+    "to want",
+    "to love",
+    "to care for"
+  ],
+  "conjugations": {
+    "gerund": "queriendo",
+    "participle": "querido",
+    "indicative": {
+      "present": {
+        "yo": "quiero",
+        "tú": "quieres",
+        "él": "quiere",
+        "nosotros": "queremos",
+        "Uds.": "quieren"
+      },
+      "preterite": {
+        "yo": "quise",
+        "tú": "quisiste",
+        "él": "quiso",
+        "nosotros": "quisimos",
+        "Uds.": "quisieron"
+      },
+      "imperfect": {
+        "yo": "quería",
+        "tú": "querías",
+        "él": "quería",
+        "nosotros": "queríamos",
+        "Uds.": "querían"
+      },
+      "future": {
+        "yo": "querré",
+        "tú": "querrás",
+        "él": "querrá",
+        "nosotros": "querremos",
+        "Uds.": "querrán"
+      },
+      "conditional": {
+        "yo": "querría",
+        "tú": "querrías",
+        "él": "querría",
+        "nosotros": "querríamos",
+        "Uds.": "querrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "quiera",
+        "tú": "quieras",
+        "él": "quiera",
+        "nosotros": "queramos",
+        "Uds.": "quieran"
+      },
+      "imperfect": {
+        "yo": "quisiera",
+        "tú": "quisieras",
+        "él": "quisiera",
+        "nosotros": "quisiéramos",
+        "Uds.": "quisieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy queriendo aprender a cocinar mole",
+        "blanked": "Estoy ____ aprender a cocinar mole",
+        "subject": "yo",
+        "english": "I'm wanting to learn how to cook mole."
+      },
+      {
+        "full": "Mi hija está queriendo una bicicleta nueva",
+        "blanked": "Mi hija está ____ una bicicleta nueva",
+        "subject": "ella",
+        "english": "My daughter is wanting a new bike."
+      },
+      {
+        "full": "Estamos queriendo organizar una posada en la colonia",
+        "blanked": "Estamos ____ organizar una posada en la colonia",
+        "subject": "nosotros",
+        "english": "We're trying to organize a posada in the neighborhood."
+      },
+      {
+        "full": "¿Estás queriendo decir que no vas a venir?",
+        "blanked": "¿Estás ____ decir que no vas a venir?",
+        "subject": "tú",
+        "english": "Are you trying to say that you aren't coming?"
+      },
+      {
+        "full": "Los niños siguen queriendo jugar en el parque",
+        "blanked": "Los niños siguen ____ jugar en el parque",
+        "subject": "ellos",
+        "english": "The kids still want to play in the park."
+      }
+    ],
+    "participle": [
+      {
+        "full": "He querido conocer Oaxaca desde hace años",
+        "blanked": "He ____ conocer Oaxaca desde hace años",
+        "subject": "yo",
+        "english": "I've wanted to visit Oaxaca for years."
+      },
+      {
+        "full": "¿Siempre has querido aprender a bailar salsa?",
+        "blanked": "¿Siempre has ____ aprender a bailar salsa?",
+        "subject": "tú",
+        "english": "Have you always wanted to learn how to dance salsa?"
+      },
+      {
+        "full": "Mi hermano ha querido mucho a su maestra",
+        "blanked": "Mi hermano ha ____ mucho a su maestra",
+        "subject": "él",
+        "english": "My brother has cared a lot about his teacher."
+      },
+      {
+        "full": "Hemos querido ayudar a nuestros vecinos",
+        "blanked": "Hemos ____ ayudar a nuestros vecinos",
+        "subject": "nosotros",
+        "english": "We've wanted to help our neighbors."
+      },
+      {
+        "full": "Ustedes han querido mucho a sus abuelos",
+        "blanked": "Ustedes han ____ mucho a sus abuelos",
+        "subject": "Uds.",
+        "english": "You all have loved your grandparents very much."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Quiero unos tacos al pastor para cenar",
+          "blanked": "____ unos tacos al pastor para cenar",
+          "subject": "yo",
+          "english": "I want some tacos al pastor for dinner."
+        },
+        {
+          "full": "¿Quieres venir al mercado conmigo?",
+          "blanked": "¿____ venir al mercado conmigo?",
+          "subject": "tú",
+          "english": "Do you want to come to the market with me?"
+        },
+        {
+          "full": "Mi mamá quiere mucho a sus nietos",
+          "blanked": "Mi mamá ____ mucho a sus nietos",
+          "subject": "ella",
+          "english": "My mom loves her grandchildren very much."
+        },
+        {
+          "full": "Queremos rentar una casa cerca de la playa",
+          "blanked": "____ rentar una casa cerca de la playa",
+          "subject": "nosotros",
+          "english": "We want to rent a house near the beach."
+        },
+        {
+          "full": "¿Ustedes quieren más salsa para sus quesadillas?",
+          "blanked": "¿Ustedes ____ más salsa para sus quesadillas?",
+          "subject": "Uds.",
+          "english": "Do you all want more salsa for your quesadillas?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer quise hablar contigo después del trabajo",
+          "blanked": "Ayer ____ hablar contigo después del trabajo",
+          "subject": "yo",
+          "english": "Yesterday I wanted to talk to you after work."
+        },
+        {
+          "full": "¿Quisiste probar los chapulines en el mercado?",
+          "blanked": "¿____ probar los chapulines en el mercado?",
+          "subject": "tú",
+          "english": "Did you want to try the grasshoppers at the market?"
+        },
+        {
+          "full": "Mi hermana quiso estudiar medicina en la UNAM",
+          "blanked": "Mi hermana ____ estudiar medicina en la UNAM",
+          "subject": "ella",
+          "english": "My sister wanted to study medicine at UNAM."
+        },
+        {
+          "full": "Quisimos visitar a nuestros primos en Puebla",
+          "blanked": "____ visitar a nuestros primos en Puebla",
+          "subject": "nosotros",
+          "english": "We wanted to visit our cousins in Puebla."
+        },
+        {
+          "full": "Los vecinos quisieron organizar una fiesta en la calle",
+          "blanked": "Los vecinos ____ organizar una fiesta en la calle",
+          "subject": "ellos",
+          "english": "The neighbors wanted to organize a party in the street."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, quería ser veterinaria",
+          "blanked": "De niña, ____ ser veterinaria",
+          "subject": "yo",
+          "english": "When I was a girl, I wanted to be a veterinarian."
+        },
+        {
+          "full": "¿Querías ir a la feria con nosotros?",
+          "blanked": "¿____ ir a la feria con nosotros?",
+          "subject": "tú",
+          "english": "Did you want to go to the fair with us?"
+        },
+        {
+          "full": "Mi abuelo quería mucho a sus perros",
+          "blanked": "Mi abuelo ____ mucho a sus perros",
+          "subject": "él",
+          "english": "My grandfather loved his dogs very much."
+        },
+        {
+          "full": "Queríamos comprar fruta fresca en el tianguis",
+          "blanked": "____ comprar fruta fresca en el tianguis",
+          "subject": "nosotros",
+          "english": "We wanted to buy fresh fruit at the street market."
+        },
+        {
+          "full": "Mis primos querían quedarse otro día",
+          "blanked": "Mis primos ____ quedarse otro día",
+          "subject": "ellos",
+          "english": "My cousins wanted to stay another day."
+        }
+      ],
+      "future": [
+        {
+          "full": "Querré descansar después de la mudanza",
+          "blanked": "____ descansar después de la mudanza",
+          "subject": "yo",
+          "english": "I'll want to rest after the move."
+        },
+        {
+          "full": "¿Querrás probar el pan de muerto cuando llegue octubre?",
+          "blanked": "¿____ probar el pan de muerto cuando llegue octubre?",
+          "subject": "tú",
+          "english": "Will you want to try pan de muerto when October comes?"
+        },
+        {
+          "full": "Mi hijo querrá ir al partido con su papá",
+          "blanked": "Mi hijo ____ ir al partido con su papá",
+          "subject": "él",
+          "english": "My son will want to go to the game with his dad."
+        },
+        {
+          "full": "Querremos conocer más pueblos de Michoacán",
+          "blanked": "____ conocer más pueblos de Michoacán",
+          "subject": "nosotros",
+          "english": "We'll want to visit more towns in Michoacán."
+        },
+        {
+          "full": "Los invitados querrán probar el mole de la casa",
+          "blanked": "Los invitados ____ probar el mole de la casa",
+          "subject": "ellos",
+          "english": "The guests will want to try the house mole."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Querría pedir otra ronda de café de olla",
+          "blanked": "____ pedir otra ronda de café de olla",
+          "subject": "yo",
+          "english": "I'd like to order another round of café de olla."
+        },
+        {
+          "full": "¿Querrías acompañarme al centro?",
+          "blanked": "¿____ acompañarme al centro?",
+          "subject": "tú",
+          "english": "Would you like to come downtown with me?"
+        },
+        {
+          "full": "Mi tía querría vivir cerca de sus hermanas",
+          "blanked": "Mi tía ____ vivir cerca de sus hermanas",
+          "subject": "ella",
+          "english": "My aunt would like to live near her sisters."
+        },
+        {
+          "full": "Querríamos pasar las vacaciones en Veracruz",
+          "blanked": "____ pasar las vacaciones en Veracruz",
+          "subject": "nosotros",
+          "english": "We'd like to spend the vacation in Veracruz."
+        },
+        {
+          "full": "Mis amigos querrían probar todos los antojitos del mercado",
+          "blanked": "Mis amigos ____ probar todos los antojitos del mercado",
+          "subject": "ellos",
+          "english": "My friends would like to try all the market snacks."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que quieras venir a la comida familiar",
+          "blanked": "Espero que ____ venir a la comida familiar",
+          "subject": "tú",
+          "english": "I hope you want to come to the family meal."
+        },
+        {
+          "full": "Es importante que queramos escuchar a todos",
+          "blanked": "Es importante que ____ escuchar a todos",
+          "subject": "nosotros",
+          "english": "It's important that we want to listen to everyone."
+        },
+        {
+          "full": "Mi mamá quiere que yo quiera a mis primos",
+          "blanked": "Mi mamá quiere que yo ____ a mis primos",
+          "subject": "yo",
+          "english": "My mom wants me to love my cousins."
+        },
+        {
+          "full": "Ojalá que él quiera quedarse a la fiesta",
+          "blanked": "Ojalá que él ____ quedarse a la fiesta",
+          "subject": "él",
+          "english": "I hope he wants to stay for the party."
+        },
+        {
+          "full": "Les recomiendo que quieran conocer el centro histórico",
+          "blanked": "Les recomiendo que ____ conocer el centro histórico",
+          "subject": "Uds.",
+          "english": "I recommend that you all want to see the historic center."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que yo quisiera estudiar ingeniería",
+          "blanked": "Mi papá quería que yo ____ estudiar ingeniería",
+          "subject": "yo",
+          "english": "My dad wanted me to want to study engineering."
+        },
+        {
+          "full": "Si quisieras, podríamos ir al concierto",
+          "blanked": "Si ____, podríamos ir al concierto",
+          "subject": "tú",
+          "english": "If you wanted to, we could go to the concert."
+        },
+        {
+          "full": "La maestra esperaba que él quisiera participar",
+          "blanked": "La maestra esperaba que él ____ participar",
+          "subject": "él",
+          "english": "The teacher hoped he would want to participate."
+        },
+        {
+          "full": "Queríamos que quisiéramos pasar más tiempo juntos",
+          "blanked": "Queríamos que ____ pasar más tiempo juntos",
+          "subject": "nosotros",
+          "english": "We wanted us to want to spend more time together."
+        },
+        {
+          "full": "Les pedí a mis primos que quisieran acompañarnos",
+          "blanked": "Les pedí a mis primos que ____ acompañarnos",
+          "subject": "ellos",
+          "english": "I asked my cousins to want to come along with us."
+        }
+      ]
+    }
+  }
+}

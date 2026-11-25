@@ -1,0 +1,359 @@
+{
+  "infinitive": "poder",
+  "english": [
+    "to be able to",
+    "can",
+    "may (to be permitted to)"
+  ],
+  "conjugations": {
+    "gerund": "pudiendo",
+    "participle": "podido",
+    "indicative": {
+      "present": {
+        "yo": "puedo",
+        "tú": "puedes",
+        "él": "puede",
+        "nosotros": "podemos",
+        "Uds.": "pueden"
+      },
+      "preterite": {
+        "yo": "pude",
+        "tú": "pudiste",
+        "él": "pudo",
+        "nosotros": "pudimos",
+        "Uds.": "pudieron"
+      },
+      "imperfect": {
+        "yo": "podía",
+        "tú": "podías",
+        "él": "podía",
+        "nosotros": "podíamos",
+        "Uds.": "podían"
+      },
+      "future": {
+        "yo": "podré",
+        "tú": "podrás",
+        "él": "podrá",
+        "nosotros": "podremos",
+        "Uds.": "podrán"
+      },
+      "conditional": {
+        "yo": "podría",
+        "tú": "podrías",
+        "él": "podría",
+        "nosotros": "podríamos",
+        "Uds.": "podrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "pueda",
+        "tú": "puedas",
+        "él": "pueda",
+        "nosotros": "podamos",
+        "Uds.": "puedan"
+      },
+      "imperfect": {
+        "yo": "pudiera",
+        "tú": "pudieras",
+        "él": "pudiera",
+        "nosotros": "pudiéramos",
+        "Uds.": "pudieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy pudiendo resolver el problema con esta herramienta.",
+        "blanked": "Estoy ____ resolver el problema con esta herramienta.",
+        "subject": "yo",
+        "english": "I'm able to solve the problem with this tool."
+      },
+      {
+        "full": "Mi hermana está pudiendo dormir mejor desde que cambió de horario.",
+        "blanked": "Mi hermana está ____ dormir mejor desde que cambió de horario.",
+        "subject": "ella",
+        "english": "My sister has been able to sleep better since she changed her schedule."
+      },
+      {
+        "full": "Estamos pudiendo ahorrar un poco cada mes.",
+        "blanked": "Estamos ____ ahorrar un poco cada mes.",
+        "subject": "nosotros",
+        "english": "We're able to save a little each month."
+      },
+      {
+        "full": "Los técnicos siguen pudiendo entrar al sistema.",
+        "blanked": "Los técnicos siguen ____ entrar al sistema.",
+        "subject": "ellos",
+        "english": "The technicians can still access the system."
+      },
+      {
+        "full": "¿Estás pudiendo llegar a tiempo a tus clases?",
+        "blanked": "¿Estás ____ llegar a tiempo a tus clases?",
+        "subject": "tú",
+        "english": "Are you managing to get to your classes on time?"
+      }
+    ],
+    "participle": [
+      {
+        "full": "No he podido contestarte antes.",
+        "blanked": "No he ____ contestarte antes.",
+        "subject": "yo",
+        "english": "I haven't been able to get back to you sooner."
+      },
+      {
+        "full": "¿Has podido hablar con la doctora?",
+        "blanked": "¿Has ____ hablar con la doctora?",
+        "subject": "tú",
+        "english": "Have you been able to talk to the doctor?"
+      },
+      {
+        "full": "Mi papá ha podido arreglar la llave del fregadero.",
+        "blanked": "Mi papá ha ____ arreglar la llave del fregadero.",
+        "subject": "él",
+        "english": "My dad has been able to fix the sink faucet."
+      },
+      {
+        "full": "Hemos podido conseguir boletos para el concierto.",
+        "blanked": "Hemos ____ conseguir boletos para el concierto.",
+        "subject": "nosotros",
+        "english": "We've been able to get tickets for the concert."
+      },
+      {
+        "full": "Ustedes han podido terminar el trámite en línea.",
+        "blanked": "Ustedes han ____ terminar el trámite en línea.",
+        "subject": "Uds.",
+        "english": "You've all been able to complete the application online."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Puedo pasar por ti después del trabajo.",
+          "blanked": "____ pasar por ti después del trabajo.",
+          "subject": "yo",
+          "english": "I can pick you up after work."
+        },
+        {
+          "full": "¿Puedes traer tortillas para la cena?",
+          "blanked": "¿____ traer tortillas para la cena?",
+          "subject": "tú",
+          "english": "Can you bring tortillas for dinner?"
+        },
+        {
+          "full": "Mi mamá puede quedarse con los niños esta tarde.",
+          "blanked": "Mi mamá ____ quedarse con los niños esta tarde.",
+          "subject": "ella",
+          "english": "My mom can watch the kids this afternoon."
+        },
+        {
+          "full": "Podemos tomar el metro desde aquí.",
+          "blanked": "____ tomar el metro desde aquí.",
+          "subject": "nosotros",
+          "english": "We can take the subway from here."
+        },
+        {
+          "full": "¿Ustedes pueden ayudarnos con las cajas?",
+          "blanked": "¿Ustedes ____ ayudarnos con las cajas?",
+          "subject": "Uds.",
+          "english": "Can you all help us with the boxes?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer pude terminar el reporte antes de la junta.",
+          "blanked": "Ayer ____ terminar el reporte antes de la junta.",
+          "subject": "yo",
+          "english": "I was able to finish the report before the meeting yesterday."
+        },
+        {
+          "full": "¿Pudiste encontrar estacionamiento cerca del estadio?",
+          "blanked": "¿____ encontrar estacionamiento cerca del estadio?",
+          "subject": "tú",
+          "english": "Were you able to find parking near the stadium?"
+        },
+        {
+          "full": "Mi hermana pudo cambiar su vuelo sin pagar extra.",
+          "blanked": "Mi hermana ____ cambiar su vuelo sin pagar extra.",
+          "subject": "ella",
+          "english": "My sister was able to change her flight without paying extra."
+        },
+        {
+          "full": "Pudimos llegar antes de que cerraran la tienda.",
+          "blanked": "____ llegar antes de que cerraran la tienda.",
+          "subject": "nosotros",
+          "english": "We were able to arrive before the store closed."
+        },
+        {
+          "full": "Los vecinos pudieron sacar el coche de la inundación.",
+          "blanked": "Los vecinos ____ sacar el coche de la inundación.",
+          "subject": "ellos",
+          "english": "The neighbors were able to get the car out of the flood."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, podía pasar horas leyendo en el patio.",
+          "blanked": "De niña, ____ pasar horas leyendo en el patio.",
+          "subject": "yo",
+          "english": "As a girl, I could spend hours reading in the patio."
+        },
+        {
+          "full": "¿Podías venir a la casa de tu abuela después de la escuela?",
+          "blanked": "¿____ venir a la casa de tu abuela después de la escuela?",
+          "subject": "tú",
+          "english": "Could you come to your grandmother's house after school?"
+        },
+        {
+          "full": "Mi abuelo podía caminar hasta el mercado sin cansarse.",
+          "blanked": "Mi abuelo ____ caminar hasta el mercado sin cansarse.",
+          "subject": "él",
+          "english": "My grandfather could walk to the market without getting tired."
+        },
+        {
+          "full": "Podíamos ver los fuegos artificiales desde la azotea.",
+          "blanked": "____ ver los fuegos artificiales desde la azotea.",
+          "subject": "nosotros",
+          "english": "We could see the fireworks from the rooftop."
+        },
+        {
+          "full": "En esa época, los estudiantes podían usar la biblioteca hasta tarde.",
+          "blanked": "En esa época, los estudiantes ____ usar la biblioteca hasta tarde.",
+          "subject": "ellos",
+          "english": "Back then, the students could use the library late into the evening."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana podré acompañarte al aeropuerto.",
+          "blanked": "Mañana ____ acompañarte al aeropuerto.",
+          "subject": "yo",
+          "english": "I'll be able to go with you to the airport tomorrow."
+        },
+        {
+          "full": "¿Podrás cuidar a mi perro el sábado?",
+          "blanked": "¿____ cuidar a mi perro el sábado?",
+          "subject": "tú",
+          "english": "Will you be able to watch my dog on Saturday?"
+        },
+        {
+          "full": "Mi jefa podrá revisar el contrato por la tarde.",
+          "blanked": "Mi jefa ____ revisar el contrato por la tarde.",
+          "subject": "ella",
+          "english": "My boss will be able to review the contract this afternoon."
+        },
+        {
+          "full": "Podremos pagar la cuenta cuando llegue la tarjeta.",
+          "blanked": "____ pagar la cuenta cuando llegue la tarjeta.",
+          "subject": "nosotros",
+          "english": "We'll be able to pay the bill when the card arrives."
+        },
+        {
+          "full": "Ustedes podrán recoger los resultados mañana.",
+          "blanked": "Ustedes ____ recoger los resultados mañana.",
+          "subject": "Uds.",
+          "english": "You'll all be able to pick up the results tomorrow."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo podría llevarte al centro si salgo temprano.",
+          "blanked": "Yo ____ llevarte al centro si salgo temprano.",
+          "subject": "yo",
+          "english": "I could take you downtown if I leave early."
+        },
+        {
+          "full": "¿Podrías prestarme tu cargador un momento?",
+          "blanked": "¿____ prestarme tu cargador un momento?",
+          "subject": "tú",
+          "english": "Could you lend me your charger for a moment?"
+        },
+        {
+          "full": "Mi papá podría reparar la puerta este fin de semana.",
+          "blanked": "Mi papá ____ reparar la puerta este fin de semana.",
+          "subject": "él",
+          "english": "My dad could repair the door this weekend."
+        },
+        {
+          "full": "Podríamos pedir comida si no quieres cocinar.",
+          "blanked": "____ pedir comida si no quieres cocinar.",
+          "subject": "nosotros",
+          "english": "We could order food if you don't want to cook."
+        },
+        {
+          "full": "Los pasajeros podrían salir por la puerta de atrás.",
+          "blanked": "Los pasajeros ____ salir por la puerta de atrás.",
+          "subject": "ellos",
+          "english": "The passengers could leave through the back door."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que puedas venir a la comida del domingo.",
+          "blanked": "Espero que ____ venir a la comida del domingo.",
+          "subject": "tú",
+          "english": "I hope you can come to Sunday's lunch."
+        },
+        {
+          "full": "Es importante que podamos entrar con tiempo.",
+          "blanked": "Es importante que ____ entrar con tiempo.",
+          "subject": "nosotros",
+          "english": "It's important that we be able to get in early."
+        },
+        {
+          "full": "Mi mamá quiere que pueda descansar esta noche.",
+          "blanked": "Mi mamá quiere que ____ descansar esta noche.",
+          "subject": "yo",
+          "english": "My mom wants me to be able to rest tonight."
+        },
+        {
+          "full": "Ojalá mi hermano pueda conseguir trabajo pronto.",
+          "blanked": "Ojalá mi hermano ____ conseguir trabajo pronto.",
+          "subject": "él",
+          "english": "I hope my brother can find a job soon."
+        },
+        {
+          "full": "Les avisaré cuando ustedes puedan pasar por sus documentos.",
+          "blanked": "Les avisaré cuando ustedes ____ pasar por sus documentos.",
+          "subject": "Uds.",
+          "english": "I'll let you all know when you can pick up your documents."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi maestra quería que pudiera leer el texto en voz alta.",
+          "blanked": "Mi maestra quería que ____ leer el texto en voz alta.",
+          "subject": "yo",
+          "english": "My teacher wanted me to be able to read the text aloud."
+        },
+        {
+          "full": "Si pudieras elegir, ¿vivirías cerca del mar?",
+          "blanked": "Si ____ elegir, ¿vivirías cerca del mar?",
+          "subject": "tú",
+          "english": "If you could choose, would you live near the sea?"
+        },
+        {
+          "full": "Mi papá esperaba que mi hermana pudiera regresar temprano.",
+          "blanked": "Mi papá esperaba que mi hermana ____ regresar temprano.",
+          "subject": "ella",
+          "english": "My dad hoped my sister could come back early."
+        },
+        {
+          "full": "Nos pidieron que pudiéramos entregar los papeles ese mismo día.",
+          "blanked": "Nos pidieron que ____ entregar los papeles ese mismo día.",
+          "subject": "nosotros",
+          "english": "They asked us to be able to submit the paperwork that same day."
+        },
+        {
+          "full": "La doctora recomendó que ustedes pudieran descansar después del tratamiento.",
+          "blanked": "La doctora recomendó que ustedes ____ descansar después del tratamiento.",
+          "subject": "Uds.",
+          "english": "The doctor recommended that you all be able to rest after the treatment."
+        }
+      ]
+    }
+  }
+}

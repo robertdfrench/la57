@@ -1,0 +1,367 @@
+{
+  "infinitive": "pagarse",
+  "english": [
+    "to pay for oneself",
+    "to pay up",
+    "to settle up"
+  ],
+  "conjugations": {
+    "gerund": "pagando",
+    "participle": "pagado",
+    "indicative": {
+      "present": {
+        "yo": "me pago",
+        "tú": "te pagas",
+        "él": "se paga",
+        "nosotros": "nos pagamos",
+        "Uds.": "se pagan"
+      },
+      "preterite": {
+        "yo": "me pagué",
+        "tú": "te pagaste",
+        "él": "se pagó",
+        "nosotros": "nos pagamos",
+        "Uds.": "se pagaron"
+      },
+      "imperfect": {
+        "yo": "me pagaba",
+        "tú": "te pagabas",
+        "él": "se pagaba",
+        "nosotros": "nos pagábamos",
+        "Uds.": "se pagaban"
+      },
+      "future": {
+        "yo": "me pagaré",
+        "tú": "te pagarás",
+        "él": "se pagará",
+        "nosotros": "nos pagaremos",
+        "Uds.": "se pagarán"
+      },
+      "conditional": {
+        "yo": "me pagaría",
+        "tú": "te pagarías",
+        "él": "se pagaría",
+        "nosotros": "nos pagaríamos",
+        "Uds.": "se pagarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pague",
+        "tú": "te pagues",
+        "él": "se pague",
+        "nosotros": "nos paguemos",
+        "Uds.": "se paguen"
+      },
+      "imperfect": {
+        "yo": "me pagara",
+        "tú": "te pagaras",
+        "él": "se pagara",
+        "nosotros": "nos pagáramos",
+        "Uds.": "se pagaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy pagándome mis estudios con mi trabajo",
+        "blanked": "Estoy ____ mis estudios con mi trabajo",
+        "subject": "yo",
+        "english": "I'm paying for my studies with my job."
+      },
+      {
+        "full": "Estás pagándote un buen celular con tus ahorros",
+        "blanked": "Estás ____ un buen celular con tus ahorros",
+        "subject": "tú",
+        "english": "You're paying for a nice phone with your savings."
+      },
+      {
+        "full": "Está pagándose la renta con lo que gana en la semana",
+        "blanked": "Está ____ la renta con lo que gana en la semana",
+        "subject": "él",
+        "english": "He's paying his rent with what he earns during the week."
+      },
+      {
+        "full": "Estamos pagándonos la cena entre todos",
+        "blanked": "Estamos ____ la cena entre todos",
+        "subject": "nosotros",
+        "english": "We're paying for dinner together."
+      },
+      {
+        "full": "Ustedes siguen pagándose sus propios gastos",
+        "blanked": "Ustedes siguen ____ sus propios gastos",
+        "subject": "Uds.",
+        "english": "You all keep paying your own expenses."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he pagado un curso de inglés en línea",
+        "blanked": "Me he ____ un curso de inglés en línea",
+        "subject": "yo",
+        "english": "I've paid for an online English course for myself."
+      },
+      {
+        "full": "¿Ya te has pagado el boleto del concierto?",
+        "blanked": "¿Ya te has ____ el boleto del concierto?",
+        "subject": "tú",
+        "english": "Have you paid for your concert ticket yet?"
+      },
+      {
+        "full": "Se ha pagado la reparación del coche con su aguinaldo",
+        "blanked": "Se ha ____ la reparación del coche con su aguinaldo",
+        "subject": "ella",
+        "english": "She paid for the car repair with her year-end bonus."
+      },
+      {
+        "full": "Nos hemos pagado unas vacaciones en Oaxaca",
+        "blanked": "Nos hemos ____ unas vacaciones en Oaxaca",
+        "subject": "nosotros",
+        "english": "We've paid for a vacation in Oaxaca for ourselves."
+      },
+      {
+        "full": "Ustedes ya se han pagado sus boletos para el partido",
+        "blanked": "Ustedes ya se han ____ sus boletos para el partido",
+        "subject": "Uds.",
+        "english": "You all have already paid for your tickets to the game."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me pago mis comidas cuando ando fuera de casa",
+          "blanked": "Yo ____ mis comidas cuando ando fuera de casa",
+          "subject": "yo",
+          "english": "I pay for my meals when I'm away from home."
+        },
+        {
+          "full": "¿Te pagas el taxi o te vas en camión?",
+          "blanked": "¿____ el taxi o te vas en camión?",
+          "subject": "tú",
+          "english": "Do you pay for a cab or take the bus?"
+        },
+        {
+          "full": "Mi hermana se paga la universidad trabajando los fines de semana",
+          "blanked": "Mi hermana ____ la universidad trabajando los fines de semana",
+          "subject": "ella",
+          "english": "My sister pays for college by working on weekends."
+        },
+        {
+          "full": "Nosotros nos pagamos nuestras propias vacaciones",
+          "blanked": "Nosotros ____ nuestras propias vacaciones",
+          "subject": "nosotros",
+          "english": "We pay for our own vacations."
+        },
+        {
+          "full": "¿Ustedes se pagan la comida o los invita su jefe?",
+          "blanked": "¿Ustedes ____ la comida o los invita su jefe?",
+          "subject": "Uds.",
+          "english": "Do you all pay for your meal, or does your boss treat you?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me pagué la inscripción del gimnasio",
+          "blanked": "Ayer ____ la inscripción del gimnasio",
+          "subject": "yo",
+          "english": "I paid my gym membership fee yesterday."
+        },
+        {
+          "full": "¿Te pagaste el boleto del camión con tarjeta?",
+          "blanked": "¿____ el boleto del camión con tarjeta?",
+          "subject": "tú",
+          "english": "Did you pay for your bus ticket with a card?"
+        },
+        {
+          "full": "Mi papá se pagó una computadora nueva con sus ahorros",
+          "blanked": "Mi papá ____ una computadora nueva con sus ahorros",
+          "subject": "él",
+          "english": "My dad paid for a new computer with his savings."
+        },
+        {
+          "full": "Nos pagamos la cena después de la reunión",
+          "blanked": "____ la cena después de la reunión",
+          "subject": "nosotros",
+          "english": "We paid for dinner after the meeting."
+        },
+        {
+          "full": "Los estudiantes se pagaron el viaje a Guadalajara",
+          "blanked": "Los estudiantes ____ el viaje a Guadalajara",
+          "subject": "ellos",
+          "english": "The students paid for their trip to Guadalajara."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Cuando estudiaba, me pagaba la renta con una beca",
+          "blanked": "Cuando estudiaba, ____ la renta con una beca",
+          "subject": "yo",
+          "english": "When I was a student, I used to pay my rent with a scholarship."
+        },
+        {
+          "full": "De joven, te pagabas tus libros con el dinero de tu trabajo",
+          "blanked": "De joven, ____ tus libros con el dinero de tu trabajo",
+          "subject": "tú",
+          "english": "When you were young, you used to pay for your books with money from your job."
+        },
+        {
+          "full": "Mi tía se pagaba sus viajes vendiendo artesanías",
+          "blanked": "Mi tía ____ sus viajes vendiendo artesanías",
+          "subject": "ella",
+          "english": "My aunt used to pay for her trips by selling handicrafts."
+        },
+        {
+          "full": "Antes nos pagábamos el seguro del coche entre los dos",
+          "blanked": "Antes ____ el seguro del coche entre los dos",
+          "subject": "nosotros",
+          "english": "We used to split the cost of the car insurance."
+        },
+        {
+          "full": "Mis primos se pagaban la comida con lo que ganaban en el mercado",
+          "blanked": "Mis primos ____ la comida con lo que ganaban en el mercado",
+          "subject": "ellos",
+          "english": "My cousins used to pay for their meals with what they earned at the market."
+        }
+      ],
+      "future": [
+        {
+          "full": "El próximo mes me pagaré un curso de manejo",
+          "blanked": "El próximo mes ____ un curso de manejo",
+          "subject": "yo",
+          "english": "Next month I'll pay for driving lessons."
+        },
+        {
+          "full": "¿Te pagarás el viaje a la playa con tu aguinaldo?",
+          "blanked": "¿____ el viaje a la playa con tu aguinaldo?",
+          "subject": "tú",
+          "english": "Will you pay for your beach trip with your year-end bonus?"
+        },
+        {
+          "full": "Mi hermano se pagará la maestría trabajando medio tiempo",
+          "blanked": "Mi hermano ____ la maestría trabajando medio tiempo",
+          "subject": "él",
+          "english": "My brother will pay for his master's degree by working part-time."
+        },
+        {
+          "full": "Nos pagaremos la comida al salir del restaurante",
+          "blanked": "____ la comida al salir del restaurante",
+          "subject": "nosotros",
+          "english": "We'll pay for our meal when we leave the restaurant."
+        },
+        {
+          "full": "Ustedes se pagarán sus gastos durante el viaje",
+          "blanked": "Ustedes ____ sus gastos durante el viaje",
+          "subject": "Uds.",
+          "english": "You all will cover your expenses during the trip."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me pagaría un seguro médico si me alcanzara el dinero",
+          "blanked": "____ un seguro médico si me alcanzara el dinero",
+          "subject": "yo",
+          "english": "I'd pay for health insurance if I had enough money."
+        },
+        {
+          "full": "Te pagarías una computadora mejor si encontraras una oferta",
+          "blanked": "____ una computadora mejor si encontraras una oferta",
+          "subject": "tú",
+          "english": "You'd pay for a better computer if you found a deal."
+        },
+        {
+          "full": "Mi prima se pagaría un departamento cerca del trabajo si pudiera",
+          "blanked": "Mi prima ____ un departamento cerca del trabajo si pudiera",
+          "subject": "ella",
+          "english": "My cousin would pay for an apartment near work if she could."
+        },
+        {
+          "full": "Nos pagaríamos unas vacaciones largas si ahorráramos más",
+          "blanked": "____ unas vacaciones largas si ahorráramos más",
+          "subject": "nosotros",
+          "english": "We'd pay for a long vacation if we saved more."
+        },
+        {
+          "full": "Los muchachos se pagarían el equipo nuevo con sus propinas",
+          "blanked": "Los muchachos ____ el equipo nuevo con sus propinas",
+          "subject": "ellos",
+          "english": "The guys would pay for the new equipment with their tips."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te pagues el curso antes del viernes",
+          "blanked": "Espero que ____ el curso antes del viernes",
+          "subject": "tú",
+          "english": "I hope you pay for the course before Friday."
+        },
+        {
+          "full": "Es importante que nos paguemos nuestros gastos a tiempo",
+          "blanked": "Es importante que ____ nuestros gastos a tiempo",
+          "subject": "nosotros",
+          "english": "It's important that we pay our expenses on time."
+        },
+        {
+          "full": "Mi mamá quiere que me pague mis propios útiles escolares",
+          "blanked": "Mi mamá quiere que ____ mis propios útiles escolares",
+          "subject": "yo",
+          "english": "My mom wants me to pay for my own school supplies."
+        },
+        {
+          "full": "El contador recomienda que él se pague un seguro de gastos médicos",
+          "blanked": "El contador recomienda que él ____ un seguro de gastos médicos",
+          "subject": "él",
+          "english": "The accountant recommends that he pay for health insurance."
+        },
+        {
+          "full": "Les pedí que se paguen sus boletos antes de subir al autobús",
+          "blanked": "Les pedí que ____ sus boletos antes de subir al autobús",
+          "subject": "Uds.",
+          "english": "I asked you all to pay for your tickets before getting on the bus."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me pagara mis estudios",
+          "blanked": "Mi papá quería que ____ mis estudios",
+          "subject": "yo",
+          "english": "My dad wanted me to pay for my studies."
+        },
+        {
+          "full": "Si te pagaras tus propios gastos, valorarías más tu dinero",
+          "blanked": "Si ____ tus propios gastos, valorarías más tu dinero",
+          "subject": "tú",
+          "english": "If you paid your own expenses, you'd value your money more."
+        },
+        {
+          "full": "Mi abuela esperaba que él se pagara el tratamiento",
+          "blanked": "Mi abuela esperaba que él ____ el tratamiento",
+          "subject": "él",
+          "english": "My grandmother hoped he would pay for the treatment."
+        },
+        {
+          "full": "Era mejor que nos pagáramos el hotel por adelantado",
+          "blanked": "Era mejor que ____ el hotel por adelantado",
+          "subject": "nosotros",
+          "english": "It was better for us to pay for the hotel in advance."
+        },
+        {
+          "full": "El maestro pidió que ustedes se pagaran sus materiales",
+          "blanked": "El maestro pidió que ustedes ____ sus materiales",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to pay for your supplies."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "pagándome",
+    "tú": "pagándote",
+    "él": "pagándose",
+    "nosotros": "pagándonos",
+    "Uds.": "pagándose"
+  }
+}

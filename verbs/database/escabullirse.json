@@ -1,0 +1,367 @@
+{
+  "infinitive": "escabullirse",
+  "english": [
+    "to slip away",
+    "to sneak off",
+    "to make oneself scarce"
+  ],
+  "conjugations": {
+    "gerund": "escabullendo",
+    "participle": "escabullido",
+    "indicative": {
+      "present": {
+        "yo": "me escabullo",
+        "tú": "te escabulles",
+        "él": "se escabulle",
+        "nosotros": "nos escabullimos",
+        "Uds.": "se escabullen"
+      },
+      "preterite": {
+        "yo": "me escabullí",
+        "tú": "te escabulliste",
+        "él": "se escabulló",
+        "nosotros": "nos escabullimos",
+        "Uds.": "se escabulleron"
+      },
+      "imperfect": {
+        "yo": "me escabullía",
+        "tú": "te escabullías",
+        "él": "se escabullía",
+        "nosotros": "nos escabullíamos",
+        "Uds.": "se escabullían"
+      },
+      "future": {
+        "yo": "me escabulliré",
+        "tú": "te escabullirás",
+        "él": "se escabullirá",
+        "nosotros": "nos escabulliremos",
+        "Uds.": "se escabullirán"
+      },
+      "conditional": {
+        "yo": "me escabulliría",
+        "tú": "te escabullirías",
+        "él": "se escabulliría",
+        "nosotros": "nos escabulliríamos",
+        "Uds.": "se escabullirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me escabulla",
+        "tú": "te escabullas",
+        "él": "se escabulla",
+        "nosotros": "nos escabullamos",
+        "Uds.": "se escabullan"
+      },
+      "imperfect": {
+        "yo": "me escabullera",
+        "tú": "te escabulleras",
+        "él": "se escabullera",
+        "nosotros": "nos escabulléramos",
+        "Uds.": "se escabulleran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Fui escabulléndome por la puerta de atrás para que nadie me viera",
+        "blanked": "Fui ____ por la puerta de atrás para que nadie me viera",
+        "subject": "yo",
+        "english": "I slipped out through the back door so nobody would see me."
+      },
+      {
+        "full": "Estás escabulléndote de la reunión sin despedirte",
+        "blanked": "Estás ____ de la reunión sin despedirte",
+        "subject": "tú",
+        "english": "You're sneaking out of the meeting without saying goodbye."
+      },
+      {
+        "full": "Fue escabulléndose entre la gente después del concierto",
+        "blanked": "Fue ____ entre la gente después del concierto",
+        "subject": "él",
+        "english": "He slipped away through the crowd after the concert."
+      },
+      {
+        "full": "Fuimos escabulléndonos antes de que empezara el pleito",
+        "blanked": "Fuimos ____ antes de que empezara el pleito",
+        "subject": "nosotros",
+        "english": "We slipped away before the argument started."
+      },
+      {
+        "full": "Ustedes están escabulléndose del trabajo más temprano otra vez",
+        "blanked": "Ustedes están ____ del trabajo más temprano otra vez",
+        "subject": "Uds.",
+        "english": "You all are sneaking out of work early again."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he escabullido de varias fiestas sin que nadie lo notara",
+        "blanked": "Me he ____ de varias fiestas sin que nadie lo notara",
+        "subject": "yo",
+        "english": "I've slipped away from several parties without anyone noticing."
+      },
+      {
+        "full": "Ojalá que te hayas escabullido antes de que llegara tu jefe",
+        "blanked": "Ojalá que te hayas ____ antes de que llegara tu jefe",
+        "subject": "tú",
+        "english": "I hope you slipped away before your boss arrived."
+      },
+      {
+        "full": "Se había escabullido de la casa sin hacer ruido",
+        "blanked": "Se había ____ de la casa sin hacer ruido",
+        "subject": "él",
+        "english": "He had slipped out of the house without making a sound."
+      },
+      {
+        "full": "Nos hemos escabullido de esas pláticas incómodas más de una vez",
+        "blanked": "Nos hemos ____ de esas pláticas incómodas más de una vez",
+        "subject": "nosotros",
+        "english": "We've slipped away from those awkward conversations more than once."
+      },
+      {
+        "full": "¿Ustedes se han escabullido del salón antes de que termine la clase?",
+        "blanked": "¿Ustedes se han ____ del salón antes de que termine la clase?",
+        "subject": "Uds.",
+        "english": "Have you all slipped out of the classroom before class ends?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me escabullo de las fiestas cuando ya me quiero ir",
+          "blanked": "____ de las fiestas cuando ya me quiero ir",
+          "subject": "yo",
+          "english": "I slip away from parties when I'm ready to leave."
+        },
+        {
+          "full": "¿Te escabulles de las llamadas cuando no quieres contestar?",
+          "blanked": "¿____ de las llamadas cuando no quieres contestar?",
+          "subject": "tú",
+          "english": "Do you dodge calls when you don't want to answer?"
+        },
+        {
+          "full": "Mi hermano se escabulle de las tareas de la casa",
+          "blanked": "Mi hermano ____ de las tareas de la casa",
+          "subject": "él",
+          "english": "My brother makes himself scarce when it's time to do chores."
+        },
+        {
+          "full": "Nos escabullimos del tráfico por calles más tranquilas",
+          "blanked": "____ del tráfico por calles más tranquilas",
+          "subject": "nosotros",
+          "english": "We get around the traffic by taking quieter streets."
+        },
+        {
+          "full": "¿Ustedes se escabullen antes de que acabe la junta?",
+          "blanked": "¿Ustedes ____ antes de que acabe la junta?",
+          "subject": "Uds.",
+          "english": "Do you all sneak out before the meeting ends?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me escabullí de la fiesta cuando empezó la discusión",
+          "blanked": "____ de la fiesta cuando empezó la discusión",
+          "subject": "yo",
+          "english": "I slipped away from the party when the argument started."
+        },
+        {
+          "full": "¿Te escabulliste del salón antes del examen?",
+          "blanked": "¿____ del salón antes del examen?",
+          "subject": "tú",
+          "english": "Did you slip out of the classroom before the exam?"
+        },
+        {
+          "full": "Se escabulló por la puerta de servicio para evitar a los reporteros",
+          "blanked": "____ por la puerta de servicio para evitar a los reporteros",
+          "subject": "él",
+          "english": "He slipped out through the service entrance to avoid the reporters."
+        },
+        {
+          "full": "Nos escabullimos del restaurante antes de que llegara la cuenta",
+          "blanked": "____ del restaurante antes de que llegara la cuenta",
+          "subject": "nosotros",
+          "english": "We slipped out of the restaurant before the bill arrived."
+        },
+        {
+          "full": "Ustedes se escabulleron de la oficina durante el cambio de turno",
+          "blanked": "Ustedes ____ de la oficina durante el cambio de turno",
+          "subject": "Uds.",
+          "english": "You all slipped out of the office during the shift change."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me escabullía al patio para jugar con mis primos",
+          "blanked": "De niño, ____ al patio para jugar con mis primos",
+          "subject": "yo",
+          "english": "As a kid, I used to sneak into the yard to play with my cousins."
+        },
+        {
+          "full": "¿Te escabullías de la casa para ir a los bailes?",
+          "blanked": "¿____ de la casa para ir a los bailes?",
+          "subject": "tú",
+          "english": "Did you used to sneak out of the house to go dancing?"
+        },
+        {
+          "full": "Mi primo se escabullía de las reuniones familiares temprano",
+          "blanked": "Mi primo ____ de las reuniones familiares temprano",
+          "subject": "él",
+          "english": "My cousin used to slip away from family gatherings early."
+        },
+        {
+          "full": "Nos escabullíamos por la cocina para evitar saludar a todos",
+          "blanked": "____ por la cocina para evitar saludar a todos",
+          "subject": "nosotros",
+          "english": "We used to sneak through the kitchen to avoid saying hello to everyone."
+        },
+        {
+          "full": "Ustedes se escabullían del trabajo cuando el jefe salía",
+          "blanked": "Ustedes ____ del trabajo cuando el jefe salía",
+          "subject": "Uds.",
+          "english": "You all used to sneak out of work when the boss left."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me escabulliré después de que sirvan el postre",
+          "blanked": "____ después de que sirvan el postre",
+          "subject": "yo",
+          "english": "I'll slip away after they serve dessert."
+        },
+        {
+          "full": "¿Te escabullirás de la fiesta si se pone aburrida?",
+          "blanked": "¿____ de la fiesta si se pone aburrida?",
+          "subject": "tú",
+          "english": "Will you sneak away from the party if it gets boring?"
+        },
+        {
+          "full": "Se escabullirá por la salida de emergencia",
+          "blanked": "____ por la salida de emergencia",
+          "subject": "él",
+          "english": "He'll slip out through the emergency exit."
+        },
+        {
+          "full": "Nos escabulliremos antes de que llegue la patrulla",
+          "blanked": "____ antes de que llegue la patrulla",
+          "subject": "nosotros",
+          "english": "We'll slip away before the patrol arrives."
+        },
+        {
+          "full": "Ustedes se escabullirán cuando empiece el brindis",
+          "blanked": "Ustedes ____ cuando empiece el brindis",
+          "subject": "Uds.",
+          "english": "You all will sneak off when the toast begins."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me escabulliría de la fiesta si ya no conociera a nadie",
+          "blanked": "____ de la fiesta si ya no conociera a nadie",
+          "subject": "yo",
+          "english": "I'd slip away from the party if I didn't know anyone there anymore."
+        },
+        {
+          "full": "¿Te escabullirías por la ventana si se fuera la luz?",
+          "blanked": "¿____ por la ventana si se fuera la luz?",
+          "subject": "tú",
+          "english": "Would you sneak out the window if the power went out?"
+        },
+        {
+          "full": "Se escabulliría de la conversación si pudiera",
+          "blanked": "____ de la conversación si pudiera",
+          "subject": "él",
+          "english": "He'd slip away from the conversation if he could."
+        },
+        {
+          "full": "Nos escabulliríamos del evento para alcanzar el último camión",
+          "blanked": "____ del evento para alcanzar el último camión",
+          "subject": "nosotros",
+          "english": "We'd sneak out of the event to catch the last bus."
+        },
+        {
+          "full": "Ustedes se escabullirían de la junta si el director se distrae",
+          "blanked": "Ustedes ____ de la junta si el director se distrae",
+          "subject": "Uds.",
+          "english": "You all would slip out of the meeting if the director got distracted."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me escabulla sin que me vea el guardia",
+          "blanked": "Espero que ____ sin que me vea el guardia",
+          "subject": "yo",
+          "english": "I hope I slip away without the guard seeing me."
+        },
+        {
+          "full": "Es mejor que te escabullas antes de que llegue la policía",
+          "blanked": "Es mejor que ____ antes de que llegue la policía",
+          "subject": "tú",
+          "english": "It's better for you to slip away before the police arrive."
+        },
+        {
+          "full": "Mi mamá quiere que mi hermano se escabulla de esa situación",
+          "blanked": "Mi mamá quiere que mi hermano ____ de esa situación",
+          "subject": "él",
+          "english": "My mom wants my brother to get out of that situation."
+        },
+        {
+          "full": "Es posible que nos escabullamos por la puerta lateral",
+          "blanked": "Es posible que ____ por la puerta lateral",
+          "subject": "nosotros",
+          "english": "We might slip out through the side door."
+        },
+        {
+          "full": "Les recomiendo que se escabullan antes de que cierren las puertas",
+          "blanked": "Les recomiendo que ____ antes de que cierren las puertas",
+          "subject": "Uds.",
+          "english": "I recommend that you all slip away before they close the doors."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que me escabullera sin hacer ruido",
+          "blanked": "Mi papá quería que ____ sin hacer ruido",
+          "subject": "yo",
+          "english": "My dad wanted me to slip away without making a sound."
+        },
+        {
+          "full": "Te pedí que te escabulleras antes de que empezara el concierto",
+          "blanked": "Te pedí que ____ antes de que empezara el concierto",
+          "subject": "tú",
+          "english": "I asked you to slip away before the concert started."
+        },
+        {
+          "full": "El jefe esperaba que su asistente se escabullera de la reunión",
+          "blanked": "El jefe esperaba que su asistente ____ de la reunión",
+          "subject": "ella",
+          "english": "The boss hoped his assistant would slip out of the meeting."
+        },
+        {
+          "full": "Si nos escabulléramos ahora, llegaríamos a tiempo al cine",
+          "blanked": "Si ____ ahora, llegaríamos a tiempo al cine",
+          "subject": "nosotros",
+          "english": "If we slipped away now, we'd get to the movies on time."
+        },
+        {
+          "full": "La maestra pidió que ustedes se escabulleran por la salida de atrás",
+          "blanked": "La maestra pidió que ustedes ____ por la salida de atrás",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to slip out through the back exit."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "escabulléndome",
+    "tú": "escabulléndote",
+    "él": "escabulléndose",
+    "nosotros": "escabulléndonos",
+    "Uds.": "escabulléndose"
+  }
+}

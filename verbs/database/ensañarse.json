@@ -1,0 +1,366 @@
+{
+  "infinitive": "ensañarse",
+  "english": [
+    "to take one's anger out (on someone)",
+    "to be relentless or merciless (toward someone)"
+  ],
+  "conjugations": {
+    "gerund": "ensañando",
+    "participle": "ensañado",
+    "indicative": {
+      "present": {
+        "yo": "me ensaño",
+        "tú": "te ensañas",
+        "él": "se ensaña",
+        "nosotros": "nos ensañamos",
+        "Uds.": "se ensañan"
+      },
+      "preterite": {
+        "yo": "me ensañé",
+        "tú": "te ensañaste",
+        "él": "se ensañó",
+        "nosotros": "nos ensañamos",
+        "Uds.": "se ensañaron"
+      },
+      "imperfect": {
+        "yo": "me ensañaba",
+        "tú": "te ensañabas",
+        "él": "se ensañaba",
+        "nosotros": "nos ensañábamos",
+        "Uds.": "se ensañaban"
+      },
+      "future": {
+        "yo": "me ensañaré",
+        "tú": "te ensañarás",
+        "él": "se ensañará",
+        "nosotros": "nos ensañaremos",
+        "Uds.": "se ensañarán"
+      },
+      "conditional": {
+        "yo": "me ensañaría",
+        "tú": "te ensañarías",
+        "él": "se ensañaría",
+        "nosotros": "nos ensañaríamos",
+        "Uds.": "se ensañarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ensañe",
+        "tú": "te ensañes",
+        "él": "se ensañe",
+        "nosotros": "nos ensañemos",
+        "Uds.": "se ensañen"
+      },
+      "imperfect": {
+        "yo": "me ensañara",
+        "tú": "te ensañaras",
+        "él": "se ensañara",
+        "nosotros": "nos ensañáramos",
+        "Uds.": "se ensañaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy ensañándome con el árbitro por la tarjeta roja",
+        "blanked": "Estoy ____ con el árbitro por la tarjeta roja",
+        "subject": "yo",
+        "english": "I'm taking my anger out on the referee over the red card."
+      },
+      {
+        "full": "Estás ensañándote con tu hermano por un error",
+        "blanked": "Estás ____ con tu hermano por un error",
+        "subject": "tú",
+        "english": "You're being merciless toward your brother over one mistake."
+      },
+      {
+        "full": "Está ensañándose con el equipo después de la derrota",
+        "blanked": "Está ____ con el equipo después de la derrota",
+        "subject": "él",
+        "english": "He's taking his anger out on the team after the loss."
+      },
+      {
+        "full": "Estamos ensañándonos con el problema en vez de buscar una solución",
+        "blanked": "Estamos ____ con el problema en vez de buscar una solución",
+        "subject": "nosotros",
+        "english": "We're fixating on the problem instead of looking for a solution."
+      },
+      {
+        "full": "Están ensañándose con los vendedores ambulantes",
+        "blanked": "Están ____ con los vendedores ambulantes",
+        "subject": "ellos",
+        "english": "They're being relentless toward the street vendors."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he ensañado con él por una tontería",
+        "blanked": "Me he ____ con él por una tontería",
+        "subject": "yo",
+        "english": "I've taken my anger out on him over something silly."
+      },
+      {
+        "full": "¿Te has ensañado con alguien en el trabajo?",
+        "blanked": "¿Te has ____ con alguien en el trabajo?",
+        "subject": "tú",
+        "english": "Have you been merciless toward anyone at work?"
+      },
+      {
+        "full": "Se ha ensañado con su rival desde el primer minuto",
+        "blanked": "Se ha ____ con su rival desde el primer minuto",
+        "subject": "ella",
+        "english": "She's been relentless toward her rival from the first minute."
+      },
+      {
+        "full": "Nos hemos ensañado con el equipo por perder un partido",
+        "blanked": "Nos hemos ____ con el equipo por perder un partido",
+        "subject": "nosotros",
+        "english": "We've been hard on the team for losing one game."
+      },
+      {
+        "full": "Se habían ensañado con los más vulnerables",
+        "blanked": "Se habían ____ con los más vulnerables",
+        "subject": "ellos",
+        "english": "They had been merciless toward the most vulnerable."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me ensaño con quien se aprovecha de los demás",
+          "blanked": "____ con quien se aprovecha de los demás",
+          "subject": "yo",
+          "english": "I take my anger out on anyone who takes advantage of others."
+        },
+        {
+          "full": "¿Te ensañas con tus compañeros cuando algo sale mal?",
+          "blanked": "¿____ con tus compañeros cuando algo sale mal?",
+          "subject": "tú",
+          "english": "Do you take your anger out on your teammates when something goes wrong?"
+        },
+        {
+          "full": "Se ensaña con sus empleados por cualquier detalle",
+          "blanked": "____ con sus empleados por cualquier detalle",
+          "subject": "él",
+          "english": "He is merciless toward his employees over every little detail."
+        },
+        {
+          "full": "Nos ensañamos con el rival durante todo el partido",
+          "blanked": "____ con el rival durante todo el partido",
+          "subject": "nosotros",
+          "english": "We go after our opponent relentlessly throughout the whole game."
+        },
+        {
+          "full": "¿Ustedes se ensañan con los nuevos cuando llegan?",
+          "blanked": "¿Ustedes ____ con los nuevos cuando llegan?",
+          "subject": "Uds.",
+          "english": "Are you all hard on the newcomers when they arrive?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me ensañé con mi amigo y luego le pedí perdón",
+          "blanked": "____ con mi amigo y luego le pedí perdón",
+          "subject": "yo",
+          "english": "I took my anger out on my friend and then apologized to him."
+        },
+        {
+          "full": "Te ensañaste con el mesero por un retraso",
+          "blanked": "____ con el mesero por un retraso",
+          "subject": "tú",
+          "english": "You were merciless toward the waiter over a delay."
+        },
+        {
+          "full": "Se ensañó con su contrincante después de la pelea",
+          "blanked": "____ con su contrincante después de la pelea",
+          "subject": "él",
+          "english": "He was relentless toward his opponent after the fight."
+        },
+        {
+          "full": "Nos ensañamos con los jugadores por una derrota",
+          "blanked": "____ con los jugadores por una derrota",
+          "subject": "nosotros",
+          "english": "We were hard on the players over a loss."
+        },
+        {
+          "full": "Los comentaristas se ensañaron con la cantante en redes",
+          "blanked": "Los comentaristas ____ con la cantante en redes",
+          "subject": "ellos",
+          "english": "The commentators piled on the singer on social media."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De adolescente, me ensañaba con mi hermano menor",
+          "blanked": "De adolescente, ____ con mi hermano menor",
+          "subject": "yo",
+          "english": "As a teenager, I used to take my anger out on my younger brother."
+        },
+        {
+          "full": "A veces te ensañabas con tus compañeros sin darte cuenta",
+          "blanked": "A veces ____ con tus compañeros sin darte cuenta",
+          "subject": "tú",
+          "english": "Sometimes you used to be hard on your teammates without realizing it."
+        },
+        {
+          "full": "Se ensañaba con cualquiera que cuestionara sus decisiones",
+          "blanked": "____ con cualquiera que cuestionara sus decisiones",
+          "subject": "ella",
+          "english": "She used to be merciless toward anyone who questioned her decisions."
+        },
+        {
+          "full": "Nos ensañábamos con el equipo cada vez que perdía",
+          "blanked": "____ con el equipo cada vez que perdía",
+          "subject": "nosotros",
+          "english": "We used to go after the team every time it lost."
+        },
+        {
+          "full": "Los jefes se ensañaban con los trabajadores más jóvenes",
+          "blanked": "Los jefes ____ con los trabajadores más jóvenes",
+          "subject": "ellos",
+          "english": "The bosses used to be especially hard on the younger workers."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me ensañaré con quien vuelva a maltratar a mi perro",
+          "blanked": "____ con quien vuelva a maltratar a mi perro",
+          "subject": "yo",
+          "english": "I'll be relentless toward anyone who mistreats my dog again."
+        },
+        {
+          "full": "¿Te ensañarás con él por haber llegado tarde?",
+          "blanked": "¿____ con él por haber llegado tarde?",
+          "subject": "tú",
+          "english": "Will you take your anger out on him for being late?"
+        },
+        {
+          "full": "Se ensañará con sus críticos durante la entrevista",
+          "blanked": "____ con sus críticos durante la entrevista",
+          "subject": "ella",
+          "english": "She'll be merciless toward her critics during the interview."
+        },
+        {
+          "full": "Nos ensañaremos con el problema hasta encontrar una salida",
+          "blanked": "____ con el problema hasta encontrar una salida",
+          "subject": "nosotros",
+          "english": "We'll tackle the problem relentlessly until we find a way out."
+        },
+        {
+          "full": "Los medios se ensañarán con el equipo si vuelve a perder",
+          "blanked": "Los medios ____ con el equipo si vuelve a perder",
+          "subject": "ellos",
+          "english": "The media will pile on the team if it loses again."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me ensañaría con él si no supiera controlar mi enojo",
+          "blanked": "____ con él si no supiera controlar mi enojo",
+          "subject": "yo",
+          "english": "I'd take my anger out on him if I didn't know how to control it."
+        },
+        {
+          "full": "¿Te ensañarías con alguien por un simple error?",
+          "blanked": "¿____ con alguien por un simple error?",
+          "subject": "tú",
+          "english": "Would you be merciless toward someone over one simple mistake?"
+        },
+        {
+          "full": "Se ensañaría con sus rivales si tuviera la oportunidad",
+          "blanked": "____ con sus rivales si tuviera la oportunidad",
+          "subject": "él",
+          "english": "He'd be relentless toward his rivals if he had the chance."
+        },
+        {
+          "full": "Nos ensañaríamos con ellos si nos provocaran",
+          "blanked": "____ con ellos si nos provocaran",
+          "subject": "nosotros",
+          "english": "We'd go after them relentlessly if they provoked us."
+        },
+        {
+          "full": "Los usuarios se ensañarían con la empresa si subiera los precios",
+          "blanked": "Los usuarios ____ con la empresa si subiera los precios",
+          "subject": "ellos",
+          "english": "Users would pile on the company if it raised prices."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que no te ensañes con tu hermana",
+          "blanked": "Espero que no ____ con tu hermana",
+          "subject": "tú",
+          "english": "I hope you don't take your anger out on your sister."
+        },
+        {
+          "full": "Es mejor que nos ensañemos con el problema y lo resolvamos hoy",
+          "blanked": "Es mejor que ____ con el problema y lo resolvamos hoy",
+          "subject": "nosotros",
+          "english": "We'd better tackle the problem relentlessly and solve it today."
+        },
+        {
+          "full": "Mi mamá quiere que no me ensañe con mi hermano",
+          "blanked": "Mi mamá quiere que no ____ con mi hermano",
+          "subject": "yo",
+          "english": "My mom doesn't want me to take my anger out on my brother."
+        },
+        {
+          "full": "El entrenador pide que su equipo no se ensañe con el rival",
+          "blanked": "El entrenador pide que su equipo no ____ con el rival",
+          "subject": "él",
+          "english": "The coach asks his team not to be merciless toward its opponent."
+        },
+        {
+          "full": "Les pido que no se ensañen con los vendedores",
+          "blanked": "Les pido que no ____ con los vendedores",
+          "subject": "Uds.",
+          "english": "I ask you all not to be relentless toward the vendors."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que no me ensañara con mis primos",
+          "blanked": "Mi papá quería que no ____ con mis primos",
+          "subject": "yo",
+          "english": "My dad didn't want me to take my anger out on my cousins."
+        },
+        {
+          "full": "Si te ensañaras menos con tus compañeros, trabajarían mejor contigo",
+          "blanked": "Si ____ menos con tus compañeros, trabajarían mejor contigo",
+          "subject": "tú",
+          "english": "If you were less hard on your teammates, they'd work better with you."
+        },
+        {
+          "full": "La directora prefería que no se ensañara con los alumnos",
+          "blanked": "La directora prefería que no ____ con los alumnos",
+          "subject": "ella",
+          "english": "The principal preferred that she not be merciless toward the students."
+        },
+        {
+          "full": "Nos aconsejaron que no nos ensañáramos con el equipo",
+          "blanked": "Nos aconsejaron que no ____ con el equipo",
+          "subject": "nosotros",
+          "english": "They advised us not to be too hard on the team."
+        },
+        {
+          "full": "El abogado pidió que no se ensañaran con los testigos",
+          "blanked": "El abogado pidió que no ____ con los testigos",
+          "subject": "ellos",
+          "english": "The lawyer asked them not to be relentless toward the witnesses."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ensañándome",
+    "tú": "ensañándote",
+    "él": "ensañándose",
+    "nosotros": "ensañándonos",
+    "Uds.": "ensañándose"
+  }
+}

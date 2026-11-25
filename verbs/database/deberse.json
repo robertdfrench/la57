@@ -1,0 +1,366 @@
+{
+  "infinitive": "deberse",
+  "english": [
+    "to owe oneself",
+    "to be due to; to be attributable to"
+  ],
+  "conjugations": {
+    "gerund": "debiendo",
+    "participle": "debido",
+    "indicative": {
+      "present": {
+        "yo": "me debo",
+        "tú": "te debes",
+        "él": "se debe",
+        "nosotros": "nos debemos",
+        "Uds.": "se deben"
+      },
+      "preterite": {
+        "yo": "me debí",
+        "tú": "te debiste",
+        "él": "se debió",
+        "nosotros": "nos debimos",
+        "Uds.": "se debieron"
+      },
+      "imperfect": {
+        "yo": "me debía",
+        "tú": "te debías",
+        "él": "se debía",
+        "nosotros": "nos debíamos",
+        "Uds.": "se debían"
+      },
+      "future": {
+        "yo": "me deberé",
+        "tú": "te deberás",
+        "él": "se deberá",
+        "nosotros": "nos deberemos",
+        "Uds.": "se deberán"
+      },
+      "conditional": {
+        "yo": "me debería",
+        "tú": "te deberías",
+        "él": "se debería",
+        "nosotros": "nos deberíamos",
+        "Uds.": "se deberían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me deba",
+        "tú": "te debas",
+        "él": "se deba",
+        "nosotros": "nos debamos",
+        "Uds.": "se deban"
+      },
+      "imperfect": {
+        "yo": "me debiera",
+        "tú": "te debieras",
+        "él": "se debiera",
+        "nosotros": "nos debiéramos",
+        "Uds.": "se debieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy debiéndome una explicación desde hace meses",
+        "blanked": "Estoy ____ una explicación desde hace meses",
+        "subject": "yo",
+        "english": "I've owed myself an explanation for months."
+      },
+      {
+        "full": "Estás debiéndote un descanso después de tanto trabajo",
+        "blanked": "Estás ____ un descanso después de tanto trabajo",
+        "subject": "tú",
+        "english": "You owe yourself a break after so much work."
+      },
+      {
+        "full": "Está debiéndose una oportunidad para empezar de nuevo",
+        "blanked": "Está ____ una oportunidad para empezar de nuevo",
+        "subject": "él",
+        "english": "He's owing himself a chance to start over."
+      },
+      {
+        "full": "Estamos debiéndonos una buena celebración",
+        "blanked": "Estamos ____ una buena celebración",
+        "subject": "nosotros",
+        "english": "We owe ourselves a proper celebration."
+      },
+      {
+        "full": "Están debiéndose una explicación por lo que pasó",
+        "blanked": "Están ____ una explicación por lo que pasó",
+        "subject": "Uds.",
+        "english": "You all owe yourselves an explanation for what happened."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he debido más paciencia en este proceso",
+        "blanked": "Me he ____ más paciencia en este proceso",
+        "subject": "yo",
+        "english": "I've owed myself more patience in this process."
+      },
+      {
+        "full": "Te has debido un reconocimiento por tu esfuerzo",
+        "blanked": "Te has ____ un reconocimiento por tu esfuerzo",
+        "subject": "tú",
+        "english": "You've owed yourself some recognition for your effort."
+      },
+      {
+        "full": "Se ha debido una oportunidad de explicar su versión",
+        "blanked": "Se ha ____ una oportunidad de explicar su versión",
+        "subject": "él",
+        "english": "He's owed himself a chance to explain his side."
+      },
+      {
+        "full": "Nos hemos debido más tiempo para descansar",
+        "blanked": "Nos hemos ____ más tiempo para descansar",
+        "subject": "nosotros",
+        "english": "We've owed ourselves more time to rest."
+      },
+      {
+        "full": "Se han debido una disculpa por cómo terminó la reunión",
+        "blanked": "Se han ____ una disculpa por cómo terminó la reunión",
+        "subject": "Uds.",
+        "english": "You all have owed yourselves an apology for how the meeting ended."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo me debo una tarde tranquila después de esta semana",
+          "blanked": "Yo ____ una tarde tranquila después de esta semana",
+          "subject": "yo",
+          "english": "I owe myself a quiet afternoon after this week."
+        },
+        {
+          "full": "Te debes un descanso después de manejar tantas horas",
+          "blanked": "____ un descanso después de manejar tantas horas",
+          "subject": "tú",
+          "english": "You owe yourself a break after driving for so many hours."
+        },
+        {
+          "full": "Mi hermano se debe una explicación antes de tomar una decisión",
+          "blanked": "Mi hermano ____ una explicación antes de tomar una decisión",
+          "subject": "él",
+          "english": "My brother owes himself an explanation before making a decision."
+        },
+        {
+          "full": "Nos debemos una plática con calma",
+          "blanked": "____ una plática con calma",
+          "subject": "nosotros",
+          "english": "We owe ourselves a calm conversation."
+        },
+        {
+          "full": "¿Ustedes se deben una celebración después de terminar el proyecto?",
+          "blanked": "¿Ustedes ____ una celebración después de terminar el proyecto?",
+          "subject": "Uds.",
+          "english": "Do you all owe yourselves a celebration after finishing the project?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me debí una respuesta honesta",
+          "blanked": "Ayer ____ una respuesta honesta",
+          "subject": "yo",
+          "english": "Yesterday I owed myself an honest answer."
+        },
+        {
+          "full": "Te debiste un descanso después del turno nocturno",
+          "blanked": "____ un descanso después del turno nocturno",
+          "subject": "tú",
+          "english": "You owed yourself a break after the night shift."
+        },
+        {
+          "full": "Mi prima se debió una oportunidad para volver a intentarlo",
+          "blanked": "Mi prima ____ una oportunidad para volver a intentarlo",
+          "subject": "ella",
+          "english": "My cousin owed herself a chance to try again."
+        },
+        {
+          "full": "Nos debimos más tiempo para platicar antes de despedirnos",
+          "blanked": "____ más tiempo para platicar antes de despedirnos",
+          "subject": "nosotros",
+          "english": "We owed ourselves more time to talk before saying goodbye."
+        },
+        {
+          "full": "Los organizadores se debieron una explicación por el cambio de horario",
+          "blanked": "Los organizadores ____ una explicación por el cambio de horario",
+          "subject": "ellos",
+          "english": "The organizers owed themselves an explanation for the schedule change."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, me debía más confianza",
+          "blanked": "De joven, ____ más confianza",
+          "subject": "yo",
+          "english": "When I was young, I owed myself more confidence."
+        },
+        {
+          "full": "Antes te debías más tiempo para descansar",
+          "blanked": "Antes ____ más tiempo para descansar",
+          "subject": "tú",
+          "english": "You used to owe yourself more time to rest."
+        },
+        {
+          "full": "Mi papá se debía una explicación sobre aquella decisión",
+          "blanked": "Mi papá ____ una explicación sobre aquella decisión",
+          "subject": "él",
+          "english": "My dad owed himself an explanation about that decision."
+        },
+        {
+          "full": "Nos debíamos una conversación desde hacía semanas",
+          "blanked": "____ una conversación desde hacía semanas",
+          "subject": "nosotros",
+          "english": "We had owed ourselves a conversation for weeks."
+        },
+        {
+          "full": "Mis compañeros se debían una celebración al terminar el curso",
+          "blanked": "Mis compañeros ____ una celebración al terminar el curso",
+          "subject": "ellos",
+          "english": "My classmates owed themselves a celebration when the course ended."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me deberé una explicación si vuelvo a posponerlo",
+          "blanked": "Mañana ____ una explicación si vuelvo a posponerlo",
+          "subject": "yo",
+          "english": "Tomorrow I'll owe myself an explanation if I put it off again."
+        },
+        {
+          "full": "Te deberás un descanso cuando entregues el informe",
+          "blanked": "____ un descanso cuando entregues el informe",
+          "subject": "tú",
+          "english": "You'll owe yourself a break when you turn in the report."
+        },
+        {
+          "full": "Mi hermana se deberá una respuesta antes de aceptar la oferta",
+          "blanked": "Mi hermana ____ una respuesta antes de aceptar la oferta",
+          "subject": "ella",
+          "english": "My sister will owe herself an answer before accepting the offer."
+        },
+        {
+          "full": "Nos deberemos una celebración cuando acabemos la mudanza",
+          "blanked": "____ una celebración cuando acabemos la mudanza",
+          "subject": "nosotros",
+          "english": "We'll owe ourselves a celebration when we finish moving."
+        },
+        {
+          "full": "Ustedes se deberán una explicación si cambian el plan a última hora",
+          "blanked": "Ustedes ____ una explicación si cambian el plan a última hora",
+          "subject": "Uds.",
+          "english": "You all will owe yourselves an explanation if you change the plan at the last minute."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo me debería más paciencia cuando algo no sale bien",
+          "blanked": "Yo ____ más paciencia cuando algo no sale bien",
+          "subject": "yo",
+          "english": "I should owe myself more patience when something doesn't go well."
+        },
+        {
+          "full": "Te deberías una tarde libre después de cerrar el negocio",
+          "blanked": "____ una tarde libre después de cerrar el negocio",
+          "subject": "tú",
+          "english": "You would owe yourself an afternoon off after closing the business."
+        },
+        {
+          "full": "Mi amigo se debería una oportunidad de empezar de nuevo",
+          "blanked": "Mi amigo ____ una oportunidad de empezar de nuevo",
+          "subject": "él",
+          "english": "My friend would owe himself a chance to start over."
+        },
+        {
+          "full": "Nos deberíamos más consideración en esta discusión",
+          "blanked": "____ más consideración en esta discusión",
+          "subject": "nosotros",
+          "english": "We would owe ourselves more consideration in this discussion."
+        },
+        {
+          "full": "Mis colegas se deberían una explicación por el retraso",
+          "blanked": "Mis colegas ____ una explicación por el retraso",
+          "subject": "ellos",
+          "english": "My colleagues would owe themselves an explanation for the delay."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te debas un descanso después de la guardia",
+          "blanked": "Espero que ____ un descanso después de la guardia",
+          "subject": "tú",
+          "english": "I hope you owe yourself a break after the shift."
+        },
+        {
+          "full": "Es importante que nos debamos respeto aunque no estemos de acuerdo",
+          "blanked": "Es importante que ____ respeto aunque no estemos de acuerdo",
+          "subject": "nosotros",
+          "english": "It's important that we owe ourselves respect even when we disagree."
+        },
+        {
+          "full": "Mi mamá quiere que me deba una explicación antes de dejar el trabajo",
+          "blanked": "Mi mamá quiere que ____ una explicación antes de dejar el trabajo",
+          "subject": "yo",
+          "english": "My mom wants me to owe myself an explanation before quitting the job."
+        },
+        {
+          "full": "El entrenador espera que su jugador se deba una oportunidad de mejorar",
+          "blanked": "El entrenador espera que su jugador ____ una oportunidad de mejorar",
+          "subject": "él",
+          "english": "The coach hopes his player owes himself a chance to improve."
+        },
+        {
+          "full": "La directora recomienda que ustedes se deban una pausa después de la junta",
+          "blanked": "La directora recomienda que ustedes ____ una pausa después de la junta",
+          "subject": "Uds.",
+          "english": "The director recommends that you all owe yourselves a break after the meeting."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi terapeuta quería que me debiera más comprensión",
+          "blanked": "Mi terapeuta quería que ____ más comprensión",
+          "subject": "yo",
+          "english": "My therapist wanted me to owe myself more understanding."
+        },
+        {
+          "full": "Si te debieras un descanso, podrías disfrutar el fin de semana",
+          "blanked": "Si ____ un descanso, podrías disfrutar el fin de semana",
+          "subject": "tú",
+          "english": "If you owed yourself a break, you could enjoy the weekend."
+        },
+        {
+          "full": "Mi familia esperaba que él se debiera una oportunidad para cambiar",
+          "blanked": "Mi familia esperaba que él ____ una oportunidad para cambiar",
+          "subject": "él",
+          "english": "My family hoped he owed himself a chance to change."
+        },
+        {
+          "full": "Nos pidieron que nos debiéramos más tiempo para pensar",
+          "blanked": "Nos pidieron que ____ más tiempo para pensar",
+          "subject": "nosotros",
+          "english": "They asked us to owe ourselves more time to think."
+        },
+        {
+          "full": "La maestra quería que sus alumnos se debieran una explicación sincera",
+          "blanked": "La maestra quería que sus alumnos ____ una explicación sincera",
+          "subject": "ellos",
+          "english": "The teacher wanted her students to owe themselves an honest explanation."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "debiéndome",
+    "tú": "debiéndote",
+    "él": "debiéndose",
+    "nosotros": "debiéndonos",
+    "Uds.": "debiéndose"
+  }
+}

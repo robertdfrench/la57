@@ -1,0 +1,357 @@
+{
+  "infinitive": "vender",
+  "english": [
+    "to sell"
+  ],
+  "conjugations": {
+    "gerund": "vendiendo",
+    "participle": "vendido",
+    "indicative": {
+      "present": {
+        "yo": "vendo",
+        "tú": "vendes",
+        "él": "vende",
+        "nosotros": "vendemos",
+        "Uds.": "venden"
+      },
+      "preterite": {
+        "yo": "vendí",
+        "tú": "vendiste",
+        "él": "vendió",
+        "nosotros": "vendimos",
+        "Uds.": "vendieron"
+      },
+      "imperfect": {
+        "yo": "vendía",
+        "tú": "vendías",
+        "él": "vendía",
+        "nosotros": "vendíamos",
+        "Uds.": "vendían"
+      },
+      "future": {
+        "yo": "venderé",
+        "tú": "venderás",
+        "él": "venderá",
+        "nosotros": "venderemos",
+        "Uds.": "venderán"
+      },
+      "conditional": {
+        "yo": "vendería",
+        "tú": "venderías",
+        "él": "vendería",
+        "nosotros": "venderíamos",
+        "Uds.": "venderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "venda",
+        "tú": "vendas",
+        "él": "venda",
+        "nosotros": "vendamos",
+        "Uds.": "vendan"
+      },
+      "imperfect": {
+        "yo": "vendiera",
+        "tú": "vendieras",
+        "él": "vendiera",
+        "nosotros": "vendiéramos",
+        "Uds.": "vendieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy vendiendo mi bicicleta porque ya no la uso.",
+        "blanked": "Estoy ____ mi bicicleta porque ya no la uso.",
+        "subject": "yo",
+        "english": "I'm selling my bike because I don't use it anymore."
+      },
+      {
+        "full": "La señora está vendiendo tamales afuera del metro.",
+        "blanked": "La señora está ____ tamales afuera del metro.",
+        "subject": "ella",
+        "english": "The woman is selling tamales outside the subway station."
+      },
+      {
+        "full": "Estamos vendiendo boletos para la rifa de la escuela.",
+        "blanked": "Estamos ____ boletos para la rifa de la escuela.",
+        "subject": "nosotros",
+        "english": "We're selling tickets for the school raffle."
+      },
+      {
+        "full": "¿Estás vendiendo tu coche o solo lo estás prestando?",
+        "blanked": "¿Estás ____ tu coche o solo lo estás prestando?",
+        "subject": "tú",
+        "english": "Are you selling your car, or are you just lending it?"
+      },
+      {
+        "full": "Los vecinos siguen vendiendo comida en el tianguis.",
+        "blanked": "Los vecinos siguen ____ comida en el tianguis.",
+        "subject": "ellos",
+        "english": "The neighbors are still selling food at the street market."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he vendido varios libros por internet.",
+        "blanked": "Ya he ____ varios libros por internet.",
+        "subject": "yo",
+        "english": "I've already sold several books online."
+      },
+      {
+        "full": "¿Has vendido tu celular viejo?",
+        "blanked": "¿Has ____ tu celular viejo?",
+        "subject": "tú",
+        "english": "Have you sold your old phone?"
+      },
+      {
+        "full": "Hemos vendido todo el pan de la mañana.",
+        "blanked": "Hemos ____ todo el pan de la mañana.",
+        "subject": "nosotros",
+        "english": "We've sold all the bread from this morning."
+      },
+      {
+        "full": "La tienda ha vendido más café este mes.",
+        "blanked": "La tienda ha ____ más café este mes.",
+        "subject": "ella",
+        "english": "The store has sold more coffee this month."
+      },
+      {
+        "full": "Ustedes habían vendido la casa antes de mudarse.",
+        "blanked": "Ustedes habían ____ la casa antes de mudarse.",
+        "subject": "Uds.",
+        "english": "You all had sold the house before moving."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Vendo fruta fresca en el mercado los sábados.",
+          "blanked": "____ fruta fresca en el mercado los sábados.",
+          "subject": "yo",
+          "english": "I sell fresh fruit at the market on Saturdays."
+        },
+        {
+          "full": "¿Vendes café de olla en tu puesto?",
+          "blanked": "¿____ café de olla en tu puesto?",
+          "subject": "tú",
+          "english": "Do you sell Mexican spiced coffee at your stand?"
+        },
+        {
+          "full": "Mi hermana vende ropa por internet.",
+          "blanked": "Mi hermana ____ ropa por internet.",
+          "subject": "ella",
+          "english": "My sister sells clothes online."
+        },
+        {
+          "full": "Vendemos artesanías en el centro de Oaxaca.",
+          "blanked": "____ artesanías en el centro de Oaxaca.",
+          "subject": "nosotros",
+          "english": "We sell handicrafts in downtown Oaxaca."
+        },
+        {
+          "full": "¿Ustedes venden boletos para el concierto?",
+          "blanked": "¿Ustedes ____ boletos para el concierto?",
+          "subject": "Uds.",
+          "english": "Do you all sell tickets to the concert?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer vendí mi computadora usada.",
+          "blanked": "Ayer ____ mi computadora usada.",
+          "subject": "yo",
+          "english": "I sold my used computer yesterday."
+        },
+        {
+          "full": "¿Vendiste los muebles en la mudanza?",
+          "blanked": "¿____ los muebles en la mudanza?",
+          "subject": "tú",
+          "english": "Did you sell the furniture during the move?"
+        },
+        {
+          "full": "Mi primo vendió su moto para pagar la escuela.",
+          "blanked": "Mi primo ____ su moto para pagar la escuela.",
+          "subject": "él",
+          "english": "My cousin sold his motorcycle to pay for school."
+        },
+        {
+          "full": "Vendimos todo el pescado antes del mediodía.",
+          "blanked": "____ todo el pescado antes del mediodía.",
+          "subject": "nosotros",
+          "english": "We sold all the fish before noon."
+        },
+        {
+          "full": "Los comerciantes vendieron sus productos en la feria.",
+          "blanked": "Los comerciantes ____ sus productos en la feria.",
+          "subject": "ellos",
+          "english": "The vendors sold their products at the fair."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De joven, vendía periódicos en la esquina.",
+          "blanked": "De joven, ____ periódicos en la esquina.",
+          "subject": "yo",
+          "english": "When I was young, I used to sell newspapers on the corner."
+        },
+        {
+          "full": "Antes vendías dulces afuera de la escuela.",
+          "blanked": "Antes ____ dulces afuera de la escuela.",
+          "subject": "tú",
+          "english": "You used to sell candy outside the school."
+        },
+        {
+          "full": "Mi abuelo vendía herramientas en el mercado.",
+          "blanked": "Mi abuelo ____ herramientas en el mercado.",
+          "subject": "él",
+          "english": "My grandfather used to sell tools at the market."
+        },
+        {
+          "full": "Vendíamos pan recién hecho todas las mañanas.",
+          "blanked": "____ pan recién hecho todas las mañanas.",
+          "subject": "nosotros",
+          "english": "We used to sell freshly baked bread every morning."
+        },
+        {
+          "full": "Mis tías vendían vestidos hechos a mano.",
+          "blanked": "Mis tías ____ vestidos hechos a mano.",
+          "subject": "ellas",
+          "english": "My aunts used to sell handmade dresses."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana venderé mi coche.",
+          "blanked": "Mañana ____ mi coche.",
+          "subject": "yo",
+          "english": "I'll sell my car tomorrow."
+        },
+        {
+          "full": "¿Venderás tus boletos si no puedes ir?",
+          "blanked": "¿____ tus boletos si no puedes ir?",
+          "subject": "tú",
+          "english": "Will you sell your tickets if you can't go?"
+        },
+        {
+          "full": "La cooperativa venderá café de la región.",
+          "blanked": "La cooperativa ____ café de la región.",
+          "subject": "ella",
+          "english": "The cooperative will sell coffee from the region."
+        },
+        {
+          "full": "Venderemos comida en la kermés de la colonia.",
+          "blanked": "____ comida en la kermés de la colonia.",
+          "subject": "nosotros",
+          "english": "We'll sell food at the neighborhood fair."
+        },
+        {
+          "full": "Ustedes venderán sus productos en línea.",
+          "blanked": "Ustedes ____ sus productos en línea.",
+          "subject": "Uds.",
+          "english": "You all will sell your products online."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo vendería mi consola si necesitara el dinero.",
+          "blanked": "Yo ____ mi consola si necesitara el dinero.",
+          "subject": "yo",
+          "english": "I'd sell my game console if I needed the money."
+        },
+        {
+          "full": "¿Venderías tu bicicleta por ese precio?",
+          "blanked": "¿____ tu bicicleta por ese precio?",
+          "subject": "tú",
+          "english": "Would you sell your bike for that price?"
+        },
+        {
+          "full": "Mi papá vendería la camioneta, pero la necesita para trabajar.",
+          "blanked": "Mi papá ____ la camioneta, pero la necesita para trabajar.",
+          "subject": "él",
+          "english": "My dad would sell the pickup, but he needs it for work."
+        },
+        {
+          "full": "Venderíamos más si tuviéramos un local más grande.",
+          "blanked": "____ más si tuviéramos un local más grande.",
+          "subject": "nosotros",
+          "english": "We'd sell more if we had a bigger shop."
+        },
+        {
+          "full": "Los artesanos venderían sus piezas en la exposición.",
+          "blanked": "Los artesanos ____ sus piezas en la exposición.",
+          "subject": "ellos",
+          "english": "The artisans would sell their pieces at the exhibition."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que vendas muchos boletos para la rifa.",
+          "blanked": "Espero que ____ muchos boletos para la rifa.",
+          "subject": "tú",
+          "english": "I hope you sell lots of tickets for the raffle."
+        },
+        {
+          "full": "Es importante que vendamos los productos a un precio justo.",
+          "blanked": "Es importante que ____ los productos a un precio justo.",
+          "subject": "nosotros",
+          "english": "It's important that we sell the products at a fair price."
+        },
+        {
+          "full": "Mi mamá quiere que venda mi ropa que ya no uso.",
+          "blanked": "Mi mamá quiere que ____ mi ropa que ya no uso.",
+          "subject": "yo",
+          "english": "My mom wants me to sell the clothes I don't wear anymore."
+        },
+        {
+          "full": "Ojalá que la tienda venda más durante las fiestas.",
+          "blanked": "Ojalá que la tienda ____ más durante las fiestas.",
+          "subject": "ella",
+          "english": "I hope the store sells more during the holidays."
+        },
+        {
+          "full": "Les recomiendo que vendan sus artesanías en el mercado.",
+          "blanked": "Les recomiendo que ____ sus artesanías en el mercado.",
+          "subject": "Uds.",
+          "english": "I recommend that you all sell your handicrafts at the market."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi jefe quería que vendiera más productos esa semana.",
+          "blanked": "Mi jefe quería que ____ más productos esa semana.",
+          "subject": "yo",
+          "english": "My boss wanted me to sell more products that week."
+        },
+        {
+          "full": "Si vendiéramos la casa, podríamos pagar la deuda.",
+          "blanked": "Si ____ la casa, podríamos pagar la deuda.",
+          "subject": "nosotros",
+          "english": "If we sold the house, we could pay off the debt."
+        },
+        {
+          "full": "Te pedí que vendieras los muebles antes de la mudanza.",
+          "blanked": "Te pedí que ____ los muebles antes de la mudanza.",
+          "subject": "tú",
+          "english": "I asked you to sell the furniture before the move."
+        },
+        {
+          "full": "Mi tía prefería que su hijo vendiera el coche en persona.",
+          "blanked": "Mi tía prefería que su hijo ____ el coche en persona.",
+          "subject": "él",
+          "english": "My aunt preferred that her son sell the car in person."
+        },
+        {
+          "full": "El gerente pidió que ustedes vendieran los boletos primero.",
+          "blanked": "El gerente pidió que ustedes ____ los boletos primero.",
+          "subject": "Uds.",
+          "english": "The manager asked you all to sell the tickets first."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "infinitive": "ofrecerse",
+  "english": [
+    "to offer oneself",
+    "to volunteer"
+  ],
+  "conjugations": {
+    "gerund": "ofreciendo",
+    "participle": "ofrecido",
+    "indicative": {
+      "present": {
+        "yo": "me ofrezco",
+        "tú": "te ofreces",
+        "él": "se ofrece",
+        "nosotros": "nos ofrecemos",
+        "Uds.": "se ofrecen"
+      },
+      "preterite": {
+        "yo": "me ofrecí",
+        "tú": "te ofreciste",
+        "él": "se ofreció",
+        "nosotros": "nos ofrecimos",
+        "Uds.": "se ofrecieron"
+      },
+      "imperfect": {
+        "yo": "me ofrecía",
+        "tú": "te ofrecías",
+        "él": "se ofrecía",
+        "nosotros": "nos ofrecíamos",
+        "Uds.": "se ofrecían"
+      },
+      "future": {
+        "yo": "me ofreceré",
+        "tú": "te ofrecerás",
+        "él": "se ofrecerá",
+        "nosotros": "nos ofreceremos",
+        "Uds.": "se ofrecerán"
+      },
+      "conditional": {
+        "yo": "me ofrecería",
+        "tú": "te ofrecerías",
+        "él": "se ofrecería",
+        "nosotros": "nos ofreceríamos",
+        "Uds.": "se ofrecerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ofrezca",
+        "tú": "te ofrezcas",
+        "él": "se ofrezca",
+        "nosotros": "nos ofrezcamos",
+        "Uds.": "se ofrezcan"
+      },
+      "imperfect": {
+        "yo": "me ofreciera",
+        "tú": "te ofrecieras",
+        "él": "se ofreciera",
+        "nosotros": "nos ofreciéramos",
+        "Uds.": "se ofrecieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy ofreciéndome para ayudar con la kermés",
+        "blanked": "Estoy ____ para ayudar con la kermés",
+        "subject": "yo",
+        "english": "I'm volunteering to help with the school fair."
+      },
+      {
+        "full": "¿Estás ofreciéndote para llevar a los niños?",
+        "blanked": "¿Estás ____ para llevar a los niños?",
+        "subject": "tú",
+        "english": "Are you volunteering to take the kids?"
+      },
+      {
+        "full": "Mi hermana está ofreciéndose para organizar la posada",
+        "blanked": "Mi hermana está ____ para organizar la posada",
+        "subject": "ella",
+        "english": "My sister is volunteering to organize the posada."
+      },
+      {
+        "full": "Estamos ofreciéndonos para apoyar en la colecta",
+        "blanked": "Estamos ____ para apoyar en la colecta",
+        "subject": "nosotros",
+        "english": "We're volunteering to help with the fundraiser."
+      },
+      {
+        "full": "Ustedes están ofreciéndose para cubrir el turno del domingo",
+        "blanked": "Ustedes están ____ para cubrir el turno del domingo",
+        "subject": "Uds.",
+        "english": "You all are volunteering to cover Sunday's shift."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he ofrecido para llevar a mi abuela al doctor",
+        "blanked": "Me he ____ para llevar a mi abuela al doctor",
+        "subject": "yo",
+        "english": "I've offered to take my grandmother to the doctor."
+      },
+      {
+        "full": "¿Te has ofrecido para ayudar en la mudanza?",
+        "blanked": "¿Te has ____ para ayudar en la mudanza?",
+        "subject": "tú",
+        "english": "Have you offered to help with the move?"
+      },
+      {
+        "full": "Ella se ha ofrecido para cuidar a los niños",
+        "blanked": "Ella se ha ____ para cuidar a los niños",
+        "subject": "ella",
+        "english": "She has offered to look after the kids."
+      },
+      {
+        "full": "Nos hemos ofrecido para preparar la comida",
+        "blanked": "Nos hemos ____ para preparar la comida",
+        "subject": "nosotros",
+        "english": "We've offered to prepare the food."
+      },
+      {
+        "full": "Ustedes se han ofrecido para recibir a los invitados",
+        "blanked": "Ustedes se han ____ para recibir a los invitados",
+        "subject": "Uds.",
+        "english": "You all have offered to welcome the guests."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Me ofrezco para cubrir el turno de la tarde",
+          "blanked": "____ para cubrir el turno de la tarde",
+          "subject": "yo",
+          "english": "I volunteer to cover the afternoon shift."
+        },
+        {
+          "full": "¿Te ofreces para llevar las aguas frescas?",
+          "blanked": "¿____ para llevar las aguas frescas?",
+          "subject": "tú",
+          "english": "Are you offering to bring the aguas frescas?"
+        },
+        {
+          "full": "Mi vecino se ofrece para cuidar la casa cuando salimos",
+          "blanked": "Mi vecino ____ para cuidar la casa cuando salimos",
+          "subject": "él",
+          "english": "My neighbor offers to look after the house when we go out."
+        },
+        {
+          "full": "Nos ofrecemos para ayudar a montar las mesas",
+          "blanked": "____ para ayudar a montar las mesas",
+          "subject": "nosotros",
+          "english": "We offer to help set up the tables."
+        },
+        {
+          "full": "¿Ustedes se ofrecen para organizar la rifa?",
+          "blanked": "¿Ustedes ____ para organizar la rifa?",
+          "subject": "Uds.",
+          "english": "Are you all volunteering to organize the raffle?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Me ofrecí para llevar a mi tía a la central",
+          "blanked": "____ para llevar a mi tía a la central",
+          "subject": "yo",
+          "english": "I offered to take my aunt to the bus station."
+        },
+        {
+          "full": "¿Te ofreciste para preparar el café?",
+          "blanked": "¿____ para preparar el café?",
+          "subject": "tú",
+          "english": "Did you offer to make the coffee?"
+        },
+        {
+          "full": "El muchacho se ofreció para cargar las cajas",
+          "blanked": "El muchacho ____ para cargar las cajas",
+          "subject": "él",
+          "english": "The young man offered to carry the boxes."
+        },
+        {
+          "full": "Nos ofrecimos para limpiar el salón después de la fiesta",
+          "blanked": "____ para limpiar el salón después de la fiesta",
+          "subject": "nosotros",
+          "english": "We offered to clean the hall after the party."
+        },
+        {
+          "full": "Ustedes se ofrecieron para llevar a los invitados al hotel",
+          "blanked": "Ustedes ____ para llevar a los invitados al hotel",
+          "subject": "Uds.",
+          "english": "You all offered to take the guests to the hotel."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, me ofrecía para ayudar a mi mamá en la cocina",
+          "blanked": "De niña, ____ para ayudar a mi mamá en la cocina",
+          "subject": "yo",
+          "english": "When I was a girl, I used to offer to help my mom in the kitchen."
+        },
+        {
+          "full": "¿Te ofrecías para cuidar a tus primos en vacaciones?",
+          "blanked": "¿____ para cuidar a tus primos en vacaciones?",
+          "subject": "tú",
+          "english": "Did you used to offer to look after your cousins during school breaks?"
+        },
+        {
+          "full": "Mi papá se ofrecía para llevar a los vecinos al mercado",
+          "blanked": "Mi papá ____ para llevar a los vecinos al mercado",
+          "subject": "él",
+          "english": "My dad used to offer to take the neighbors to the market."
+        },
+        {
+          "full": "Nos ofrecíamos para atender la mesa cuando venía la familia",
+          "blanked": "____ para atender la mesa cuando venía la familia",
+          "subject": "nosotros",
+          "english": "We used to offer to wait on the table when the family came over."
+        },
+        {
+          "full": "Mis primas se ofrecían para vender boletos en la kermés",
+          "blanked": "Mis primas ____ para vender boletos en la kermés",
+          "subject": "ellas",
+          "english": "My cousins used to volunteer to sell tickets at the school fair."
+        }
+      ],
+      "future": [
+        {
+          "full": "Me ofreceré para llevar los documentos a la oficina",
+          "blanked": "____ para llevar los documentos a la oficina",
+          "subject": "yo",
+          "english": "I'll offer to take the documents to the office."
+        },
+        {
+          "full": "¿Te ofrecerás para hablar con el director?",
+          "blanked": "¿____ para hablar con el director?",
+          "subject": "tú",
+          "english": "Will you offer to talk to the principal?"
+        },
+        {
+          "full": "Mi hermano se ofrecerá para manejar de regreso",
+          "blanked": "Mi hermano ____ para manejar de regreso",
+          "subject": "él",
+          "english": "My brother will offer to drive back."
+        },
+        {
+          "full": "Nos ofreceremos para ayudar con la comida del convivio",
+          "blanked": "____ para ayudar con la comida del convivio",
+          "subject": "nosotros",
+          "english": "We'll volunteer to help with the food for the get-together."
+        },
+        {
+          "full": "Ustedes se ofrecerán para recibir a los nuevos alumnos",
+          "blanked": "Ustedes ____ para recibir a los nuevos alumnos",
+          "subject": "Uds.",
+          "english": "You all will volunteer to welcome the new students."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me ofrecería para cuidar a tu perro si no trabajara el sábado",
+          "blanked": "____ para cuidar a tu perro si no trabajara el sábado",
+          "subject": "yo",
+          "english": "I'd offer to look after your dog if I weren't working Saturday."
+        },
+        {
+          "full": "¿Te ofrecerías para ayudar a tu hermana con la mudanza?",
+          "blanked": "¿____ para ayudar a tu hermana con la mudanza?",
+          "subject": "tú",
+          "english": "Would you offer to help your sister with the move?"
+        },
+        {
+          "full": "La doctora se ofrecería para dar una plática en la escuela",
+          "blanked": "La doctora ____ para dar una plática en la escuela",
+          "subject": "ella",
+          "english": "The doctor would offer to give a talk at the school."
+        },
+        {
+          "full": "Nos ofreceríamos para llevar comida si supiéramos cuántos vienen",
+          "blanked": "____ para llevar comida si supiéramos cuántos vienen",
+          "subject": "nosotros",
+          "english": "We'd offer to bring food if we knew how many people were coming."
+        },
+        {
+          "full": "Mis vecinos se ofrecerían para cuidar la entrada durante la fiesta",
+          "blanked": "Mis vecinos ____ para cuidar la entrada durante la fiesta",
+          "subject": "ellos",
+          "english": "My neighbors would volunteer to watch the entrance during the party."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que me ofrezca para llevar los recibos",
+          "blanked": "Espero que ____ para llevar los recibos",
+          "subject": "yo",
+          "english": "I hope I offer to take the receipts."
+        },
+        {
+          "full": "Quiero que te ofrezcas para apoyar a tu equipo",
+          "blanked": "Quiero que ____ para apoyar a tu equipo",
+          "subject": "tú",
+          "english": "I want you to offer to support your team."
+        },
+        {
+          "full": "Mi mamá espera que mi hermano se ofrezca para recoger a mi abuela",
+          "blanked": "Mi mamá espera que mi hermano ____ para recoger a mi abuela",
+          "subject": "él",
+          "english": "My mom hopes my brother offers to pick up my grandmother."
+        },
+        {
+          "full": "Es mejor que nos ofrezcamos para limpiar después del evento",
+          "blanked": "Es mejor que ____ para limpiar después del evento",
+          "subject": "nosotros",
+          "english": "It's better for us to offer to clean up after the event."
+        },
+        {
+          "full": "La maestra quiere que ustedes se ofrezcan para repartir los libros",
+          "blanked": "La maestra quiere que ustedes ____ para repartir los libros",
+          "subject": "Uds.",
+          "english": "The teacher wants you all to offer to hand out the books."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi jefe quería que me ofreciera para cubrir el turno",
+          "blanked": "Mi jefe quería que ____ para cubrir el turno",
+          "subject": "yo",
+          "english": "My boss wanted me to offer to cover the shift."
+        },
+        {
+          "full": "Te pedí que te ofrecieras para acompañar a tu prima",
+          "blanked": "Te pedí que ____ para acompañar a tu prima",
+          "subject": "tú",
+          "english": "I asked you to offer to go with your cousin."
+        },
+        {
+          "full": "Mi papá esperaba que mi hermana se ofreciera para cocinar",
+          "blanked": "Mi papá esperaba que mi hermana ____ para cocinar",
+          "subject": "ella",
+          "english": "My dad hoped my sister would offer to cook."
+        },
+        {
+          "full": "La coordinadora sugirió que nos ofreciéramos para recibir a los invitados",
+          "blanked": "La coordinadora sugirió que ____ para recibir a los invitados",
+          "subject": "nosotros",
+          "english": "The coordinator suggested that we offer to welcome the guests."
+        },
+        {
+          "full": "La directora pidió que ustedes se ofrecieran para ordenar el salón",
+          "blanked": "La directora pidió que ustedes ____ para ordenar el salón",
+          "subject": "Uds.",
+          "english": "The principal asked you all to offer to tidy up the hall."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ofreciéndome",
+    "tú": "ofreciéndote",
+    "él": "ofreciéndose",
+    "nosotros": "ofreciéndonos",
+    "Uds.": "ofreciéndose"
+  }
+}

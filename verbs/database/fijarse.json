@@ -1,0 +1,367 @@
+{
+  "infinitive": "fijarse",
+  "english": [
+    "to notice",
+    "to pay attention",
+    "to take notice"
+  ],
+  "conjugations": {
+    "gerund": "fijando",
+    "participle": "fijado",
+    "indicative": {
+      "present": {
+        "yo": "me fijo",
+        "tú": "te fijas",
+        "él": "se fija",
+        "nosotros": "nos fijamos",
+        "Uds.": "se fijan"
+      },
+      "preterite": {
+        "yo": "me fijé",
+        "tú": "te fijaste",
+        "él": "se fijó",
+        "nosotros": "nos fijamos",
+        "Uds.": "se fijaron"
+      },
+      "imperfect": {
+        "yo": "me fijaba",
+        "tú": "te fijabas",
+        "él": "se fijaba",
+        "nosotros": "nos fijábamos",
+        "Uds.": "se fijaban"
+      },
+      "future": {
+        "yo": "me fijaré",
+        "tú": "te fijarás",
+        "él": "se fijará",
+        "nosotros": "nos fijaremos",
+        "Uds.": "se fijarán"
+      },
+      "conditional": {
+        "yo": "me fijaría",
+        "tú": "te fijarías",
+        "él": "se fijaría",
+        "nosotros": "nos fijaríamos",
+        "Uds.": "se fijarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me fije",
+        "tú": "te fijes",
+        "él": "se fije",
+        "nosotros": "nos fijemos",
+        "Uds.": "se fijen"
+      },
+      "imperfect": {
+        "yo": "me fijara",
+        "tú": "te fijaras",
+        "él": "se fijara",
+        "nosotros": "nos fijáramos",
+        "Uds.": "se fijaran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Estoy fijándome en los detalles del contrato",
+        "blanked": "Estoy ____ en los detalles del contrato",
+        "subject": "yo",
+        "english": "I'm paying attention to the details of the contract."
+      },
+      {
+        "full": "Estás fijándote en el precio de los boletos",
+        "blanked": "Estás ____ en el precio de los boletos",
+        "subject": "tú",
+        "english": "You're noticing the price of the tickets."
+      },
+      {
+        "full": "Está fijándose en la dirección que viene en el paquete",
+        "blanked": "Está ____ en la dirección que viene en el paquete",
+        "subject": "ella",
+        "english": "She's checking the address on the package."
+      },
+      {
+        "full": "Estamos fijándonos en qué camión nos deja cerca del centro",
+        "blanked": "Estamos ____ en qué camión nos deja cerca del centro",
+        "subject": "nosotros",
+        "english": "We're paying attention to which bus drops us near downtown."
+      },
+      {
+        "full": "Están fijándose en las ofertas del súper",
+        "blanked": "Están ____ en las ofertas del súper",
+        "subject": "Uds.",
+        "english": "You all are checking out the supermarket deals."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Me he fijado en que falta una silla",
+        "blanked": "Me he ____ en que falta una silla",
+        "subject": "yo",
+        "english": "I've noticed that a chair is missing."
+      },
+      {
+        "full": "¿Te has fijado en lo rápido que maneja?",
+        "blanked": "¿Te has ____ en lo rápido que maneja?",
+        "subject": "tú",
+        "english": "Have you noticed how fast he drives?"
+      },
+      {
+        "full": "Se ha fijado en el cambio de horario",
+        "blanked": "Se ha ____ en el cambio de horario",
+        "subject": "él",
+        "english": "He's noticed the schedule change."
+      },
+      {
+        "full": "Nos hemos fijado en que la puerta no cierra bien",
+        "blanked": "Nos hemos ____ en que la puerta no cierra bien",
+        "subject": "nosotros",
+        "english": "We've noticed that the door doesn't close properly."
+      },
+      {
+        "full": "Se han fijado en el letrero de la entrada",
+        "blanked": "Se han ____ en el letrero de la entrada",
+        "subject": "ellos",
+        "english": "They've noticed the sign at the entrance."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Siempre me fijo en la fecha de caducidad",
+          "blanked": "Siempre ____ en la fecha de caducidad",
+          "subject": "yo",
+          "english": "I always check the expiration date."
+        },
+        {
+          "full": "¿Te fijas en los nombres cuando conoces gente?",
+          "blanked": "¿____ en los nombres cuando conoces gente?",
+          "subject": "tú",
+          "english": "Do you pay attention to people's names when you meet them?"
+        },
+        {
+          "full": "Mi hermana se fija en cada detalle de la decoración",
+          "blanked": "Mi hermana ____ en cada detalle de la decoración",
+          "subject": "ella",
+          "english": "My sister notices every detail of the decorations."
+        },
+        {
+          "full": "Nos fijamos en las rutas antes de salir a carretera",
+          "blanked": "____ en las rutas antes de salir a carretera",
+          "subject": "nosotros",
+          "english": "We check the routes before hitting the road."
+        },
+        {
+          "full": "¿Ustedes se fijan en las etiquetas de los productos?",
+          "blanked": "¿Ustedes ____ en las etiquetas de los productos?",
+          "subject": "Uds.",
+          "english": "Do you all pay attention to product labels?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer me fijé en que dejaron la ventana abierta",
+          "blanked": "Ayer ____ en que dejaron la ventana abierta",
+          "subject": "yo",
+          "english": "Yesterday I noticed that they left the window open."
+        },
+        {
+          "full": "¿Te fijaste en el nuevo mural de la colonia?",
+          "blanked": "¿____ en el nuevo mural de la colonia?",
+          "subject": "tú",
+          "english": "Did you notice the new mural in the neighborhood?"
+        },
+        {
+          "full": "Mi mamá se fijó en el recibo antes de pagar",
+          "blanked": "Mi mamá ____ en el recibo antes de pagar",
+          "subject": "ella",
+          "english": "My mom checked the receipt before paying."
+        },
+        {
+          "full": "Nos fijamos en el número de la casa para no equivocarnos",
+          "blanked": "____ en el número de la casa para no equivocarnos",
+          "subject": "nosotros",
+          "english": "We checked the house number so we wouldn't get it wrong."
+        },
+        {
+          "full": "Los vecinos se fijaron en el ruido que venía de la calle",
+          "blanked": "Los vecinos ____ en el ruido que venía de la calle",
+          "subject": "ellos",
+          "english": "The neighbors noticed the noise coming from the street."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, me fijaba mucho en los aviones que pasaban",
+          "blanked": "De niño, ____ mucho en los aviones que pasaban",
+          "subject": "yo",
+          "english": "As a kid, I used to pay close attention to the planes flying overhead."
+        },
+        {
+          "full": "Antes te fijabas en todo lo que decía el maestro",
+          "blanked": "Antes ____ en todo lo que decía el maestro",
+          "subject": "tú",
+          "english": "You used to pay attention to everything the teacher said."
+        },
+        {
+          "full": "Mi abuelo se fijaba en las nubes para saber si iba a llover",
+          "blanked": "Mi abuelo ____ en las nubes para saber si iba a llover",
+          "subject": "él",
+          "english": "My grandfather used to watch the clouds to tell whether it would rain."
+        },
+        {
+          "full": "Nos fijábamos en los horarios del metro para llegar a tiempo",
+          "blanked": "____ en los horarios del metro para llegar a tiempo",
+          "subject": "nosotros",
+          "english": "We used to check the subway schedules so we could arrive on time."
+        },
+        {
+          "full": "Los niños se fijaban en los peces del acuario",
+          "blanked": "Los niños ____ en los peces del acuario",
+          "subject": "ellos",
+          "english": "The kids used to watch the fish in the aquarium."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana me fijaré en los comentarios del cliente",
+          "blanked": "Mañana ____ en los comentarios del cliente",
+          "subject": "yo",
+          "english": "Tomorrow I'll pay attention to the client's comments."
+        },
+        {
+          "full": "¿Te fijarás en la hora de salida del autobús?",
+          "blanked": "¿____ en la hora de salida del autobús?",
+          "subject": "tú",
+          "english": "Will you check the bus departure time?"
+        },
+        {
+          "full": "Mi papá se fijará en el nivel de aceite antes del viaje",
+          "blanked": "Mi papá ____ en el nivel de aceite antes del viaje",
+          "subject": "él",
+          "english": "My dad will check the oil level before the trip."
+        },
+        {
+          "full": "Nos fijaremos en las instrucciones antes de armar el mueble",
+          "blanked": "____ en las instrucciones antes de armar el mueble",
+          "subject": "nosotros",
+          "english": "We'll look at the instructions before putting the furniture together."
+        },
+        {
+          "full": "Los estudiantes se fijarán en los ejemplos de la página",
+          "blanked": "Los estudiantes ____ en los ejemplos de la página",
+          "subject": "ellos",
+          "english": "The students will pay attention to the examples on the page."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Me fijaría en ese departamento si estuviera más cerca del trabajo",
+          "blanked": "____ en ese departamento si estuviera más cerca del trabajo",
+          "subject": "yo",
+          "english": "I'd consider that apartment if it were closer to work."
+        },
+        {
+          "full": "¿Te fijarías en esa vacante si ofreciera horario flexible?",
+          "blanked": "¿____ en esa vacante si ofreciera horario flexible?",
+          "subject": "tú",
+          "english": "Would you consider that job opening if it offered a flexible schedule?"
+        },
+        {
+          "full": "Mi tía se fijaría en los ingredientes antes de comprarlo",
+          "blanked": "Mi tía ____ en los ingredientes antes de comprarlo",
+          "subject": "ella",
+          "english": "My aunt would check the ingredients before buying it."
+        },
+        {
+          "full": "Nos fijaríamos en otras opciones si hubiera más tiempo",
+          "blanked": "____ en otras opciones si hubiera más tiempo",
+          "subject": "nosotros",
+          "english": "We'd look at other options if there were more time."
+        },
+        {
+          "full": "Los pasajeros se fijarían en el letrero si estuviera más grande",
+          "blanked": "Los pasajeros ____ en el letrero si estuviera más grande",
+          "subject": "ellos",
+          "english": "The passengers would notice the sign if it were bigger."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que te fijes en los mensajes del grupo",
+          "blanked": "Espero que ____ en los mensajes del grupo",
+          "subject": "tú",
+          "english": "I hope you pay attention to the group messages."
+        },
+        {
+          "full": "Es importante que nos fijemos en las medidas antes de cortar la madera",
+          "blanked": "Es importante que ____ en las medidas antes de cortar la madera",
+          "subject": "nosotros",
+          "english": "It's important that we check the measurements before cutting the wood."
+        },
+        {
+          "full": "Mi jefe quiere que me fije en los errores del informe",
+          "blanked": "Mi jefe quiere que ____ en los errores del informe",
+          "subject": "yo",
+          "english": "My boss wants me to look for mistakes in the report."
+        },
+        {
+          "full": "La doctora recomienda que él se fije en cualquier cambio",
+          "blanked": "La doctora recomienda que él ____ en cualquier cambio",
+          "subject": "él",
+          "english": "The doctor recommends that he watch for any changes."
+        },
+        {
+          "full": "Les pido que se fijen en la salida de emergencia",
+          "blanked": "Les pido que ____ en la salida de emergencia",
+          "subject": "Uds.",
+          "english": "I'm asking you all to take note of the emergency exit."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi mamá quería que me fijara en los precios antes de comprar",
+          "blanked": "Mi mamá quería que ____ en los precios antes de comprar",
+          "subject": "yo",
+          "english": "My mom wanted me to check the prices before buying."
+        },
+        {
+          "full": "Si te fijaras en el mapa, encontrarías la calle más rápido",
+          "blanked": "Si ____ en el mapa, encontrarías la calle más rápido",
+          "subject": "tú",
+          "english": "If you looked at the map, you'd find the street faster."
+        },
+        {
+          "full": "El entrenador pidió que él se fijara en la posición del portero",
+          "blanked": "El entrenador pidió que él ____ en la posición del portero",
+          "subject": "él",
+          "english": "The coach asked him to pay attention to the goalkeeper's position."
+        },
+        {
+          "full": "Nos convenía que nos fijáramos en el pronóstico del tiempo",
+          "blanked": "Nos convenía que ____ en el pronóstico del tiempo",
+          "subject": "nosotros",
+          "english": "It was best for us to check the weather forecast."
+        },
+        {
+          "full": "La maestra pidió que se fijaran en los acentos de las palabras",
+          "blanked": "La maestra pidió que ____ en los acentos de las palabras",
+          "subject": "Uds.",
+          "english": "The teacher asked you all to pay attention to the accent marks in the words."
+        }
+      ]
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "fijándome",
+    "tú": "fijándote",
+    "él": "fijándose",
+    "nosotros": "fijándonos",
+    "Uds.": "fijándose"
+  }
+}

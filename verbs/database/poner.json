@@ -1,0 +1,360 @@
+{
+  "infinitive": "poner",
+  "english": [
+    "to put",
+    "to place",
+    "to set",
+    "to turn on"
+  ],
+  "conjugations": {
+    "gerund": "poniendo",
+    "participle": "puesto",
+    "indicative": {
+      "present": {
+        "yo": "pongo",
+        "tú": "pones",
+        "él": "pone",
+        "nosotros": "ponemos",
+        "Uds.": "ponen"
+      },
+      "preterite": {
+        "yo": "puse",
+        "tú": "pusiste",
+        "él": "puso",
+        "nosotros": "pusimos",
+        "Uds.": "pusieron"
+      },
+      "imperfect": {
+        "yo": "ponía",
+        "tú": "ponías",
+        "él": "ponía",
+        "nosotros": "poníamos",
+        "Uds.": "ponían"
+      },
+      "future": {
+        "yo": "pondré",
+        "tú": "pondrás",
+        "él": "pondrá",
+        "nosotros": "pondremos",
+        "Uds.": "pondrán"
+      },
+      "conditional": {
+        "yo": "pondría",
+        "tú": "pondrías",
+        "él": "pondría",
+        "nosotros": "pondríamos",
+        "Uds.": "pondrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "ponga",
+        "tú": "pongas",
+        "él": "ponga",
+        "nosotros": "pongamos",
+        "Uds.": "pongan"
+      },
+      "imperfect": {
+        "yo": "pusiera",
+        "tú": "pusieras",
+        "él": "pusiera",
+        "nosotros": "pusiéramos",
+        "Uds.": "pusieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Yo estoy poniendo la mesa para la cena.",
+        "blanked": "Yo estoy ____ la mesa para la cena.",
+        "subject": "yo",
+        "english": "I'm setting the table for dinner."
+      },
+      {
+        "full": "¿Estás poniendo la música que te pasé?",
+        "blanked": "¿Estás ____ la música que te pasé?",
+        "subject": "tú",
+        "english": "Are you putting on the music I sent you?"
+      },
+      {
+        "full": "Mi hermana está poniendo salsa verde en sus tacos.",
+        "blanked": "Mi hermana está ____ salsa verde en sus tacos.",
+        "subject": "ella",
+        "english": "My sister is putting green salsa on her tacos."
+      },
+      {
+        "full": "Estamos poniendo las sillas en el patio.",
+        "blanked": "Estamos ____ las sillas en el patio.",
+        "subject": "nosotros",
+        "english": "We're putting the chairs on the patio."
+      },
+      {
+        "full": "Los vecinos están poniendo luces para la posada.",
+        "blanked": "Los vecinos están ____ luces para la posada.",
+        "subject": "ellos",
+        "english": "The neighbors are putting up lights for the posada."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he puesto las llaves en la entrada.",
+        "blanked": "Ya he ____ las llaves en la entrada.",
+        "subject": "yo",
+        "english": "I've already put the keys by the entrance."
+      },
+      {
+        "full": "¿Has puesto la alarma para mañana?",
+        "blanked": "¿Has ____ la alarma para mañana?",
+        "subject": "tú",
+        "english": "Have you set the alarm for tomorrow?"
+      },
+      {
+        "full": "Mi papá ha puesto la tele para ver el partido.",
+        "blanked": "Mi papá ha ____ la tele para ver el partido.",
+        "subject": "él",
+        "english": "My dad has turned on the TV to watch the game."
+      },
+      {
+        "full": "Hemos puesto las bebidas en el refri.",
+        "blanked": "Hemos ____ las bebidas en el refri.",
+        "subject": "nosotros",
+        "english": "We've put the drinks in the fridge."
+      },
+      {
+        "full": "Ustedes han puesto mucho empeño en el proyecto.",
+        "blanked": "Ustedes han ____ mucho empeño en el proyecto.",
+        "subject": "Uds.",
+        "english": "You all have put a lot of effort into the project."
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Pongo el celular a cargar antes de dormir.",
+          "blanked": "____ el celular a cargar antes de dormir.",
+          "subject": "yo",
+          "english": "I put my phone on to charge before bed."
+        },
+        {
+          "full": "¿Pones la mesa mientras preparo la cena?",
+          "blanked": "¿____ la mesa mientras preparo la cena?",
+          "subject": "tú",
+          "english": "Will you set the table while I make dinner?"
+        },
+        {
+          "full": "Mi mamá pone chile en casi todo.",
+          "blanked": "Mi mamá ____ chile en casi todo.",
+          "subject": "ella",
+          "english": "My mom puts chili in almost everything."
+        },
+        {
+          "full": "Ponemos la basura afuera los martes por la noche.",
+          "blanked": "____ la basura afuera los martes por la noche.",
+          "subject": "nosotros",
+          "english": "We put the trash out on Tuesday nights."
+        },
+        {
+          "full": "¿Ustedes ponen música en las reuniones?",
+          "blanked": "¿Ustedes ____ música en las reuniones?",
+          "subject": "Uds.",
+          "english": "Do you all play music at get-togethers?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer puse los documentos sobre el escritorio.",
+          "blanked": "Ayer ____ los documentos sobre el escritorio.",
+          "subject": "yo",
+          "english": "I put the documents on the desk yesterday."
+        },
+        {
+          "full": "¿Pusiste la leche en el refri?",
+          "blanked": "¿____ la leche en el refri?",
+          "subject": "tú",
+          "english": "Did you put the milk in the fridge?"
+        },
+        {
+          "full": "Mi hermano puso una película para los niños.",
+          "blanked": "Mi hermano ____ una película para los niños.",
+          "subject": "él",
+          "english": "My brother put on a movie for the kids."
+        },
+        {
+          "full": "Pusimos una mesa extra en el patio.",
+          "blanked": "____ una mesa extra en el patio.",
+          "subject": "nosotros",
+          "english": "We put an extra table on the patio."
+        },
+        {
+          "full": "Ustedes pusieron los regalos debajo del árbol.",
+          "blanked": "Ustedes ____ los regalos debajo del árbol.",
+          "subject": "Uds.",
+          "english": "You all put the presents under the tree."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niño, ponía canela en el chocolate caliente.",
+          "blanked": "De niño, ____ canela en el chocolate caliente.",
+          "subject": "yo",
+          "english": "When I was a kid, I used to put cinnamon in my hot chocolate."
+        },
+        {
+          "full": "¿Ponías música mientras hacías la tarea?",
+          "blanked": "¿____ música mientras hacías la tarea?",
+          "subject": "tú",
+          "english": "Did you used to play music while you did your homework?"
+        },
+        {
+          "full": "Mi abuelo ponía su sombrero junto a la puerta.",
+          "blanked": "Mi abuelo ____ su sombrero junto a la puerta.",
+          "subject": "él",
+          "english": "My grandfather used to put his hat by the door."
+        },
+        {
+          "full": "Poníamos los puestos desde temprano para el tianguis.",
+          "blanked": "____ los puestos desde temprano para el tianguis.",
+          "subject": "nosotros",
+          "english": "We used to set up the stalls early for the street market."
+        },
+        {
+          "full": "Los niños ponían sus mochilas en el salón.",
+          "blanked": "Los niños ____ sus mochilas en el salón.",
+          "subject": "ellos",
+          "english": "The kids used to put their backpacks in the classroom."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana pondré gasolina antes de salir de la ciudad.",
+          "blanked": "Mañana ____ gasolina antes de salir de la ciudad.",
+          "subject": "yo",
+          "english": "I'll get gas before leaving town tomorrow."
+        },
+        {
+          "full": "¿Pondrás la mesa para la comida?",
+          "blanked": "¿____ la mesa para la comida?",
+          "subject": "tú",
+          "english": "Will you set the table for lunch?"
+        },
+        {
+          "full": "Mi tía pondrá la música para bailar.",
+          "blanked": "Mi tía ____ la música para bailar.",
+          "subject": "ella",
+          "english": "My aunt will put on the music for dancing."
+        },
+        {
+          "full": "Pondremos las cajas en la camioneta.",
+          "blanked": "____ las cajas en la camioneta.",
+          "subject": "nosotros",
+          "english": "We'll put the boxes in the pickup truck."
+        },
+        {
+          "full": "Ustedes pondrán los adornos antes de que lleguen los invitados.",
+          "blanked": "Ustedes ____ los adornos antes de que lleguen los invitados.",
+          "subject": "Uds.",
+          "english": "You all will put up the decorations before the guests arrive."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Pondría más salsa si no estuviera tan picosa.",
+          "blanked": "____ más salsa si no estuviera tan picosa.",
+          "subject": "yo",
+          "english": "I'd add more salsa if it weren't so spicy."
+        },
+        {
+          "full": "¿Pondrías las sillas en la cochera?",
+          "blanked": "¿____ las sillas en la cochera?",
+          "subject": "tú",
+          "english": "Would you put the chairs in the garage?"
+        },
+        {
+          "full": "Mi papá pondría una chapa nueva en la puerta.",
+          "blanked": "Mi papá ____ una chapa nueva en la puerta.",
+          "subject": "él",
+          "english": "My dad would put a new lock on the door."
+        },
+        {
+          "full": "Pondríamos un puesto de tacos si tuviéramos más tiempo.",
+          "blanked": "____ un puesto de tacos si tuviéramos más tiempo.",
+          "subject": "nosotros",
+          "english": "We'd set up a taco stand if we had more time."
+        },
+        {
+          "full": "Ustedes pondrían la mesa en el jardín si no lloviera.",
+          "blanked": "Ustedes ____ la mesa en el jardín si no lloviera.",
+          "subject": "Uds.",
+          "english": "You all would set the table in the garden if it didn't rain."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Quiero que pongas tu mochila aquí.",
+          "blanked": "Quiero que ____ tu mochila aquí.",
+          "subject": "tú",
+          "english": "I want you to put your backpack here."
+        },
+        {
+          "full": "Es mejor que pongamos gasolina antes del viaje.",
+          "blanked": "Es mejor que ____ gasolina antes del viaje.",
+          "subject": "nosotros",
+          "english": "It's better for us to get gas before the trip."
+        },
+        {
+          "full": "Mi mamá pide que ponga la mesa.",
+          "blanked": "Mi mamá pide que ____ la mesa.",
+          "subject": "yo",
+          "english": "My mom asks me to set the table."
+        },
+        {
+          "full": "Ojalá que mi hermano ponga atención en clase.",
+          "blanked": "Ojalá que mi hermano ____ atención en clase.",
+          "subject": "él",
+          "english": "I hope my brother pays attention in class."
+        },
+        {
+          "full": "Les recomiendo que pongan sus celulares en silencio.",
+          "blanked": "Les recomiendo que ____ sus celulares en silencio.",
+          "subject": "Uds.",
+          "english": "I recommend that you all put your phones on silent."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi papá quería que pusiera la música más bajito.",
+          "blanked": "Mi papá quería que ____ la música más bajito.",
+          "subject": "yo",
+          "english": "My dad wanted me to turn the music down."
+        },
+        {
+          "full": "Si pusieras la ropa en el cesto, no se acumularía.",
+          "blanked": "Si ____ la ropa en el cesto, no se acumularía.",
+          "subject": "tú",
+          "english": "If you put your clothes in the hamper, they wouldn't pile up."
+        },
+        {
+          "full": "La maestra pidió que pusiéramos los libros en la mesa.",
+          "blanked": "La maestra pidió que ____ los libros en la mesa.",
+          "subject": "nosotros",
+          "english": "The teacher asked us to put the books on the table."
+        },
+        {
+          "full": "Mi abuela quería que su nieto pusiera el mantel antes de comer.",
+          "blanked": "Mi abuela quería que su nieto ____ el mantel antes de comer.",
+          "subject": "él",
+          "english": "My grandmother wanted her grandson to put the tablecloth on before eating."
+        },
+        {
+          "full": "El jefe pidió que pusieran las cajas junto a la entrada.",
+          "blanked": "El jefe pidió que ____ las cajas junto a la entrada.",
+          "subject": "ellos",
+          "english": "The boss asked them to put the boxes by the entrance."
+        }
+      ]
+    }
+  }
+}
