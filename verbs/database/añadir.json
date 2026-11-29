@@ -1,0 +1,359 @@
+{
+  "infinitive": "añadir",
+  "english": [
+    "to add",
+    "to append",
+    "to include"
+  ],
+  "conjugations": {
+    "gerund": "añadiendo",
+    "participle": "añadido",
+    "indicative": {
+      "present": {
+        "yo": "añado",
+        "tú": "añades",
+        "él": "añade",
+        "nosotros": "añadimos",
+        "Uds.": "añaden"
+      },
+      "preterite": {
+        "yo": "añadí",
+        "tú": "añadiste",
+        "él": "añadió",
+        "nosotros": "añadimos",
+        "Uds.": "añadieron"
+      },
+      "imperfect": {
+        "yo": "añadía",
+        "tú": "añadías",
+        "él": "añadía",
+        "nosotros": "añadíamos",
+        "Uds.": "añadían"
+      },
+      "future": {
+        "yo": "añadiré",
+        "tú": "añadirás",
+        "él": "añadirá",
+        "nosotros": "añadiremos",
+        "Uds.": "añadirán"
+      },
+      "conditional": {
+        "yo": "añadiría",
+        "tú": "añadirías",
+        "él": "añadiría",
+        "nosotros": "añadiríamos",
+        "Uds.": "añadirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "añada",
+        "tú": "añadas",
+        "él": "añada",
+        "nosotros": "añadamos",
+        "Uds.": "añadan"
+      },
+      "imperfect": {
+        "yo": "añadiera",
+        "tú": "añadieras",
+        "él": "añadiera",
+        "nosotros": "añadiéramos",
+        "Uds.": "añadieran"
+      }
+    }
+  },
+  "examples": {
+    "gerundo": [
+      {
+        "full": "Le estoy añadiendo salsa a mis tacos.",
+        "blanked": "Le estoy ____ salsa a mis tacos.",
+        "subject": "yo",
+        "english": "I'm adding salsa to my tacos."
+      },
+      {
+        "full": "Mi mamá está añadiendo canela al café.",
+        "blanked": "Mi mamá está ____ canela al café.",
+        "subject": "ella",
+        "english": "My mom is adding cinnamon to the coffee."
+      },
+      {
+        "full": "Estamos añadiendo más verduras a la sopa.",
+        "blanked": "Estamos ____ más verduras a la sopa.",
+        "subject": "nosotros",
+        "english": "We're adding more vegetables to the soup."
+      },
+      {
+        "full": "¿Estás añadiendo tu correo al formulario?",
+        "blanked": "¿Estás ____ tu correo al formulario?",
+        "subject": "tú",
+        "english": "Are you adding your email address to the form?"
+      },
+      {
+        "full": "Los vecinos siguen añadiendo detalles a la decoración de la fiesta.",
+        "blanked": "Los vecinos siguen ____ detalles a la decoración de la fiesta.",
+        "subject": "ellos",
+        "english": "The neighbors keep adding details to the party decorations."
+      }
+    ],
+    "participle": [
+      {
+        "full": "Ya he añadido todos los ingredientes a la salsa.",
+        "blanked": "Ya he ____ todos los ingredientes a la salsa.",
+        "subject": "yo",
+        "english": "I've already added all the ingredients to the salsa."
+      },
+      {
+        "full": "¿Has añadido tu nombre a la lista?",
+        "blanked": "¿Has ____ tu nombre a la lista?",
+        "subject": "tú",
+        "english": "Have you added your name to the list?"
+      },
+      {
+        "full": "Hemos añadido una parada al recorrido por el centro.",
+        "blanked": "Hemos ____ una parada al recorrido por el centro.",
+        "subject": "nosotros",
+        "english": "We've added a stop to the tour of downtown."
+      },
+      {
+        "full": "La maestra ya había añadido las instrucciones al pizarrón.",
+        "blanked": "La maestra ya había ____ las instrucciones al pizarrón.",
+        "subject": "ella",
+        "english": "The teacher had already added the instructions to the board."
+      },
+      {
+        "full": "¿Ya han añadido hielo a la jarra de agua?",
+        "blanked": "¿Ya han ____ hielo a la jarra de agua?",
+        "subject": "Uds.",
+        "english": "Have you all added ice to the pitcher of water yet?"
+      }
+    ],
+    "indicative": {
+      "present": [
+        {
+          "full": "Yo añado limón al agua cuando hace calor.",
+          "blanked": "Yo ____ limón al agua cuando hace calor.",
+          "subject": "yo",
+          "english": "I add lime to my water when it's hot."
+        },
+        {
+          "full": "¿Añades aguacate a tus tortas?",
+          "blanked": "¿____ aguacate a tus tortas?",
+          "subject": "tú",
+          "english": "Do you add avocado to your sandwiches?"
+        },
+        {
+          "full": "Mi hermana añade salsa macha a sus quesadillas.",
+          "blanked": "Mi hermana ____ salsa macha a sus quesadillas.",
+          "subject": "ella",
+          "english": "My sister adds macha salsa to her quesadillas."
+        },
+        {
+          "full": "Añadimos una cucharada de azúcar al café.",
+          "blanked": "____ una cucharada de azúcar al café.",
+          "subject": "nosotros",
+          "english": "We add a spoonful of sugar to the coffee."
+        },
+        {
+          "full": "¿Ustedes añaden chile a la salsa?",
+          "blanked": "¿Ustedes ____ chile a la salsa?",
+          "subject": "Uds.",
+          "english": "Do you all add chile to the salsa?"
+        }
+      ],
+      "preterite": [
+        {
+          "full": "Ayer añadí una bolsa de arroz al mandado.",
+          "blanked": "Ayer ____ una bolsa de arroz al mandado.",
+          "subject": "yo",
+          "english": "I added a bag of rice to the grocery list yesterday."
+        },
+        {
+          "full": "¿Añadiste más agua al caldo?",
+          "blanked": "¿____ más agua al caldo?",
+          "subject": "tú",
+          "english": "Did you add more water to the broth?"
+        },
+        {
+          "full": "Mi papá añadió otra mesa al patio para la comida.",
+          "blanked": "Mi papá ____ otra mesa al patio para la comida.",
+          "subject": "él",
+          "english": "My dad added another table to the patio for the meal."
+        },
+        {
+          "full": "Añadimos dos canciones a la lista para la fiesta.",
+          "blanked": "____ dos canciones a la lista para la fiesta.",
+          "subject": "nosotros",
+          "english": "We added two songs to the party playlist."
+        },
+        {
+          "full": "Los organizadores añadieron un puesto de aguas frescas en la entrada.",
+          "blanked": "Los organizadores ____ un puesto de aguas frescas en la entrada.",
+          "subject": "ellos",
+          "english": "The organizers added a stand selling aguas frescas at the entrance."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "De niña, añadía canela a la avena todas las mañanas.",
+          "blanked": "De niña, ____ canela a la avena todas las mañanas.",
+          "subject": "yo",
+          "english": "When I was a girl, I used to add cinnamon to my oatmeal every morning."
+        },
+        {
+          "full": "Antes añadíamos una parada en el mercado cuando íbamos al centro.",
+          "blanked": "Antes ____ una parada en el mercado cuando íbamos al centro.",
+          "subject": "nosotros",
+          "english": "We used to add a stop at the market when we went downtown."
+        },
+        {
+          "full": "¿Añadías limón a tus tacos de pescado?",
+          "blanked": "¿____ limón a tus tacos de pescado?",
+          "subject": "tú",
+          "english": "Did you used to add lime to your fish tacos?"
+        },
+        {
+          "full": "Mi abuelo añadía epazote a los frijoles de la olla.",
+          "blanked": "Mi abuelo ____ epazote a los frijoles de la olla.",
+          "subject": "él",
+          "english": "My grandfather used to add epazote to the pot beans."
+        },
+        {
+          "full": "Mis tías añadían flores de cempasúchil al altar cada año.",
+          "blanked": "Mis tías ____ flores de cempasúchil al altar cada año.",
+          "subject": "ellas",
+          "english": "My aunts added marigolds to the altar every year."
+        }
+      ],
+      "future": [
+        {
+          "full": "Mañana añadiré el cilantro al guacamole.",
+          "blanked": "Mañana ____ el cilantro al guacamole.",
+          "subject": "yo",
+          "english": "I'll add the cilantro to the guacamole tomorrow."
+        },
+        {
+          "full": "Añadiremos una mesa para los invitados en el jardín.",
+          "blanked": "____ una mesa para los invitados en el jardín.",
+          "subject": "nosotros",
+          "english": "We'll add a table for the guests in the garden."
+        },
+        {
+          "full": "¿Añadirás tu número de teléfono al registro?",
+          "blanked": "¿____ tu número de teléfono al registro?",
+          "subject": "tú",
+          "english": "Will you add your phone number to the registration?"
+        },
+        {
+          "full": "El chef añadirá un poco de chile pasilla al mole.",
+          "blanked": "El chef ____ un poco de chile pasilla al mole.",
+          "subject": "él",
+          "english": "The chef will add a little pasilla chile to the mole."
+        },
+        {
+          "full": "Ustedes añadirán sus comentarios al documento al final de la reunión.",
+          "blanked": "Ustedes ____ sus comentarios al documento al final de la reunión.",
+          "subject": "Uds.",
+          "english": "You'll add your comments to the document at the end of the meeting."
+        }
+      ],
+      "conditional": [
+        {
+          "full": "Yo añadiría más limón si la salsa estuviera muy picosa.",
+          "blanked": "Yo ____ más limón si la salsa estuviera muy picosa.",
+          "subject": "yo",
+          "english": "I'd add more lime if the salsa were too spicy."
+        },
+        {
+          "full": "Añadiríamos otra silla si viniera alguien más.",
+          "blanked": "____ otra silla si viniera alguien más.",
+          "subject": "nosotros",
+          "english": "We'd add another chair if someone else came."
+        },
+        {
+          "full": "¿Añadirías queso fresco a los frijoles?",
+          "blanked": "¿____ queso fresco a los frijoles?",
+          "subject": "tú",
+          "english": "Would you add queso fresco to the beans?"
+        },
+        {
+          "full": "Mi hermano añadiría una foto al álbum si la encontrara.",
+          "blanked": "Mi hermano ____ una foto al álbum si la encontrara.",
+          "subject": "él",
+          "english": "My brother would add a photo to the album if he found it."
+        },
+        {
+          "full": "Los vecinos añadirían más luces al parque si hubiera presupuesto.",
+          "blanked": "Los vecinos ____ más luces al parque si hubiera presupuesto.",
+          "subject": "ellos",
+          "english": "The neighbors would add more lights to the park if there were funding."
+        }
+      ]
+    },
+    "subjunctive": {
+      "present": [
+        {
+          "full": "Espero que añadas un poco de sal al guisado.",
+          "blanked": "Espero que ____ un poco de sal al guisado.",
+          "subject": "tú",
+          "english": "I hope you add a little salt to the stew."
+        },
+        {
+          "full": "Es importante que añadamos la dirección completa al paquete.",
+          "blanked": "Es importante que ____ la dirección completa al paquete.",
+          "subject": "nosotros",
+          "english": "It's important that we add the full address to the package."
+        },
+        {
+          "full": "Mi mamá quiere que añada más verduras a mi plato.",
+          "blanked": "Mi mamá quiere que ____ más verduras a mi plato.",
+          "subject": "yo",
+          "english": "My mom wants me to add more vegetables to my plate."
+        },
+        {
+          "full": "El doctor recomienda que él añada más fibra a su dieta.",
+          "blanked": "El doctor recomienda que él ____ más fibra a su dieta.",
+          "subject": "él",
+          "english": "The doctor recommends that he add more fiber to his diet."
+        },
+        {
+          "full": "Les pedimos que añadan sus datos antes de enviar el formulario.",
+          "blanked": "Les pedimos que ____ sus datos antes de enviar el formulario.",
+          "subject": "Uds.",
+          "english": "We asked you all to add your information before submitting the form."
+        }
+      ],
+      "imperfect": [
+        {
+          "full": "Mi abuela quería que añadiera más agua al arroz.",
+          "blanked": "Mi abuela quería que ____ más agua al arroz.",
+          "subject": "yo",
+          "english": "My grandmother wanted me to add more water to the rice."
+        },
+        {
+          "full": "Si añadiéramos una parada en Puebla, el viaje sería más largo.",
+          "blanked": "Si ____ una parada en Puebla, el viaje sería más largo.",
+          "subject": "nosotros",
+          "english": "If we added a stop in Puebla, the trip would be longer."
+        },
+        {
+          "full": "Te pedí que añadieras una nota para el repartidor.",
+          "blanked": "Te pedí que ____ una nota para el repartidor.",
+          "subject": "tú",
+          "english": "I asked you to add a note for the delivery driver."
+        },
+        {
+          "full": "El maestro esperaba que él añadiera su nombre a la lista.",
+          "blanked": "El maestro esperaba que él ____ su nombre a la lista.",
+          "subject": "él",
+          "english": "The teacher hoped he would add his name to the list."
+        },
+        {
+          "full": "Les sugerimos que añadieran más sillas antes de la reunión.",
+          "blanked": "Les sugerimos que ____ más sillas antes de la reunión.",
+          "subject": "Uds.",
+          "english": "We suggested you all add more chairs before the meeting."
+        }
+      ]
+    }
+  }
+}

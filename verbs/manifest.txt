@@ -12,6 +12,7 @@ alcanzar
 alcanzarse
 amotinarse
 andar
+añadir
 arrellanarse
 arremolinarse
 arrepentirse
