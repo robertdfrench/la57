@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo haría más ejercicio si tuviera tiempo",
+    "blanked": "Yo ____ más ejercicio si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd exercise more if I had time."
+  },
+  {
+    "full": "¿Harías el favor de cerrar la ventana?",
+    "blanked": "¿____ el favor de cerrar la ventana?",
+    "subject": "tú",
+    "english": "Would you do me a favor and close the window?"
+  },
+  {
+    "full": "Mi papá haría mole desde cero para una ocasión especial",
+    "blanked": "Mi papá ____ mole desde cero para una ocasión especial",
+    "subject": "él",
+    "english": "My dad would make mole from scratch for a special occasion."
+  },
+  {
+    "full": "Haríamos una fiesta en el patio si no lloviera",
+    "blanked": "____ una fiesta en el patio si no lloviera",
+    "subject": "nosotros",
+    "english": "We'd have a party in the yard if it didn't rain."
+  },
+  {
+    "full": "Ustedes harían un buen equipo juntos",
+    "blanked": "Ustedes ____ un buen equipo juntos",
+    "subject": "Uds.",
+    "english": "You all would make a good team together."
+  }
+]

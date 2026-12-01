@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me gustaba jugar en el parque",
+    "blanked": "De niña, me ____ jugar en el parque",
+    "subject": "ella",
+    "english": "When I was a girl, I used to like playing in the park."
+  },
+  {
+    "full": "¿Te gustaban las telenovelas cuando eras chico?",
+    "blanked": "¿Te ____ las telenovelas cuando eras chico?",
+    "subject": "ellas",
+    "english": "Did you used to like soap operas when you were a kid?"
+  },
+  {
+    "full": "A mi abuelo le gustaba escuchar boleros",
+    "blanked": "A mi abuelo le ____ escuchar boleros",
+    "subject": "él",
+    "english": "My grandfather used to like listening to boleros."
+  },
+  {
+    "full": "Nos gustaba visitar a la familia los domingos",
+    "blanked": "Nos ____ visitar a la familia los domingos",
+    "subject": "nosotros",
+    "english": "We used to like visiting family on Sundays."
+  },
+  {
+    "full": "A mis primos les gustaban los juegos de mesa",
+    "blanked": "A mis primos les ____ los juegos de mesa",
+    "subject": "ellos",
+    "english": "My cousins used to like board games."
+  }
+]

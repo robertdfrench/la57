@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy permitiéndome descansar un rato",
+    "blanked": "Estoy ____ descansar un rato",
+    "subject": "yo",
+    "english": "I'm allowing myself to rest for a while."
+  },
+  {
+    "full": "Estás permitiéndote disfrutar las vacaciones",
+    "blanked": "Estás ____ disfrutar las vacaciones",
+    "subject": "tú",
+    "english": "You're letting yourself enjoy the vacation."
+  },
+  {
+    "full": "Mi hermana está permitiéndose un gusto de vez en cuando",
+    "blanked": "Mi hermana está ____ un gusto de vez en cuando",
+    "subject": "ella",
+    "english": "My sister is treating herself once in a while."
+  },
+  {
+    "full": "Estamos permitiéndonos salir más temprano los viernes",
+    "blanked": "Estamos ____ salir más temprano los viernes",
+    "subject": "nosotros",
+    "english": "We're allowing ourselves to leave earlier on Fridays."
+  },
+  {
+    "full": "Ustedes están permitiéndose descansar después de tanto trabajo",
+    "blanked": "Ustedes están ____ descansar después de tanto trabajo",
+    "subject": "Uds.",
+    "english": "You all are letting yourselves rest after so much work."
+  }
+]

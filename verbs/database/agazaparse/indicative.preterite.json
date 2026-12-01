@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me agazapé detrás de la puerta cuando llegaron",
+    "blanked": "____ detrás de la puerta cuando llegaron",
+    "subject": "yo",
+    "english": "I crouched behind the door when they arrived."
+  },
+  {
+    "full": "¿Te agazapaste para que no te vieran?",
+    "blanked": "¿____ para que no te vieran?",
+    "subject": "tú",
+    "english": "Did you crouch down so they wouldn't see you?"
+  },
+  {
+    "full": "Mi hermana se agazapó debajo de la mesa",
+    "blanked": "Mi hermana ____ debajo de la mesa",
+    "subject": "ella",
+    "english": "My sister crouched under the table."
+  },
+  {
+    "full": "Nos agazapamos en el pasillo para no estorbar",
+    "blanked": "____ en el pasillo para no estorbar",
+    "subject": "nosotros",
+    "english": "We crouched down in the hallway so we wouldn't get in the way."
+  },
+  {
+    "full": "Los niños se agazaparon detrás del árbol",
+    "blanked": "Los niños ____ detrás del árbol",
+    "subject": "ellos",
+    "english": "The kids crouched behind the tree."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he chingado la rodilla jugando futbol",
+    "blanked": "Me he ____ la rodilla jugando futbol",
+    "subject": "yo",
+    "english": "I've messed up my knee playing soccer."
+  },
+  {
+    "full": "¿Te has chingado el celular otra vez?",
+    "blanked": "¿Te has ____ el celular otra vez?",
+    "subject": "tú",
+    "english": "Did you break your phone again?"
+  },
+  {
+    "full": "Se ha chingado el coche por no llevarlo al taller",
+    "blanked": "Se ha ____ el coche por no llevarlo al taller",
+    "subject": "él",
+    "english": "He's wrecked the car by not taking it to the shop."
+  },
+  {
+    "full": "Nos hemos chingado la espalda cargando cajas",
+    "blanked": "Nos hemos ____ la espalda cargando cajas",
+    "subject": "nosotros",
+    "english": "We've messed up our backs lifting boxes."
+  },
+  {
+    "full": "Se han chingado las vacaciones por discutir todo el tiempo",
+    "blanked": "Se han ____ las vacaciones por discutir todo el tiempo",
+    "subject": "Uds.",
+    "english": "You've all ruined the vacation by arguing the whole time."
+  }
+]

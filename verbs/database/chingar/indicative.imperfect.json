@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De morro, yo chingaba a mis primos escondiéndoles los tenis.",
+    "english": "As a kid, I used to mess with my cousins by hiding their sneakers.",
+    "blanked": "De morro, yo ____ a mis primos escondiéndoles los tenis.",
+    "subject": "yo"
+  },
+  {
+    "full": "Antes me chingabas por llegar tarde y ahora tú eres quien nunca llega a tiempo.",
+    "english": "You used to give me shit for being late, and now you're the one who's never on time.",
+    "blanked": "Antes me ____ por llegar tarde y ahora tú eres quien nunca llega a tiempo.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi tía siempre me chingaba con que ya me cortara el pelo.",
+    "english": "My aunt was always on my ass about getting a haircut.",
+    "blanked": "Mi tía siempre me ____ con que ya me cortara el pelo.",
+    "subject": "ella"
+  },
+  {
+    "full": "En la prepa, nos la pasábamos en el patio y chingábamos a Rafa por su peinado.",
+    "english": "In high school, we'd hang out in the courtyard and give Rafa shit about his hair.",
+    "blanked": "En la prepa, nos la pasábamos en el patio y ____ a Rafa por su peinado.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "En cada reunión, mis primos me chingaban con la misma historia.",
+    "english": "At every get-together, my cousins would give me shit about the same old story.",
+    "blanked": "En cada reunión, mis primos me ____ con la misma historia.",
+    "subject": "ellos"
+  }
+]

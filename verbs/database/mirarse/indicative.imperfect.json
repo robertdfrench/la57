@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me miraba en el espejo de mi mamá",
+    "blanked": "De niña, ____ en el espejo de mi mamá",
+    "subject": "yo",
+    "english": "When I was a girl, I used to look at myself in my mom's mirror."
+  },
+  {
+    "full": "Antes te mirabas mucho en las fotos",
+    "blanked": "Antes ____ mucho en las fotos",
+    "subject": "tú",
+    "english": "You used to look at yourself a lot in photos."
+  },
+  {
+    "full": "Mi abuelo se miraba en el espejo antes de salir a trabajar",
+    "blanked": "Mi abuelo ____ en el espejo antes de salir a trabajar",
+    "subject": "él",
+    "english": "My grandfather used to look at himself in the mirror before going to work."
+  },
+  {
+    "full": "De jóvenes, nos mirábamos en el espejo para peinarnos",
+    "blanked": "De jóvenes, ____ en el espejo para peinarnos",
+    "subject": "nosotros",
+    "english": "When we were young, we used to look at ourselves in the mirror to fix our hair."
+  },
+  {
+    "full": "Mis primas se miraban en la cámara del celular antes de cada foto",
+    "blanked": "Mis primas ____ en la cámara del celular antes de cada foto",
+    "subject": "ellas",
+    "english": "My cousins used to look at themselves on their phone camera before every picture."
+  }
+]

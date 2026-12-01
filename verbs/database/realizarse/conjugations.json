@@ -1,0 +1,75 @@
+{
+  "infinitive": "realizarse",
+  "english": [
+    "to take place",
+    "to happen",
+    "to be carried out",
+    "to fulfill oneself",
+    "to come to fruition"
+  ],
+  "conjugations": {
+    "gerund": "realizando",
+    "participle": "realizado",
+    "indicative": {
+      "present": {
+        "yo": "me realizo",
+        "tú": "te realizas",
+        "él": "se realiza",
+        "nosotros": "nos realizamos",
+        "Uds.": "se realizan"
+      },
+      "preterite": {
+        "yo": "me realicé",
+        "tú": "te realizaste",
+        "él": "se realizó",
+        "nosotros": "nos realizamos",
+        "Uds.": "se realizaron"
+      },
+      "imperfect": {
+        "yo": "me realizaba",
+        "tú": "te realizabas",
+        "él": "se realizaba",
+        "nosotros": "nos realizábamos",
+        "Uds.": "se realizaban"
+      },
+      "future": {
+        "yo": "me realizaré",
+        "tú": "te realizarás",
+        "él": "se realizará",
+        "nosotros": "nos realizaremos",
+        "Uds.": "se realizarán"
+      },
+      "conditional": {
+        "yo": "me realizaría",
+        "tú": "te realizarías",
+        "él": "se realizaría",
+        "nosotros": "nos realizaríamos",
+        "Uds.": "se realizarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me realice",
+        "tú": "te realices",
+        "él": "se realice",
+        "nosotros": "nos realicemos",
+        "Uds.": "se realicen"
+      },
+      "imperfect": {
+        "yo": "me realizara",
+        "tú": "te realizaras",
+        "él": "se realizara",
+        "nosotros": "nos realizáramos",
+        "Uds.": "se realizaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "realizándome",
+    "tú": "realizándote",
+    "él": "realizándose",
+    "nosotros": "realizándonos",
+    "Uds.": "realizándose"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Sigo siendo el más distraído de mi familia.",
+    "english": "I'm still the most absentminded person in my family.",
+    "blanked": "Sigo ____ el más distraído de mi familia.",
+    "subject": "yo"
+  },
+  {
+    "full": "Aunque ya vives en Mérida, sigues siendo mi mejor amigo.",
+    "english": "Even though you live in Mérida now, you're still my best friend.",
+    "blanked": "Aunque ya vives en Mérida, sigues ____ mi mejor amigo.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi tía sigue siendo la encargada del puesto de tamales.",
+    "english": "My aunt is still in charge of the tamale stand.",
+    "blanked": "Mi tía sigue ____ la encargada del puesto de tamales.",
+    "subject": "ella"
+  },
+  {
+    "full": "Seguimos siendo vecinos aunque ya no vivamos en la misma calle.",
+    "english": "We're still neighbors even if we don't live on the same street anymore.",
+    "blanked": "Seguimos ____ vecinos aunque ya no vivamos en la misma calle.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes siguen siendo bien puntuales para los entrenamientos.",
+    "english": "You guys are still on time for practice.",
+    "blanked": "Ustedes siguen ____ bien puntuales para los entrenamientos.",
+    "subject": "Uds."
+  }
+]

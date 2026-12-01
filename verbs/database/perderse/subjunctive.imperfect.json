@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela temía que me perdiera en el mercado",
+    "blanked": "Mi abuela temía que ____ en el mercado",
+    "subject": "yo",
+    "english": "My grandmother was afraid I would get lost in the market."
+  },
+  {
+    "full": "Si te perdieras, ¿a quién llamarías?",
+    "blanked": "Si ____, ¿a quién llamarías?",
+    "subject": "tú",
+    "english": "If you got lost, who would you call?"
+  },
+  {
+    "full": "Querían que su hijo no se perdiera en el centro",
+    "blanked": "Querían que su hijo no ____ en el centro",
+    "subject": "él",
+    "english": "They wanted their son not to get lost downtown."
+  },
+  {
+    "full": "Si nos perdiéramos, buscaríamos una tienda para pedir ayuda",
+    "blanked": "Si ____, buscaríamos una tienda para pedir ayuda",
+    "subject": "nosotros",
+    "english": "If we got lost, we'd look for a shop to ask for help."
+  },
+  {
+    "full": "Les pidieron que no se perdieran de camino al hotel",
+    "blanked": "Les pidieron que no ____ de camino al hotel",
+    "subject": "Uds.",
+    "english": "They asked you all not to get lost on the way to the hotel."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que el ruido no se produzca durante la función",
+    "blanked": "Espero que el ruido no ____ durante la función",
+    "subject": "él",
+    "english": "I hope the noise doesn't occur during the performance."
+  },
+  {
+    "full": "Es importante que nos produzcamos menos basura",
+    "blanked": "Es importante que ____ menos basura",
+    "subject": "nosotros",
+    "english": "It's important that we produce less trash."
+  },
+  {
+    "full": "Mi mamá quiere que me produzca menos estrés",
+    "blanked": "Mi mamá quiere que ____ menos estrés",
+    "subject": "yo",
+    "english": "My mom wants me to cause myself less stress."
+  },
+  {
+    "full": "El médico recomienda que ella se produzca menos tensión en la espalda",
+    "blanked": "El médico recomienda que ella ____ menos tensión en la espalda",
+    "subject": "ella",
+    "english": "The doctor recommends that she put less strain on her back."
+  },
+  {
+    "full": "El jefe pidió que ustedes se produzcan sus propios gafetes",
+    "blanked": "El jefe pidió que ustedes ____ sus propios gafetes",
+    "subject": "Uds.",
+    "english": "The boss asked you all to make your own ID badges."
+  }
+]

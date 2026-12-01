@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana sabré si me dieron el trabajo",
+    "blanked": "Mañana ____ si me dieron el trabajo",
+    "subject": "yo",
+    "english": "Tomorrow I'll find out whether I got the job."
+  },
+  {
+    "full": "Pronto sabrás cómo usar la nueva aplicación",
+    "blanked": "Pronto ____ cómo usar la nueva aplicación",
+    "subject": "tú",
+    "english": "You'll soon know how to use the new app."
+  },
+  {
+    "full": "Ella sabrá qué hacer cuando llegue el momento",
+    "blanked": "Ella ____ qué hacer cuando llegue el momento",
+    "subject": "ella",
+    "english": "She'll know what to do when the time comes."
+  },
+  {
+    "full": "Después de la junta, sabremos cuál es el plan",
+    "blanked": "Después de la junta, ____ cuál es el plan",
+    "subject": "nosotros",
+    "english": "After the meeting, we'll find out what the plan is."
+  },
+  {
+    "full": "Los estudiantes sabrán sus calificaciones el viernes",
+    "blanked": "Los estudiantes ____ sus calificaciones el viernes",
+    "subject": "ellos",
+    "english": "The students will find out their grades on Friday."
+  }
+]

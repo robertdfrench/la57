@@ -1,0 +1,64 @@
+{
+  "infinitive": "comprender",
+  "english": [
+    "to understand",
+    "to comprehend"
+  ],
+  "conjugations": {
+    "gerund": "comprendiendo",
+    "participle": "comprendido",
+    "indicative": {
+      "present": {
+        "yo": "comprendo",
+        "tú": "comprendes",
+        "él": "comprende",
+        "nosotros": "comprendemos",
+        "Uds.": "comprenden"
+      },
+      "preterite": {
+        "yo": "comprendí",
+        "tú": "comprendiste",
+        "él": "comprendió",
+        "nosotros": "comprendimos",
+        "Uds.": "comprendieron"
+      },
+      "imperfect": {
+        "yo": "comprendía",
+        "tú": "comprendías",
+        "él": "comprendía",
+        "nosotros": "comprendíamos",
+        "Uds.": "comprendían"
+      },
+      "future": {
+        "yo": "comprenderé",
+        "tú": "comprenderás",
+        "él": "comprenderá",
+        "nosotros": "comprenderemos",
+        "Uds.": "comprenderán"
+      },
+      "conditional": {
+        "yo": "comprendería",
+        "tú": "comprenderías",
+        "él": "comprendería",
+        "nosotros": "comprenderíamos",
+        "Uds.": "comprenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "comprenda",
+        "tú": "comprendas",
+        "él": "comprenda",
+        "nosotros": "comprendamos",
+        "Uds.": "comprendan"
+      },
+      "imperfect": {
+        "yo": "comprendiera",
+        "tú": "comprendieras",
+        "él": "comprendiera",
+        "nosotros": "comprendiéramos",
+        "Uds.": "comprendieran"
+      }
+    }
+  }
+}

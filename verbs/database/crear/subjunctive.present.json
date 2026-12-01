@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que crees algo bonito con tus fotos",
+    "blanked": "Espero que ____ algo bonito con tus fotos",
+    "subject": "tú",
+    "english": "I hope you create something nice with your photos."
+  },
+  {
+    "full": "Es importante que creemos un ambiente de confianza",
+    "blanked": "Es importante que ____ un ambiente de confianza",
+    "subject": "nosotros",
+    "english": "It's important that we create an atmosphere of trust."
+  },
+  {
+    "full": "Mi jefa quiere que cree una propuesta para el cliente",
+    "blanked": "Mi jefa quiere que ____ una propuesta para el cliente",
+    "subject": "yo",
+    "english": "My boss wants me to create a proposal for the client."
+  },
+  {
+    "full": "Ojalá que mi hermano cree una cuenta hoy",
+    "blanked": "Ojalá que mi hermano ____ una cuenta hoy",
+    "subject": "él",
+    "english": "I hope my brother creates an account today."
+  },
+  {
+    "full": "Les pedí que creen un chat para el equipo",
+    "blanked": "Les pedí que ____ un chat para el equipo",
+    "subject": "Uds.",
+    "english": "I asked you all to create a group chat for the team."
+  }
+]

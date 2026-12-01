@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy tocándome la cara porque me da comezón",
+    "blanked": "Estoy ____ la cara porque me da comezón",
+    "subject": "yo",
+    "english": "I'm touching my face because it itches."
+  },
+  {
+    "full": "Estás tocándote el pelo mientras estudias",
+    "blanked": "Estás ____ el pelo mientras estudias",
+    "subject": "tú",
+    "english": "You're touching your hair while you study."
+  },
+  {
+    "full": "Mi hermano sigue tocándose la rodilla después del golpe",
+    "blanked": "Mi hermano sigue ____ la rodilla después del golpe",
+    "subject": "él",
+    "english": "My brother keeps touching his knee after the hit."
+  },
+  {
+    "full": "Nos quedamos tocándonos las manos durante la canción",
+    "blanked": "Nos quedamos ____ las manos durante la canción",
+    "subject": "nosotros",
+    "english": "We kept touching each other's hands during the song."
+  },
+  {
+    "full": "Los niños estaban tocándose la cara con las manos sucias",
+    "blanked": "Los niños estaban ____ la cara con las manos sucias",
+    "subject": "ellos",
+    "english": "The kids were touching their faces with dirty hands."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me atrevía a hablar con cualquiera",
+    "blanked": "De niña, ____ a hablar con cualquiera",
+    "subject": "yo",
+    "english": "As a girl, I used to dare to talk to anyone."
+  },
+  {
+    "full": "Antes te atrevías a salir sin chamarra",
+    "blanked": "Antes ____ a salir sin chamarra",
+    "subject": "tú",
+    "english": "You used to dare to go out without a jacket."
+  },
+  {
+    "full": "Mi papá se atrevía a manejar de noche por la sierra",
+    "blanked": "Mi papá ____ a manejar de noche por la sierra",
+    "subject": "él",
+    "english": "My dad used to dare to drive through the mountains at night."
+  },
+  {
+    "full": "Nos atrevíamos a pedir canciones al mariachi",
+    "blanked": "____ a pedir canciones al mariachi",
+    "subject": "nosotros",
+    "english": "We used to dare to request songs from the mariachi band."
+  },
+  {
+    "full": "Mis primas se atrevían a caminar solas por el mercado",
+    "blanked": "Mis primas ____ a caminar solas por el mercado",
+    "subject": "ellas",
+    "english": "My cousins used to dare to walk through the market alone."
+  }
+]

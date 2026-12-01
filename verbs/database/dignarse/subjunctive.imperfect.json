@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá esperaba que me dignara a pedir perdón",
+    "blanked": "Mi mamá esperaba que ____ a pedir perdón",
+    "subject": "yo",
+    "english": "My mom hoped I would deign to apologize."
+  },
+  {
+    "full": "Querían que te dignaras a participar",
+    "blanked": "Querían que ____ a participar",
+    "subject": "tú",
+    "english": "They wanted you to deign to participate."
+  },
+  {
+    "full": "El equipo esperaba que el director se dignara a responder",
+    "blanked": "El equipo esperaba que el director ____ a responder",
+    "subject": "él",
+    "english": "The team hoped the director would deign to answer."
+  },
+  {
+    "full": "Era necesario que nos dignáramos a reconocer el error",
+    "blanked": "Era necesario que ____ a reconocer el error",
+    "subject": "nosotros",
+    "english": "It was necessary for us to deign to acknowledge the mistake."
+  },
+  {
+    "full": "La comunidad pidió que los funcionarios se dignaran a recibirla",
+    "blanked": "La comunidad pidió que los funcionarios ____ a recibirla",
+    "subject": "ellos",
+    "english": "The community asked the officials to deign to meet with it."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy adueñándome de la situación",
+    "blanked": "Estoy ____ de la situación",
+    "subject": "yo",
+    "english": "I'm taking charge of the situation."
+  },
+  {
+    "full": "Estás adueñándote de todo el espacio en la mesa",
+    "blanked": "Estás ____ de todo el espacio en la mesa",
+    "subject": "tú",
+    "english": "You're taking up all the space on the table."
+  },
+  {
+    "full": "El grupo está adueñándose del terreno junto al río",
+    "blanked": "El grupo está ____ del terreno junto al río",
+    "subject": "ellos",
+    "english": "The group is taking over the land beside the river."
+  },
+  {
+    "full": "Estamos adueñándonos de nuevas herramientas para el taller",
+    "blanked": "Estamos ____ de nuevas herramientas para el taller",
+    "subject": "nosotros",
+    "english": "We're taking possession of new tools for the workshop."
+  },
+  {
+    "full": "Los funcionarios están adueñándose de los recursos públicos",
+    "blanked": "Los funcionarios están ____ de los recursos públicos",
+    "subject": "ellos",
+    "english": "The officials are appropriating public resources."
+  }
+]

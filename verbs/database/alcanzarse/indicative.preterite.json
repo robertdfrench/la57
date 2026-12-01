@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me alcancé con mi primo en el mercado",
+    "blanked": "Ayer ____ con mi primo en el mercado",
+    "subject": "yo",
+    "english": "I caught up with my cousin at the market yesterday."
+  },
+  {
+    "full": "Tú te alcanzaste con tus compañeros antes del partido",
+    "blanked": "Tú ____ con tus compañeros antes del partido",
+    "subject": "tú",
+    "english": "You caught up with your teammates before the game."
+  },
+  {
+    "full": "Él se alcanzó con sus amigos en la entrada",
+    "blanked": "Él ____ con sus amigos en la entrada",
+    "subject": "él",
+    "english": "He caught up with his friends at the entrance."
+  },
+  {
+    "full": "Nosotros nos alcanzamos con la familia en la carretera",
+    "blanked": "Nosotros ____ con la familia en la carretera",
+    "subject": "nosotros",
+    "english": "We caught up with the family on the highway."
+  },
+  {
+    "full": "Ustedes se alcanzaron con el grupo en la estación",
+    "blanked": "Ustedes ____ con el grupo en la estación",
+    "subject": "Uds.",
+    "english": "You all caught up with the group at the station."
+  }
+]

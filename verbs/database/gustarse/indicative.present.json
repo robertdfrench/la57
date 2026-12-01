@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gusto más con el pelo corto.",
+    "blanked": "____ más con el pelo corto.",
+    "subject": "yo",
+    "english": "I like myself better with short hair."
+  },
+  {
+    "full": "¿Te gustas con ese vestido?",
+    "blanked": "¿____ con ese vestido?",
+    "subject": "tú",
+    "english": "Do you like yourself in that dress?"
+  },
+  {
+    "full": "Se gusta más desde que empezó a hacer ejercicio.",
+    "blanked": "____ más desde que empezó a hacer ejercicio.",
+    "subject": "él",
+    "english": "He likes himself more since he started exercising."
+  },
+  {
+    "full": "Nos gustamos más cuando nos vestimos con colores vivos.",
+    "blanked": "____ más cuando nos vestimos con colores vivos.",
+    "subject": "nosotros",
+    "english": "We like ourselves more when we dress in bright colors."
+  },
+  {
+    "full": "¿Se gustan con sus nuevos cortes de pelo?",
+    "blanked": "¿____ con sus nuevos cortes de pelo?",
+    "subject": "Uds.",
+    "english": "Do you all like yourselves with your new haircuts?"
+  }
+]

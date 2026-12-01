@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me fui de la oficina a las seis.",
+    "english": "I left the office yesterday at six.",
+    "blanked": "Ayer ____ de la oficina a las seis.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Te fuiste sin despedirte de tus amigos?",
+    "english": "Did you leave without saying goodbye to your friends?",
+    "blanked": "¿____ sin despedirte de tus amigos?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana se fue a Querétaro el lunes.",
+    "english": "My sister went to Querétaro on Monday.",
+    "blanked": "Mi hermana ____ a Querétaro el lunes.",
+    "subject": "ella"
+  },
+  {
+    "full": "Nos fuimos antes de que empezara a llover.",
+    "english": "We left before it started raining.",
+    "blanked": "____ antes de que empezara a llover.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes se fueron después de la comida.",
+    "english": "You guys left after lunch.",
+    "blanked": "Ustedes ____ después de la comida.",
+    "subject": "Uds."
+  }
+]

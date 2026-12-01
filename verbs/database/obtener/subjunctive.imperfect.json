@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefe quería que obtuviera una copia del contrato",
+    "blanked": "Mi jefe quería que ____ una copia del contrato",
+    "subject": "yo",
+    "english": "My boss wanted me to get a copy of the contract."
+  },
+  {
+    "full": "Si obtuviéramos el apoyo del municipio, podríamos arreglar la cancha",
+    "blanked": "Si ____ el apoyo del municipio, podríamos arreglar la cancha",
+    "subject": "nosotros",
+    "english": "If we got the city's support, we could fix the court."
+  },
+  {
+    "full": "Te pedí que obtuvieras una cita en la clínica",
+    "blanked": "Te pedí que ____ una cita en la clínica",
+    "subject": "tú",
+    "english": "I asked you to get an appointment at the clinic."
+  },
+  {
+    "full": "La maestra quería que su alumno obtuviera una calificación más alta",
+    "blanked": "La maestra quería que su alumno ____ una calificación más alta",
+    "subject": "él",
+    "english": "The teacher wanted her student to get a higher grade."
+  },
+  {
+    "full": "Les sugerí que obtuvieran sus constancias antes de irse",
+    "blanked": "Les sugerí que ____ sus constancias antes de irse",
+    "subject": "Uds.",
+    "english": "I suggested that you all get your certificates before leaving."
+  }
+]

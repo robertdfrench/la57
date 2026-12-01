@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me agazaparía detrás del sillón si vinieran a buscarme",
+    "blanked": "____ detrás del sillón si vinieran a buscarme",
+    "subject": "yo",
+    "english": "I'd crouch behind the armchair if they came looking for me."
+  },
+  {
+    "full": "¿Te agazaparías para caber debajo de la cama?",
+    "blanked": "¿____ para caber debajo de la cama?",
+    "subject": "tú",
+    "english": "Would you crouch down to fit under the bed?"
+  },
+  {
+    "full": "Mi hermano se agazaparía para que no lo reconocieran",
+    "blanked": "Mi hermano ____ para que no lo reconocieran",
+    "subject": "él",
+    "english": "My brother would crouch down so they wouldn't recognize him."
+  },
+  {
+    "full": "Nos agazaparíamos detrás de la camioneta si empezara a llover",
+    "blanked": "____ detrás de la camioneta si empezara a llover",
+    "subject": "nosotros",
+    "english": "We'd crouch behind the pickup truck if it started raining."
+  },
+  {
+    "full": "Los niños se agazaparían debajo de la mesa durante el simulacro",
+    "blanked": "Los niños ____ debajo de la mesa durante el simulacro",
+    "subject": "ellos",
+    "english": "The kids would crouch under the table during the drill."
+  }
+]

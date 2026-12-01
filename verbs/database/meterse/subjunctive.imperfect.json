@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me metiera a la cama temprano",
+    "blanked": "Mi abuela quería que ____ a la cama temprano",
+    "subject": "yo",
+    "english": "My grandmother wanted me to get into bed early."
+  },
+  {
+    "full": "Si te metieras al agua, verías que no está tan fría",
+    "blanked": "Si ____ al agua, verías que no está tan fría",
+    "subject": "tú",
+    "english": "If you got into the water, you'd see it's not that cold."
+  },
+  {
+    "full": "Nos pidieron que nos metiéramos al salón por la puerta de atrás",
+    "blanked": "Nos pidieron que ____ al salón por la puerta de atrás",
+    "subject": "nosotros",
+    "english": "They asked us to go into the room through the back door."
+  },
+  {
+    "full": "Mi papá quería que su hijo se metiera a trabajar con él",
+    "blanked": "Mi papá quería que su hijo ____ a trabajar con él",
+    "subject": "él",
+    "english": "My dad wanted his son to go to work with him."
+  },
+  {
+    "full": "La directora pidió que se metieran al edificio sin hacer ruido",
+    "blanked": "La directora pidió que ____ al edificio sin hacer ruido",
+    "subject": "Uds.",
+    "english": "The principal asked you all to enter the building quietly."
+  }
+]

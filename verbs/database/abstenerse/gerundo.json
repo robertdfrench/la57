@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy absteniéndome de tomar refresco entre semana",
+    "blanked": "Estoy ____ de tomar refresco entre semana",
+    "subject": "yo",
+    "english": "I'm refraining from drinking soda during the week."
+  },
+  {
+    "full": "Estás absteniéndote de comentar en la reunión",
+    "blanked": "Estás ____ de comentar en la reunión",
+    "subject": "tú",
+    "english": "You're refraining from commenting in the meeting."
+  },
+  {
+    "full": "Está absteniéndose de votar en esta elección",
+    "blanked": "Está ____ de votar en esta elección",
+    "subject": "él",
+    "english": "He's abstaining from voting in this election."
+  },
+  {
+    "full": "Estamos absteniéndonos de comer carne durante la Cuaresma",
+    "blanked": "Estamos ____ de comer carne durante la Cuaresma",
+    "subject": "nosotros",
+    "english": "We're abstaining from eating meat during Lent."
+  },
+  {
+    "full": "Están absteniéndose de usar el celular durante la clase",
+    "blanked": "Están ____ de usar el celular durante la clase",
+    "subject": "Uds.",
+    "english": "You all are refraining from using your phones during class."
+  }
+]

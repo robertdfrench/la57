@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he pedido unos chilaquiles para desayunar",
+    "blanked": "Me he ____ unos chilaquiles para desayunar",
+    "subject": "yo",
+    "english": "I've ordered myself some chilaquiles for breakfast."
+  },
+  {
+    "full": "¿Te has pedido algo de tomar?",
+    "blanked": "¿Te has ____ algo de tomar?",
+    "subject": "tú",
+    "english": "Have you ordered yourself something to drink?"
+  },
+  {
+    "full": "Ella se ha pedido una torta de milanesa",
+    "blanked": "Ella se ha ____ una torta de milanesa",
+    "subject": "ella",
+    "english": "She has ordered herself a breaded cutlet sandwich."
+  },
+  {
+    "full": "Nos hemos pedido una pizza para compartir",
+    "blanked": "Nos hemos ____ una pizza para compartir",
+    "subject": "nosotros",
+    "english": "We've ordered ourselves a pizza to share."
+  },
+  {
+    "full": "Ustedes se han pedido el platillo del día",
+    "blanked": "Ustedes se han ____ el platillo del día",
+    "subject": "Uds.",
+    "english": "You all have ordered the special of the day."
+  }
+]

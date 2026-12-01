@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me encontraré con la arquitecta para revisar los planos",
+    "blanked": "Mañana ____ con la arquitecta para revisar los planos",
+    "subject": "yo",
+    "english": "I'll meet with the architect tomorrow to review the plans."
+  },
+  {
+    "full": "¿Te encontrarás con tus amigos después del partido?",
+    "blanked": "¿____ con tus amigos después del partido?",
+    "subject": "tú",
+    "english": "Will you meet up with your friends after the game?"
+  },
+  {
+    "full": "Mi hermano se encontrará con su novia en la plaza",
+    "blanked": "Mi hermano ____ con su novia en la plaza",
+    "subject": "él",
+    "english": "My brother will meet his girlfriend at the plaza."
+  },
+  {
+    "full": "Nos encontraremos en la terminal a las ocho",
+    "blanked": "____ en la terminal a las ocho",
+    "subject": "nosotros",
+    "english": "We'll meet at the terminal at eight."
+  },
+  {
+    "full": "Ustedes se encontrarán con sus guías en la entrada del museo",
+    "blanked": "Ustedes ____ con sus guías en la entrada del museo",
+    "subject": "Uds.",
+    "english": "You all will meet your guides at the museum entrance."
+  }
+]

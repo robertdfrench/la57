@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he conocido varios pueblos de Michoacán",
+    "blanked": "Ya he ____ varios pueblos de Michoacán",
+    "subject": "yo",
+    "english": "I've already visited several towns in Michoacán."
+  },
+  {
+    "full": "Espero que hayas conocido a mi prima",
+    "blanked": "Espero que hayas ____ a mi prima",
+    "subject": "tú",
+    "english": "I hope you've met my cousin."
+  },
+  {
+    "full": "Hemos conocido a muchos vecinos en el edificio",
+    "blanked": "Hemos ____ a muchos vecinos en el edificio",
+    "subject": "nosotros",
+    "english": "We've met a lot of neighbors in the building."
+  },
+  {
+    "full": "Cuando llegaron, los invitados ya habían conocido al anfitrión",
+    "blanked": "Cuando llegaron, los invitados ya habían ____ al anfitrión",
+    "subject": "ellos",
+    "english": "By the time they arrived, the guests had already met the host."
+  },
+  {
+    "full": "¿Alguna vez has conocido a un mariachi famoso?",
+    "blanked": "¿Alguna vez has ____ a un mariachi famoso?",
+    "subject": "tú",
+    "english": "Have you ever met a famous mariachi musician?"
+  }
+]

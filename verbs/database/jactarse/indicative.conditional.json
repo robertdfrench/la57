@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me jactaría de mi equipo si ganáramos el campeonato",
+    "blanked": "____ de mi equipo si ganáramos el campeonato",
+    "subject": "yo",
+    "english": "I'd brag about my team if we won the championship."
+  },
+  {
+    "full": "Te jactarías de tu colección si te preguntaran",
+    "blanked": "____ de tu colección si te preguntaran",
+    "subject": "tú",
+    "english": "You'd boast about your collection if they asked you."
+  },
+  {
+    "full": "Se jactaría de sus contactos para conseguir trabajo",
+    "blanked": "____ de sus contactos para conseguir trabajo",
+    "subject": "él",
+    "english": "He'd brag about his connections to get a job."
+  },
+  {
+    "full": "Nos jactaríamos de la comida si nos quedara tan rica",
+    "blanked": "____ de la comida si nos quedara tan rica",
+    "subject": "nosotros",
+    "english": "We'd boast about the food if it turned out that good."
+  },
+  {
+    "full": "Mis amigos se jactarían de sus ahorros",
+    "blanked": "Mis amigos ____ de sus ahorros",
+    "subject": "ellos",
+    "english": "My friends would brag about their savings."
+  }
+]

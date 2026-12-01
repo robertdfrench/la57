@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Compro verduras frescas en el tianguis",
+    "blanked": "____ verduras frescas en el tianguis",
+    "subject": "yo",
+    "english": "I buy fresh vegetables at the street market."
+  },
+  {
+    "full": "¿Compras café en esa tienda de la esquina?",
+    "blanked": "¿____ café en esa tienda de la esquina?",
+    "subject": "tú",
+    "english": "Do you buy coffee at that corner store?"
+  },
+  {
+    "full": "Mi mamá compra pan dulce los domingos",
+    "blanked": "Mi mamá ____ pan dulce los domingos",
+    "subject": "ella",
+    "english": "My mom buys sweet bread on Sundays."
+  },
+  {
+    "full": "Compramos comida para la reunión familiar",
+    "blanked": "____ comida para la reunión familiar",
+    "subject": "nosotros",
+    "english": "We buy food for the family gathering."
+  },
+  {
+    "full": "¿Ustedes compran sus boletos por internet?",
+    "blanked": "¿Ustedes ____ sus boletos por internet?",
+    "subject": "Uds.",
+    "english": "Do you all buy your tickets online?"
+  }
+]

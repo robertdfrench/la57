@@ -1,0 +1,32 @@
+[
+  {
+    "full": "A veces me retractaba cuando hablaba sin pensar",
+    "blanked": "A veces ____ cuando hablaba sin pensar",
+    "subject": "yo",
+    "english": "Sometimes I would take back what I said when I spoke without thinking."
+  },
+  {
+    "full": "De joven, te retractabas cuando te dabas cuenta del error",
+    "blanked": "De joven, ____ cuando te dabas cuenta del error",
+    "subject": "tú",
+    "english": "When you were young, you would back down when you realized your mistake."
+  },
+  {
+    "full": "El político se retractaba cada vez que lo cuestionaban",
+    "blanked": "El político ____ cada vez que lo cuestionaban",
+    "subject": "él",
+    "english": "The politician would retract his statements whenever people questioned him."
+  },
+  {
+    "full": "Antes nos retractábamos demasiado rápido",
+    "blanked": "Antes ____ demasiado rápido",
+    "subject": "nosotros",
+    "english": "We used to backtrack too quickly."
+  },
+  {
+    "full": "Los testigos se retractaban de sus versiones bajo presión",
+    "blanked": "Los testigos ____ de sus versiones bajo presión",
+    "subject": "ellos",
+    "english": "The witnesses would recant their accounts under pressure."
+  }
+]

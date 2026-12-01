@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo estoy volviendo a casa en camión",
+    "blanked": "Yo estoy ____ a casa en camión",
+    "subject": "yo",
+    "english": "I'm coming back home by bus."
+  },
+  {
+    "full": "Estás volviendo tarde del trabajo",
+    "blanked": "Estás ____ tarde del trabajo",
+    "subject": "tú",
+    "english": "You're coming back late from work."
+  },
+  {
+    "full": "Mi hermana está volviendo de Guadalajara esta noche",
+    "blanked": "Mi hermana está ____ de Guadalajara esta noche",
+    "subject": "ella",
+    "english": "My sister is coming back from Guadalajara tonight."
+  },
+  {
+    "full": "Estamos volviendo al mismo restaurante porque nos gustó mucho",
+    "blanked": "Estamos ____ al mismo restaurante porque nos gustó mucho",
+    "subject": "nosotros",
+    "english": "We're going back to the same restaurant because we liked it a lot."
+  },
+  {
+    "full": "Ustedes están volviendo a revisar los documentos",
+    "blanked": "Ustedes están ____ a revisar los documentos",
+    "subject": "Uds.",
+    "english": "You all are checking the documents again."
+  }
+]

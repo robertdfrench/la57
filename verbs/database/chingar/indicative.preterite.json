@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer chingué la pantalla del cel al tirarlo en la banqueta.",
+    "english": "I fucked up my phone screen yesterday when I dropped it on the sidewalk.",
+    "blanked": "Ayer ____ la pantalla del cel al tirarlo en la banqueta.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Otra vez chingaste el cierre de la mochila?",
+    "english": "Did you screw up the zipper on your backpack again?",
+    "blanked": "¿Otra vez ____ el cierre de la mochila?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana chingó la sorpresa cuando subió la foto al grupo.",
+    "english": "My sister ruined the damn surprise when she posted the photo in the group chat.",
+    "blanked": "Mi hermana ____ la sorpresa cuando subió la foto al grupo.",
+    "subject": "ella"
+  },
+  {
+    "full": "Por andar jugando a las luchitas, chingamos el sillón de mi abuela.",
+    "english": "We fucked up my grandma's couch by play-wrestling on it.",
+    "blanked": "Por andar jugando a las luchitas, ____ el sillón de mi abuela.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Esos güeyes me chingaron con la cuenta y ni me di cuenta hasta que llegué a mi casa.",
+    "english": "Those assholes ripped me off on the bill, and I didn't even realize it until I got home.",
+    "blanked": "Esos güeyes me ____ con la cuenta y ni me di cuenta hasta que llegué a mi casa.",
+    "subject": "ellos"
+  }
+]

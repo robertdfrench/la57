@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana seguiré las instrucciones del doctor",
+    "blanked": "Mañana ____ las instrucciones del doctor",
+    "subject": "yo",
+    "english": "Tomorrow I'll follow the doctor's instructions."
+  },
+  {
+    "full": "¿Seguirás con el curso después de vacaciones?",
+    "blanked": "¿____ con el curso después de vacaciones?",
+    "subject": "tú",
+    "english": "Will you continue with the course after vacation?"
+  },
+  {
+    "full": "Mi hermana seguirá trabajando en la clínica",
+    "blanked": "Mi hermana ____ trabajando en la clínica",
+    "subject": "ella",
+    "english": "My sister will keep working at the clinic."
+  },
+  {
+    "full": "Seguiremos el camino que va junto al río",
+    "blanked": "____ el camino que va junto al río",
+    "subject": "nosotros",
+    "english": "We'll follow the path that runs alongside the river."
+  },
+  {
+    "full": "Ustedes seguirán recibiendo noticias de la escuela",
+    "blanked": "Ustedes ____ recibiendo noticias de la escuela",
+    "subject": "Uds.",
+    "english": "You all will keep receiving news from the school."
+  }
+]

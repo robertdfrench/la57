@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que viera la película con ella",
+    "blanked": "Mi mamá quería que ____ la película con ella",
+    "subject": "yo",
+    "english": "My mom wanted me to watch the movie with her."
+  },
+  {
+    "full": "Si viéramos el mar desde aquí, sería increíble",
+    "blanked": "Si ____ el mar desde aquí, sería increíble",
+    "subject": "nosotros",
+    "english": "If we could see the sea from here, it would be incredible."
+  },
+  {
+    "full": "Te pedí que vieras el letrero en la esquina",
+    "blanked": "Te pedí que ____ el letrero en la esquina",
+    "subject": "tú",
+    "english": "I asked you to look at the sign on the corner."
+  },
+  {
+    "full": "Mi abuelo esperaba que su nieto viera el partido",
+    "blanked": "Mi abuelo esperaba que su nieto ____ el partido",
+    "subject": "él",
+    "english": "My grandfather hoped his grandson would watch the game."
+  },
+  {
+    "full": "La guía pidió que ustedes vieran el museo con calma",
+    "blanked": "La guía pidió que ustedes ____ el museo con calma",
+    "subject": "Uds.",
+    "english": "The guide asked you all to take your time seeing the museum."
+  }
+]

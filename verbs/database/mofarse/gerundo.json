@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo estoy mofándome de su acento",
+    "blanked": "Yo estoy ____ de su acento",
+    "subject": "yo",
+    "english": "I'm making fun of his accent."
+  },
+  {
+    "full": "Tú sigues mofándote de los demás",
+    "blanked": "Tú sigues ____ de los demás",
+    "subject": "tú",
+    "english": "You keep making fun of others."
+  },
+  {
+    "full": "Él está mofándose de la situación",
+    "blanked": "Él está ____ de la situación",
+    "subject": "él",
+    "english": "He's mocking the situation."
+  },
+  {
+    "full": "Nosotros seguimos mofándonos del árbitro",
+    "blanked": "Nosotros seguimos ____ del árbitro",
+    "subject": "nosotros",
+    "english": "We keep making fun of the referee."
+  },
+  {
+    "full": "Ustedes están mofándose de mi idea",
+    "blanked": "Ustedes están ____ de mi idea",
+    "subject": "Uds.",
+    "english": "You all are making fun of my idea."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Te prometo que ya no te chingaré con lo de la apuesta.",
+    "english": "I promise I won't give you any more shit about the bet.",
+    "blanked": "Te prometo que ya no te ____ con lo de la apuesta.",
+    "subject": "yo"
+  },
+  {
+    "full": "Si sigues jalando el cable así, chingarás el cargador.",
+    "english": "If you keep yanking on the cord like that, you'll fuck up the charger.",
+    "blanked": "Si sigues jalando el cable así, ____ el cargador.",
+    "subject": "tú"
+  },
+  {
+    "full": "Si mi hermano manda esa foto al grupo, nos chingará la sorpresa.",
+    "english": "If my brother posts that photo in the group chat, he'll ruin the damn surprise.",
+    "blanked": "Si mi hermano manda esa foto al grupo, nos ____ la sorpresa.",
+    "subject": "él"
+  },
+  {
+    "full": "Si ponemos la bocina junto a la ventana, chingaremos a los vecinos toda la noche.",
+    "english": "If we put the speaker by the window, we'll piss off the neighbors all night.",
+    "blanked": "Si ponemos la bocina junto a la ventana, ____ a los vecinos toda la noche.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Si llegan tarde otra vez, ustedes nos chingarán el plan de alcanzar la primera función.",
+    "english": "If you all get here late again, you'll fuck up our plans to catch the first showing.",
+    "blanked": "Si llegan tarde otra vez, ustedes nos ____ el plan de alcanzar la primera función.",
+    "subject": "Uds."
+  }
+]

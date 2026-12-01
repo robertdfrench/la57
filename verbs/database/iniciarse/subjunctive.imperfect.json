@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me iniciara en el taller durante el verano",
+    "blanked": "Mi papá quería que ____ en el taller durante el verano",
+    "subject": "yo",
+    "english": "My dad wanted me to get started in the workshop during the summer."
+  },
+  {
+    "full": "Si te iniciaras antes, tendrías más tiempo para practicar",
+    "blanked": "Si ____ antes, tendrías más tiempo para practicar",
+    "subject": "tú",
+    "english": "If you got started earlier, you'd have more time to practice."
+  },
+  {
+    "full": "La directora pidió que el evento se iniciara a las ocho",
+    "blanked": "La directora pidió que el evento ____ a las ocho",
+    "subject": "él",
+    "english": "The director asked for the event to begin at eight."
+  },
+  {
+    "full": "Nos convenía que nos iniciáramos con una tarea sencilla",
+    "blanked": "Nos convenía que ____ con una tarea sencilla",
+    "subject": "nosotros",
+    "english": "It suited us to get started with a simple task."
+  },
+  {
+    "full": "El entrenador esperaba que sus jugadores se iniciaran en la disciplina desde jóvenes",
+    "blanked": "El entrenador esperaba que sus jugadores ____ en la disciplina desde jóvenes",
+    "subject": "ellos",
+    "english": "The coach hoped his players would get started in the discipline when they were young."
+  }
+]

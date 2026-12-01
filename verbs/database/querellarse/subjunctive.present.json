@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero que me querelle contra la empresa con asesoría legal.",
+    "blanked": "Quiero que ____ contra la empresa con asesoría legal.",
+    "subject": "yo",
+    "english": "I want to file a complaint against the company with legal counsel."
+  },
+  {
+    "full": "Es importante que te querelles ante la autoridad competente.",
+    "blanked": "Es importante que ____ ante la autoridad competente.",
+    "subject": "tú",
+    "english": "It's important that you file a complaint with the proper authority."
+  },
+  {
+    "full": "La abogada recomienda que él se querelle contra su antiguo patrón.",
+    "blanked": "La abogada recomienda que él ____ contra su antiguo patrón.",
+    "subject": "él",
+    "english": "The lawyer recommends that he sue his former employer."
+  },
+  {
+    "full": "Es mejor que nos querellemos cuanto antes para proteger nuestros derechos.",
+    "blanked": "Es mejor que ____ cuanto antes para proteger nuestros derechos.",
+    "subject": "nosotros",
+    "english": "We'd better file a complaint as soon as possible to protect our rights."
+  },
+  {
+    "full": "La asesora sugiere que ustedes se querellen contra el proveedor.",
+    "blanked": "La asesora sugiere que ustedes ____ contra el proveedor.",
+    "subject": "Uds.",
+    "english": "The adviser suggests that you all file a complaint against the supplier."
+  }
+]

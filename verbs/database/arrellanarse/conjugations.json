@@ -1,0 +1,72 @@
+{
+  "infinitive": "arrellanarse",
+  "english": [
+    "to settle in comfortably",
+    "to lounge"
+  ],
+  "conjugations": {
+    "gerund": "arrellanando",
+    "participle": "arrellanado",
+    "indicative": {
+      "present": {
+        "yo": "me arrellano",
+        "tú": "te arrellanas",
+        "él": "se arrellana",
+        "nosotros": "nos arrellanamos",
+        "Uds.": "se arrellanan"
+      },
+      "preterite": {
+        "yo": "me arrellané",
+        "tú": "te arrellanaste",
+        "él": "se arrellanó",
+        "nosotros": "nos arrellanamos",
+        "Uds.": "se arrellanaron"
+      },
+      "imperfect": {
+        "yo": "me arrellanaba",
+        "tú": "te arrellanabas",
+        "él": "se arrellanaba",
+        "nosotros": "nos arrellanábamos",
+        "Uds.": "se arrellanaban"
+      },
+      "future": {
+        "yo": "me arrellanaré",
+        "tú": "te arrellanarás",
+        "él": "se arrellanará",
+        "nosotros": "nos arrellanaremos",
+        "Uds.": "se arrellanarán"
+      },
+      "conditional": {
+        "yo": "me arrellanaría",
+        "tú": "te arrellanarías",
+        "él": "se arrellanaría",
+        "nosotros": "nos arrellanaríamos",
+        "Uds.": "se arrellanarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me arrellane",
+        "tú": "te arrellanes",
+        "él": "se arrellane",
+        "nosotros": "nos arrellanemos",
+        "Uds.": "se arrellanen"
+      },
+      "imperfect": {
+        "yo": "me arrellanara",
+        "tú": "te arrellanaras",
+        "él": "se arrellanara",
+        "nosotros": "nos arrellanáramos",
+        "Uds.": "se arrellanaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "arrellanándome",
+    "tú": "arrellanándote",
+    "él": "arrellanándose",
+    "nosotros": "arrellanándonos",
+    "Uds.": "arrellanándose"
+  }
+}

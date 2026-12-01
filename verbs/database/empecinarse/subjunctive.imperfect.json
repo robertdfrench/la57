@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me empecinara menos en tener la razón",
+    "blanked": "Mi papá quería que ____ menos en tener la razón",
+    "subject": "yo",
+    "english": "My dad wanted me to be less stubborn about being right."
+  },
+  {
+    "full": "Si te empecinaras en hacerlo solo, tardarías más",
+    "blanked": "Si ____ en hacerlo solo, tardarías más",
+    "subject": "tú",
+    "english": "If you insisted on doing it alone, it would take you longer."
+  },
+  {
+    "full": "La maestra esperaba que se empecinara en estudiar para el examen",
+    "blanked": "La maestra esperaba que ____ en estudiar para el examen",
+    "subject": "ella",
+    "english": "The teacher hoped she would persist in studying for the exam."
+  },
+  {
+    "full": "Nos convenía que nos empecináramos en defender el proyecto",
+    "blanked": "Nos convenía que ____ en defender el proyecto",
+    "subject": "nosotros",
+    "english": "It was in our interest to insist on defending the project."
+  },
+  {
+    "full": "El jefe pidió que se empecinaran en buscar otra alternativa",
+    "blanked": "El jefe pidió que ____ en buscar otra alternativa",
+    "subject": "Uds.",
+    "english": "The boss asked you all to persist in looking for another alternative."
+  }
+]

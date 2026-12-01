@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me pedí unos tacos de suadero",
+    "blanked": "Ayer ____ unos tacos de suadero",
+    "subject": "yo",
+    "english": "I ordered myself some suadero tacos yesterday."
+  },
+  {
+    "full": "¿Te pediste una michelada con la comida?",
+    "blanked": "¿____ una michelada con la comida?",
+    "subject": "tú",
+    "english": "Did you order yourself a michelada with your meal?"
+  },
+  {
+    "full": "Mi hermana se pidió una ensalada para llevar",
+    "blanked": "Mi hermana ____ una ensalada para llevar",
+    "subject": "ella",
+    "english": "My sister ordered herself a salad to go."
+  },
+  {
+    "full": "Nos pedimos dos órdenes de tacos para compartir",
+    "blanked": "____ dos órdenes de tacos para compartir",
+    "subject": "nosotros",
+    "english": "We ordered ourselves two orders of tacos to share."
+  },
+  {
+    "full": "Ustedes se pidieron el pozole de la casa",
+    "blanked": "Ustedes ____ el pozole de la casa",
+    "subject": "Uds.",
+    "english": "You all ordered yourselves the house pozole."
+  }
+]

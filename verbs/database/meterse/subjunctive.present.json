@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te metas al agua conmigo",
+    "blanked": "Espero que ____ al agua conmigo",
+    "subject": "tú",
+    "english": "I hope you get into the water with me."
+  },
+  {
+    "full": "Es importante que nos metamos a la fila antes de que se llene",
+    "blanked": "Es importante que ____ a la fila antes de que se llene",
+    "subject": "nosotros",
+    "english": "It's important that we get in line before it fills up."
+  },
+  {
+    "full": "Mi mamá quiere que me meta a un curso de inglés",
+    "blanked": "Mi mamá quiere que ____ a un curso de inglés",
+    "subject": "yo",
+    "english": "My mom wants me to enroll in an English course."
+  },
+  {
+    "full": "La maestra prefiere que su alumno se meta al salón en silencio",
+    "blanked": "La maestra prefiere que su alumno ____ al salón en silencio",
+    "subject": "él",
+    "english": "The teacher prefers her student to enter the classroom quietly."
+  },
+  {
+    "full": "Les recomiendo que se metan al grupo de WhatsApp",
+    "blanked": "Les recomiendo que ____ al grupo de WhatsApp",
+    "subject": "Uds.",
+    "english": "I recommend that you all join the WhatsApp group."
+  }
+]

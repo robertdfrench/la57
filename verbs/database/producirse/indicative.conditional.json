@@ -1,0 +1,32 @@
+[
+  {
+    "full": "El accidente se produciría si manejáramos con sueño",
+    "blanked": "El accidente ____ si manejáramos con sueño",
+    "subject": "él",
+    "english": "An accident would happen if we drove while sleepy."
+  },
+  {
+    "full": "Nos produciríamos menos estrés con una mejor organización",
+    "blanked": "____ menos estrés con una mejor organización",
+    "subject": "nosotros",
+    "english": "We'd cause ourselves less stress with better organization."
+  },
+  {
+    "full": "¿Te producirías una lesión por levantar tanto peso?",
+    "blanked": "¿____ una lesión por levantar tanto peso?",
+    "subject": "tú",
+    "english": "Would you injure yourself by lifting so much weight?"
+  },
+  {
+    "full": "La cooperativa se produciría sus propios empaques si tuviera más presupuesto",
+    "blanked": "La cooperativa ____ sus propios empaques si tuviera más presupuesto",
+    "subject": "ella",
+    "english": "The cooperative would make its own packaging if it had a bigger budget."
+  },
+  {
+    "full": "Los cambios se producirían más rápido con apoyo del gobierno",
+    "blanked": "Los cambios ____ más rápido con apoyo del gobierno",
+    "subject": "ellos",
+    "english": "The changes would happen faster with government support."
+  }
+]

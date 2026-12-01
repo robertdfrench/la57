@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me perdí buscando la entrada del estadio",
+    "blanked": "____ buscando la entrada del estadio",
+    "subject": "yo",
+    "english": "I got lost looking for the stadium entrance."
+  },
+  {
+    "full": "¿Te perdiste camino a la fiesta?",
+    "blanked": "¿____ camino a la fiesta?",
+    "subject": "tú",
+    "english": "Did you get lost on the way to the party?"
+  },
+  {
+    "full": "Mi hermana se perdió en el mercado",
+    "blanked": "Mi hermana ____ en el mercado",
+    "subject": "ella",
+    "english": "My sister got lost in the market."
+  },
+  {
+    "full": "Nos perdimos después de salir del metro",
+    "blanked": "____ después de salir del metro",
+    "subject": "nosotros",
+    "english": "We got lost after leaving the subway."
+  },
+  {
+    "full": "Los visitantes se perdieron al salir del museo",
+    "blanked": "Los visitantes ____ al salir del museo",
+    "subject": "ellos",
+    "english": "The visitors got lost when they left the museum."
+  }
+]

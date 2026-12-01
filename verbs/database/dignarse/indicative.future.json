@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me dignaré a responder el correo",
+    "blanked": "Mañana ____ a responder el correo",
+    "subject": "yo",
+    "english": "Tomorrow I'll deign to answer the email."
+  },
+  {
+    "full": "¿Te dignarás a acompañarnos a la cena?",
+    "blanked": "¿____ a acompañarnos a la cena?",
+    "subject": "tú",
+    "english": "Will you deign to join us for dinner?"
+  },
+  {
+    "full": "El presidente se dignará a hablar con la prensa",
+    "blanked": "El presidente ____ a hablar con la prensa",
+    "subject": "él",
+    "english": "The president will deign to speak with the press."
+  },
+  {
+    "full": "Nos dignaremos a revisar cada solicitud",
+    "blanked": "____ a revisar cada solicitud",
+    "subject": "nosotros",
+    "english": "We'll deign to review every application."
+  },
+  {
+    "full": "Los encargados se dignarán a dar una explicación",
+    "blanked": "Los encargados ____ a dar una explicación",
+    "subject": "ellos",
+    "english": "The managers will deign to give an explanation."
+  }
+]

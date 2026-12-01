@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me arrepentí de haberle hablado tan golpeado a mi papá",
+    "blanked": "____ de haberle hablado tan golpeado a mi papá",
+    "subject": "yo",
+    "english": "I regretted speaking so harshly to my dad."
+  },
+  {
+    "full": "Te arrepentiste de mandar ese mensaje enojado",
+    "blanked": "____ de mandar ese mensaje enojado",
+    "subject": "tú",
+    "english": "You regretted sending that angry message."
+  },
+  {
+    "full": "Mi tía se arrepintió de vender su terreno",
+    "blanked": "Mi tía ____ de vender su terreno",
+    "subject": "ella",
+    "english": "My aunt regretted selling her plot of land."
+  },
+  {
+    "full": "Nos arrepentimos de no llevar chamarra al partido",
+    "blanked": "____ de no llevar chamarra al partido",
+    "subject": "nosotros",
+    "english": "We regretted not bringing a jacket to the game."
+  },
+  {
+    "full": "Mis vecinos se arrepintieron de adoptar un perro tan grande",
+    "blanked": "Mis vecinos ____ de adoptar un perro tan grande",
+    "subject": "ellos",
+    "english": "My neighbors regretted adopting such a big dog."
+  }
+]

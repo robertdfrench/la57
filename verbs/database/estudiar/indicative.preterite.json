@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer estudié tres horas en la biblioteca",
+    "blanked": "Ayer ____ tres horas en la biblioteca",
+    "subject": "yo",
+    "english": "I studied for three hours at the library yesterday."
+  },
+  {
+    "full": "¿Estudiaste para el examen de matemáticas?",
+    "blanked": "¿____ para el examen de matemáticas?",
+    "subject": "tú",
+    "english": "Did you study for the math test?"
+  },
+  {
+    "full": "Mi hermano estudió arquitectura en Monterrey",
+    "blanked": "Mi hermano ____ arquitectura en Monterrey",
+    "subject": "él",
+    "english": "My brother studied architecture in Monterrey."
+  },
+  {
+    "full": "Estudiamos para el examen toda la semana pasada",
+    "blanked": "____ para el examen toda la semana pasada",
+    "subject": "nosotros",
+    "english": "We studied for the exam all last week."
+  },
+  {
+    "full": "Mis primas estudiaron juntas en la casa de mi abuela",
+    "blanked": "Mis primas ____ juntas en la casa de mi abuela",
+    "subject": "ellas",
+    "english": "My cousins studied together at my grandmother's house."
+  }
+]

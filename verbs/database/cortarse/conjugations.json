@@ -1,0 +1,72 @@
+{
+  "infinitive": "cortarse",
+  "english": [
+    "to cut oneself",
+    "to get a haircut"
+  ],
+  "conjugations": {
+    "gerund": "cortando",
+    "participle": "cortado",
+    "indicative": {
+      "present": {
+        "yo": "me corto",
+        "tú": "te cortas",
+        "él": "se corta",
+        "nosotros": "nos cortamos",
+        "Uds.": "se cortan"
+      },
+      "preterite": {
+        "yo": "me corté",
+        "tú": "te cortaste",
+        "él": "se cortó",
+        "nosotros": "nos cortamos",
+        "Uds.": "se cortaron"
+      },
+      "imperfect": {
+        "yo": "me cortaba",
+        "tú": "te cortabas",
+        "él": "se cortaba",
+        "nosotros": "nos cortábamos",
+        "Uds.": "se cortaban"
+      },
+      "future": {
+        "yo": "me cortaré",
+        "tú": "te cortarás",
+        "él": "se cortará",
+        "nosotros": "nos cortaremos",
+        "Uds.": "se cortarán"
+      },
+      "conditional": {
+        "yo": "me cortaría",
+        "tú": "te cortarías",
+        "él": "se cortaría",
+        "nosotros": "nos cortaríamos",
+        "Uds.": "se cortarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me corte",
+        "tú": "te cortes",
+        "él": "se corte",
+        "nosotros": "nos cortemos",
+        "Uds.": "se corten"
+      },
+      "imperfect": {
+        "yo": "me cortara",
+        "tú": "te cortaras",
+        "él": "se cortara",
+        "nosotros": "nos cortáramos",
+        "Uds.": "se cortaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "cortándome",
+    "tú": "cortándote",
+    "él": "cortándose",
+    "nosotros": "cortándonos",
+    "Uds.": "cortándose"
+  }
+}

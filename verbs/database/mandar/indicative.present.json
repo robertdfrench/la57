@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mando las fotos al chat familiar",
+    "blanked": "____ las fotos al chat familiar",
+    "subject": "yo",
+    "english": "I send the photos to the family chat."
+  },
+  {
+    "full": "¿Me mandas la dirección por mensaje?",
+    "blanked": "¿Me ____ la dirección por mensaje?",
+    "subject": "tú",
+    "english": "Will you send me the address by text?"
+  },
+  {
+    "full": "Mi jefe manda los reportes antes del mediodía",
+    "blanked": "Mi jefe ____ los reportes antes del mediodía",
+    "subject": "él",
+    "english": "My boss sends the reports before noon."
+  },
+  {
+    "full": "Mandamos comida a la casa de mi abuela los domingos",
+    "blanked": "____ comida a la casa de mi abuela los domingos",
+    "subject": "nosotros",
+    "english": "We send food to my grandmother's house on Sundays."
+  },
+  {
+    "full": "¿Ustedes mandan paquetes a todo México?",
+    "blanked": "¿Ustedes ____ paquetes a todo México?",
+    "subject": "Uds.",
+    "english": "Do you all ship packages throughout Mexico?"
+  }
+]

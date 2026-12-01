@@ -1,0 +1,63 @@
+{
+  "infinitive": "alcanzar",
+  "english": [
+    "to reach; to catch up with; to manage to get or do; to be enough, suffice"
+  ],
+  "conjugations": {
+    "gerund": "alcanzando",
+    "participle": "alcanzado",
+    "indicative": {
+      "present": {
+        "yo": "alcanzo",
+        "tú": "alcanzas",
+        "él": "alcanza",
+        "nosotros": "alcanzamos",
+        "Uds.": "alcanzan"
+      },
+      "preterite": {
+        "yo": "alcancé",
+        "tú": "alcanzaste",
+        "él": "alcanzó",
+        "nosotros": "alcanzamos",
+        "Uds.": "alcanzaron"
+      },
+      "imperfect": {
+        "yo": "alcanzaba",
+        "tú": "alcanzabas",
+        "él": "alcanzaba",
+        "nosotros": "alcanzábamos",
+        "Uds.": "alcanzaban"
+      },
+      "future": {
+        "yo": "alcanzaré",
+        "tú": "alcanzarás",
+        "él": "alcanzará",
+        "nosotros": "alcanzaremos",
+        "Uds.": "alcanzarán"
+      },
+      "conditional": {
+        "yo": "alcanzaría",
+        "tú": "alcanzarías",
+        "él": "alcanzaría",
+        "nosotros": "alcanzaríamos",
+        "Uds.": "alcanzarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "alcance",
+        "tú": "alcances",
+        "él": "alcance",
+        "nosotros": "alcancemos",
+        "Uds.": "alcancen"
+      },
+      "imperfect": {
+        "yo": "alcanzara",
+        "tú": "alcanzaras",
+        "él": "alcanzara",
+        "nosotros": "alcanzáramos",
+        "Uds.": "alcanzaran"
+      }
+    }
+  }
+}

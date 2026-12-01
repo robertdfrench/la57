@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana perderé la apuesta si no estudio",
+    "blanked": "Mañana ____ la apuesta si no estudio",
+    "subject": "yo",
+    "english": "I'll lose the bet tomorrow if I don't study."
+  },
+  {
+    "full": "¿Perderás el vuelo si no sales ya?",
+    "blanked": "¿____ el vuelo si no sales ya?",
+    "subject": "tú",
+    "english": "Will you miss the flight if you don't leave now?"
+  },
+  {
+    "full": "Mi equipo perderá el campeonato si no gana hoy",
+    "blanked": "Mi equipo ____ el campeonato si no gana hoy",
+    "subject": "él",
+    "english": "My team will lose the championship if it doesn't win today."
+  },
+  {
+    "full": "Perderemos menos tiempo si tomamos el metro",
+    "blanked": "____ menos tiempo si tomamos el metro",
+    "subject": "nosotros",
+    "english": "We'll waste less time if we take the subway."
+  },
+  {
+    "full": "Ustedes perderán la reservación si llegan tarde",
+    "blanked": "Ustedes ____ la reservación si llegan tarde",
+    "subject": "Uds.",
+    "english": "You all will lose the reservation if you arrive late."
+  }
+]

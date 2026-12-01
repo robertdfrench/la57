@@ -1,0 +1,32 @@
+[
+  {
+    "full": "El polvo va arremolinándose con el viento",
+    "blanked": "El polvo va ____ con el viento",
+    "subject": "él",
+    "english": "The dust keeps swirling around in the wind."
+  },
+  {
+    "full": "Los aficionados están arremolinándose afuera del estadio",
+    "blanked": "Los aficionados están ____ afuera del estadio",
+    "subject": "ellos",
+    "english": "The fans are crowding together outside the stadium."
+  },
+  {
+    "full": "Estamos arremolinándonos alrededor del puesto de tacos",
+    "blanked": "Estamos ____ alrededor del puesto de tacos",
+    "subject": "nosotros",
+    "english": "We're gathering around the taco stand."
+  },
+  {
+    "full": "La gente sigue arremolinándose en la entrada del metro",
+    "blanked": "La gente sigue ____ en la entrada del metro",
+    "subject": "ella",
+    "english": "People keep crowding together at the subway entrance."
+  },
+  {
+    "full": "Estás arremolinándote con los demás para ver el desfile",
+    "blanked": "Estás ____ con los demás para ver el desfile",
+    "subject": "tú",
+    "english": "You're bunching up with everyone else to watch the parade."
+  }
+]

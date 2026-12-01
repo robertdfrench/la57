@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya te he dicho dónde guardo las llaves.",
+    "english": "I've already told you where I keep the keys.",
+    "blanked": "Ya te he ____ dónde guardo las llaves.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya le has dicho a tu mamá a qué hora llegas?",
+    "english": "Have you told your mom what time you're coming?",
+    "blanked": "¿Ya le has ____ a tu mamá a qué hora llegas?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá todavía no me ha dicho qué quiere de regalo.",
+    "english": "My dad hasn't told me what he wants for a present yet.",
+    "blanked": "Mi papá todavía no me ha ____ qué quiere de regalo.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya les hemos dicho varias veces que cierren el portón.",
+    "english": "We've told you several times to close the gate.",
+    "blanked": "Ya les hemos ____ varias veces que cierren el portón.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Cuando llegué a la junta, mis compañeras ya habían dicho lo que pensaban.",
+    "english": "When I got to the meeting, my coworkers had already said what they thought.",
+    "blanked": "Cuando llegué a la junta, mis compañeras ya habían ____ lo que pensaban.",
+    "subject": "ellas"
+  }
+]

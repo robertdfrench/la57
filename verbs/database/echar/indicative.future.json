@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana echaré la basura antes de irme.",
+    "blanked": "Mañana ____ la basura antes de irme.",
+    "subject": "yo",
+    "english": "I'll take out the trash tomorrow before I leave."
+  },
+  {
+    "full": "¿Echarás una mano con la mudanza?",
+    "blanked": "¿____ una mano con la mudanza?",
+    "subject": "tú",
+    "english": "Will you lend a hand with the move?"
+  },
+  {
+    "full": "Mi hermana echará gasolina en la próxima estación.",
+    "blanked": "Mi hermana ____ gasolina en la próxima estación.",
+    "subject": "ella",
+    "english": "My sister will get gas at the next station."
+  },
+  {
+    "full": "Echaremos un vistazo a los precios antes de comprar.",
+    "blanked": "____ un vistazo a los precios antes de comprar.",
+    "subject": "nosotros",
+    "english": "We'll take a look at the prices before buying."
+  },
+  {
+    "full": "Los maestros echarán a andar el proyecto el lunes.",
+    "blanked": "Los maestros ____ a andar el proyecto el lunes.",
+    "subject": "ellos",
+    "english": "The teachers will get the project underway on Monday."
+  }
+]

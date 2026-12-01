@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He representado a mi colonia en varias reuniones vecinales",
+    "blanked": "He ____ a mi colonia en varias reuniones vecinales",
+    "subject": "yo",
+    "english": "I've represented my neighborhood at several community meetings."
+  },
+  {
+    "full": "La maestra ha representado a su escuela con mucho orgullo",
+    "blanked": "La maestra ha ____ a su escuela con mucho orgullo",
+    "subject": "ella",
+    "english": "The teacher has represented her school with a lot of pride."
+  },
+  {
+    "full": "Hemos representado a México en competencias internacionales",
+    "blanked": "Hemos ____ a México en competencias internacionales",
+    "subject": "nosotros",
+    "english": "We've represented Mexico in international competitions."
+  },
+  {
+    "full": "¿Has representado alguna vez a tu equipo en una entrevista?",
+    "blanked": "¿Has ____ alguna vez a tu equipo en una entrevista?",
+    "subject": "tú",
+    "english": "Have you ever represented your team in an interview?"
+  },
+  {
+    "full": "Ustedes han representado muy bien a la comunidad",
+    "blanked": "Ustedes han ____ muy bien a la comunidad",
+    "subject": "Uds.",
+    "english": "You all have represented the community very well."
+  }
+]

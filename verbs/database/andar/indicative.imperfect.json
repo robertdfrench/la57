@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, andaba descalzo por el patio de mi abuela.",
+    "english": "As a child, I was barefooted in my grandmother's yard.",
+    "blanked": "De niño, ____ descalzo por el patio de mi abuela.",
+    "subject": "yo"
+  },
+  {
+    "full": "Cuando vivías en Puebla, ¿andabas en bici para ir al trabajo?",
+    "english": "When you lived in Puebla, did you bike to work?",
+    "blanked": "Cuando vivías en Puebla, ¿____ en bici para ir al trabajo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo siempre andaba con un sombrero de palma.",
+    "english": "My grandpa always wore a palm-leaf hat.",
+    "blanked": "Mi abuelo siempre ____ con un sombrero de palma.",
+    "subject": "él"
+  },
+  {
+    "full": "Antes andábamos a pie porque el camión tardaba mucho en pasar.",
+    "english": "We used to walk because it took forever for the bus to come.",
+    "blanked": "Antes ____ a pie porque el camión tardaba mucho en pasar.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas andaban juntas por el barrio después de la escuela.",
+    "english": "My cousins were walking around the neighborhood together after school.",
+    "blanked": "Mis primas ____ juntas por el barrio después de la escuela.",
+    "subject": "ellas"
+  }
+]

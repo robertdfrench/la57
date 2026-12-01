@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te ensañes con tu hermana",
+    "blanked": "Espero que no ____ con tu hermana",
+    "subject": "tú",
+    "english": "I hope you don't take your anger out on your sister."
+  },
+  {
+    "full": "Es mejor que nos ensañemos con el problema y lo resolvamos hoy",
+    "blanked": "Es mejor que ____ con el problema y lo resolvamos hoy",
+    "subject": "nosotros",
+    "english": "We'd better tackle the problem relentlessly and solve it today."
+  },
+  {
+    "full": "Mi mamá quiere que no me ensañe con mi hermano",
+    "blanked": "Mi mamá quiere que no ____ con mi hermano",
+    "subject": "yo",
+    "english": "My mom doesn't want me to take my anger out on my brother."
+  },
+  {
+    "full": "El entrenador pide que su equipo no se ensañe con el rival",
+    "blanked": "El entrenador pide que su equipo no ____ con el rival",
+    "subject": "él",
+    "english": "The coach asks his team not to be merciless toward its opponent."
+  },
+  {
+    "full": "Les pido que no se ensañen con los vendedores",
+    "blanked": "Les pido que no ____ con los vendedores",
+    "subject": "Uds.",
+    "english": "I ask you all not to be relentless toward the vendors."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me alcance con mis amigos en la plaza",
+    "blanked": "Espero que ____ con mis amigos en la plaza",
+    "subject": "yo",
+    "english": "I hope I catch up with my friends in the plaza."
+  },
+  {
+    "full": "Quiero que te alcances con nosotros en la entrada",
+    "blanked": "Quiero que ____ con nosotros en la entrada",
+    "subject": "tú",
+    "english": "I want you to catch up with us at the entrance."
+  },
+  {
+    "full": "Es importante que él se alcance con su equipo antes de la salida",
+    "blanked": "Es importante que él ____ con su equipo antes de la salida",
+    "subject": "él",
+    "english": "It's important that he catch up with his team before the start."
+  },
+  {
+    "full": "La entrenadora pide que nos alcancemos con el grupo",
+    "blanked": "La entrenadora pide que ____ con el grupo",
+    "subject": "nosotros",
+    "english": "The coach asks us to catch up with the group."
+  },
+  {
+    "full": "Espero que ustedes se alcancen con los demás pronto",
+    "blanked": "Espero que ustedes ____ con los demás pronto",
+    "subject": "Uds.",
+    "english": "I hope you all catch up with the others soon."
+  }
+]

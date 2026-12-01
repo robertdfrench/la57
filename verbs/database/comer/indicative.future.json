@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana comeré en casa de mi mamá.",
+    "english": "Tomorrow I'll eat at my mom's.",
+    "blanked": "Mañana ____ en casa de mi mamá.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿A qué hora comerás mañana?",
+    "english": "What time will you eat tomorrow?",
+    "blanked": "¿A qué hora ____ mañana?",
+    "subject": "tú"
+  },
+  {
+    "full": "Ana comerá con sus compañeras después del ensayo.",
+    "english": "Ana will eat with her classmates after rehearsal.",
+    "blanked": "Ana ____ con sus compañeras después del ensayo.",
+    "subject": "ella"
+  },
+  {
+    "full": "El domingo comeremos mole en casa de mi tía.",
+    "english": "Sunday we'll eat mole at my aunt's.",
+    "blanked": "El domingo ____ mole en casa de mi tía.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes comerán aquí después de la ceremonia?",
+    "english": "Will you eat here after the ceremony?",
+    "blanked": "¿Ustedes ____ aquí después de la ceremonia?",
+    "subject": "Uds."
+  }
+]

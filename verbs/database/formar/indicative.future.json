@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Formaré un equipo para el torneo del sábado.",
+    "blanked": "____ un equipo para el torneo del sábado.",
+    "subject": "yo",
+    "english": "I'll put together a team for Saturday's tournament."
+  },
+  {
+    "full": "¿Formarás parte del comité este año?",
+    "blanked": "¿____ parte del comité este año?",
+    "subject": "tú",
+    "english": "Will you be part of the committee this year?"
+  },
+  {
+    "full": "Mi mamá formará una fila para apartar lugar.",
+    "blanked": "Mi mamá ____ una fila para apartar lugar.",
+    "subject": "ella",
+    "english": "My mom will get in line to save a spot."
+  },
+  {
+    "full": "Formaremos un grupo de apoyo en la colonia.",
+    "blanked": "____ un grupo de apoyo en la colonia.",
+    "subject": "nosotros",
+    "english": "We'll form a support group in the neighborhood."
+  },
+  {
+    "full": "Los alumnos formarán equipos antes de empezar la actividad.",
+    "blanked": "Los alumnos ____ equipos antes de empezar la actividad.",
+    "subject": "ellos",
+    "english": "The students will form teams before starting the activity."
+  }
+]

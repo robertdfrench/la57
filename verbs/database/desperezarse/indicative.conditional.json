@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desperezaría un poco más si no tuviera tanta prisa",
+    "blanked": "____ un poco más si no tuviera tanta prisa",
+    "subject": "yo",
+    "english": "I'd stretch and yawn a little more if I weren't in such a hurry."
+  },
+  {
+    "full": "¿Te desperezarías junto a la ventana si entrara el sol?",
+    "blanked": "¿____ junto a la ventana si entrara el sol?",
+    "subject": "tú",
+    "english": "Would you stretch and yawn by the window if the sun came in?"
+  },
+  {
+    "full": "Mi perro se desperezaría al oírnos llegar",
+    "blanked": "Mi perro ____ al oírnos llegar",
+    "subject": "él",
+    "english": "My dog would stretch and yawn when he heard us arrive."
+  },
+  {
+    "full": "Nos desperezaríamos en el jardín si no estuviera lloviendo",
+    "blanked": "____ en el jardín si no estuviera lloviendo",
+    "subject": "nosotros",
+    "english": "We'd stretch and yawn in the garden if it weren't raining."
+  },
+  {
+    "full": "Las niñas se desperezarían después de la película",
+    "blanked": "Las niñas ____ después de la película",
+    "subject": "ellas",
+    "english": "The girls would stretch and yawn after the movie."
+  }
+]

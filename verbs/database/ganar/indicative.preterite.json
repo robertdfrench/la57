@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer gané un vale en la rifa de la oficina",
+    "blanked": "Ayer ____ un vale en la rifa de la oficina",
+    "subject": "yo",
+    "english": "I won a gift card in the office raffle yesterday."
+  },
+  {
+    "full": "¿Ganaste el torneo de futbol de la colonia?",
+    "blanked": "¿____ el torneo de futbol de la colonia?",
+    "subject": "tú",
+    "english": "Did you win the neighborhood soccer tournament?"
+  },
+  {
+    "full": "Mi papá ganó un buen sueldo en su primer trabajo",
+    "blanked": "Mi papá ____ un buen sueldo en su primer trabajo",
+    "subject": "él",
+    "english": "My dad earned a good salary at his first job."
+  },
+  {
+    "full": "Ganamos el partido en los últimos minutos",
+    "blanked": "____ el partido en los últimos minutos",
+    "subject": "nosotros",
+    "english": "We won the game in the final minutes."
+  },
+  {
+    "full": "Mis primas ganaron boletos para el concierto",
+    "blanked": "Mis primas ____ boletos para el concierto",
+    "subject": "ellas",
+    "english": "My cousins won tickets to the concert."
+  }
+]

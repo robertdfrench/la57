@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he entrado a esa cantina del centro.",
+    "blanked": "Nunca he ____ a esa cantina del centro.",
+    "subject": "yo",
+    "english": "I've never been into that bar downtown."
+  },
+  {
+    "full": "¿Ya has entrado al portal para descargar tu recibo?",
+    "blanked": "¿Ya has ____ al portal para descargar tu recibo?",
+    "subject": "tú",
+    "english": "Have you logged into the portal to download your bill yet?"
+  },
+  {
+    "full": "Hemos entrado por la puerta principal varias veces.",
+    "blanked": "Hemos ____ por la puerta principal varias veces.",
+    "subject": "nosotros",
+    "english": "We've come in through the main door several times."
+  },
+  {
+    "full": "Mi papá había entrado al hospital antes de que llegáramos.",
+    "blanked": "Mi papá había ____ al hospital antes de que llegáramos.",
+    "subject": "él",
+    "english": "My dad had gone into the hospital before we arrived."
+  },
+  {
+    "full": "¿Ustedes ya han entrado a la sala?",
+    "blanked": "¿Ustedes ya han ____ a la sala?",
+    "subject": "Uds.",
+    "english": "Have you all gone into the living room yet?"
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "infinitive": "preguntarse",
+  "english": [
+    "to wonder",
+    "to ask oneself",
+    "to question oneself"
+  ],
+  "conjugations": {
+    "gerund": "preguntando",
+    "participle": "preguntado",
+    "indicative": {
+      "present": {
+        "yo": "me pregunto",
+        "tú": "te preguntas",
+        "él": "se pregunta",
+        "nosotros": "nos preguntamos",
+        "Uds.": "se preguntan"
+      },
+      "preterite": {
+        "yo": "me pregunté",
+        "tú": "te preguntaste",
+        "él": "se preguntó",
+        "nosotros": "nos preguntamos",
+        "Uds.": "se preguntaron"
+      },
+      "imperfect": {
+        "yo": "me preguntaba",
+        "tú": "te preguntabas",
+        "él": "se preguntaba",
+        "nosotros": "nos preguntábamos",
+        "Uds.": "se preguntaban"
+      },
+      "future": {
+        "yo": "me preguntaré",
+        "tú": "te preguntarás",
+        "él": "se preguntará",
+        "nosotros": "nos preguntaremos",
+        "Uds.": "se preguntarán"
+      },
+      "conditional": {
+        "yo": "me preguntaría",
+        "tú": "te preguntarías",
+        "él": "se preguntaría",
+        "nosotros": "nos preguntaríamos",
+        "Uds.": "se preguntarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pregunte",
+        "tú": "te preguntes",
+        "él": "se pregunte",
+        "nosotros": "nos preguntemos",
+        "Uds.": "se pregunten"
+      },
+      "imperfect": {
+        "yo": "me preguntara",
+        "tú": "te preguntaras",
+        "él": "se preguntara",
+        "nosotros": "nos preguntáramos",
+        "Uds.": "se preguntaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "preguntándome",
+    "tú": "preguntándote",
+    "él": "preguntándose",
+    "nosotros": "preguntándonos",
+    "Uds.": "preguntándose"
+  }
+}

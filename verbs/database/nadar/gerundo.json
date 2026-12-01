@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy nadando en la alberca del deportivo.",
+    "english": "I'm swimming in the pool at the recreation center.",
+    "blanked": "Estoy ____ en la alberca del deportivo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Sigues nadando los sábados con tu primo?",
+    "english": "Do you still swim with your cousin on Saturdays?",
+    "blanked": "¿Sigues ____ los sábados con tu primo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana está nadando en el carril de la orilla.",
+    "english": "My sister is swimming in the outside lane.",
+    "blanked": "Mi hermana está ____ en el carril de la orilla.",
+    "subject": "ella"
+  },
+  {
+    "full": "Llevamos media hora nadando.",
+    "english": "We've been swimming for half an hour.",
+    "blanked": "Llevamos media hora ____.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los niños seguían nadando cuando empezó a llover.",
+    "english": "The children kept swimming when it started raining.",
+    "blanked": "Los niños seguían ____ cuando empezó a llover.",
+    "subject": "ellos"
+  }
+]

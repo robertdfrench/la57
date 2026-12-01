@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te traigas una chamarra para la noche",
+    "blanked": "Espero que ____ una chamarra para la noche",
+    "subject": "tú",
+    "english": "I hope you bring a jacket for the evening."
+  },
+  {
+    "full": "Es mejor que nos traigamos agua para todos",
+    "blanked": "Es mejor que ____ agua para todos",
+    "subject": "nosotros",
+    "english": "We'd better bring water for everyone."
+  },
+  {
+    "full": "Mi mamá quiere que me traiga el recibo",
+    "blanked": "Mi mamá quiere que ____ el recibo",
+    "subject": "yo",
+    "english": "My mom wants me to bring the receipt."
+  },
+  {
+    "full": "El doctor prefiere que él se traiga sus estudios",
+    "blanked": "El doctor prefiere que él ____ sus estudios",
+    "subject": "él",
+    "english": "The doctor prefers that he bring his test results."
+  },
+  {
+    "full": "Les pedimos que se traigan una identificación",
+    "blanked": "Les pedimos que ____ una identificación",
+    "subject": "Uds.",
+    "english": "We asked you all to bring an ID."
+  }
+]

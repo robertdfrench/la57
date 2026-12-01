@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Creo que hoy sí va a hacer calor",
+    "blanked": "____ que hoy sí va a hacer calor",
+    "subject": "yo",
+    "english": "I think it's really going to be hot today."
+  },
+  {
+    "full": "¿Crees que alcance el tiempo para pasar al mercado?",
+    "blanked": "¿____ que alcance el tiempo para pasar al mercado?",
+    "subject": "tú",
+    "english": "Do you think there'll be enough time to stop by the market?"
+  },
+  {
+    "full": "Mi papá cree en las limpias",
+    "blanked": "Mi papá ____ en las limpias",
+    "subject": "él",
+    "english": "My dad believes in spiritual cleansings."
+  },
+  {
+    "full": "Creemos que el camión pasa cada media hora",
+    "blanked": "____ que el camión pasa cada media hora",
+    "subject": "nosotros",
+    "english": "We think the bus comes every half hour."
+  },
+  {
+    "full": "¿Ustedes creen que ya abrieron la taquería?",
+    "blanked": "¿Ustedes ____ que ya abrieron la taquería?",
+    "subject": "Uds.",
+    "english": "Do you all think the taco shop has opened yet?"
+  }
+]

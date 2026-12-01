@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He pasado por esa calle muchas veces",
+    "blanked": "He ____ por esa calle muchas veces",
+    "subject": "yo",
+    "english": "I've gone down that street many times."
+  },
+  {
+    "full": "Espero que ya hayas pasado el examen",
+    "blanked": "Espero que ya hayas ____ el examen",
+    "subject": "tú",
+    "english": "I hope you've already passed the exam."
+  },
+  {
+    "full": "Hemos pasado las vacaciones en Oaxaca",
+    "blanked": "Hemos ____ las vacaciones en Oaxaca",
+    "subject": "nosotros",
+    "english": "We've spent the vacation in Oaxaca."
+  },
+  {
+    "full": "Cuando llegamos, los invitados ya habían pasado al comedor",
+    "blanked": "Cuando llegamos, los invitados ya habían ____ al comedor",
+    "subject": "ellos",
+    "english": "By the time we arrived, the guests had already gone into the dining room."
+  },
+  {
+    "full": "¿Alguna vez has pasado por el Zócalo durante el Grito?",
+    "blanked": "¿Alguna vez has ____ por el Zócalo durante el Grito?",
+    "subject": "tú",
+    "english": "Have you ever been through the Zócalo during the Independence Day celebration?"
+  }
+]

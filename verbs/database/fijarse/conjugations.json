@@ -1,0 +1,73 @@
+{
+  "infinitive": "fijarse",
+  "english": [
+    "to notice",
+    "to pay attention",
+    "to take notice"
+  ],
+  "conjugations": {
+    "gerund": "fijando",
+    "participle": "fijado",
+    "indicative": {
+      "present": {
+        "yo": "me fijo",
+        "tú": "te fijas",
+        "él": "se fija",
+        "nosotros": "nos fijamos",
+        "Uds.": "se fijan"
+      },
+      "preterite": {
+        "yo": "me fijé",
+        "tú": "te fijaste",
+        "él": "se fijó",
+        "nosotros": "nos fijamos",
+        "Uds.": "se fijaron"
+      },
+      "imperfect": {
+        "yo": "me fijaba",
+        "tú": "te fijabas",
+        "él": "se fijaba",
+        "nosotros": "nos fijábamos",
+        "Uds.": "se fijaban"
+      },
+      "future": {
+        "yo": "me fijaré",
+        "tú": "te fijarás",
+        "él": "se fijará",
+        "nosotros": "nos fijaremos",
+        "Uds.": "se fijarán"
+      },
+      "conditional": {
+        "yo": "me fijaría",
+        "tú": "te fijarías",
+        "él": "se fijaría",
+        "nosotros": "nos fijaríamos",
+        "Uds.": "se fijarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me fije",
+        "tú": "te fijes",
+        "él": "se fije",
+        "nosotros": "nos fijemos",
+        "Uds.": "se fijen"
+      },
+      "imperfect": {
+        "yo": "me fijara",
+        "tú": "te fijaras",
+        "él": "se fijara",
+        "nosotros": "nos fijáramos",
+        "Uds.": "se fijaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "fijándome",
+    "tú": "fijándote",
+    "él": "fijándose",
+    "nosotros": "fijándonos",
+    "Uds.": "fijándose"
+  }
+}

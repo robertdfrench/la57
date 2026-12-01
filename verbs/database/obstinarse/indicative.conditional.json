@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me obstinaría en seguir si todavía hubiera una posibilidad",
+    "blanked": "____ en seguir si todavía hubiera una posibilidad",
+    "subject": "yo",
+    "english": "I'd stubbornly insist on continuing if there were still a chance."
+  },
+  {
+    "full": "Te obstinarías menos si escucharas a los demás",
+    "blanked": "____ menos si escucharas a los demás",
+    "subject": "tú",
+    "english": "You'd be less stubborn if you listened to other people."
+  },
+  {
+    "full": "Se obstinaría en ganar aunque no tuviera sentido",
+    "blanked": "____ en ganar aunque no tuviera sentido",
+    "subject": "ella",
+    "english": "She'd stubbornly insist on winning even if it made no sense."
+  },
+  {
+    "full": "Nos obstinaríamos en mantener el negocio abierto si fuera rentable",
+    "blanked": "____ en mantener el negocio abierto si fuera rentable",
+    "subject": "nosotros",
+    "english": "We'd stubbornly insist on keeping the business open if it were profitable."
+  },
+  {
+    "full": "Se obstinarían en quedarse si les ofrecieran trabajo",
+    "blanked": "____ en quedarse si les ofrecieran trabajo",
+    "subject": "Uds.",
+    "english": "You all would insist on staying if they offered you work."
+  }
+]

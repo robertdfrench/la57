@@ -1,0 +1,72 @@
+{
+  "infinitive": "desmañanarse",
+  "english": [
+    "to get up early",
+    "to rise early (often reluctantly or before one’s usual time)"
+  ],
+  "conjugations": {
+    "gerund": "desmañanando",
+    "participle": "desmañanado",
+    "indicative": {
+      "present": {
+        "yo": "me desmañano",
+        "tú": "te desmañanas",
+        "él": "se desmañana",
+        "nosotros": "nos desmañanamos",
+        "Uds.": "se desmañanan"
+      },
+      "preterite": {
+        "yo": "me desmañané",
+        "tú": "te desmañanaste",
+        "él": "se desmañanó",
+        "nosotros": "nos desmañanamos",
+        "Uds.": "se desmañanaron"
+      },
+      "imperfect": {
+        "yo": "me desmañanaba",
+        "tú": "te desmañanabas",
+        "él": "se desmañanaba",
+        "nosotros": "nos desmañanábamos",
+        "Uds.": "se desmañanaban"
+      },
+      "future": {
+        "yo": "me desmañanaré",
+        "tú": "te desmañanarás",
+        "él": "se desmañanará",
+        "nosotros": "nos desmañanaremos",
+        "Uds.": "se desmañanarán"
+      },
+      "conditional": {
+        "yo": "me desmañanaría",
+        "tú": "te desmañanarías",
+        "él": "se desmañanaría",
+        "nosotros": "nos desmañanaríamos",
+        "Uds.": "se desmañanarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desmañane",
+        "tú": "te desmañanes",
+        "él": "se desmañane",
+        "nosotros": "nos desmañanemos",
+        "Uds.": "se desmañanen"
+      },
+      "imperfect": {
+        "yo": "me desmañanara",
+        "tú": "te desmañanaras",
+        "él": "se desmañanara",
+        "nosotros": "nos desmañanáramos",
+        "Uds.": "se desmañanaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desmañanándome",
+    "tú": "desmañanándote",
+    "él": "desmañanándose",
+    "nosotros": "desmañanándonos",
+    "Uds.": "desmañanándose"
+  }
+}

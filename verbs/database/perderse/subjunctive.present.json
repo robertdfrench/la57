@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te pierdas al salir del aeropuerto",
+    "blanked": "Espero que no ____ al salir del aeropuerto",
+    "subject": "tú",
+    "english": "I hope you don't get lost when you leave the airport."
+  },
+  {
+    "full": "Es mejor que nos perdamos un rato en el centro",
+    "blanked": "Es mejor que ____ un rato en el centro",
+    "subject": "nosotros",
+    "english": "It's better if we get a little lost downtown."
+  },
+  {
+    "full": "Mi mamá teme que me pierda en la carretera",
+    "blanked": "Mi mamá teme que ____ en la carretera",
+    "subject": "yo",
+    "english": "My mom is afraid I'll get lost on the highway."
+  },
+  {
+    "full": "El guía quiere que su grupo no se pierda en el museo",
+    "blanked": "El guía quiere que su grupo no ____ en el museo",
+    "subject": "él",
+    "english": "The guide wants his group not to get lost in the museum."
+  },
+  {
+    "full": "Les recomiendo que no se pierdan por esas calles de noche",
+    "blanked": "Les recomiendo que no ____ por esas calles de noche",
+    "subject": "Uds.",
+    "english": "I recommend that you all not get lost on those streets at night."
+  }
+]

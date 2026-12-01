@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Observo que la calle está más tranquila por las mañanas",
+    "blanked": "____ que la calle está más tranquila por las mañanas",
+    "subject": "yo",
+    "english": "I notice that the street is quieter in the mornings."
+  },
+  {
+    "full": "¿Observas las nubes antes de salir de viaje?",
+    "blanked": "¿____ las nubes antes de salir de viaje?",
+    "subject": "tú",
+    "english": "Do you watch the clouds before leaving on a trip?"
+  },
+  {
+    "full": "Mi hermano observa los partidos desde la sala",
+    "blanked": "Mi hermano ____ los partidos desde la sala",
+    "subject": "él",
+    "english": "My brother watches the games from the living room."
+  },
+  {
+    "full": "Observamos el comportamiento de las abejas en el jardín",
+    "blanked": "____ el comportamiento de las abejas en el jardín",
+    "subject": "nosotros",
+    "english": "We observe the bees' behavior in the garden."
+  },
+  {
+    "full": "¿Ustedes observan las indicaciones antes de llenar el formato?",
+    "blanked": "¿Ustedes ____ las indicaciones antes de llenar el formato?",
+    "subject": "Uds.",
+    "english": "Do you all read the instructions before filling out the form?"
+  }
+]

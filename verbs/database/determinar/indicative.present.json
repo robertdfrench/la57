@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo determino el horario de la reunión.",
+    "subject": "yo",
+    "english": "I determine the meeting time.",
+    "blanked": "Yo ____ el horario de la reunión."
+  },
+  {
+    "full": "Tú determinas cuánto vamos a gastar.",
+    "subject": "tú",
+    "english": "You determine how much we're going to spend.",
+    "blanked": "Tú ____ cuánto vamos a gastar."
+  },
+  {
+    "full": "Él determina qué ruta tomamos.",
+    "subject": "él",
+    "english": "He determines which route we take.",
+    "blanked": "Él ____ qué ruta tomamos."
+  },
+  {
+    "full": "Nosotros determinamos el presupuesto cada año.",
+    "subject": "nosotros",
+    "english": "We determine the budget every year.",
+    "blanked": "Nosotros ____ el presupuesto cada año."
+  },
+  {
+    "full": "Uds. determinan la fecha de entrega.",
+    "subject": "Uds.",
+    "english": "You all determine the delivery date.",
+    "blanked": "Uds. ____ la fecha de entrega."
+  }
+]

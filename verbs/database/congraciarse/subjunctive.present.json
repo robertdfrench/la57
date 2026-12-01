@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te congracies con tus nuevos compañeros.",
+    "blanked": "Espero que ____ con tus nuevos compañeros.",
+    "subject": "tú",
+    "english": "I hope you get on good terms with your new coworkers."
+  },
+  {
+    "full": "Es importante que nos congraciemos con la comunidad antes del evento.",
+    "blanked": "Es importante que ____ con la comunidad antes del evento.",
+    "subject": "nosotros",
+    "english": "It's important that we win the community's favor before the event."
+  },
+  {
+    "full": "Mi mamá quiere que me congracie con la familia de mi pareja.",
+    "blanked": "Mi mamá quiere que ____ con la familia de mi pareja.",
+    "subject": "yo",
+    "english": "My mom wants me to get on my partner's family's good side."
+  },
+  {
+    "full": "El director prefiere que su asistente se congracie con los visitantes.",
+    "blanked": "El director prefiere que su asistente ____ con los visitantes.",
+    "subject": "él",
+    "english": "The principal prefers that his assistant ingratiate himself with the visitors."
+  },
+  {
+    "full": "Les recomendamos que se congracien con los vecinos antes de la reunión.",
+    "blanked": "Les recomendamos que ____ con los vecinos antes de la reunión.",
+    "subject": "Uds.",
+    "english": "We recommend that you all get on the neighbors' good side before the meeting."
+  }
+]

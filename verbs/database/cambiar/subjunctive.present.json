@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que cambies de opinión después de hablarlo",
+    "blanked": "Espero que ____ de opinión después de hablarlo",
+    "subject": "tú",
+    "english": "I hope you change your mind after talking it over."
+  },
+  {
+    "full": "Es importante que cambiemos las contraseñas con frecuencia",
+    "blanked": "Es importante que ____ las contraseñas con frecuencia",
+    "subject": "nosotros",
+    "english": "It's important that we change passwords frequently."
+  },
+  {
+    "full": "Mi mamá quiere que cambie la llanta antes de salir",
+    "blanked": "Mi mamá quiere que ____ la llanta antes de salir",
+    "subject": "yo",
+    "english": "My mom wants me to change the tire before leaving."
+  },
+  {
+    "full": "El doctor recomienda que mi hermano cambie sus hábitos",
+    "blanked": "El doctor recomienda que mi hermano ____ sus hábitos",
+    "subject": "él",
+    "english": "The doctor recommends that my brother change his habits."
+  },
+  {
+    "full": "Les pedimos que cambien la fecha de la reunión",
+    "blanked": "Les pedimos que ____ la fecha de la reunión",
+    "subject": "Uds.",
+    "english": "We asked you all to change the meeting date."
+  }
+]

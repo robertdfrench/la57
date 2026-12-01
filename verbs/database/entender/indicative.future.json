@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Entenderé la explicación después de la reunión.",
+    "subject": "yo",
+    "english": "I will understand the explanation after the meeting.",
+    "blanked": "____ la explicación después de la reunión."
+  },
+  {
+    "full": "Entenderás las instrucciones cuando te las expliquen con calma.",
+    "subject": "tú",
+    "english": "You will understand the instructions when they explain them to you calmly.",
+    "blanked": "____ las instrucciones cuando te las expliquen con calma."
+  },
+  {
+    "full": "Ella entenderá por qué cambiaron el plan.",
+    "subject": "ella",
+    "english": "She will understand why they changed the plan.",
+    "blanked": "Ella ____ por qué cambiaron el plan."
+  },
+  {
+    "full": "Entenderemos mejor el tema con otro ejemplo.",
+    "subject": "nosotros",
+    "english": "We will understand the topic better with another example.",
+    "blanked": "____ mejor el tema con otro ejemplo."
+  },
+  {
+    "full": "Ustedes entenderán el mensaje en cuanto lo lean.",
+    "subject": "Uds.",
+    "english": "You all will understand the message as soon as you read it.",
+    "blanked": "Ustedes ____ el mensaje en cuanto lo lean."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Considero que este plan sí puede funcionar",
+    "blanked": "____ que este plan sí puede funcionar",
+    "subject": "yo",
+    "english": "I think this plan can work."
+  },
+  {
+    "full": "¿Consideras importante ahorrar para emergencias?",
+    "blanked": "¿____ importante ahorrar para emergencias?",
+    "subject": "tú",
+    "english": "Do you consider it important to save for emergencies?"
+  },
+  {
+    "full": "Mi papá considera a sus vecinos como parte de la familia",
+    "blanked": "Mi papá ____ a sus vecinos como parte de la familia",
+    "subject": "él",
+    "english": "My dad regards his neighbors as part of the family."
+  },
+  {
+    "full": "Consideramos que la reunión debería empezar más temprano",
+    "blanked": "____ que la reunión debería empezar más temprano",
+    "subject": "nosotros",
+    "english": "We think the meeting should start earlier."
+  },
+  {
+    "full": "¿Ustedes consideran esta zona segura para caminar de noche?",
+    "blanked": "¿Ustedes ____ esta zona segura para caminar de noche?",
+    "subject": "Uds.",
+    "english": "Do you all consider this area safe to walk in at night?"
+  }
+]

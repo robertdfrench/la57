@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo presentaría el proyecto hoy si tuviera todos los datos",
+    "blanked": "Yo ____ el proyecto hoy si tuviera todos los datos",
+    "subject": "yo",
+    "english": "I'd present the project today if I had all the data."
+  },
+  {
+    "full": "¿Presentarías a tu prima con mis amigos?",
+    "blanked": "¿____ a tu prima con mis amigos?",
+    "subject": "tú",
+    "english": "Would you introduce your cousin to my friends?"
+  },
+  {
+    "full": "La empresa presentaría una oferta mejor si negociáramos",
+    "blanked": "La empresa ____ una oferta mejor si negociáramos",
+    "subject": "ella",
+    "english": "The company would make a better offer if we negotiated."
+  },
+  {
+    "full": "Presentaríamos la queja juntos si nos acompañaras",
+    "blanked": "____ la queja juntos si nos acompañaras",
+    "subject": "nosotros",
+    "english": "We'd file the complaint together if you came with us."
+  },
+  {
+    "full": "Ustedes presentarían el programa en vivo con más ensayos",
+    "blanked": "Ustedes ____ el programa en vivo con más ensayos",
+    "subject": "Uds.",
+    "english": "You all would host the program live with more rehearsals."
+  }
+]

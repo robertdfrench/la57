@@ -1,0 +1,74 @@
+{
+  "infinitive": "encontrarse",
+  "english": [
+    "to meet",
+    "to run into",
+    "to find oneself",
+    "to feel"
+  ],
+  "conjugations": {
+    "gerund": "encontrando",
+    "participle": "encontrado",
+    "indicative": {
+      "present": {
+        "yo": "me encuentro",
+        "tú": "te encuentras",
+        "él": "se encuentra",
+        "nosotros": "nos encontramos",
+        "Uds.": "se encuentran"
+      },
+      "preterite": {
+        "yo": "me encontré",
+        "tú": "te encontraste",
+        "él": "se encontró",
+        "nosotros": "nos encontramos",
+        "Uds.": "se encontraron"
+      },
+      "imperfect": {
+        "yo": "me encontraba",
+        "tú": "te encontrabas",
+        "él": "se encontraba",
+        "nosotros": "nos encontrábamos",
+        "Uds.": "se encontraban"
+      },
+      "future": {
+        "yo": "me encontraré",
+        "tú": "te encontrarás",
+        "él": "se encontrará",
+        "nosotros": "nos encontraremos",
+        "Uds.": "se encontrarán"
+      },
+      "conditional": {
+        "yo": "me encontraría",
+        "tú": "te encontrarías",
+        "él": "se encontraría",
+        "nosotros": "nos encontraríamos",
+        "Uds.": "se encontrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me encuentre",
+        "tú": "te encuentres",
+        "él": "se encuentre",
+        "nosotros": "nos encontremos",
+        "Uds.": "se encuentren"
+      },
+      "imperfect": {
+        "yo": "me encontrara",
+        "tú": "te encontraras",
+        "él": "se encontrara",
+        "nosotros": "nos encontráramos",
+        "Uds.": "se encontraran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "encontrándome",
+    "tú": "encontrándote",
+    "él": "encontrándose",
+    "nosotros": "encontrándonos",
+    "Uds.": "encontrándose"
+  }
+}

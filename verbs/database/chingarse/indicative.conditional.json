@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me chingaría el ahorro en una moto si no tuviera cuidado",
+    "blanked": "____ el ahorro en una moto si no tuviera cuidado",
+    "subject": "yo",
+    "english": "I'd blow my savings on a motorcycle if I weren't careful."
+  },
+  {
+    "full": "Te chingarías la espalda cargando eso tú solo",
+    "blanked": "____ la espalda cargando eso tú solo",
+    "subject": "tú",
+    "english": "You'd mess up your back carrying that by yourself."
+  },
+  {
+    "full": "Se chingaría el sueldo en una noche si lo dejaran",
+    "blanked": "____ el sueldo en una noche si lo dejaran",
+    "subject": "él",
+    "english": "He'd blow his paycheck in one night if they let him."
+  },
+  {
+    "full": "Nos chingaríamos el día esperando en esa fila",
+    "blanked": "____ el día esperando en esa fila",
+    "subject": "nosotros",
+    "english": "We'd waste the day waiting in that line."
+  },
+  {
+    "full": "Se chingarían las vacaciones si siguieran peleando",
+    "blanked": "____ las vacaciones si siguieran peleando",
+    "subject": "ellos",
+    "english": "They'd ruin the vacation if they kept fighting."
+  }
+]

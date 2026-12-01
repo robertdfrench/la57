@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te atrevas a decir lo que piensas",
+    "blanked": "Espero que ____ a decir lo que piensas",
+    "subject": "tú",
+    "english": "I hope you dare to say what you think."
+  },
+  {
+    "full": "Es importante que nos atrevamos a pedir apoyo",
+    "blanked": "Es importante que ____ a pedir apoyo",
+    "subject": "nosotros",
+    "english": "It's important that we dare to ask for support."
+  },
+  {
+    "full": "Mi mamá quiere que me atreva a manejar en carretera",
+    "blanked": "Mi mamá quiere que ____ a manejar en carretera",
+    "subject": "yo",
+    "english": "My mom wants me to dare to drive on the highway."
+  },
+  {
+    "full": "El maestro espera que su alumno se atreva a preguntar",
+    "blanked": "El maestro espera que su alumno ____ a preguntar",
+    "subject": "él",
+    "english": "The teacher hopes his student dares to ask a question."
+  },
+  {
+    "full": "Les recomiendo que se atrevan a probar el mole",
+    "blanked": "Les recomiendo que ____ a probar el mole",
+    "subject": "Uds.",
+    "english": "I recommend that you all dare to try the mole."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me querellaría contra la empresa si tuviera pruebas suficientes.",
+    "blanked": "____ contra la empresa si tuviera pruebas suficientes.",
+    "subject": "yo",
+    "english": "I'd sue the company if I had enough evidence."
+  },
+  {
+    "full": "¿Te querellarías contra tu socio por quedarse con el dinero?",
+    "blanked": "¿____ contra tu socio por quedarse con el dinero?",
+    "subject": "tú",
+    "english": "Would you file a complaint against your partner for keeping the money?"
+  },
+  {
+    "full": "El artista se querellaría contra la revista si publicara información falsa.",
+    "blanked": "El artista ____ contra la revista si publicara información falsa.",
+    "subject": "él",
+    "english": "The artist would sue the magazine if it published false information."
+  },
+  {
+    "full": "Nos querellaríamos contra el municipio si ignorara las denuncias.",
+    "blanked": "____ contra el municipio si ignorara las denuncias.",
+    "subject": "nosotros",
+    "english": "We would file a complaint against the municipality if it ignored the complaints."
+  },
+  {
+    "full": "Los clientes se querellarían contra la financiera si les cobrara comisiones indebidas.",
+    "blanked": "Los clientes ____ contra la financiera si les cobrara comisiones indebidas.",
+    "subject": "ellos",
+    "english": "The customers would sue the finance company if it charged them improper fees."
+  }
+]

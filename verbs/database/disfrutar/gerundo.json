@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy disfrutando mi café antes de que se enfríe.",
+    "english": "I'm enjoying my coffee before it gets cold.",
+    "blanked": "Estoy ____ mi café antes de que se enfríe.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Estás disfrutando el partido desde allá arriba?",
+    "english": "Are you enjoying the game from up there?",
+    "blanked": "¿Estás ____ el partido desde allá arriba?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana está disfrutando unos días de descanso en Oaxaca.",
+    "english": "My sister is enjoying a few days of rest in Oaxaca.",
+    "blanked": "Mi hermana está ____ unos días de descanso en Oaxaca.",
+    "subject": "ella"
+  },
+  {
+    "full": "Seguimos disfrutando la sobremesa en casa de mi abuela.",
+    "english": "We're still enjoying the conversation after our meal at my grandma's.",
+    "blanked": "Seguimos ____ la sobremesa en casa de mi abuela.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primos están disfrutando la música en la plaza.",
+    "english": "My cousins are enjoying the music in the square.",
+    "blanked": "Mis primos están ____ la música en la plaza.",
+    "subject": "ellos"
+  }
+]

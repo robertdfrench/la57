@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo caminaría al trabajo si me quedara más cerca.",
+    "english": "I'd walk to work if it were closer.",
+    "blanked": "Yo ____ al trabajo si me quedara más cerca.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Caminarías hasta la tienda con este calor?",
+    "english": "Would you walk to the store in this heat?",
+    "blanked": "¿____ hasta la tienda con este calor?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá caminaría más seguido si no le doliera la rodilla.",
+    "english": "My mom would walk more often if her knee didn't hurt.",
+    "blanked": "Mi mamá ____ más seguido si no le doliera la rodilla.",
+    "subject": "ella"
+  },
+  {
+    "full": "Caminaríamos junto al río si hubiera un sendero.",
+    "english": "We'd walk along the river if there were a trail.",
+    "blanked": "____ junto al río si hubiera un sendero.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis vecinos caminarían al mercado si hubiera banquetas en esa avenida.",
+    "english": "My neighbors would walk to the market if that avenue had sidewalks.",
+    "blanked": "Mis vecinos ____ al mercado si hubiera banquetas en esa avenida.",
+    "subject": "ellos"
+  }
+]

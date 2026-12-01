@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me desperezaré antes de preparar el lunch",
+    "blanked": "Mañana ____ antes de preparar el lunch",
+    "subject": "yo",
+    "english": "Tomorrow I'll stretch and yawn before making lunch."
+  },
+  {
+    "full": "¿Te desperezarás en cuanto suene la alarma?",
+    "blanked": "¿____ en cuanto suene la alarma?",
+    "subject": "tú",
+    "english": "Will you stretch and yawn as soon as the alarm goes off?"
+  },
+  {
+    "full": "Mi hermana se desperezará en el balcón",
+    "blanked": "Mi hermana ____ en el balcón",
+    "subject": "ella",
+    "english": "My sister will stretch and yawn on the balcony."
+  },
+  {
+    "full": "Nos desperezaremos un rato antes de empezar a trabajar",
+    "blanked": "____ un rato antes de empezar a trabajar",
+    "subject": "nosotros",
+    "english": "We'll stretch and yawn for a while before starting work."
+  },
+  {
+    "full": "Ustedes se desperezarán cuando termine la siesta",
+    "blanked": "Ustedes ____ cuando termine la siesta",
+    "subject": "Uds.",
+    "english": "You all will stretch and yawn when the nap is over."
+  }
+]

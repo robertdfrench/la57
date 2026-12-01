@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te escribas los pendientes en la agenda",
+    "blanked": "Espero que ____ los pendientes en la agenda",
+    "subject": "tú",
+    "english": "I hope you write your to-do items in your planner."
+  },
+  {
+    "full": "Es importante que nos escribamos antes de la reunión",
+    "blanked": "Es importante que ____ antes de la reunión",
+    "subject": "nosotros",
+    "english": "It's important that we write to each other before the meeting."
+  },
+  {
+    "full": "Mi mamá quiere que me escriba los datos para el trámite",
+    "blanked": "Mi mamá quiere que ____ los datos para el trámite",
+    "subject": "yo",
+    "english": "My mom wants me to write down the information for the application."
+  },
+  {
+    "full": "El doctor recomienda que él se escriba sus síntomas",
+    "blanked": "El doctor recomienda que él ____ sus síntomas",
+    "subject": "él",
+    "english": "The doctor recommends that he write down his symptoms."
+  },
+  {
+    "full": "Les recomiendo que se escriban por correo para ponerse de acuerdo",
+    "blanked": "Les recomiendo que ____ por correo para ponerse de acuerdo",
+    "subject": "Uds.",
+    "english": "I recommend that you all write to each other by email to come to an agreement."
+  }
+]

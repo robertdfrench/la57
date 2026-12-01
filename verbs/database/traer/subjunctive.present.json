@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que traigas tu suéter por si refresca",
+    "blanked": "Espero que ____ tu suéter por si refresca",
+    "subject": "tú",
+    "english": "I hope you bring your sweater in case it gets chilly."
+  },
+  {
+    "full": "Es importante que traigamos identificación",
+    "blanked": "Es importante que ____ identificación",
+    "subject": "nosotros",
+    "english": "It's important that we bring ID."
+  },
+  {
+    "full": "Mi mamá quiere que traiga tortillas",
+    "blanked": "Mi mamá quiere que ____ tortillas",
+    "subject": "yo",
+    "english": "My mom wants me to bring tortillas."
+  },
+  {
+    "full": "El jefe pide que su asistente traiga los archivos",
+    "blanked": "El jefe pide que su asistente ____ los archivos",
+    "subject": "él",
+    "english": "The boss asks that his assistant bring the files."
+  },
+  {
+    "full": "Les pido que traigan sus recibos mañana",
+    "blanked": "Les pido que ____ sus recibos mañana",
+    "subject": "Uds.",
+    "english": "I'm asking you all to bring your receipts tomorrow."
+  }
+]

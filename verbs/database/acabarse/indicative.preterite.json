@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me acabé los tacos antes de que se enfriaran",
+    "blanked": "____ los tacos antes de que se enfriaran",
+    "subject": "yo",
+    "english": "I finished the tacos before they got cold."
+  },
+  {
+    "full": "¿Te acabaste la botella de agua en el camino?",
+    "blanked": "¿____ la botella de agua en el camino?",
+    "subject": "tú",
+    "english": "Did you finish the bottle of water on the way?"
+  },
+  {
+    "full": "Se acabó la fiesta cuando empezó a llover",
+    "blanked": "____ la fiesta cuando empezó a llover",
+    "subject": "ella",
+    "english": "The party ended when it started to rain."
+  },
+  {
+    "full": "Nos acabamos las quesadillas que compramos en el mercado",
+    "blanked": "____ las quesadillas que compramos en el mercado",
+    "subject": "nosotros",
+    "english": "We finished the quesadillas we bought at the market."
+  },
+  {
+    "full": "Se acabaron los boletos para el partido en una hora",
+    "blanked": "____ los boletos para el partido en una hora",
+    "subject": "ellos",
+    "english": "The tickets for the game sold out in an hour."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy mirándome en el espejo antes de salir",
+    "blanked": "Estoy ____ en el espejo antes de salir",
+    "subject": "yo",
+    "english": "I'm looking at myself in the mirror before going out."
+  },
+  {
+    "full": "Estás mirándote el pelo en la cámara del celular",
+    "blanked": "Estás ____ el pelo en la cámara del celular",
+    "subject": "tú",
+    "english": "You're checking your hair on your phone camera."
+  },
+  {
+    "full": "Mi hermano está mirándose la camisa en el aparador",
+    "blanked": "Mi hermano está ____ la camisa en el aparador",
+    "subject": "él",
+    "english": "My brother is checking out his shirt in the shop window."
+  },
+  {
+    "full": "Estamos mirándonos para ver si traemos algo en la cara",
+    "blanked": "Estamos ____ para ver si traemos algo en la cara",
+    "subject": "nosotros",
+    "english": "We're looking at ourselves to see if we have anything on our faces."
+  },
+  {
+    "full": "Mis amigas están mirándose en el espejo del baño",
+    "blanked": "Mis amigas están ____ en el espejo del baño",
+    "subject": "ellas",
+    "english": "My friends are looking at themselves in the bathroom mirror."
+  }
+]

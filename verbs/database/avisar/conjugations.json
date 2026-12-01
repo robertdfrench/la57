@@ -1,0 +1,65 @@
+{
+  "infinitive": "avisar",
+  "english": [
+    "to let someone know",
+    "to notify",
+    "to warn"
+  ],
+  "conjugations": {
+    "gerund": "avisando",
+    "participle": "avisado",
+    "indicative": {
+      "present": {
+        "yo": "aviso",
+        "tú": "avisas",
+        "él": "avisa",
+        "nosotros": "avisamos",
+        "Uds.": "avisan"
+      },
+      "preterite": {
+        "yo": "avisé",
+        "tú": "avisaste",
+        "él": "avisó",
+        "nosotros": "avisamos",
+        "Uds.": "avisaron"
+      },
+      "imperfect": {
+        "yo": "avisaba",
+        "tú": "avisabas",
+        "él": "avisaba",
+        "nosotros": "avisábamos",
+        "Uds.": "avisaban"
+      },
+      "future": {
+        "yo": "avisaré",
+        "tú": "avisarás",
+        "él": "avisará",
+        "nosotros": "avisaremos",
+        "Uds.": "avisarán"
+      },
+      "conditional": {
+        "yo": "avisaría",
+        "tú": "avisarías",
+        "él": "avisaría",
+        "nosotros": "avisaríamos",
+        "Uds.": "avisarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "avise",
+        "tú": "avises",
+        "él": "avise",
+        "nosotros": "avisemos",
+        "Uds.": "avisen"
+      },
+      "imperfect": {
+        "yo": "avisara",
+        "tú": "avisaras",
+        "él": "avisara",
+        "nosotros": "avisáramos",
+        "Uds.": "avisaran"
+      }
+    }
+  }
+}

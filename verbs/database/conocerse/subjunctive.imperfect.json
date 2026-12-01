@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me conociera mejor",
+    "blanked": "Mi mamá quería que ____ mejor",
+    "subject": "yo",
+    "english": "My mom wanted me to get to know myself better."
+  },
+  {
+    "full": "Si te conocieras más, confiarías en tus decisiones",
+    "blanked": "Si ____ más, confiarías en tus decisiones",
+    "subject": "tú",
+    "english": "If you knew yourself better, you'd trust your decisions."
+  },
+  {
+    "full": "Mi papá esperaba que su hermano se conociera mejor",
+    "blanked": "Mi papá esperaba que su hermano ____ mejor",
+    "subject": "él",
+    "english": "My dad hoped his brother would get to know himself better."
+  },
+  {
+    "full": "Nos recomendaron que nos conociéramos antes de asociarnos",
+    "blanked": "Nos recomendaron que ____ antes de asociarnos",
+    "subject": "nosotros",
+    "english": "They recommended that we get to know each other before becoming business partners."
+  },
+  {
+    "full": "La maestra quería que ustedes se conocieran antes del trabajo en equipo",
+    "blanked": "La maestra quería que ustedes ____ antes del trabajo en equipo",
+    "subject": "Uds.",
+    "english": "The teacher wanted you all to get to know each other before the group assignment."
+  }
+]

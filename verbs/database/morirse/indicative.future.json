@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me moriré de vergüenza si se enteran",
+    "blanked": "____ de vergüenza si se enteran",
+    "subject": "yo",
+    "english": "I'll be mortified if they find out."
+  },
+  {
+    "full": "¿Te morirás de frío si te vas sin suéter?",
+    "blanked": "¿____ de frío si te vas sin suéter?",
+    "subject": "tú",
+    "english": "Will you freeze if you leave without a sweater?"
+  },
+  {
+    "full": "Mi papá se morirá de risa cuando escuche el chiste",
+    "blanked": "Mi papá ____ de risa cuando escuche el chiste",
+    "subject": "él",
+    "english": "My dad will crack up when he hears the joke."
+  },
+  {
+    "full": "Nos moriremos de ganas de volver a Oaxaca",
+    "blanked": "____ de ganas de volver a Oaxaca",
+    "subject": "nosotros",
+    "english": "We'll be dying to go back to Oaxaca."
+  },
+  {
+    "full": "Ustedes se morirán de hambre si no comen algo antes del partido",
+    "blanked": "Ustedes ____ de hambre si no comen algo antes del partido",
+    "subject": "Uds.",
+    "english": "You all will be starving if you don't eat something before the game."
+  }
+]

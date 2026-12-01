@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá prefiere que yo no ande solo por el centro de noche.",
+    "english": "My mom would rather I didn't walk around downtown alone at night.",
+    "blanked": "Mi mamá prefiere que yo no ____ solo por el centro de noche.",
+    "subject": "yo"
+  },
+  {
+    "full": "Cuando andes por el mercado, ¿me traes un kilo de tortillas?",
+    "english": "When you're at the market, can you bring me a kilo of tortillas?",
+    "blanked": "Cuando ____ por el mercado, ¿me traes un kilo de tortillas?",
+    "subject": "tú"
+  },
+  {
+    "full": "Qué bueno que tu hermana ya ande sin muletas.",
+    "english": "I'm glad your sister can walk without crutches now.",
+    "blanked": "Qué bueno que tu hermana ya ____ sin muletas.",
+    "subject": "ella"
+  },
+  {
+    "full": "Ojalá que el sábado andemos con más calma.",
+    "english": "I hope we can take it easier on Saturday.",
+    "blanked": "Ojalá que el sábado ____ con más calma.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Cuando ustedes anden por Guadalajara, avísenme.",
+    "english": "Let me know when you all are in Guadalajara.",
+    "blanked": "Cuando ustedes ____ por Guadalajara, avísenme.",
+    "subject": "Uds."
+  }
+]

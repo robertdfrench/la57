@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me arremoliné con mis amigos cerca del templete",
+    "blanked": "Ayer ____ con mis amigos cerca del templete",
+    "subject": "yo",
+    "english": "Yesterday I crowded together with my friends near the stage."
+  },
+  {
+    "full": "Los turistas se arremolinaron frente al museo",
+    "blanked": "Los turistas ____ frente al museo",
+    "subject": "ellos",
+    "english": "The tourists gathered in a crowd in front of the museum."
+  },
+  {
+    "full": "¿Te arremolinaste con los demás para entrar al concierto?",
+    "blanked": "¿____ con los demás para entrar al concierto?",
+    "subject": "tú",
+    "english": "Did you crowd together with everyone else to get into the concert?"
+  },
+  {
+    "full": "Mi hermana se arremolinó con sus compañeras alrededor del puesto",
+    "blanked": "Mi hermana ____ con sus compañeras alrededor del puesto",
+    "subject": "ella",
+    "english": "My sister gathered around the stand with her classmates."
+  },
+  {
+    "full": "Nos arremolinamos en la esquina para esperar el camión",
+    "blanked": "____ en la esquina para esperar el camión",
+    "subject": "nosotros",
+    "english": "We gathered together on the corner to wait for the bus."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me agarraba del barandal al bajar las escaleras",
+    "blanked": "De niño, ____ del barandal al bajar las escaleras",
+    "subject": "yo",
+    "english": "As a kid, I used to hold onto the handrail when going downstairs."
+  },
+  {
+    "full": "Antes nos agarrábamos de la mesa para bailar",
+    "blanked": "Antes ____ de la mesa para bailar",
+    "subject": "nosotros",
+    "english": "We used to grab onto the table to dance."
+  },
+  {
+    "full": "De chico, ¿te agarrabas de la mano de tu mamá en el mercado?",
+    "blanked": "De chico, ¿____ de la mano de tu mamá en el mercado?",
+    "subject": "tú",
+    "english": "When you were little, did you hold your mom's hand at the market?"
+  },
+  {
+    "full": "Mi abuelo se agarraba del árbol para estirar la espalda",
+    "blanked": "Mi abuelo ____ del árbol para estirar la espalda",
+    "subject": "él",
+    "english": "My grandfather used to hold onto the tree to stretch his back."
+  },
+  {
+    "full": "Los niños se agarraban del asiento cuando el camión daba vueltas",
+    "blanked": "Los niños ____ del asiento cuando el camión daba vueltas",
+    "subject": "ellos",
+    "english": "The kids used to hold onto the seat when the bus turned."
+  }
+]

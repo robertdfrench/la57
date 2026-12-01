@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo comprendería mejor el tema con un ejemplo",
+    "blanked": "Yo ____ mejor el tema con un ejemplo",
+    "subject": "yo",
+    "english": "I'd understand the topic better with an example."
+  },
+  {
+    "full": "¿Comprenderías mi decisión si te explicara mis razones?",
+    "blanked": "¿____ mi decisión si te explicara mis razones?",
+    "subject": "tú",
+    "english": "Would you understand my decision if I explained my reasons?"
+  },
+  {
+    "full": "Mi papá comprendería el problema si hablara con ella",
+    "blanked": "Mi papá ____ el problema si hablara con ella",
+    "subject": "él",
+    "english": "My dad would understand the problem if he talked with her."
+  },
+  {
+    "full": "Comprenderíamos mejor el mapa con más luz",
+    "blanked": "____ mejor el mapa con más luz",
+    "subject": "nosotros",
+    "english": "We'd understand the map better with more light."
+  },
+  {
+    "full": "Ellas comprenderían la situación si conocieran todos los detalles",
+    "blanked": "Ellas ____ la situación si conocieran todos los detalles",
+    "subject": "ellas",
+    "english": "They would understand the situation if they knew all the details."
+  }
+]

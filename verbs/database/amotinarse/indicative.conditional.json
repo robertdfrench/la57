@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me amotinaría si agotaran todas las vías de diálogo",
+    "blanked": "Yo ____ si agotaran todas las vías de diálogo",
+    "subject": "yo",
+    "english": "I would revolt if they exhausted every avenue for dialogue."
+  },
+  {
+    "full": "Los soldados se amotinarían si no recibieran comida",
+    "blanked": "Los soldados ____ si no recibieran comida",
+    "subject": "ellos",
+    "english": "The soldiers would mutiny if they weren't given food."
+  },
+  {
+    "full": "¿Te amotinarías para defender a tus compañeros?",
+    "blanked": "¿____ para defender a tus compañeros?",
+    "subject": "tú",
+    "english": "Would you rebel to defend your coworkers?"
+  },
+  {
+    "full": "La tripulación se amotinaría si el capitán no cambiara de rumbo",
+    "blanked": "La tripulación ____ si el capitán no cambiara de rumbo",
+    "subject": "ella",
+    "english": "The crew would mutiny if the captain didn't change course."
+  },
+  {
+    "full": "Nos amotinaríamos si siguieran imponiendo castigos injustos",
+    "blanked": "____ si siguieran imponiendo castigos injustos",
+    "subject": "nosotros",
+    "english": "We would revolt if they kept imposing unfair punishments."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me he alcanzado con mi hermana después de la carrera",
+    "blanked": "Yo me he ____ con mi hermana después de la carrera",
+    "subject": "yo",
+    "english": "I've caught up with my sister after the race."
+  },
+  {
+    "full": "Tú te has alcanzado con tus amigos en el centro",
+    "blanked": "Tú te has ____ con tus amigos en el centro",
+    "subject": "tú",
+    "english": "You've caught up with your friends downtown."
+  },
+  {
+    "full": "Él se ha alcanzado con sus compañeros en la caminata",
+    "blanked": "Él se ha ____ con sus compañeros en la caminata",
+    "subject": "él",
+    "english": "He's caught up with his companions on the hike."
+  },
+  {
+    "full": "Nosotros nos hemos alcanzado con el resto del grupo",
+    "blanked": "Nosotros nos hemos ____ con el resto del grupo",
+    "subject": "nosotros",
+    "english": "We've caught up with the rest of the group."
+  },
+  {
+    "full": "Ustedes se han alcanzado con los demás en la fila",
+    "blanked": "Ustedes se han ____ con los demás en la fila",
+    "subject": "Uds.",
+    "english": "You all have caught up with the others in line."
+  }
+]

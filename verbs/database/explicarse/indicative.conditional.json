@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me explicaría mejor si tuviera más tiempo",
+    "blanked": "Yo ____ mejor si tuviera más tiempo",
+    "subject": "yo",
+    "english": "I would explain myself better if I had more time."
+  },
+  {
+    "full": "¿Te explicarías con ella para evitar otro problema?",
+    "blanked": "¿____ con ella para evitar otro problema?",
+    "subject": "tú",
+    "english": "Would you explain yourself to her to avoid another problem?"
+  },
+  {
+    "full": "Mi hermana se explicaría con gusto si le preguntaran",
+    "blanked": "Mi hermana ____ con gusto si le preguntaran",
+    "subject": "ella",
+    "english": "My sister would gladly explain herself if they asked her."
+  },
+  {
+    "full": "Nos explicaríamos con el dueño si estuviera aquí",
+    "blanked": "____ con el dueño si estuviera aquí",
+    "subject": "nosotros",
+    "english": "We would explain ourselves to the owner if he were here."
+  },
+  {
+    "full": "Los estudiantes se explicarían ante la maestra si ella se los pidiera",
+    "blanked": "Los estudiantes ____ ante la maestra si ella se los pidiera",
+    "subject": "ellos",
+    "english": "The students would explain themselves to the teacher if she asked them to."
+  }
+]

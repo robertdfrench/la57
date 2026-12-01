@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me arrepintiera de haberle mentido",
+    "blanked": "Mi papá quería que ____ de haberle mentido",
+    "subject": "yo",
+    "english": "My dad wanted me to regret having lied to him."
+  },
+  {
+    "full": "Si te arrepintieras, podrías pedirle una disculpa",
+    "blanked": "Si ____, podrías pedirle una disculpa",
+    "subject": "tú",
+    "english": "If you regretted it, you could apologize to them."
+  },
+  {
+    "full": "La maestra esperaba que el alumno se arrepintiera de copiar en el examen",
+    "blanked": "La maestra esperaba que el alumno ____ de copiar en el examen",
+    "subject": "él",
+    "english": "The teacher hoped the student would regret cheating on the exam."
+  },
+  {
+    "full": "Si nos arrepintiéramos de cada error, nunca avanzaríamos",
+    "blanked": "Si ____ de cada error, nunca avanzaríamos",
+    "subject": "nosotros",
+    "english": "If we regretted every mistake, we'd never move forward."
+  },
+  {
+    "full": "Mi abuela quería que ustedes se arrepintieran de hablarle así a su hermana",
+    "blanked": "Mi abuela quería que ustedes ____ de hablarle así a su hermana",
+    "subject": "Uds.",
+    "english": "My grandmother wanted you all to regret speaking to your sister that way."
+  }
+]

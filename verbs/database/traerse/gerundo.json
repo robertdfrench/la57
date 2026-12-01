@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy trayéndome una chamarra por si refresca",
+    "blanked": "Estoy ____ una chamarra por si refresca",
+    "subject": "yo",
+    "english": "I'm bringing a jacket along in case it gets chilly."
+  },
+  {
+    "full": "Estás trayéndote tus cosas para quedarte el fin de semana",
+    "blanked": "Estás ____ tus cosas para quedarte el fin de semana",
+    "subject": "tú",
+    "english": "You're bringing your things along to stay for the weekend."
+  },
+  {
+    "full": "Mi hermana está trayéndose comida de la fonda",
+    "blanked": "Mi hermana está ____ comida de la fonda",
+    "subject": "ella",
+    "english": "My sister is bringing herself food from the little restaurant."
+  },
+  {
+    "full": "Estamos trayéndonos las sillas del patio",
+    "blanked": "Estamos ____ las sillas del patio",
+    "subject": "nosotros",
+    "english": "We're bringing the patio chairs in."
+  },
+  {
+    "full": "Ustedes están trayéndose a sus hijos a la reunión",
+    "blanked": "Ustedes están ____ a sus hijos a la reunión",
+    "subject": "Uds.",
+    "english": "You're bringing your kids along to the gathering."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo estoy sabiendo la respuesta porque leí el mensaje",
+    "blanked": "Yo estoy ____ la respuesta porque leí el mensaje",
+    "subject": "yo",
+    "english": "I'm finding out the answer because I read the message."
+  },
+  {
+    "full": "Tú estás sabiendo más del tema con cada clase",
+    "blanked": "Tú estás ____ más del tema con cada clase",
+    "subject": "tú",
+    "english": "You're learning more about the topic with each class."
+  },
+  {
+    "full": "Ella está sabiendo qué pasó por los vecinos",
+    "blanked": "Ella está ____ qué pasó por los vecinos",
+    "subject": "ella",
+    "english": "She's finding out what happened from the neighbors."
+  },
+  {
+    "full": "Estamos sabiendo los resultados poco a poco",
+    "blanked": "Estamos ____ los resultados poco a poco",
+    "subject": "nosotros",
+    "english": "We're finding out the results little by little."
+  },
+  {
+    "full": "Ustedes están sabiendo cómo llegar en metro",
+    "blanked": "Ustedes están ____ cómo llegar en metro",
+    "subject": "Uds.",
+    "english": "You're all finding out how to get there by subway."
+  }
+]

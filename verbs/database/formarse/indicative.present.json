@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me formo como técnico en una escuela de Monterrey",
+    "blanked": "____ como técnico en una escuela de Monterrey",
+    "subject": "yo",
+    "english": "I'm training as a technician at a school in Monterrey."
+  },
+  {
+    "full": "¿Te formas en administración o en contabilidad?",
+    "blanked": "¿____ en administración o en contabilidad?",
+    "subject": "tú",
+    "english": "Are you training in business administration or accounting?"
+  },
+  {
+    "full": "Mi hija se forma como bailarina desde muy chica",
+    "blanked": "Mi hija ____ como bailarina desde muy chica",
+    "subject": "ella",
+    "english": "My daughter is training as a dancer from a very young age."
+  },
+  {
+    "full": "Nos formamos en fila para entrar al museo",
+    "blanked": "____ en fila para entrar al museo",
+    "subject": "nosotros",
+    "english": "We line up to enter the museum."
+  },
+  {
+    "full": "Ustedes se forman en el área de capacitación cada lunes",
+    "blanked": "Ustedes ____ en el área de capacitación cada lunes",
+    "subject": "Uds.",
+    "english": "You all train in the training department every Monday."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Formo parte del equipo de futbol de la universidad.",
+    "blanked": "____ parte del equipo de futbol de la universidad.",
+    "subject": "yo",
+    "english": "I'm part of the university soccer team."
+  },
+  {
+    "full": "¿Formas una fila para comprar los boletos?",
+    "blanked": "¿____ una fila para comprar los boletos?",
+    "subject": "tú",
+    "english": "Are you getting in line to buy the tickets?"
+  },
+  {
+    "full": "Mi prima forma parte de una banda de rock.",
+    "blanked": "Mi prima ____ parte de una banda de rock.",
+    "subject": "ella",
+    "english": "My cousin is part of a rock band."
+  },
+  {
+    "full": "Nosotros formamos un equipo para el torneo de la colonia.",
+    "blanked": "Nosotros ____ un equipo para el torneo de la colonia.",
+    "subject": "nosotros",
+    "english": "We put together a team for the neighborhood tournament."
+  },
+  {
+    "full": "¿Ustedes forman parte del grupo de voluntarios?",
+    "blanked": "¿Ustedes ____ parte del grupo de voluntarios?",
+    "subject": "Uds.",
+    "english": "Are you all part of the volunteer group?"
+  }
+]

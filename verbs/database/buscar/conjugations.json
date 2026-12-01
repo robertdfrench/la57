@@ -1,0 +1,64 @@
+{
+  "infinitive": "buscar",
+  "english": [
+    "to look for",
+    "to search for"
+  ],
+  "conjugations": {
+    "gerund": "buscando",
+    "participle": "buscado",
+    "indicative": {
+      "present": {
+        "yo": "busco",
+        "tú": "buscas",
+        "él": "busca",
+        "nosotros": "buscamos",
+        "Uds.": "buscan"
+      },
+      "preterite": {
+        "yo": "busqué",
+        "tú": "buscaste",
+        "él": "buscó",
+        "nosotros": "buscamos",
+        "Uds.": "buscaron"
+      },
+      "imperfect": {
+        "yo": "buscaba",
+        "tú": "buscabas",
+        "él": "buscaba",
+        "nosotros": "buscábamos",
+        "Uds.": "buscaban"
+      },
+      "future": {
+        "yo": "buscaré",
+        "tú": "buscarás",
+        "él": "buscará",
+        "nosotros": "buscaremos",
+        "Uds.": "buscarán"
+      },
+      "conditional": {
+        "yo": "buscaría",
+        "tú": "buscarías",
+        "él": "buscaría",
+        "nosotros": "buscaríamos",
+        "Uds.": "buscarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "busque",
+        "tú": "busques",
+        "él": "busque",
+        "nosotros": "busquemos",
+        "Uds.": "busquen"
+      },
+      "imperfect": {
+        "yo": "buscara",
+        "tú": "buscaras",
+        "él": "buscara",
+        "nosotros": "buscáramos",
+        "Uds.": "buscaran"
+      }
+    }
+  }
+}

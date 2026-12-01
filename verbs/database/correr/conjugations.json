@@ -1,0 +1,66 @@
+{
+  "infinitive": "correr",
+  "english": [
+    "to run",
+    "to race",
+    "to fire or kick someone out",
+    "to move something aside"
+  ],
+  "conjugations": {
+    "gerund": "corriendo",
+    "participle": "corrido",
+    "indicative": {
+      "present": {
+        "yo": "corro",
+        "tú": "corres",
+        "él": "corre",
+        "nosotros": "corremos",
+        "Uds.": "corren"
+      },
+      "preterite": {
+        "yo": "corrí",
+        "tú": "corriste",
+        "él": "corrió",
+        "nosotros": "corrimos",
+        "Uds.": "corrieron"
+      },
+      "imperfect": {
+        "yo": "corría",
+        "tú": "corrías",
+        "él": "corría",
+        "nosotros": "corríamos",
+        "Uds.": "corrían"
+      },
+      "future": {
+        "yo": "correré",
+        "tú": "correrás",
+        "él": "correrá",
+        "nosotros": "correremos",
+        "Uds.": "correrán"
+      },
+      "conditional": {
+        "yo": "correría",
+        "tú": "correrías",
+        "él": "correría",
+        "nosotros": "correríamos",
+        "Uds.": "correrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "corra",
+        "tú": "corras",
+        "él": "corra",
+        "nosotros": "corramos",
+        "Uds.": "corran"
+      },
+      "imperfect": {
+        "yo": "corriera",
+        "tú": "corrieras",
+        "él": "corriera",
+        "nosotros": "corriéramos",
+        "Uds.": "corrieran"
+      }
+    }
+  }
+}

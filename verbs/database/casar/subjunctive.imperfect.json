@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que yo casara a mis tíos en la fiesta",
+    "blanked": "Mi abuela quería que yo ____ a mis tíos en la fiesta",
+    "subject": "yo",
+    "english": "My grandmother wanted me to marry my uncles at the party."
+  },
+  {
+    "full": "Si te casaras en Oaxaca, ¿dónde sería la ceremonia?",
+    "blanked": "Si te ____ en Oaxaca, ¿dónde sería la ceremonia?",
+    "subject": "tú",
+    "english": "If you got married in Oaxaca, where would the ceremony be?"
+  },
+  {
+    "full": "El juez pidió que su asistente casara a la pareja al mediodía",
+    "blanked": "El juez pidió que su asistente ____ a la pareja al mediodía",
+    "subject": "él",
+    "english": "The judge asked his assistant to marry the couple at noon."
+  },
+  {
+    "full": "Nos convenía que casáramos los tonos antes de pintar",
+    "blanked": "Nos convenía que ____ los tonos antes de pintar",
+    "subject": "nosotros",
+    "english": "It suited us to match the shades before painting."
+  },
+  {
+    "full": "Los novios querían que sus padres los casaran en casa",
+    "blanked": "Los novios querían que sus padres los ____ en casa",
+    "subject": "ellos",
+    "english": "The couple wanted their parents to marry them at home."
+  }
+]

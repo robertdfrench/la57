@@ -3,3 +3,5 @@ logs/*
 */.dir
 /pronominal-schema.json
 /pronominal-instructions.md
+
+/__pycache__/

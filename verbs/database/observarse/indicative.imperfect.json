@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De adolescente, me observaba mucho en el espejo antes de salir",
+    "blanked": "De adolescente, ____ mucho en el espejo antes de salir",
+    "subject": "yo",
+    "english": "As a teenager, I used to look at myself in the mirror a lot before going out."
+  },
+  {
+    "full": "Te observabas en las fotos para ver cómo te quedaba la ropa",
+    "blanked": "____ en las fotos para ver cómo te quedaba la ropa",
+    "subject": "tú",
+    "english": "You used to look at yourself in the photos to see how the clothes fit you."
+  },
+  {
+    "full": "Mi hermano se observaba en los videos para mejorar su técnica",
+    "blanked": "Mi hermano ____ en los videos para mejorar su técnica",
+    "subject": "él",
+    "english": "My brother used to watch himself in the videos to improve his technique."
+  },
+  {
+    "full": "Nos observábamos en el espejo mientras practicábamos la rutina",
+    "blanked": "____ en el espejo mientras practicábamos la rutina",
+    "subject": "nosotros",
+    "english": "We used to watch ourselves in the mirror while practicing the routine."
+  },
+  {
+    "full": "Ustedes se observaban en las grabaciones después de cada ensayo",
+    "blanked": "Ustedes ____ en las grabaciones después de cada ensayo",
+    "subject": "Uds.",
+    "english": "You all used to watch yourselves in the recordings after every rehearsal."
+  }
+]

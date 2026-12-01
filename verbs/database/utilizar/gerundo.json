@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy utilizando la computadora para terminar el reporte",
+    "blanked": "Estoy ____ la computadora para terminar el reporte",
+    "subject": "yo",
+    "english": "I'm using the computer to finish the report."
+  },
+  {
+    "full": "¿Estás utilizando la app del banco para pagar?",
+    "blanked": "¿Estás ____ la app del banco para pagar?",
+    "subject": "tú",
+    "english": "Are you using the bank app to pay?"
+  },
+  {
+    "full": "Estamos utilizando ingredientes frescos para preparar la salsa",
+    "blanked": "Estamos ____ ingredientes frescos para preparar la salsa",
+    "subject": "nosotros",
+    "english": "We're using fresh ingredients to make the salsa."
+  },
+  {
+    "full": "La maestra está utilizando un mapa para explicar la ruta",
+    "blanked": "La maestra está ____ un mapa para explicar la ruta",
+    "subject": "ella",
+    "english": "The teacher is using a map to explain the route."
+  },
+  {
+    "full": "Los técnicos siguen utilizando el equipo antiguo",
+    "blanked": "Los técnicos siguen ____ el equipo antiguo",
+    "subject": "ellos",
+    "english": "The technicians are still using the old equipment."
+  }
+]

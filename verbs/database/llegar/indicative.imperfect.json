@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, llegaba caminando a la primaria",
+    "blanked": "De niña, ____ caminando a la primaria",
+    "subject": "yo",
+    "english": "When I was a girl, I used to walk to elementary school."
+  },
+  {
+    "full": "Antes llegabas temprano a todas las citas",
+    "blanked": "Antes ____ temprano a todas las citas",
+    "subject": "tú",
+    "english": "You used to arrive early to every appointment."
+  },
+  {
+    "full": "Mi abuelo llegaba de trabajar al anochecer",
+    "blanked": "Mi abuelo ____ de trabajar al anochecer",
+    "subject": "él",
+    "english": "My grandfather used to get back from work at dusk."
+  },
+  {
+    "full": "Llegábamos a la playa antes de que saliera el sol",
+    "blanked": "____ a la playa antes de que saliera el sol",
+    "subject": "nosotros",
+    "english": "We used to get to the beach before sunrise."
+  },
+  {
+    "full": "Mis primos llegaban de visita cada diciembre",
+    "blanked": "Mis primos ____ de visita cada diciembre",
+    "subject": "ellos",
+    "english": "My cousins used to come visit every December."
+  }
+]

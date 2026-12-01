@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gustó mucho la fiesta de anoche",
+    "blanked": "Me ____ mucho la fiesta de anoche",
+    "subject": "ella",
+    "english": "I really liked last night's party."
+  },
+  {
+    "full": "¿Te gustaron los tamales que compramos?",
+    "blanked": "¿Te ____ los tamales que compramos?",
+    "subject": "ellos",
+    "english": "Did you like the tamales we bought?"
+  },
+  {
+    "full": "A mi papá le gustó el partido",
+    "blanked": "A mi papá le ____ el partido",
+    "subject": "él",
+    "english": "My dad liked the game."
+  },
+  {
+    "full": "Nos gustó conocer el centro de Puebla",
+    "blanked": "Nos ____ conocer el centro de Puebla",
+    "subject": "nosotros",
+    "english": "We liked exploring downtown Puebla."
+  },
+  {
+    "full": "A ustedes les gustaron mucho las artesanías",
+    "blanked": "A ustedes les ____ mucho las artesanías",
+    "subject": "ellas",
+    "english": "You all really liked the crafts."
+  }
+]

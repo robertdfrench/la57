@@ -1,0 +1,65 @@
+{
+  "infinitive": "ofrecer",
+  "english": [
+    "to offer",
+    "to provide",
+    "to serve"
+  ],
+  "conjugations": {
+    "gerund": "ofreciendo",
+    "participle": "ofrecido",
+    "indicative": {
+      "present": {
+        "yo": "ofrezco",
+        "tú": "ofreces",
+        "él": "ofrece",
+        "nosotros": "ofrecemos",
+        "Uds.": "ofrecen"
+      },
+      "preterite": {
+        "yo": "ofrecí",
+        "tú": "ofreciste",
+        "él": "ofreció",
+        "nosotros": "ofrecimos",
+        "Uds.": "ofrecieron"
+      },
+      "imperfect": {
+        "yo": "ofrecía",
+        "tú": "ofrecías",
+        "él": "ofrecía",
+        "nosotros": "ofrecíamos",
+        "Uds.": "ofrecían"
+      },
+      "future": {
+        "yo": "ofreceré",
+        "tú": "ofrecerás",
+        "él": "ofrecerá",
+        "nosotros": "ofreceremos",
+        "Uds.": "ofrecerán"
+      },
+      "conditional": {
+        "yo": "ofrecería",
+        "tú": "ofrecerías",
+        "él": "ofrecería",
+        "nosotros": "ofreceríamos",
+        "Uds.": "ofrecerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "ofrezca",
+        "tú": "ofrezcas",
+        "él": "ofrezca",
+        "nosotros": "ofrezcamos",
+        "Uds.": "ofrezcan"
+      },
+      "imperfect": {
+        "yo": "ofreciera",
+        "tú": "ofrecieras",
+        "él": "ofreciera",
+        "nosotros": "ofreciéramos",
+        "Uds.": "ofrecieran"
+      }
+    }
+  }
+}

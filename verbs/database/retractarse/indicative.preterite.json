@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me retracté de mis comentarios al día siguiente",
+    "blanked": "____ de mis comentarios al día siguiente",
+    "subject": "yo",
+    "english": "I took back my comments the next day."
+  },
+  {
+    "full": "Te retractaste de la promesa que hiciste",
+    "blanked": "____ de la promesa que hiciste",
+    "subject": "tú",
+    "english": "You took back the promise you made."
+  },
+  {
+    "full": "La empresa se retractó del anuncio tras las críticas",
+    "blanked": "La empresa ____ del anuncio tras las críticas",
+    "subject": "ella",
+    "english": "The company retracted the announcement after the criticism."
+  },
+  {
+    "full": "Nos retractamos de la queja cuando aclararon el problema",
+    "blanked": "____ de la queja cuando aclararon el problema",
+    "subject": "nosotros",
+    "english": "We withdrew the complaint when they cleared up the problem."
+  },
+  {
+    "full": "Los voceros se retractaron de sus declaraciones",
+    "blanked": "Los voceros ____ de sus declaraciones",
+    "subject": "ellos",
+    "english": "The spokespeople retracted their statements."
+  }
+]

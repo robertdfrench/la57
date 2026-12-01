@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he dado cuenta de mi error",
+    "blanked": "Me he ____ cuenta de mi error",
+    "subject": "yo",
+    "english": "I've realized my mistake."
+  },
+  {
+    "full": "¿Te has dado cuenta de que falta una silla?",
+    "blanked": "¿Te has ____ cuenta de que falta una silla?",
+    "subject": "tú",
+    "english": "Have you realized that a chair is missing?"
+  },
+  {
+    "full": "Mi prima se ha dado un descanso",
+    "blanked": "Mi prima se ha ____ un descanso",
+    "subject": "ella",
+    "english": "My cousin has given herself a break."
+  },
+  {
+    "full": "Nos hemos dado cuenta de que la tienda ya cerró",
+    "blanked": "Nos hemos ____ cuenta de que la tienda ya cerró",
+    "subject": "nosotros",
+    "english": "We've realized that the store has already closed."
+  },
+  {
+    "full": "Ustedes se han dado la mano al saludarse",
+    "blanked": "Ustedes se han ____ la mano al saludarse",
+    "subject": "Uds.",
+    "english": "You all have shaken hands when greeting each other."
+  }
+]

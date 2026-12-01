@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me conoceré mejor cuando viva por mi cuenta",
+    "blanked": "____ mejor cuando viva por mi cuenta",
+    "subject": "yo",
+    "english": "I'll get to know myself better when I live on my own."
+  },
+  {
+    "full": "¿Te conocerás con el equipo antes del torneo?",
+    "blanked": "¿____ con el equipo antes del torneo?",
+    "subject": "tú",
+    "english": "Will you meet the team before the tournament?"
+  },
+  {
+    "full": "Mi prima se conocerá mejor al probar cosas nuevas",
+    "blanked": "Mi prima ____ mejor al probar cosas nuevas",
+    "subject": "ella",
+    "english": "My cousin will get to know herself better by trying new things."
+  },
+  {
+    "full": "Nos conoceremos en persona el sábado",
+    "blanked": "____ en persona el sábado",
+    "subject": "nosotros",
+    "english": "We'll meet in person on Saturday."
+  },
+  {
+    "full": "Ustedes se conocerán en la capacitación de la próxima semana",
+    "blanked": "Ustedes ____ en la capacitación de la próxima semana",
+    "subject": "Uds.",
+    "english": "You all will meet at next week's training."
+  }
+]

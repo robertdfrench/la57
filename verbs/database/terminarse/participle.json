@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La reunión se ha terminado más temprano de lo esperado.",
+    "blanked": "La reunión se ha ____ más temprano de lo esperado.",
+    "subject": "ella",
+    "english": "The meeting has ended earlier than expected."
+  },
+  {
+    "full": "Me he terminado el libro que me prestaste.",
+    "blanked": "Me he ____ el libro que me prestaste.",
+    "subject": "yo",
+    "english": "I've finished the book you lent me."
+  },
+  {
+    "full": "¿Ya te has terminado la sopa?",
+    "blanked": "¿Ya te has ____ la sopa?",
+    "subject": "tú",
+    "english": "Have you finished your soup yet?"
+  },
+  {
+    "full": "Nos hemos terminado todas las botanas antes de que llegaran los demás.",
+    "blanked": "Nos hemos ____ todas las botanas antes de que llegaran los demás.",
+    "subject": "nosotros",
+    "english": "We finished all the snacks before everyone else arrived."
+  },
+  {
+    "full": "Los niños se han terminado la leche.",
+    "blanked": "Los niños se han ____ la leche.",
+    "subject": "ellos",
+    "english": "The kids have finished the milk."
+  }
+]

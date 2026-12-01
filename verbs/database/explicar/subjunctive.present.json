@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que expliques el plan con claridad",
+    "blanked": "Espero que ____ el plan con claridad",
+    "subject": "tú",
+    "english": "I hope you explain the plan clearly."
+  },
+  {
+    "full": "Es importante que expliquemos el cambio a todos",
+    "blanked": "Es importante que ____ el cambio a todos",
+    "subject": "nosotros",
+    "english": "It's important that we explain the change to everyone."
+  },
+  {
+    "full": "Mi mamá quiere que explique lo que pasó",
+    "blanked": "Mi mamá quiere que ____ lo que pasó",
+    "subject": "yo",
+    "english": "My mom wants me to explain what happened."
+  },
+  {
+    "full": "El doctor recomienda que su paciente explique sus síntomas",
+    "blanked": "El doctor recomienda que su paciente ____ sus síntomas",
+    "subject": "él",
+    "english": "The doctor recommends that his patient explain their symptoms."
+  },
+  {
+    "full": "Les pido que expliquen el motivo de la demora",
+    "blanked": "Les pido que ____ el motivo de la demora",
+    "subject": "Uds.",
+    "english": "I ask you all to explain the reason for the delay."
+  }
+]

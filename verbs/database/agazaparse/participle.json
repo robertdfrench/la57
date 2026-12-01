@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he agazapado detrás de la barda",
+    "blanked": "Me he ____ detrás de la barda",
+    "subject": "yo",
+    "english": "I've crouched behind the wall."
+  },
+  {
+    "full": "¿Te has agazapado para que no te vean?",
+    "blanked": "¿Te has ____ para que no te vean?",
+    "subject": "tú",
+    "english": "Have you crouched down so they don't see you?"
+  },
+  {
+    "full": "Nos hemos agazapado entre los matorrales",
+    "blanked": "Nos hemos ____ entre los matorrales",
+    "subject": "nosotros",
+    "english": "We've crouched down among the bushes."
+  },
+  {
+    "full": "Mi hermano se había agazapado debajo de la cama",
+    "blanked": "Mi hermano se había ____ debajo de la cama",
+    "subject": "él",
+    "english": "My brother had crouched under the bed."
+  },
+  {
+    "full": "Los niños se han agazapado detrás del sillón",
+    "blanked": "Los niños se han ____ detrás del sillón",
+    "subject": "ellos",
+    "english": "The kids have crouched behind the armchair."
+  }
+]

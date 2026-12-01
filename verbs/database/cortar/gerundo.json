@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy cortando las verduras para la sopa",
+    "blanked": "Estoy ____ las verduras para la sopa",
+    "subject": "yo",
+    "english": "I'm chopping the vegetables for the soup."
+  },
+  {
+    "full": "Mi papá está cortando el césped de la casa",
+    "blanked": "Mi papá está ____ el césped de la casa",
+    "subject": "él",
+    "english": "My dad is mowing the lawn at the house."
+  },
+  {
+    "full": "Estamos cortando el pastel para los invitados",
+    "blanked": "Estamos ____ el pastel para los invitados",
+    "subject": "nosotros",
+    "english": "We're cutting the cake for the guests."
+  },
+  {
+    "full": "¿Estás cortando la tela para hacer una cortina?",
+    "blanked": "¿Estás ____ la tela para hacer una cortina?",
+    "subject": "tú",
+    "english": "Are you cutting the fabric to make a curtain?"
+  },
+  {
+    "full": "Las estilistas están cortando el cabello de las clientas",
+    "blanked": "Las estilistas están ____ el cabello de las clientas",
+    "subject": "ellas",
+    "english": "The stylists are cutting the clients' hair."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que mandara una postal desde Oaxaca",
+    "blanked": "Mi abuela quería que ____ una postal desde Oaxaca",
+    "subject": "yo",
+    "english": "My grandmother wanted me to send a postcard from Oaxaca."
+  },
+  {
+    "full": "Si mandáramos el paquete hoy, llegaría el viernes",
+    "blanked": "Si ____ el paquete hoy, llegaría el viernes",
+    "subject": "nosotros",
+    "english": "If we sent the package today, it would arrive Friday."
+  },
+  {
+    "full": "Te pedí que mandaras el archivo en PDF",
+    "blanked": "Te pedí que ____ el archivo en PDF",
+    "subject": "tú",
+    "english": "I asked you to send the file as a PDF."
+  },
+  {
+    "full": "Mi hermana quería que él mandara un mensaje al grupo",
+    "blanked": "Mi hermana quería que él ____ un mensaje al grupo",
+    "subject": "él",
+    "english": "My sister wanted him to send a message to the group."
+  },
+  {
+    "full": "La directora pidió que mandaran las autorizaciones antes del paseo",
+    "blanked": "La directora pidió que ____ las autorizaciones antes del paseo",
+    "subject": "Uds.",
+    "english": "The principal asked you all to send in the permission forms before the field trip."
+  }
+]

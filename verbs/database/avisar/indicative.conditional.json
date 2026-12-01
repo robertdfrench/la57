@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo te avisaría de cualquier cambio, aunque fuera tarde.",
+    "english": "I'd warn you of any changes, even if it was late.",
+    "blanked": "Yo te ____ de cualquier cambio, aunque fuera tarde.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Me avisarías si ves que ya salió el camión?",
+    "english": "Would you let me know if you see that the bus has already left?",
+    "blanked": "¿Me ____ si ves que ya salió el camión?",
+    "subject": "tú"
+  },
+  {
+    "full": "El encargado dijo que nos avisaría cuando llegara el pedido.",
+    "english": "The manager said he'd let us know when the order came.",
+    "blanked": "El encargado dijo que nos ____ cuando llegara el pedido.",
+    "subject": "él"
+  },
+  {
+    "full": "Si hubiera lugares disponibles, les avisaríamos a las personas de la lista de espera.",
+    "english": "If there were places available, we'd let the people on the waiting list know.",
+    "blanked": "Si hubiera lugares disponibles, les ____ a las personas de la lista de espera.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis hermanas nos avisarían si decidieran quedarse otra noche en Puebla.",
+    "english": "My sisters would let us know if they decided to stay another night in Puebla.",
+    "blanked": "Mis hermanas nos ____ si decidieran quedarse otra noche en Puebla.",
+    "subject": "ellas"
+  }
+]

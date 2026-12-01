@@ -1,0 +1,65 @@
+{
+  "infinitive": "llegar",
+  "english": [
+    "to arrive",
+    "to get to",
+    "to reach"
+  ],
+  "conjugations": {
+    "gerund": "llegando",
+    "participle": "llegado",
+    "indicative": {
+      "present": {
+        "yo": "llego",
+        "tú": "llegas",
+        "él": "llega",
+        "nosotros": "llegamos",
+        "Uds.": "llegan"
+      },
+      "preterite": {
+        "yo": "llegué",
+        "tú": "llegaste",
+        "él": "llegó",
+        "nosotros": "llegamos",
+        "Uds.": "llegaron"
+      },
+      "imperfect": {
+        "yo": "llegaba",
+        "tú": "llegabas",
+        "él": "llegaba",
+        "nosotros": "llegábamos",
+        "Uds.": "llegaban"
+      },
+      "future": {
+        "yo": "llegaré",
+        "tú": "llegarás",
+        "él": "llegará",
+        "nosotros": "llegaremos",
+        "Uds.": "llegarán"
+      },
+      "conditional": {
+        "yo": "llegaría",
+        "tú": "llegarías",
+        "él": "llegaría",
+        "nosotros": "llegaríamos",
+        "Uds.": "llegarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "llegue",
+        "tú": "llegues",
+        "él": "llegue",
+        "nosotros": "lleguemos",
+        "Uds.": "lleguen"
+      },
+      "imperfect": {
+        "yo": "llegara",
+        "tú": "llegaras",
+        "él": "llegara",
+        "nosotros": "llegáramos",
+        "Uds.": "llegaran"
+      }
+    }
+  }
+}

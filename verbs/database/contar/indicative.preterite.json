@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer conté los platos después de la comida",
+    "blanked": "Ayer ____ los platos después de la comida",
+    "subject": "yo",
+    "english": "I counted the plates after the meal yesterday."
+  },
+  {
+    "full": "¿Contaste lo de la fiesta en la oficina?",
+    "blanked": "¿____ lo de la fiesta en la oficina?",
+    "subject": "tú",
+    "english": "Did you tell them about the party at the office?"
+  },
+  {
+    "full": "Mi prima contó cómo llegó a la Ciudad de México",
+    "blanked": "Mi prima ____ cómo llegó a la Ciudad de México",
+    "subject": "ella",
+    "english": "My cousin told how she got to Mexico City."
+  },
+  {
+    "full": "Contamos los paquetes antes de subirlos al coche",
+    "blanked": "____ los paquetes antes de subirlos al coche",
+    "subject": "nosotros",
+    "english": "We counted the packages before loading them into the car."
+  },
+  {
+    "full": "Ustedes contaron con la ayuda de sus vecinos",
+    "blanked": "Ustedes ____ con la ayuda de sus vecinos",
+    "subject": "Uds.",
+    "english": "You all relied on your neighbors' help."
+  }
+]

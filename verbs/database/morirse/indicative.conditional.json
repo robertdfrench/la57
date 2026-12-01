@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me moriría de pena si me equivocara en frente de todos",
+    "blanked": "____ de pena si me equivocara en frente de todos",
+    "subject": "yo",
+    "english": "I'd be mortified if I made a mistake in front of everyone."
+  },
+  {
+    "full": "¿Te morirías de miedo si vieras una araña así?",
+    "blanked": "¿____ de miedo si vieras una araña así?",
+    "subject": "tú",
+    "english": "Would you be scared to death if you saw a spider like that?"
+  },
+  {
+    "full": "Mi hermana se moriría de risa con ese video",
+    "blanked": "Mi hermana ____ de risa con ese video",
+    "subject": "ella",
+    "english": "My sister would crack up at that video."
+  },
+  {
+    "full": "Nos moriríamos de frío si acampáramos en la sierra sin cobijas",
+    "blanked": "____ de frío si acampáramos en la sierra sin cobijas",
+    "subject": "nosotros",
+    "english": "We'd freeze if we camped in the mountains without blankets."
+  },
+  {
+    "full": "Mis primos se morirían de ganas de probar ese mole",
+    "blanked": "Mis primos ____ de ganas de probar ese mole",
+    "subject": "ellos",
+    "english": "My cousins would be dying to try that mole."
+  }
+]

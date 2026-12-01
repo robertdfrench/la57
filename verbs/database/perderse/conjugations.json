@@ -1,0 +1,72 @@
+{
+  "infinitive": "perderse",
+  "english": [
+    "to get lost",
+    "to lose oneself"
+  ],
+  "conjugations": {
+    "gerund": "perdiendo",
+    "participle": "perdido",
+    "indicative": {
+      "present": {
+        "yo": "me pierdo",
+        "tú": "te pierdes",
+        "él": "se pierde",
+        "nosotros": "nos perdemos",
+        "Uds.": "se pierden"
+      },
+      "preterite": {
+        "yo": "me perdí",
+        "tú": "te perdiste",
+        "él": "se perdió",
+        "nosotros": "nos perdimos",
+        "Uds.": "se perdieron"
+      },
+      "imperfect": {
+        "yo": "me perdía",
+        "tú": "te perdías",
+        "él": "se perdía",
+        "nosotros": "nos perdíamos",
+        "Uds.": "se perdían"
+      },
+      "future": {
+        "yo": "me perderé",
+        "tú": "te perderás",
+        "él": "se perderá",
+        "nosotros": "nos perderemos",
+        "Uds.": "se perderán"
+      },
+      "conditional": {
+        "yo": "me perdería",
+        "tú": "te perderías",
+        "él": "se perdería",
+        "nosotros": "nos perderíamos",
+        "Uds.": "se perderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pierda",
+        "tú": "te pierdas",
+        "él": "se pierda",
+        "nosotros": "nos perdamos",
+        "Uds.": "se pierdan"
+      },
+      "imperfect": {
+        "yo": "me perdiera",
+        "tú": "te perdieras",
+        "él": "se perdiera",
+        "nosotros": "nos perdiéramos",
+        "Uds.": "se perdieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "perdiéndome",
+    "tú": "perdiéndote",
+    "él": "perdiéndose",
+    "nosotros": "perdiéndonos",
+    "Uds.": "perdiéndose"
+  }
+}

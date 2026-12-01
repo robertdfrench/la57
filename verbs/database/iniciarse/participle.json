@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La reunión se ha iniciado puntualmente",
+    "blanked": "La reunión se ha ____ puntualmente",
+    "subject": "ella",
+    "english": "The meeting has started on time."
+  },
+  {
+    "full": "Me he iniciado en el yoga para relajarme",
+    "blanked": "Me he ____ en el yoga para relajarme",
+    "subject": "yo",
+    "english": "I've gotten started with yoga to relax."
+  },
+  {
+    "full": "Los cursos se habían iniciado antes de las vacaciones",
+    "blanked": "Los cursos se habían ____ antes de las vacaciones",
+    "subject": "ellos",
+    "english": "The courses had started before vacation."
+  },
+  {
+    "full": "¿Ya te has iniciado en el uso de esta aplicación?",
+    "blanked": "¿Ya te has ____ en el uso de esta aplicación?",
+    "subject": "tú",
+    "english": "Have you gotten started using this app yet?"
+  },
+  {
+    "full": "Nos hemos iniciado en la cocina mexicana con recetas de mi abuela",
+    "blanked": "Nos hemos ____ en la cocina mexicana con recetas de mi abuela",
+    "subject": "nosotros",
+    "english": "We've gotten started with Mexican cooking using my grandmother's recipes."
+  }
+]

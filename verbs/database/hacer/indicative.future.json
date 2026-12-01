@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana haré el súper después del trabajo",
+    "blanked": "Mañana ____ el súper después del trabajo",
+    "subject": "yo",
+    "english": "I'll do the grocery shopping tomorrow after work."
+  },
+  {
+    "full": "¿Harás una carne asada para tu cumpleaños?",
+    "blanked": "¿____ una carne asada para tu cumpleaños?",
+    "subject": "tú",
+    "english": "Will you have a barbecue for your birthday?"
+  },
+  {
+    "full": "Mi hermana hará una presentación sobre el ajolote",
+    "blanked": "Mi hermana ____ una presentación sobre el ajolote",
+    "subject": "ella",
+    "english": "My sister will give a presentation about the axolotl."
+  },
+  {
+    "full": "Haremos lo que podamos para llegar a tiempo",
+    "blanked": "____ lo que podamos para llegar a tiempo",
+    "subject": "nosotros",
+    "english": "We'll do what we can to arrive on time."
+  },
+  {
+    "full": "Ustedes harán el pago en la caja",
+    "blanked": "Ustedes ____ el pago en la caja",
+    "subject": "Uds.",
+    "english": "You all will make the payment at the register."
+  }
+]

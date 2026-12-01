@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me vaya bien en la entrevista.",
+    "english": "I hope my interview goes well.",
+    "blanked": "Espero que ____ bien en la entrevista.",
+    "subject": "yo"
+  },
+  {
+    "full": "Mi mamá quiere que te vayas antes de que anochezca.",
+    "english": "My mom wants you to leave before dark.",
+    "blanked": "Mi mamá quiere que ____ antes de que anochezca.",
+    "subject": "tú"
+  },
+  {
+    "full": "Es mejor que mi hermano se vaya en taxi.",
+    "english": "My brother should take a cab.",
+    "blanked": "Es mejor que mi hermano ____ en taxi.",
+    "subject": "él"
+  },
+  {
+    "full": "La maestra recomienda que nos vayamos por la entrada principal.",
+    "english": "The teacher recommends we leave through the main entrance.",
+    "blanked": "La maestra recomienda que ____ por la entrada principal.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les pido que se vayan con cuidado por la lluvia.",
+    "english": "Please be careful on your way out because of the rain.",
+    "blanked": "Les pido que ____ con cuidado por la lluvia.",
+    "subject": "Uds."
+  }
+]

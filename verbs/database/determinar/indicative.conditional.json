@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo determinaría el horario mañana.",
+    "subject": "yo",
+    "english": "I would determine the schedule tomorrow.",
+    "blanked": "Yo ____ el horario mañana."
+  },
+  {
+    "full": "Tú determinarías la ruta más rápida.",
+    "subject": "tú",
+    "english": "You would determine the fastest route.",
+    "blanked": "Tú ____ la ruta más rápida."
+  },
+  {
+    "full": "Él determinaría el costo del proyecto.",
+    "subject": "él",
+    "english": "He would determine the cost of the project.",
+    "blanked": "Él ____ el costo del proyecto."
+  },
+  {
+    "full": "Nosotros determinaríamos la fecha esta semana.",
+    "subject": "nosotros",
+    "english": "We would determine the date this week.",
+    "blanked": "Nosotros ____ la fecha esta semana."
+  },
+  {
+    "full": "Uds. determinarían qué opción conviene más.",
+    "subject": "Uds.",
+    "english": "You all would determine which option works best.",
+    "blanked": "Uds. ____ qué opción conviene más."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me abstendré de revisar el celular durante la cena",
+    "blanked": "____ de revisar el celular durante la cena",
+    "subject": "yo",
+    "english": "I'll refrain from checking my phone during dinner."
+  },
+  {
+    "full": "Te abstendrás de tomar alcohol antes del partido",
+    "blanked": "____ de tomar alcohol antes del partido",
+    "subject": "tú",
+    "english": "You'll refrain from drinking alcohol before the game."
+  },
+  {
+    "full": "La jueza se abstendrá de opinar sobre el caso",
+    "blanked": "La jueza ____ de opinar sobre el caso",
+    "subject": "ella",
+    "english": "The judge will refrain from commenting on the case."
+  },
+  {
+    "full": "Nos abstendremos de gastar de más en las vacaciones",
+    "blanked": "____ de gastar de más en las vacaciones",
+    "subject": "nosotros",
+    "english": "We'll refrain from overspending on vacation."
+  },
+  {
+    "full": "Los participantes se abstendrán de interrumpir al ponente",
+    "blanked": "Los participantes ____ de interrumpir al ponente",
+    "subject": "ellos",
+    "english": "The participants will refrain from interrupting the speaker."
+  }
+]

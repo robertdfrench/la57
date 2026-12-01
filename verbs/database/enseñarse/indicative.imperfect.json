@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De adolescente, me enseñaba canciones de memoria",
+    "blanked": "De adolescente, ____ canciones de memoria",
+    "subject": "yo",
+    "english": "As a teenager, I used to teach myself songs by heart."
+  },
+  {
+    "full": "Antes te enseñabas palabras nuevas cada semana",
+    "blanked": "Antes ____ palabras nuevas cada semana",
+    "subject": "tú",
+    "english": "You used to teach yourself new words every week."
+  },
+  {
+    "full": "Mi papá se enseñaba recetas viendo programas de cocina",
+    "blanked": "Mi papá ____ recetas viendo programas de cocina",
+    "subject": "él",
+    "english": "My dad used to teach himself recipes by watching cooking shows."
+  },
+  {
+    "full": "Nos enseñábamos a arreglar cosas de la casa",
+    "blanked": "____ a arreglar cosas de la casa",
+    "subject": "nosotros",
+    "english": "We used to teach ourselves to fix things around the house."
+  },
+  {
+    "full": "Ustedes se enseñaban frases en inglés para el viaje",
+    "blanked": "Ustedes ____ frases en inglés para el viaje",
+    "subject": "Uds.",
+    "english": "You all used to teach yourselves English phrases for the trip."
+  }
+]

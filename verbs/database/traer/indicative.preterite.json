@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer traje pan de la panadería",
+    "blanked": "Ayer ____ pan de la panadería",
+    "subject": "yo",
+    "english": "I brought bread from the bakery yesterday."
+  },
+  {
+    "full": "¿Trajiste las llaves de la casa?",
+    "blanked": "¿____ las llaves de la casa?",
+    "subject": "tú",
+    "english": "Did you bring the house keys?"
+  },
+  {
+    "full": "Mi hermano trajo una pelota al parque",
+    "blanked": "Mi hermano ____ una pelota al parque",
+    "subject": "él",
+    "english": "My brother brought a ball to the park."
+  },
+  {
+    "full": "Trajimos salsas para la reunión",
+    "blanked": "____ salsas para la reunión",
+    "subject": "nosotros",
+    "english": "We brought sauces for the get-together."
+  },
+  {
+    "full": "Los vecinos trajeron tamales para la posada",
+    "blanked": "Los vecinos ____ tamales para la posada",
+    "subject": "ellos",
+    "english": "The neighbors brought tamales to the posada."
+  }
+]

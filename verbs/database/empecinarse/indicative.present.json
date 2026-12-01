@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me empecino en revisar cada detalle antes de entregar el trabajo",
+    "blanked": "____ en revisar cada detalle antes de entregar el trabajo",
+    "subject": "yo",
+    "english": "I insist on checking every detail before turning in the work."
+  },
+  {
+    "full": "Te empecinas en llegar sin avisar",
+    "blanked": "____ en llegar sin avisar",
+    "subject": "tú",
+    "english": "You insist on showing up without letting anyone know."
+  },
+  {
+    "full": "Se empecina en hacer todo a su manera",
+    "blanked": "____ en hacer todo a su manera",
+    "subject": "él",
+    "english": "He insists on doing everything his own way."
+  },
+  {
+    "full": "Nos empecinamos en encontrar la salida aunque ya sea tarde",
+    "blanked": "____ en encontrar la salida aunque ya sea tarde",
+    "subject": "nosotros",
+    "english": "We stubbornly insist on finding the way out even though it's already late."
+  },
+  {
+    "full": "¿Ustedes se empecinan en discutir el mismo tema?",
+    "blanked": "¿Ustedes ____ en discutir el mismo tema?",
+    "subject": "Uds.",
+    "english": "Do you all insist on arguing about the same issue?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer quise hablar contigo después del trabajo",
+    "blanked": "Ayer ____ hablar contigo después del trabajo",
+    "subject": "yo",
+    "english": "Yesterday I wanted to talk to you after work."
+  },
+  {
+    "full": "¿Quisiste probar los chapulines en el mercado?",
+    "blanked": "¿____ probar los chapulines en el mercado?",
+    "subject": "tú",
+    "english": "Did you want to try the grasshoppers at the market?"
+  },
+  {
+    "full": "Mi hermana quiso estudiar medicina en la UNAM",
+    "blanked": "Mi hermana ____ estudiar medicina en la UNAM",
+    "subject": "ella",
+    "english": "My sister wanted to study medicine at UNAM."
+  },
+  {
+    "full": "Quisimos visitar a nuestros primos en Puebla",
+    "blanked": "____ visitar a nuestros primos en Puebla",
+    "subject": "nosotros",
+    "english": "We wanted to visit our cousins in Puebla."
+  },
+  {
+    "full": "Los vecinos quisieron organizar una fiesta en la calle",
+    "blanked": "Los vecinos ____ organizar una fiesta en la calle",
+    "subject": "ellos",
+    "english": "The neighbors wanted to organize a party in the street."
+  }
+]

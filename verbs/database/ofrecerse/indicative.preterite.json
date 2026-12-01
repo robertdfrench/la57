@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ofrecí para llevar a mi tía a la central",
+    "blanked": "____ para llevar a mi tía a la central",
+    "subject": "yo",
+    "english": "I offered to take my aunt to the bus station."
+  },
+  {
+    "full": "¿Te ofreciste para preparar el café?",
+    "blanked": "¿____ para preparar el café?",
+    "subject": "tú",
+    "english": "Did you offer to make the coffee?"
+  },
+  {
+    "full": "El muchacho se ofreció para cargar las cajas",
+    "blanked": "El muchacho ____ para cargar las cajas",
+    "subject": "él",
+    "english": "The young man offered to carry the boxes."
+  },
+  {
+    "full": "Nos ofrecimos para limpiar el salón después de la fiesta",
+    "blanked": "____ para limpiar el salón después de la fiesta",
+    "subject": "nosotros",
+    "english": "We offered to clean the hall after the party."
+  },
+  {
+    "full": "Ustedes se ofrecieron para llevar a los invitados al hotel",
+    "blanked": "Ustedes ____ para llevar a los invitados al hotel",
+    "subject": "Uds.",
+    "english": "You all offered to take the guests to the hotel."
+  }
+]

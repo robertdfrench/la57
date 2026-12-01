@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana cortaré el pasto antes de que llueva",
+    "blanked": "Mañana ____ el pasto antes de que llueva",
+    "subject": "yo",
+    "english": "I'll mow the lawn tomorrow before it rains."
+  },
+  {
+    "full": "¿Cortarás las verduras para la ensalada?",
+    "blanked": "¿____ las verduras para la ensalada?",
+    "subject": "tú",
+    "english": "Will you chop the vegetables for the salad?"
+  },
+  {
+    "full": "Mi papá cortará la madera para la reparación",
+    "blanked": "Mi papá ____ la madera para la reparación",
+    "subject": "él",
+    "english": "My dad will cut the wood for the repair."
+  },
+  {
+    "full": "Cortaremos el listón para decorar el salón",
+    "blanked": "____ el listón para decorar el salón",
+    "subject": "nosotros",
+    "english": "We'll cut the ribbon to decorate the room."
+  },
+  {
+    "full": "Los empleados cortarán el servicio esta noche",
+    "blanked": "Los empleados ____ el servicio esta noche",
+    "subject": "ellos",
+    "english": "The employees will cut off the service tonight."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me toqué la frente y no tenía fiebre",
+    "blanked": "Ayer ____ la frente y no tenía fiebre",
+    "subject": "yo",
+    "english": "I touched my forehead yesterday, and I didn't have a fever."
+  },
+  {
+    "full": "¿Te tocaste la rodilla cuando te caíste?",
+    "blanked": "¿____ la rodilla cuando te caíste?",
+    "subject": "tú",
+    "english": "Did you touch your knee when you fell?"
+  },
+  {
+    "full": "Mi hermana se tocó el pelo antes de salir",
+    "blanked": "Mi hermana ____ el pelo antes de salir",
+    "subject": "ella",
+    "english": "My sister touched her hair before leaving."
+  },
+  {
+    "full": "Nos tocamos los hombros para darnos ánimo antes del partido",
+    "blanked": "____ los hombros para darnos ánimo antes del partido",
+    "subject": "nosotros",
+    "english": "We touched each other's shoulders to encourage one another before the game."
+  },
+  {
+    "full": "Los niños se tocaron la cara con pintura durante la actividad",
+    "blanked": "Los niños ____ la cara con pintura durante la actividad",
+    "subject": "ellos",
+    "english": "The kids got paint on their faces during the activity."
+  }
+]

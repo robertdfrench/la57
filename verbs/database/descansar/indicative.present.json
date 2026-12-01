@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Los lunes descanso porque trabajo todo el fin de semana.",
+    "english": "Mondays I rest because I work all weekend.",
+    "blanked": "Los lunes ____ porque trabajo todo el fin de semana.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Descansas un rato cuando llegas de la chamba?",
+    "english": "Do you take a little break when you get home from work?",
+    "blanked": "¿____ un rato cuando llegas de la chamba?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá siempre descansa después de comer.",
+    "english": "My dad always rests after lunch.",
+    "blanked": "Mi papá siempre ____ después de comer.",
+    "subject": "él"
+  },
+  {
+    "full": "Los domingos descansamos en casa.",
+    "english": "On Sundays we rest at home.",
+    "blanked": "Los domingos ____ en casa.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes descansan los domingos o les toca abrir el local?",
+    "english": "Do you all get Sundays off, or do you have to open the shop?",
+    "blanked": "¿Ustedes ____ los domingos o les toca abrir el local?",
+    "subject": "Uds."
+  }
+]

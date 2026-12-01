@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy encontrándome con mis amigos en el centro",
+    "blanked": "Estoy ____ con mis amigos en el centro",
+    "subject": "yo",
+    "english": "I'm meeting up with my friends downtown."
+  },
+  {
+    "full": "Estás encontrándote mejor después de descansar",
+    "blanked": "Estás ____ mejor después de descansar",
+    "subject": "tú",
+    "english": "You're feeling better after resting."
+  },
+  {
+    "full": "Está encontrándose con su jefa para hablar del proyecto",
+    "blanked": "Está ____ con su jefa para hablar del proyecto",
+    "subject": "él",
+    "english": "He's meeting with his boss to talk about the project."
+  },
+  {
+    "full": "Estamos encontrándonos cada vez más seguido en el café",
+    "blanked": "Estamos ____ cada vez más seguido en el café",
+    "subject": "nosotros",
+    "english": "We're running into each other more and more often at the café."
+  },
+  {
+    "full": "Están encontrándose con varios problemas al organizar la fiesta",
+    "blanked": "Están ____ con varios problemas al organizar la fiesta",
+    "subject": "Uds.",
+    "english": "You're all running into several problems while organizing the party."
+  }
+]

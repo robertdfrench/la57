@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me saqué una astilla de la mano",
+    "blanked": "Ayer ____ una astilla de la mano",
+    "subject": "yo",
+    "english": "I pulled a splinter out of my hand yesterday."
+  },
+  {
+    "full": "¿Te sacaste una foto con el mariachi?",
+    "blanked": "¿____ una foto con el mariachi?",
+    "subject": "tú",
+    "english": "Did you take a picture with the mariachi band?"
+  },
+  {
+    "full": "Mi hermana se sacó el suéter porque tenía calor",
+    "blanked": "Mi hermana ____ el suéter porque tenía calor",
+    "subject": "ella",
+    "english": "My sister took off her sweater because she was warm."
+  },
+  {
+    "full": "Nos sacamos los zapatos al llegar a casa",
+    "blanked": "____ los zapatos al llegar a casa",
+    "subject": "nosotros",
+    "english": "We took off our shoes when we got home."
+  },
+  {
+    "full": "Los niños se sacaron las chamarras después de jugar",
+    "blanked": "Los niños ____ las chamarras después de jugar",
+    "subject": "ellos",
+    "english": "The kids took off their jackets after playing."
+  }
+]

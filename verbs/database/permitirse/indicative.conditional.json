@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me permitiría salir temprano si acabara todo",
+    "blanked": "____ salir temprano si acabara todo",
+    "subject": "yo",
+    "english": "I'd allow myself to leave early if I finished everything."
+  },
+  {
+    "full": "¿Te permitirías gastar un poco más en la cena?",
+    "blanked": "¿____ gastar un poco más en la cena?",
+    "subject": "tú",
+    "english": "Would you allow yourself to spend a little more on dinner?"
+  },
+  {
+    "full": "Él se permitiría tomar un descanso si tuviera tiempo",
+    "blanked": "Él ____ tomar un descanso si tuviera tiempo",
+    "subject": "él",
+    "english": "He would allow himself to take a break if he had time."
+  },
+  {
+    "full": "Nos permitiríamos visitar a la familia si no trabajáramos",
+    "blanked": "____ visitar a la familia si no trabajáramos",
+    "subject": "nosotros",
+    "english": "We'd allow ourselves to visit the family if we weren't working."
+  },
+  {
+    "full": "Ustedes se permitirían probar algo nuevo",
+    "blanked": "Ustedes ____ probar algo nuevo",
+    "subject": "Uds.",
+    "english": "You all would let yourselves try something new."
+  }
+]

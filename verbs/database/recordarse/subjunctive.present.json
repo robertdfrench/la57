@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me recuerde de nuestra plática",
+    "blanked": "Espero que ____ de nuestra plática",
+    "subject": "yo",
+    "english": "I hope I remember our conversation."
+  },
+  {
+    "full": "Ojalá te recuerdes de traer tu identificación",
+    "blanked": "Ojalá ____ de traer tu identificación",
+    "subject": "tú",
+    "english": "I hope you remember to bring your ID."
+  },
+  {
+    "full": "Mi mamá quiere que mi hermano se recuerde de la cita",
+    "blanked": "Mi mamá quiere que mi hermano ____ de la cita",
+    "subject": "él",
+    "english": "My mom wants my brother to remember the appointment."
+  },
+  {
+    "full": "Es importante que nos recordemos de revisar el gas",
+    "blanked": "Es importante que ____ de revisar el gas",
+    "subject": "nosotros",
+    "english": "It's important that we remember to check the gas."
+  },
+  {
+    "full": "Les aviso para que ustedes se recuerden de la junta",
+    "blanked": "Les aviso para que ustedes ____ de la junta",
+    "subject": "Uds.",
+    "english": "I'm letting you all know so you remember the meeting."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Siempre he sido fan de los Pumas.",
+    "english": "I've always been a fan of the Pumas.",
+    "blanked": "Siempre he ____ fan de los Pumas.",
+    "subject": "yo"
+  },
+  {
+    "full": "Tú siempre has sido muy bueno para hacer cuentas de cabeza.",
+    "english": "You've always been really good at doing math in your head.",
+    "blanked": "Tú siempre has ____ muy bueno para hacer cuentas de cabeza.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela siempre ha sido muy generosa con sus vecinos.",
+    "english": "My grandmother has always been very generous with her neighbors.",
+    "blanked": "Mi abuela siempre ha ____ muy generosa con sus vecinos.",
+    "subject": "ella"
+  },
+  {
+    "full": "Hemos sido amigos desde la prepa.",
+    "english": "We've been friends since high school.",
+    "blanked": "Hemos ____ amigos desde la prepa.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Sin darse cuenta, ellas habían sido las primeras en llegar al salón.",
+    "english": "Without realizing it, they'd been the first ones to get to the classroom.",
+    "blanked": "Sin darse cuenta, ellas habían ____ las primeras en llegar al salón.",
+    "subject": "ellas"
+  }
+]

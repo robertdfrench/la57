@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que utilizara una servilleta de tela",
+    "blanked": "Mi mamá quería que ____ una servilleta de tela",
+    "subject": "yo",
+    "english": "My mom wanted me to use a cloth napkin."
+  },
+  {
+    "full": "Si utilizaras menos plástico, generarías menos basura",
+    "blanked": "Si ____ menos plástico, generarías menos basura",
+    "subject": "tú",
+    "english": "If you used less plastic, you'd produce less trash."
+  },
+  {
+    "full": "El director pidió que utilizara el micrófono",
+    "blanked": "El director pidió que ____ el micrófono",
+    "subject": "ella",
+    "english": "The principal asked her to use the microphone."
+  },
+  {
+    "full": "Nos sugirieron que utilizáramos el camino de atrás",
+    "blanked": "Nos sugirieron que ____ el camino de atrás",
+    "subject": "nosotros",
+    "english": "They suggested that we use the back road."
+  },
+  {
+    "full": "Les dieron instrucciones para que utilizaran la máquina con cuidado",
+    "blanked": "Les dieron instrucciones para que ____ la máquina con cuidado",
+    "subject": "Uds.",
+    "english": "They gave you all instructions so you would use the machine carefully."
+  }
+]

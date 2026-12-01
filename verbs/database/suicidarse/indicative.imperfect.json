@@ -1,0 +1,32 @@
+[
+  {
+    "full": "En la novela, él se suicidaba cada vez que volvía a empezar la historia",
+    "blanked": "En la novela, él ____ cada vez que volvía a empezar la historia",
+    "subject": "él",
+    "english": "In the novel, he would die by suicide each time the story started over."
+  },
+  {
+    "full": "De joven, ella se suicidaba en sus sueños recurrentes",
+    "blanked": "De joven, ella ____ en sus sueños recurrentes",
+    "subject": "ella",
+    "english": "When she was young, she would die by suicide in her recurring dreams."
+  },
+  {
+    "full": "En esa versión del cuento, yo me suicidaba al final",
+    "blanked": "En esa versión del cuento, yo ____ al final",
+    "subject": "yo",
+    "english": "In that version of the story, I would die by suicide at the end."
+  },
+  {
+    "full": "En la obra, nosotros nos suicidábamos antes de que nos atraparan",
+    "blanked": "En la obra, nosotros ____ antes de que nos atraparan",
+    "subject": "nosotros",
+    "english": "In the play, we would die by suicide before they caught us."
+  },
+  {
+    "full": "En la historia, los prisioneros se suicidaban antes de ser interrogados",
+    "blanked": "En la historia, los prisioneros ____ antes de ser interrogados",
+    "subject": "ellos",
+    "english": "In the story, the prisoners would die by suicide before being questioned."
+  }
+]

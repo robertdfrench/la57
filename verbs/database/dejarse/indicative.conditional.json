@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me dejaría ayudar si de verdad lo necesitara",
+    "blanked": "____ ayudar si de verdad lo necesitara",
+    "subject": "yo",
+    "english": "I'd let people help me if I really needed it."
+  },
+  {
+    "full": "¿Te dejarías cuidar si te enfermaras?",
+    "blanked": "¿____ cuidar si te enfermaras?",
+    "subject": "tú",
+    "english": "Would you let people take care of you if you got sick?"
+  },
+  {
+    "full": "Mi hermana se dejaría convencer si le explicaran bien",
+    "blanked": "Mi hermana ____ convencer si le explicaran bien",
+    "subject": "ella",
+    "english": "My sister would let herself be convinced if they explained it well to her."
+  },
+  {
+    "full": "Nos dejaríamos llevar por la emoción si ganáramos",
+    "blanked": "____ llevar por la emoción si ganáramos",
+    "subject": "nosotros",
+    "english": "We'd let ourselves get carried away by the excitement if we won."
+  },
+  {
+    "full": "Ustedes se dejarían guiar por un experto",
+    "blanked": "Ustedes ____ guiar por un experto",
+    "subject": "Uds.",
+    "english": "You all would let an expert guide you."
+  }
+]

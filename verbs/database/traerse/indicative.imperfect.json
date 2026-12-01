@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, siempre me traía un juguete a la escuela",
+    "blanked": "De niño, siempre ____ un juguete a la escuela",
+    "subject": "yo",
+    "english": "When I was a kid, I always brought a toy to school."
+  },
+  {
+    "full": "Antes te traías el almuerzo de tu casa",
+    "blanked": "Antes ____ el almuerzo de tu casa",
+    "subject": "tú",
+    "english": "You used to bring your lunch from home."
+  },
+  {
+    "full": "Mi abuelo se traía pan dulce para el café",
+    "blanked": "Mi abuelo ____ pan dulce para el café",
+    "subject": "él",
+    "english": "My grandfather used to bring sweet bread for coffee."
+  },
+  {
+    "full": "Nos traíamos cobijas cuando íbamos a casa de mis tíos",
+    "blanked": "____ cobijas cuando íbamos a casa de mis tíos",
+    "subject": "nosotros",
+    "english": "We used to bring blankets when we went to my uncle's house."
+  },
+  {
+    "full": "Mis primas se traían sus trajes de baño a la alberca",
+    "blanked": "Mis primas ____ sus trajes de baño a la alberca",
+    "subject": "ellas",
+    "english": "My cousins used to bring their swimsuits to the pool."
+  }
+]

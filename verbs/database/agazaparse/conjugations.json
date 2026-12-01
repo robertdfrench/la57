@@ -1,0 +1,73 @@
+{
+  "infinitive": "agazaparse",
+  "english": [
+    "to crouch down",
+    "to duck down",
+    "to hide or lie low (often colloquial)"
+  ],
+  "conjugations": {
+    "gerund": "agazapando",
+    "participle": "agazapado",
+    "indicative": {
+      "present": {
+        "yo": "me agazapo",
+        "tú": "te agazapas",
+        "él": "se agazapa",
+        "nosotros": "nos agazapamos",
+        "Uds.": "se agazapan"
+      },
+      "preterite": {
+        "yo": "me agazapé",
+        "tú": "te agazapaste",
+        "él": "se agazapó",
+        "nosotros": "nos agazapamos",
+        "Uds.": "se agazaparon"
+      },
+      "imperfect": {
+        "yo": "me agazapaba",
+        "tú": "te agazapabas",
+        "él": "se agazapaba",
+        "nosotros": "nos agazapábamos",
+        "Uds.": "se agazapaban"
+      },
+      "future": {
+        "yo": "me agazaparé",
+        "tú": "te agazaparás",
+        "él": "se agazapará",
+        "nosotros": "nos agazaparemos",
+        "Uds.": "se agazaparán"
+      },
+      "conditional": {
+        "yo": "me agazaparía",
+        "tú": "te agazaparías",
+        "él": "se agazaparía",
+        "nosotros": "nos agazaparíamos",
+        "Uds.": "se agazaparían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me agazape",
+        "tú": "te agazapes",
+        "él": "se agazape",
+        "nosotros": "nos agazapemos",
+        "Uds.": "se agazapen"
+      },
+      "imperfect": {
+        "yo": "me agazapara",
+        "tú": "te agazaparas",
+        "él": "se agazapara",
+        "nosotros": "nos agazapáramos",
+        "Uds.": "se agazaparan"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "agazapándome",
+    "tú": "agazapándote",
+    "él": "agazapándose",
+    "nosotros": "agazapándonos",
+    "Uds.": "agazapándose"
+  }
+}

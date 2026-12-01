@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Últimamente estoy yendo al trabajo en bici.",
+    "english": "Lately I've been biking to work.",
+    "blanked": "Últimamente estoy ____ al trabajo en bici.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Todavía sigues yendo a clases de baile los jueves?",
+    "english": "Do you still go to dance class on Thursdays?",
+    "blanked": "¿Todavía sigues ____ a clases de baile los jueves?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana está yendo a nadar antes del trabajo.",
+    "english": "My sister's going swimming before work.",
+    "blanked": "Mi hermana está ____ a nadar antes del trabajo.",
+    "subject": "ella"
+  },
+  {
+    "full": "Desde enero estamos yendo al tianguis de los domingos.",
+    "english": "We've been going to the Sunday street market since January.",
+    "blanked": "Desde enero estamos ____ al tianguis de los domingos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis vecinos siguen yendo a la misma panadería.",
+    "english": "My neighbors are still going to the same bakery.",
+    "blanked": "Mis vecinos siguen ____ a la misma panadería.",
+    "subject": "ellos"
+  }
+]

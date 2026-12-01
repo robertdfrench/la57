@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me levantaré temprano para ir al centro",
+    "english": "Tomorrow I'll get up early to go downtown.",
+    "blanked": "Mañana ____ temprano para ir al centro",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Te levantarás a tiempo para el examen?",
+    "english": "Will you get up in time for the exam?",
+    "blanked": "¿____ a tiempo para el examen?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá se levantará antes de las cinco para hacer tamales",
+    "english": "My mom will be up before 5:00 to make tamales.",
+    "blanked": "Mi mamá ____ antes de las cinco para hacer tamales",
+    "subject": "ella"
+  },
+  {
+    "full": "Nos levantaremos temprano para llegar a la playa",
+    "english": "We'll get up early to get to the beach.",
+    "blanked": "____ temprano para llegar a la playa",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes se levantarán tarde el lunes festivo",
+    "english": "You all will get up late on the Monday holiday.",
+    "blanked": "Ustedes ____ tarde el lunes festivo",
+    "subject": "Uds."
+  }
+]

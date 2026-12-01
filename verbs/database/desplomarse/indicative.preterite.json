@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me desplomé en el sillón después de la mudanza",
+    "blanked": "Ayer ____ en el sillón después de la mudanza",
+    "subject": "yo",
+    "english": "Yesterday I collapsed onto the couch after the move."
+  },
+  {
+    "full": "Te desplomaste en la cama en cuanto llegaste",
+    "blanked": "____ en la cama en cuanto llegaste",
+    "subject": "tú",
+    "english": "You collapsed onto the bed as soon as you got there."
+  },
+  {
+    "full": "Mi papá se desplomó en el sofá después de trabajar todo el día",
+    "blanked": "Mi papá ____ en el sofá después de trabajar todo el día",
+    "subject": "él",
+    "english": "My dad collapsed onto the couch after working all day."
+  },
+  {
+    "full": "Nos desplomamos en el pasto al terminar la caminata",
+    "blanked": "____ en el pasto al terminar la caminata",
+    "subject": "nosotros",
+    "english": "We collapsed onto the grass when we finished the hike."
+  },
+  {
+    "full": "Los corredores se desplomaron en la meta",
+    "blanked": "Los corredores ____ en la meta",
+    "subject": "ellos",
+    "english": "The runners collapsed at the finish line."
+  }
+]

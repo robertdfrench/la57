@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana usaré el coche para ir al aeropuerto",
+    "blanked": "Mañana ____ el coche para ir al aeropuerto",
+    "subject": "yo",
+    "english": "I'll use the car to go to the airport tomorrow."
+  },
+  {
+    "full": "Usarás uniforme durante la capacitación",
+    "blanked": "____ uniforme durante la capacitación",
+    "subject": "tú",
+    "english": "You'll wear a uniform during training."
+  },
+  {
+    "full": "Mi hermana usará una aplicación para organizar sus gastos",
+    "blanked": "Mi hermana ____ una aplicación para organizar sus gastos",
+    "subject": "ella",
+    "english": "My sister will use an app to organize her expenses."
+  },
+  {
+    "full": "Usaremos el salón para la reunión de mañana",
+    "blanked": "____ el salón para la reunión de mañana",
+    "subject": "nosotros",
+    "english": "We'll use the room for tomorrow's meeting."
+  },
+  {
+    "full": "Los técnicos usarán equipo de seguridad",
+    "blanked": "Los técnicos ____ equipo de seguridad",
+    "subject": "ellos",
+    "english": "The technicians will use safety equipment."
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "infinitive": "deber",
+  "english": [
+    "to owe",
+    "to have to",
+    "should",
+    "must"
+  ],
+  "conjugations": {
+    "gerund": "debiendo",
+    "participle": "debido",
+    "indicative": {
+      "present": {
+        "yo": "debo",
+        "tú": "debes",
+        "él": "debe",
+        "nosotros": "debemos",
+        "Uds.": "deben"
+      },
+      "preterite": {
+        "yo": "debí",
+        "tú": "debiste",
+        "él": "debió",
+        "nosotros": "debimos",
+        "Uds.": "debieron"
+      },
+      "imperfect": {
+        "yo": "debía",
+        "tú": "debías",
+        "él": "debía",
+        "nosotros": "debíamos",
+        "Uds.": "debían"
+      },
+      "future": {
+        "yo": "deberé",
+        "tú": "deberás",
+        "él": "deberá",
+        "nosotros": "deberemos",
+        "Uds.": "deberán"
+      },
+      "conditional": {
+        "yo": "debería",
+        "tú": "deberías",
+        "él": "debería",
+        "nosotros": "deberíamos",
+        "Uds.": "deberían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "deba",
+        "tú": "debas",
+        "él": "deba",
+        "nosotros": "debamos",
+        "Uds.": "deban"
+      },
+      "imperfect": {
+        "yo": "debiera",
+        "tú": "debieras",
+        "él": "debiera",
+        "nosotros": "debiéramos",
+        "Uds.": "debieran"
+      }
+    }
+  }
+}

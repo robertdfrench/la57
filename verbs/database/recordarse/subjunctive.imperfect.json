@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá esperaba que me recordara de recogerlo en la estación",
+    "blanked": "Mi papá esperaba que ____ de recogerlo en la estación",
+    "subject": "yo",
+    "english": "My dad hoped I would remember to pick him up at the station."
+  },
+  {
+    "full": "Si te recordaras de tomar agua, no te dolería la cabeza",
+    "blanked": "Si ____ de tomar agua, no te dolería la cabeza",
+    "subject": "tú",
+    "english": "If you remembered to drink water, your head wouldn't hurt."
+  },
+  {
+    "full": "La maestra quería que su alumno se recordara de entregar la tarea",
+    "blanked": "La maestra quería que su alumno ____ de entregar la tarea",
+    "subject": "él",
+    "english": "The teacher wanted her student to remember to turn in the homework."
+  },
+  {
+    "full": "Nos pidió que nos recordáramos de traer los documentos",
+    "blanked": "Nos pidió que ____ de traer los documentos",
+    "subject": "nosotros",
+    "english": "She asked us to remember to bring the documents."
+  },
+  {
+    "full": "Mi jefe quería que ustedes se recordaran de confirmar la reservación",
+    "blanked": "Mi jefe quería que ustedes ____ de confirmar la reservación",
+    "subject": "Uds.",
+    "english": "My boss wanted you all to remember to confirm the reservation."
+  }
+]

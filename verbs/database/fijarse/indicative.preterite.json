@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me fijé en que dejaron la ventana abierta",
+    "blanked": "Ayer ____ en que dejaron la ventana abierta",
+    "subject": "yo",
+    "english": "Yesterday I noticed that they left the window open."
+  },
+  {
+    "full": "¿Te fijaste en el nuevo mural de la colonia?",
+    "blanked": "¿____ en el nuevo mural de la colonia?",
+    "subject": "tú",
+    "english": "Did you notice the new mural in the neighborhood?"
+  },
+  {
+    "full": "Mi mamá se fijó en el recibo antes de pagar",
+    "blanked": "Mi mamá ____ en el recibo antes de pagar",
+    "subject": "ella",
+    "english": "My mom checked the receipt before paying."
+  },
+  {
+    "full": "Nos fijamos en el número de la casa para no equivocarnos",
+    "blanked": "____ en el número de la casa para no equivocarnos",
+    "subject": "nosotros",
+    "english": "We checked the house number so we wouldn't get it wrong."
+  },
+  {
+    "full": "Los vecinos se fijaron en el ruido que venía de la calle",
+    "blanked": "Los vecinos ____ en el ruido que venía de la calle",
+    "subject": "ellos",
+    "english": "The neighbors noticed the noise coming from the street."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me adueñaba de los controles de la tele",
+    "blanked": "De niña, ____ de los controles de la tele",
+    "subject": "yo",
+    "english": "When I was a girl, I used to take over the TV remote."
+  },
+  {
+    "full": "Antes te adueñabas de todos los proyectos del equipo",
+    "blanked": "Antes ____ de todos los proyectos del equipo",
+    "subject": "tú",
+    "english": "You used to take over all the team's projects."
+  },
+  {
+    "full": "Mi papá se adueñaba de la parrilla en cada reunión familiar",
+    "blanked": "Mi papá ____ de la parrilla en cada reunión familiar",
+    "subject": "él",
+    "english": "My dad used to take over the grill at every family gathering."
+  },
+  {
+    "full": "Nos adueñábamos de la cancha cada tarde después de la escuela",
+    "blanked": "____ de la cancha cada tarde después de la escuela",
+    "subject": "nosotros",
+    "english": "We used to take over the court every afternoon after school."
+  },
+  {
+    "full": "Mis primas se adueñaban de la mesa grande para jugar lotería",
+    "blanked": "Mis primas ____ de la mesa grande para jugar lotería",
+    "subject": "ellas",
+    "english": "My cousins used to claim the big table to play lotería."
+  }
+]

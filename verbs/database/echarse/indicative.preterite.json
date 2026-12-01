@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Anoche me eché en la cama apenas llegué",
+    "blanked": "Anoche ____ en la cama apenas llegué",
+    "subject": "yo",
+    "english": "Last night I lay down as soon as I got home."
+  },
+  {
+    "full": "¿Te echaste una siesta antes de manejar?",
+    "blanked": "¿____ una siesta antes de manejar?",
+    "subject": "tú",
+    "english": "Did you take a nap before driving?"
+  },
+  {
+    "full": "Mi hermana se echó crema en la cara antes de salir",
+    "blanked": "Mi hermana ____ crema en la cara antes de salir",
+    "subject": "ella",
+    "english": "My sister put cream on her face before going out."
+  },
+  {
+    "full": "Nos echamos a correr cuando empezó a llover",
+    "blanked": "____ a correr cuando empezó a llover",
+    "subject": "nosotros",
+    "english": "We started running when it began to rain."
+  },
+  {
+    "full": "Ustedes se echaron para atrás justo antes de firmar",
+    "blanked": "Ustedes ____ para atrás justo antes de firmar",
+    "subject": "Uds.",
+    "english": "You all backed out just before signing."
+  }
+]

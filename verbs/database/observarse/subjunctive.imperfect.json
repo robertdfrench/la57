@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi maestra quería que me observara en la grabación",
+    "blanked": "Mi maestra quería que ____ en la grabación",
+    "subject": "yo",
+    "english": "My teacher wanted me to watch myself in the recording."
+  },
+  {
+    "full": "Si te observaras en el video, notarías el error",
+    "blanked": "Si ____ en el video, notarías el error",
+    "subject": "tú",
+    "english": "If you watched yourself in the video, you'd notice the mistake."
+  },
+  {
+    "full": "El entrenador pidió que él se observara durante el ejercicio",
+    "blanked": "El entrenador pidió que él ____ durante el ejercicio",
+    "subject": "él",
+    "english": "The coach asked him to watch himself during the exercise."
+  },
+  {
+    "full": "Nos recomendaron que nos observáramos en el espejo mientras bailábamos",
+    "blanked": "Nos recomendaron que ____ en el espejo mientras bailábamos",
+    "subject": "nosotros",
+    "english": "They recommended that we watch ourselves in the mirror while dancing."
+  },
+  {
+    "full": "La maestra pidió que ustedes se observaran en la grabación",
+    "blanked": "La maestra pidió que ustedes ____ en la grabación",
+    "subject": "Uds.",
+    "english": "The teacher asked you all to watch yourselves in the recording."
+  }
+]

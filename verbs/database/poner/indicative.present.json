@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Pongo el celular a cargar antes de dormir.",
+    "blanked": "____ el celular a cargar antes de dormir.",
+    "subject": "yo",
+    "english": "I put my phone on to charge before bed."
+  },
+  {
+    "full": "¿Pones la mesa mientras preparo la cena?",
+    "blanked": "¿____ la mesa mientras preparo la cena?",
+    "subject": "tú",
+    "english": "Will you set the table while I make dinner?"
+  },
+  {
+    "full": "Mi mamá pone chile en casi todo.",
+    "blanked": "Mi mamá ____ chile en casi todo.",
+    "subject": "ella",
+    "english": "My mom puts chili in almost everything."
+  },
+  {
+    "full": "Ponemos la basura afuera los martes por la noche.",
+    "blanked": "____ la basura afuera los martes por la noche.",
+    "subject": "nosotros",
+    "english": "We put the trash out on Tuesday nights."
+  },
+  {
+    "full": "¿Ustedes ponen música en las reuniones?",
+    "blanked": "¿Ustedes ____ música en las reuniones?",
+    "subject": "Uds.",
+    "english": "Do you all play music at get-togethers?"
+  }
+]

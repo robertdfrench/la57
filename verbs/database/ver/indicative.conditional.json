@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo vería esa película si tuviera tiempo",
+    "blanked": "Yo ____ esa película si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd watch that movie if I had time."
+  },
+  {
+    "full": "¿Verías a tu amiga después del trabajo?",
+    "blanked": "¿____ a tu amiga después del trabajo?",
+    "subject": "tú",
+    "english": "Would you see your friend after work?"
+  },
+  {
+    "full": "Mi mamá vería el programa si no fuera tan tarde",
+    "blanked": "Mi mamá ____ el programa si no fuera tan tarde",
+    "subject": "ella",
+    "english": "My mom would watch the show if it weren't so late."
+  },
+  {
+    "full": "Veríamos el mar desde la terraza",
+    "blanked": "____ el mar desde la terraza",
+    "subject": "nosotros",
+    "english": "We would see the sea from the terrace."
+  },
+  {
+    "full": "Mis tíos verían a sus nietos más seguido si vivieran cerca",
+    "blanked": "Mis tíos ____ a sus nietos más seguido si vivieran cerca",
+    "subject": "ellos",
+    "english": "My aunt and uncle would see their grandchildren more often if they lived nearby."
+  }
+]

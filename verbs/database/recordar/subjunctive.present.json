@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que recuerdes traer tu suéter",
+    "blanked": "Espero que ____ traer tu suéter",
+    "subject": "tú",
+    "english": "I hope you remember to bring your sweater."
+  },
+  {
+    "full": "Es importante que recordemos revisar las fechas",
+    "blanked": "Es importante que ____ revisar las fechas",
+    "subject": "nosotros",
+    "english": "It's important that we remember to check the dates."
+  },
+  {
+    "full": "Mi mamá quiere que recuerde el nombre de su doctora",
+    "blanked": "Mi mamá quiere que ____ el nombre de su doctora",
+    "subject": "yo",
+    "english": "My mom wants me to remember her doctor's name."
+  },
+  {
+    "full": "La maestra pide que su alumno recuerde las instrucciones",
+    "blanked": "La maestra pide que su alumno ____ las instrucciones",
+    "subject": "él",
+    "english": "The teacher asks that her student remember the instructions."
+  },
+  {
+    "full": "Les recomiendo que recuerden guardar sus boletos",
+    "blanked": "Les recomiendo que ____ guardar sus boletos",
+    "subject": "Uds.",
+    "english": "I recommend that you all remember to save your tickets."
+  }
+]

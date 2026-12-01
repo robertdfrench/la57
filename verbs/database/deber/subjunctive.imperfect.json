@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que debiera ayudar con los gastos",
+    "blanked": "Mi papá quería que ____ ayudar con los gastos",
+    "subject": "yo",
+    "english": "My dad wanted me to have to help with the expenses."
+  },
+  {
+    "full": "Si debiéramos esperar más, nos avisarían",
+    "blanked": "Si ____ esperar más, nos avisarían",
+    "subject": "nosotros",
+    "english": "If we had to wait longer, they would let us know."
+  },
+  {
+    "full": "La maestra pidió que debieras entregar el trabajo en persona",
+    "blanked": "La maestra pidió que ____ entregar el trabajo en persona",
+    "subject": "tú",
+    "english": "The teacher asked you to have to turn in the assignment in person."
+  },
+  {
+    "full": "Mi tía quería que su hijo debiera ahorrar parte de su sueldo",
+    "blanked": "Mi tía quería que su hijo ____ ahorrar parte de su sueldo",
+    "subject": "él",
+    "english": "My aunt wanted her son to have to save part of his paycheck."
+  },
+  {
+    "full": "El entrenador pidió que debieran llegar media hora antes",
+    "blanked": "El entrenador pidió que ____ llegar media hora antes",
+    "subject": "Uds.",
+    "english": "The coach asked you all to have to arrive half an hour early."
+  }
+]

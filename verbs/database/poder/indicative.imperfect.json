@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, podía pasar horas leyendo en el patio.",
+    "blanked": "De niña, ____ pasar horas leyendo en el patio.",
+    "subject": "yo",
+    "english": "As a girl, I could spend hours reading in the patio."
+  },
+  {
+    "full": "¿Podías venir a la casa de tu abuela después de la escuela?",
+    "blanked": "¿____ venir a la casa de tu abuela después de la escuela?",
+    "subject": "tú",
+    "english": "Could you come to your grandmother's house after school?"
+  },
+  {
+    "full": "Mi abuelo podía caminar hasta el mercado sin cansarse.",
+    "blanked": "Mi abuelo ____ caminar hasta el mercado sin cansarse.",
+    "subject": "él",
+    "english": "My grandfather could walk to the market without getting tired."
+  },
+  {
+    "full": "Podíamos ver los fuegos artificiales desde la azotea.",
+    "blanked": "____ ver los fuegos artificiales desde la azotea.",
+    "subject": "nosotros",
+    "english": "We could see the fireworks from the rooftop."
+  },
+  {
+    "full": "En esa época, los estudiantes podían usar la biblioteca hasta tarde.",
+    "blanked": "En esa época, los estudiantes ____ usar la biblioteca hasta tarde.",
+    "subject": "ellos",
+    "english": "Back then, the students could use the library late into the evening."
+  }
+]

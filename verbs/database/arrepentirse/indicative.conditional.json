@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me arrepentiría de aceptar el trabajo si tuviera que mudarme",
+    "blanked": "____ de aceptar el trabajo si tuviera que mudarme",
+    "subject": "yo",
+    "english": "I'd regret taking the job if I had to move."
+  },
+  {
+    "full": "Te arrepentirías de faltar al concierto de tu banda favorita",
+    "blanked": "____ de faltar al concierto de tu banda favorita",
+    "subject": "tú",
+    "english": "You'd regret missing your favorite band's concert."
+  },
+  {
+    "full": "Mi hermano se arrepentiría de vender la moto por tan poco",
+    "blanked": "Mi hermano ____ de vender la moto por tan poco",
+    "subject": "él",
+    "english": "My brother would regret selling the motorcycle for so little."
+  },
+  {
+    "full": "Nos arrepentiríamos de mudarnos tan lejos de la familia",
+    "blanked": "____ de mudarnos tan lejos de la familia",
+    "subject": "nosotros",
+    "english": "We'd regret moving so far away from the family."
+  },
+  {
+    "full": "Ustedes se arrepentirían de cancelar el viaje a Oaxaca",
+    "blanked": "Ustedes ____ de cancelar el viaje a Oaxaca",
+    "subject": "Uds.",
+    "english": "You all would regret canceling the trip to Oaxaca."
+  }
+]

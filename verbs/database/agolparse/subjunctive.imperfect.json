@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me agolpara con el grupo",
+    "blanked": "Mi mamá quería que ____ con el grupo",
+    "subject": "yo",
+    "english": "My mom wanted me to crowd together with the group."
+  },
+  {
+    "full": "Si nos agolpáramos cerca de la salida, podríamos salir rápido",
+    "blanked": "Si ____ cerca de la salida, podríamos salir rápido",
+    "subject": "nosotros",
+    "english": "If we crowded together near the exit, we could get out quickly."
+  },
+  {
+    "full": "Te pedí que te agolparas con los demás",
+    "blanked": "Te pedí que ____ con los demás",
+    "subject": "tú",
+    "english": "I asked you to crowd together with everyone else."
+  },
+  {
+    "full": "La maestra quería que su alumno se agolpara con el grupo",
+    "blanked": "La maestra quería que su alumno ____ con el grupo",
+    "subject": "él",
+    "english": "The teacher wanted her student to crowd together with the group."
+  },
+  {
+    "full": "Les pedimos que se agolparan junto a la entrada",
+    "blanked": "Les pedimos que ____ junto a la entrada",
+    "subject": "Uds.",
+    "english": "We asked you all to crowd together by the entrance."
+  }
+]

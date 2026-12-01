@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Hago café antes de salir al trabajo",
+    "blanked": "____ café antes de salir al trabajo",
+    "subject": "yo",
+    "english": "I make coffee before leaving for work."
+  },
+  {
+    "full": "¿Haces ejercicio en el parque por las mañanas?",
+    "blanked": "¿____ ejercicio en el parque por las mañanas?",
+    "subject": "tú",
+    "english": "Do you exercise in the park in the mornings?"
+  },
+  {
+    "full": "Mi mamá hace tortillas a mano",
+    "blanked": "Mi mamá ____ tortillas a mano",
+    "subject": "ella",
+    "english": "My mom makes tortillas by hand."
+  },
+  {
+    "full": "Hacemos la comida juntos los domingos",
+    "blanked": "____ la comida juntos los domingos",
+    "subject": "nosotros",
+    "english": "We cook together on Sundays."
+  },
+  {
+    "full": "¿Ustedes hacen la tarea en la biblioteca?",
+    "blanked": "¿Ustedes ____ la tarea en la biblioteca?",
+    "subject": "Uds.",
+    "english": "Do you all do your homework at the library?"
+  }
+]

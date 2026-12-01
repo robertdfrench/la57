@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que tuviera más confianza en mí misma",
+    "blanked": "Mi mamá quería que ____ más confianza en mí misma",
+    "subject": "yo",
+    "english": "My mom wanted me to have more confidence in myself."
+  },
+  {
+    "full": "Si tuvieras tiempo, podrías acompañarnos al mercado",
+    "blanked": "Si ____ tiempo, podrías acompañarnos al mercado",
+    "subject": "tú",
+    "english": "If you had time, you could come with us to the market."
+  },
+  {
+    "full": "El doctor recomendó que mi abuelo tuviera más cuidado al caminar",
+    "blanked": "El doctor recomendó que mi abuelo ____ más cuidado al caminar",
+    "subject": "él",
+    "english": "The doctor recommended that my grandfather be more careful when walking."
+  },
+  {
+    "full": "Nos convenía que tuviéramos todo listo antes del lunes",
+    "blanked": "Nos convenía que ____ todo listo antes del lunes",
+    "subject": "nosotros",
+    "english": "It was in our best interest to have everything ready before Monday."
+  },
+  {
+    "full": "Les pedí que tuvieran paciencia mientras arreglaban el sistema",
+    "blanked": "Les pedí que ____ paciencia mientras arreglaban el sistema",
+    "subject": "Uds.",
+    "english": "I asked you all to be patient while they fixed the system."
+  }
+]

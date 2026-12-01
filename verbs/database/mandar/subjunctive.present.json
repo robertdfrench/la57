@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que mandes la ubicación cuando salgas",
+    "blanked": "Espero que ____ la ubicación cuando salgas",
+    "subject": "tú",
+    "english": "I hope you send the location when you leave."
+  },
+  {
+    "full": "Es mejor que mandemos el paquete hoy",
+    "blanked": "Es mejor que ____ el paquete hoy",
+    "subject": "nosotros",
+    "english": "It's better that we send the package today."
+  },
+  {
+    "full": "Mi mamá quiere que mande el comprobante por correo",
+    "blanked": "Mi mamá quiere que ____ el comprobante por correo",
+    "subject": "yo",
+    "english": "My mom wants me to send the receipt by email."
+  },
+  {
+    "full": "El doctor recomienda que él mande los resultados a su especialista",
+    "blanked": "El doctor recomienda que él ____ los resultados a su especialista",
+    "subject": "él",
+    "english": "The doctor recommends that he send the results to his specialist."
+  },
+  {
+    "full": "Les pedimos que manden los documentos antes del viernes",
+    "blanked": "Les pedimos que ____ los documentos antes del viernes",
+    "subject": "Uds.",
+    "english": "We asked you all to send the documents before Friday."
+  }
+]

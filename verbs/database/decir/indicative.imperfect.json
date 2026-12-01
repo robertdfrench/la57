@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, yo decía que quería ser bombero.",
+    "english": "As a kid, I used to say I wanted to be a firefighter.",
+    "blanked": "De niño, yo ____ que quería ser bombero.",
+    "subject": "yo"
+  },
+  {
+    "full": "Antes decías que no te gustaban los nopales.",
+    "english": "You used to say you didn't like cactus paddles.",
+    "blanked": "Antes ____ que no te gustaban los nopales.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo siempre decía que el caldo sabía mejor al día siguiente.",
+    "english": "My grandfather always said the broth tasted better the next day.",
+    "blanked": "Mi abuelo siempre ____ que el caldo sabía mejor al día siguiente.",
+    "subject": "él"
+  },
+  {
+    "full": "Cuando éramos niños, le decíamos «la cancha grande» al terreno de la esquina.",
+    "english": "When we were kids, we used to call the lot on the corner \"the big court.\"",
+    "blanked": "Cuando éramos niños, le ____ «la cancha grande» al terreno de la esquina.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis tías decían que en esa fonda se comía muy bien.",
+    "english": "My aunts used to say the food at that little restaurant was great.",
+    "blanked": "Mis tías ____ que en esa fonda se comía muy bien.",
+    "subject": "ellas"
+  }
+]

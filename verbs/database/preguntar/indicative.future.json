@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana preguntaré por los resultados",
+    "blanked": "Mañana ____ por los resultados",
+    "subject": "yo",
+    "english": "I'll ask about the results tomorrow."
+  },
+  {
+    "full": "¿Preguntarás si el museo abre los lunes?",
+    "blanked": "¿____ si el museo abre los lunes?",
+    "subject": "tú",
+    "english": "Will you ask whether the museum is open on Mondays?"
+  },
+  {
+    "full": "Mi mamá preguntará por la doctora en la clínica",
+    "blanked": "Mi mamá ____ por la doctora en la clínica",
+    "subject": "ella",
+    "english": "My mom will ask for the doctor at the clinic."
+  },
+  {
+    "full": "Preguntaremos cuánto tarda el trámite",
+    "blanked": "____ cuánto tarda el trámite",
+    "subject": "nosotros",
+    "english": "We'll ask how long the process takes."
+  },
+  {
+    "full": "Ustedes preguntarán por los horarios al llegar",
+    "blanked": "Ustedes ____ por los horarios al llegar",
+    "subject": "Uds.",
+    "english": "You all will ask about the hours when you arrive."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te desgañites en la reunión",
+    "blanked": "Espero que no ____ en la reunión",
+    "subject": "tú",
+    "english": "I hope you don't strain your voice at the meeting."
+  },
+  {
+    "full": "Es mejor que nos desgañitemos desde aquí",
+    "blanked": "Es mejor que ____ desde aquí",
+    "subject": "nosotros",
+    "english": "It's better for us to shout from here."
+  },
+  {
+    "full": "Mi jefe quiere que me desgañite para explicar el anuncio",
+    "blanked": "Mi jefe quiere que ____ para explicar el anuncio",
+    "subject": "yo",
+    "english": "My boss wants me to raise my voice to explain the announcement."
+  },
+  {
+    "full": "Mi hermano prefiere que ella no se desgañite",
+    "blanked": "Mi hermano prefiere que ella no ____",
+    "subject": "ella",
+    "english": "My brother would rather she not strain her voice."
+  },
+  {
+    "full": "Les pedimos que se desgañiten para que los oigan",
+    "blanked": "Les pedimos que ____ para que los oigan",
+    "subject": "Uds.",
+    "english": "We asked you all to shout so they could hear you."
+  }
+]

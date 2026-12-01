@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer recordé comprar tortillas",
+    "blanked": "Ayer ____ comprar tortillas",
+    "subject": "yo",
+    "english": "I remembered to buy tortillas yesterday."
+  },
+  {
+    "full": "¿Recordaste apagar la estufa antes de salir?",
+    "blanked": "¿____ apagar la estufa antes de salir?",
+    "subject": "tú",
+    "english": "Did you remember to turn off the stove before leaving?"
+  },
+  {
+    "full": "Mi tío recordó el nombre del cantante durante la cena",
+    "blanked": "Mi tío ____ el nombre del cantante durante la cena",
+    "subject": "él",
+    "english": "My uncle remembered the singer's name during dinner."
+  },
+  {
+    "full": "Recordamos aquella excursión a las grutas de Cacahuamilpa",
+    "blanked": "____ aquella excursión a las grutas de Cacahuamilpa",
+    "subject": "nosotros",
+    "english": "We remembered that trip to the Cacahuamilpa caves."
+  },
+  {
+    "full": "Ustedes recordaron llevar agua para el camino",
+    "blanked": "Ustedes ____ llevar agua para el camino",
+    "subject": "Uds.",
+    "english": "You all remembered to bring water for the drive."
+  }
+]

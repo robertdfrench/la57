@@ -1,0 +1,64 @@
+{
+  "infinitive": "preguntar",
+  "english": [
+    "to ask",
+    "to ask a question"
+  ],
+  "conjugations": {
+    "gerund": "preguntando",
+    "participle": "preguntado",
+    "indicative": {
+      "present": {
+        "yo": "pregunto",
+        "tú": "preguntas",
+        "él": "pregunta",
+        "nosotros": "preguntamos",
+        "Uds.": "preguntan"
+      },
+      "preterite": {
+        "yo": "pregunté",
+        "tú": "preguntaste",
+        "él": "preguntó",
+        "nosotros": "preguntamos",
+        "Uds.": "preguntaron"
+      },
+      "imperfect": {
+        "yo": "preguntaba",
+        "tú": "preguntabas",
+        "él": "preguntaba",
+        "nosotros": "preguntábamos",
+        "Uds.": "preguntaban"
+      },
+      "future": {
+        "yo": "preguntaré",
+        "tú": "preguntarás",
+        "él": "preguntará",
+        "nosotros": "preguntaremos",
+        "Uds.": "preguntarán"
+      },
+      "conditional": {
+        "yo": "preguntaría",
+        "tú": "preguntarías",
+        "él": "preguntaría",
+        "nosotros": "preguntaríamos",
+        "Uds.": "preguntarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "pregunte",
+        "tú": "preguntes",
+        "él": "pregunte",
+        "nosotros": "preguntemos",
+        "Uds.": "pregunten"
+      },
+      "imperfect": {
+        "yo": "preguntara",
+        "tú": "preguntaras",
+        "él": "preguntara",
+        "nosotros": "preguntáramos",
+        "Uds.": "preguntaran"
+      }
+    }
+  }
+}

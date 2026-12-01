@@ -1,0 +1,32 @@
+[
+  {
+    "full": "El terapeuta espera que el personaje no se suicide",
+    "blanked": "El terapeuta espera que el personaje no ____",
+    "subject": "él",
+    "english": "The therapist hopes the character doesn't die by suicide."
+  },
+  {
+    "full": "La familia teme que ella se suicide",
+    "blanked": "La familia teme que ella ____",
+    "subject": "ella",
+    "english": "The family fears that she may die by suicide."
+  },
+  {
+    "full": "Espero que yo no me suicide en esta historia",
+    "blanked": "Espero que yo no ____ en esta historia",
+    "subject": "yo",
+    "english": "I hope I don't die by suicide in this story."
+  },
+  {
+    "full": "Es importante que nosotros no nos suicidemos en la obra",
+    "blanked": "Es importante que nosotros no ____ en la obra",
+    "subject": "nosotros",
+    "english": "It's important that we don't die by suicide in the play."
+  },
+  {
+    "full": "Sus familiares esperan que ustedes no se suiciden",
+    "blanked": "Sus familiares esperan que ustedes no ____",
+    "subject": "Uds.",
+    "english": "Their relatives hope you all don't die by suicide."
+  }
+]

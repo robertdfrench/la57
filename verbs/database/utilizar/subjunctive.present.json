@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que utilices el manual antes de empezar",
+    "blanked": "Espero que ____ el manual antes de empezar",
+    "subject": "tú",
+    "english": "I hope you use the manual before getting started."
+  },
+  {
+    "full": "Es importante que utilicemos materiales reciclables",
+    "blanked": "Es importante que ____ materiales reciclables",
+    "subject": "nosotros",
+    "english": "It's important that we use recyclable materials."
+  },
+  {
+    "full": "Mi jefe quiere que utilice la sala de juntas",
+    "blanked": "Mi jefe quiere que ____ la sala de juntas",
+    "subject": "yo",
+    "english": "My boss wants me to use the conference room."
+  },
+  {
+    "full": "La doctora recomienda que él utilice protector solar",
+    "blanked": "La doctora recomienda que él ____ protector solar",
+    "subject": "él",
+    "english": "The doctor recommends that he use sunscreen."
+  },
+  {
+    "full": "Les pedimos que utilicen la entrada principal",
+    "blanked": "Les pedimos que ____ la entrada principal",
+    "subject": "Uds.",
+    "english": "We asked you all to use the main entrance."
+  }
+]

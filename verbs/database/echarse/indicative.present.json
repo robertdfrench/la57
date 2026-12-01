@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me echo en el sillón cuando llego del trabajo",
+    "blanked": "____ en el sillón cuando llego del trabajo",
+    "subject": "yo",
+    "english": "I lie down on the couch when I get home from work."
+  },
+  {
+    "full": "¿Te echas una siesta después de comer?",
+    "blanked": "¿____ una siesta después de comer?",
+    "subject": "tú",
+    "english": "Do you take a nap after lunch?"
+  },
+  {
+    "full": "Mi mamá se echa crema en las manos antes de dormir",
+    "blanked": "Mi mamá ____ crema en las manos antes de dormir",
+    "subject": "ella",
+    "english": "My mom puts cream on her hands before bed."
+  },
+  {
+    "full": "Nos echamos un rato en la hamaca cuando hace calor",
+    "blanked": "____ un rato en la hamaca cuando hace calor",
+    "subject": "nosotros",
+    "english": "We lie in the hammock for a while when it's hot."
+  },
+  {
+    "full": "¿Ustedes se echan para atrás con tanta facilidad?",
+    "blanked": "¿Ustedes ____ para atrás con tanta facilidad?",
+    "subject": "Uds.",
+    "english": "Do you all back out so easily?"
+  }
+]

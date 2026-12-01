@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La ceremonia está iniciándose en el patio",
+    "blanked": "La ceremonia está ____ en el patio",
+    "subject": "ella",
+    "english": "The ceremony is beginning in the courtyard."
+  },
+  {
+    "full": "Estoy iniciándome en la fotografía con un curso en línea",
+    "blanked": "Estoy ____ en la fotografía con un curso en línea",
+    "subject": "yo",
+    "english": "I'm getting started in photography with an online course."
+  },
+  {
+    "full": "Los trabajos siguen iniciándose a primera hora",
+    "blanked": "Los trabajos siguen ____ a primera hora",
+    "subject": "ellos",
+    "english": "The work continues to get underway first thing in the morning."
+  },
+  {
+    "full": "La temporada está iniciándose con varios partidos importantes",
+    "blanked": "La temporada está ____ con varios partidos importantes",
+    "subject": "ella",
+    "english": "The season is beginning with several important games."
+  },
+  {
+    "full": "Ustedes están iniciándose en el negocio de la comida",
+    "blanked": "Ustedes están ____ en el negocio de la comida",
+    "subject": "Uds.",
+    "english": "You all are getting started in the food business."
+  }
+]

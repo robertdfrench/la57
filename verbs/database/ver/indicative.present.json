@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Veo a mis amigos en el café de la esquina",
+    "blanked": "____ a mis amigos en el café de la esquina",
+    "subject": "yo",
+    "english": "I see my friends at the café on the corner."
+  },
+  {
+    "full": "¿Ves los puestos de tacos desde aquí?",
+    "blanked": "¿____ los puestos de tacos desde aquí?",
+    "subject": "tú",
+    "english": "Can you see the taco stands from here?"
+  },
+  {
+    "full": "Mi papá ve las noticias después de cenar",
+    "blanked": "Mi papá ____ las noticias después de cenar",
+    "subject": "él",
+    "english": "My dad watches the news after dinner."
+  },
+  {
+    "full": "Vemos el Popocatépetl desde la carretera",
+    "blanked": "____ el Popocatépetl desde la carretera",
+    "subject": "nosotros",
+    "english": "We can see Popocatépetl from the highway."
+  },
+  {
+    "full": "¿Ustedes ven el desfile desde el balcón?",
+    "blanked": "¿Ustedes ____ el desfile desde el balcón?",
+    "subject": "Uds.",
+    "english": "Are you all watching the parade from the balcony?"
+  }
+]

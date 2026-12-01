@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me he vuelto más paciente con los años.",
+    "subject": "yo",
+    "english": "I’ve become more patient over the years.",
+    "blanked": "Yo me he ____ más paciente con los años."
+  },
+  {
+    "full": "Te has vuelto muy bueno para explicar las cosas.",
+    "subject": "tú",
+    "english": "You’ve gotten really good at explaining things.",
+    "blanked": "Te has ____ muy bueno para explicar las cosas."
+  },
+  {
+    "full": "Ella se ha vuelto más cuidadosa con sus gastos.",
+    "subject": "ella",
+    "english": "She’s become more careful with her spending.",
+    "blanked": "Ella se ha ____ más cuidadosa con sus gastos."
+  },
+  {
+    "full": "Nos hemos vuelto más conscientes del desperdicio de agua.",
+    "subject": "nosotros",
+    "english": "We’ve become more aware of water waste.",
+    "blanked": "Nos hemos ____ más conscientes del desperdicio de agua."
+  },
+  {
+    "full": "Ustedes se han vuelto una parte importante del equipo.",
+    "subject": "Uds.",
+    "english": "You’ve become an important part of the team.",
+    "blanked": "Ustedes se han ____ una parte importante del equipo."
+  }
+]

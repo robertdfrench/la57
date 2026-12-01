@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, cortaba flores para mi mamá",
+    "blanked": "De niña, ____ flores para mi mamá",
+    "subject": "yo",
+    "english": "When I was a girl, I used to cut flowers for my mom."
+  },
+  {
+    "full": "¿Cortabas el cabello en casa?",
+    "blanked": "¿____ el cabello en casa?",
+    "subject": "tú",
+    "english": "Did you used to cut hair at home?"
+  },
+  {
+    "full": "Mi abuelo cortaba leña para el invierno",
+    "blanked": "Mi abuelo ____ leña para el invierno",
+    "subject": "él",
+    "english": "My grandfather used to chop wood for the winter."
+  },
+  {
+    "full": "Cortábamos la fruta en trozos pequeños",
+    "blanked": "____ la fruta en trozos pequeños",
+    "subject": "nosotros",
+    "english": "We used to cut the fruit into small pieces."
+  },
+  {
+    "full": "Los niños cortaban papel de colores para la tarea",
+    "blanked": "Los niños ____ papel de colores para la tarea",
+    "subject": "ellos",
+    "english": "The kids used to cut colored paper for their homework."
+  }
+]

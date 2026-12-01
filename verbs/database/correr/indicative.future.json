@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana correré cinco kilómetros antes del desayuno.",
+    "english": "I'll run five kilometers before breakfast tomorrow.",
+    "blanked": "Mañana ____ cinco kilómetros antes del desayuno.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Con quién correrás el próximo domingo?",
+    "english": "Who are you running with next Sunday?",
+    "blanked": "¿Con quién ____ el próximo domingo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano correrá el medio maratón de Guadalajara en febrero.",
+    "english": "My brother will run the half marathon in Guadalajara in February.",
+    "blanked": "Mi hermano ____ el medio maratón de Guadalajara en febrero.",
+    "subject": "él"
+  },
+  {
+    "full": "El sábado correremos por el bosque de Chapultepec.",
+    "english": "On Saturday we'll run through Chapultepec Park.",
+    "blanked": "El sábado ____ por el bosque de Chapultepec.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes correrán en el primer grupo y saldrán a las siete.",
+    "english": "You'll run in the first group and leave at seven.",
+    "blanked": "Ustedes ____ en el primer grupo y saldrán a las siete.",
+    "subject": "Uds."
+  }
+]

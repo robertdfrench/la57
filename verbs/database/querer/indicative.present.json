@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero unos tacos al pastor para cenar",
+    "blanked": "____ unos tacos al pastor para cenar",
+    "subject": "yo",
+    "english": "I want some tacos al pastor for dinner."
+  },
+  {
+    "full": "¿Quieres venir al mercado conmigo?",
+    "blanked": "¿____ venir al mercado conmigo?",
+    "subject": "tú",
+    "english": "Do you want to come to the market with me?"
+  },
+  {
+    "full": "Mi mamá quiere mucho a sus nietos",
+    "blanked": "Mi mamá ____ mucho a sus nietos",
+    "subject": "ella",
+    "english": "My mom loves her grandchildren very much."
+  },
+  {
+    "full": "Queremos rentar una casa cerca de la playa",
+    "blanked": "____ rentar una casa cerca de la playa",
+    "subject": "nosotros",
+    "english": "We want to rent a house near the beach."
+  },
+  {
+    "full": "¿Ustedes quieren más salsa para sus quesadillas?",
+    "blanked": "¿Ustedes ____ más salsa para sus quesadillas?",
+    "subject": "Uds.",
+    "english": "Do you all want more salsa for your quesadillas?"
+  }
+]

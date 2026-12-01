@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que pienses bien antes de contestar.",
+    "blanked": "Espero que ____ bien antes de contestar.",
+    "subject": "tú",
+    "english": "I hope you think carefully before answering."
+  },
+  {
+    "full": "Es importante que pensemos en todos los gastos.",
+    "blanked": "Es importante que ____ en todos los gastos.",
+    "subject": "nosotros",
+    "english": "It's important that we think about all the expenses."
+  },
+  {
+    "full": "Mi mamá quiere que piense en mi futuro.",
+    "blanked": "Mi mamá quiere que ____ en mi futuro.",
+    "subject": "yo",
+    "english": "My mom wants me to think about my future."
+  },
+  {
+    "full": "El maestro pide que su alumno piense con calma.",
+    "blanked": "El maestro pide que su alumno ____ con calma.",
+    "subject": "él",
+    "english": "The teacher asks his student to think calmly."
+  },
+  {
+    "full": "Les recomiendo que piensen en otra opción.",
+    "blanked": "Les recomiendo que ____ en otra opción.",
+    "subject": "Uds.",
+    "english": "I recommend that you all think about another option."
+  }
+]

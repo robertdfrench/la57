@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Consideraría aceptar el puesto si el sueldo fuera mejor",
+    "blanked": "____ aceptar el puesto si el sueldo fuera mejor",
+    "subject": "yo",
+    "english": "I would consider taking the position if the salary were better."
+  },
+  {
+    "full": "¿Considerarías vivir en Querétaro?",
+    "blanked": "¿____ vivir en Querétaro?",
+    "subject": "tú",
+    "english": "Would you consider living in Querétaro?"
+  },
+  {
+    "full": "Mi mamá consideraría vender el coche si ya no lo necesitara",
+    "blanked": "Mi mamá ____ vender el coche si ya no lo necesitara",
+    "subject": "ella",
+    "english": "My mom would consider selling the car if she no longer needed it."
+  },
+  {
+    "full": "Consideraríamos cambiar de proveedor si hubiera una opción más barata",
+    "blanked": "____ cambiar de proveedor si hubiera una opción más barata",
+    "subject": "nosotros",
+    "english": "We would consider switching suppliers if there were a cheaper option."
+  },
+  {
+    "full": "Los vecinos considerarían apoyar la propuesta con más detalles",
+    "blanked": "Los vecinos ____ apoyar la propuesta con más detalles",
+    "subject": "ellos",
+    "english": "The neighbors would consider supporting the proposal with more details."
+  }
+]

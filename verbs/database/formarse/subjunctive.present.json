@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me forme como terapeuta este año",
+    "blanked": "Espero que ____ como terapeuta este año",
+    "subject": "yo",
+    "english": "I hope I train as a therapist this year."
+  },
+  {
+    "full": "Ojalá te formes en una carrera que te guste",
+    "blanked": "Ojalá ____ en una carrera que te guste",
+    "subject": "tú",
+    "english": "I hope you train in a career you like."
+  },
+  {
+    "full": "Mi papá quiere que mi hermano se forme en una escuela bilingüe",
+    "blanked": "Mi papá quiere que mi hermano ____ en una escuela bilingüe",
+    "subject": "él",
+    "english": "My dad wants my brother to train at a bilingual school."
+  },
+  {
+    "full": "Es importante que nos formemos con buenos instructores",
+    "blanked": "Es importante que ____ con buenos instructores",
+    "subject": "nosotros",
+    "english": "It's important that we train with good instructors."
+  },
+  {
+    "full": "La directora pide que ustedes se formen en el salón de usos múltiples",
+    "blanked": "La directora pide que ustedes ____ en el salón de usos múltiples",
+    "subject": "Uds.",
+    "english": "The principal asks you all to line up in the multipurpose room."
+  }
+]

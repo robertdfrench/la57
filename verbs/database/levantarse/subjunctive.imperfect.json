@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me levantara temprano los sábados",
+    "english": "My grandmother wanted me to get up early on Saturdays.",
+    "blanked": "Mi abuela quería que ____ temprano los sábados",
+    "subject": "yo"
+  },
+  {
+    "full": "Te pedí que te levantaras antes de que llegaran tus primos",
+    "english": "I asked you to get up before your cousins arrived.",
+    "blanked": "Te pedí que ____ antes de que llegaran tus primos",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá esperaba que él se levantara para ayudar",
+    "english": "My dad was hoping he'd get up to help.",
+    "blanked": "Mi papá esperaba que él ____ para ayudar",
+    "subject": "él"
+  },
+  {
+    "full": "Si nos levantáramos más temprano, alcanzaríamos el tren",
+    "english": "If we got up earlier, we'd catch the train.",
+    "blanked": "Si ____ más temprano, alcanzaríamos el tren",
+    "subject": "nosotros"
+  },
+  {
+    "full": "La maestra pidió que ustedes se levantaran cuando terminara la ceremonia",
+    "english": "The teacher asked you all to stand up when the ceremony ended.",
+    "blanked": "La maestra pidió que ustedes ____ cuando terminara la ceremonia",
+    "subject": "Uds."
+  }
+]

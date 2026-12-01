@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me daba cuenta de todo lo que pasaba en casa",
+    "blanked": "De niña, ____ cuenta de todo lo que pasaba en casa",
+    "subject": "yo",
+    "english": "As a girl, I used to notice everything that happened at home."
+  },
+  {
+    "full": "Antes te dabas tiempo para caminar por las mañanas",
+    "blanked": "Antes ____ tiempo para caminar por las mañanas",
+    "subject": "tú",
+    "english": "You used to make time for morning walks."
+  },
+  {
+    "full": "Mi abuelo se daba una vuelta por el mercado cada domingo",
+    "blanked": "Mi abuelo ____ una vuelta por el mercado cada domingo",
+    "subject": "él",
+    "english": "My grandfather used to take a walk around the market every Sunday."
+  },
+  {
+    "full": "Nos dábamos consejos cuando teníamos problemas",
+    "blanked": "____ consejos cuando teníamos problemas",
+    "subject": "nosotros",
+    "english": "We used to give each other advice when we had problems."
+  },
+  {
+    "full": "Mis amigas se daban cuenta de quién llegaba tarde",
+    "blanked": "Mis amigas ____ cuenta de quién llegaba tarde",
+    "subject": "ellas",
+    "english": "My friends used to notice who arrived late."
+  }
+]

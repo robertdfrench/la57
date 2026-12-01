@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te tomes la medicina a tiempo",
+    "blanked": "Espero que ____ la medicina a tiempo",
+    "subject": "tú",
+    "english": "I hope you take the medicine on time."
+  },
+  {
+    "full": "Es importante que nos tomemos un descanso",
+    "blanked": "Es importante que ____ un descanso",
+    "subject": "nosotros",
+    "english": "It's important that we take a break."
+  },
+  {
+    "full": "Mi mamá quiere que me tome un café antes de manejar",
+    "blanked": "Mi mamá quiere que ____ un café antes de manejar",
+    "subject": "yo",
+    "english": "My mom wants me to have a coffee before driving."
+  },
+  {
+    "full": "El doctor recomienda que se tome la presión cada semana",
+    "blanked": "El doctor recomienda que ____ la presión cada semana",
+    "subject": "él",
+    "english": "The doctor recommends that he check his blood pressure every week."
+  },
+  {
+    "full": "Les sugiero que se tomen una foto frente al mural",
+    "blanked": "Les sugiero que ____ una foto frente al mural",
+    "subject": "Uds.",
+    "english": "I suggest that you all take a picture in front of the mural."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Consideré la oferta, pero al final decidí quedarme",
+    "blanked": "____ la oferta, pero al final decidí quedarme",
+    "subject": "yo",
+    "english": "I considered the offer, but in the end I decided to stay."
+  },
+  {
+    "full": "¿Consideraste la opinión de tu hermana?",
+    "blanked": "¿____ la opinión de tu hermana?",
+    "subject": "tú",
+    "english": "Did you consider your sister's opinion?"
+  },
+  {
+    "full": "El comité consideró todas las solicitudes",
+    "blanked": "El comité ____ todas las solicitudes",
+    "subject": "él",
+    "english": "The committee considered all the applications."
+  },
+  {
+    "full": "Consideramos varias rutas antes de salir a carretera",
+    "blanked": "____ varias rutas antes de salir a carretera",
+    "subject": "nosotros",
+    "english": "We considered several routes before hitting the road."
+  },
+  {
+    "full": "Ustedes consideraron el presupuesto antes de hacer la compra",
+    "blanked": "Ustedes ____ el presupuesto antes de hacer la compra",
+    "subject": "Uds.",
+    "english": "You all considered the budget before making the purchase."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer salí tarde de la oficina por el tráfico.",
+    "blanked": "Ayer ____ tarde de la oficina por el tráfico.",
+    "subject": "yo",
+    "english": "I left the office late yesterday because of traffic."
+  },
+  {
+    "full": "¿Saliste con tus primos el fin de semana?",
+    "blanked": "¿____ con tus primos el fin de semana?",
+    "subject": "tú",
+    "english": "Did you go out with your cousins over the weekend?"
+  },
+  {
+    "full": "El sol salió entre las nubes después de la lluvia.",
+    "blanked": "El sol ____ entre las nubes después de la lluvia.",
+    "subject": "él",
+    "english": "The sun came out from behind the clouds after the rain."
+  },
+  {
+    "full": "Salimos del estadio cuando terminó el partido.",
+    "blanked": "____ del estadio cuando terminó el partido.",
+    "subject": "nosotros",
+    "english": "We left the stadium when the game ended."
+  },
+  {
+    "full": "Ustedes salieron muy bien en la foto familiar.",
+    "blanked": "Ustedes ____ muy bien en la foto familiar.",
+    "subject": "Uds.",
+    "english": "You all came out really well in the family photo."
+  }
+]

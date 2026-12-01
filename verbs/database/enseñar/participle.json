@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya le he enseñado a mi hijo a hacer quesadillas.",
+    "english": "I've already taught my son how to make quesadillas.",
+    "blanked": "Ya le he ____ a mi hijo a hacer quesadillas.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya le has enseñado a tu mamá las fotos del viaje?",
+    "english": "Have you shown your mom the pictures of the trip yet?",
+    "blanked": "¿Ya le has ____ a tu mamá las fotos del viaje?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo me ha enseñado mucho sobre cómo cuidar los árboles frutales.",
+    "english": "My grandfather has taught me a lot about how to care for fruit trees.",
+    "blanked": "Mi abuelo me ha ____ mucho sobre cómo cuidar los árboles frutales.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya les hemos enseñado a los nuevos cómo cerrar la caja.",
+    "english": "We've already shown the new employees how to close out the register.",
+    "blanked": "Ya les hemos ____ a los nuevos cómo cerrar la caja.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes han enseñado alguna vez en una escuela rural?",
+    "english": "Have you ever taught in a rural school?",
+    "blanked": "¿Ustedes han ____ alguna vez en una escuela rural?",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ojalá que me acabe el libro antes del viernes",
+    "blanked": "Ojalá que ____ el libro antes del viernes",
+    "subject": "yo",
+    "english": "I hope I finish the book before Friday."
+  },
+  {
+    "full": "Espero que te acabes la fruta antes de salir",
+    "blanked": "Espero que ____ la fruta antes de salir",
+    "subject": "tú",
+    "english": "I hope you finish the fruit before heading out."
+  },
+  {
+    "full": "La maestra quiere que él se acabe la tarea hoy",
+    "blanked": "La maestra quiere que él ____ la tarea hoy",
+    "subject": "él",
+    "english": "The teacher wants him to finish the homework today."
+  },
+  {
+    "full": "Es mejor que nos acabemos la comida antes de irnos",
+    "blanked": "Es mejor que ____ la comida antes de irnos",
+    "subject": "nosotros",
+    "english": "We'd better finish the food before we leave."
+  },
+  {
+    "full": "El encargado pide que se acaben las bebidas antes de cerrar",
+    "blanked": "El encargado pide que ____ las bebidas antes de cerrar",
+    "subject": "Uds.",
+    "english": "The manager asks you all to finish your drinks before closing."
+  }
+]

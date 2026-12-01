@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me iría contigo si tuviera tiempo.",
+    "english": "I'd go with you if I had time.",
+    "blanked": "Yo ____ contigo si tuviera tiempo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Te irías a vivir a otro estado por trabajo?",
+    "english": "Would you move to another state for work?",
+    "blanked": "¿____ a vivir a otro estado por trabajo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana se iría de viaje si pudiera pedir vacaciones.",
+    "english": "My sister would go on a trip if she could take a vacation.",
+    "blanked": "Mi hermana ____ de viaje si pudiera pedir vacaciones.",
+    "subject": "ella"
+  },
+  {
+    "full": "Nos iríamos en taxi si no pasara el último camión.",
+    "english": "We'd leave in a cab if the last bus didn't come.",
+    "blanked": "____ en taxi si no pasara el último camión.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes se irían más temprano si no hubiera tanto tráfico.",
+    "english": "You guys would leave earlier if there wasn't so much traffic.",
+    "blanked": "Ustedes ____ más temprano si no hubiera tanto tráfico.",
+    "subject": "Uds."
+  }
+]

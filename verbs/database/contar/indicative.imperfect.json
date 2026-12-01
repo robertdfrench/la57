@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, contaba los coches rojos desde la ventana",
+    "blanked": "De niño, ____ los coches rojos desde la ventana",
+    "subject": "yo",
+    "english": "As a kid, I used to count the red cars from the window."
+  },
+  {
+    "full": "Antes contabas todo lo que te pasaba",
+    "blanked": "Antes ____ todo lo que te pasaba",
+    "subject": "tú",
+    "english": "You used to tell me everything that happened to you."
+  },
+  {
+    "full": "Mi papá siempre contaba chistes en las comidas",
+    "blanked": "Mi papá siempre ____ chistes en las comidas",
+    "subject": "él",
+    "english": "My dad always told jokes at meals."
+  },
+  {
+    "full": "Contábamos con el camión para llegar al centro",
+    "blanked": "____ con el camión para llegar al centro",
+    "subject": "nosotros",
+    "english": "We used to rely on the bus to get downtown."
+  },
+  {
+    "full": "Mis tíos contaban historias de su pueblo",
+    "blanked": "Mis tíos ____ historias de su pueblo",
+    "subject": "ellos",
+    "english": "My uncles and aunts used to tell stories about their hometown."
+  }
+]

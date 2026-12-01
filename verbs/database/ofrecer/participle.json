@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He ofrecido mi ayuda varias veces.",
+    "blanked": "He ____ mi ayuda varias veces.",
+    "subject": "yo",
+    "english": "I've offered my help several times."
+  },
+  {
+    "full": "¿Ya has ofrecido una disculpa?",
+    "blanked": "¿Ya has ____ una disculpa?",
+    "subject": "tú",
+    "english": "Have you apologized yet?"
+  },
+  {
+    "full": "La empresa ha ofrecido mejores prestaciones este año.",
+    "blanked": "La empresa ha ____ mejores prestaciones este año.",
+    "subject": "ella",
+    "english": "The company has offered better benefits this year."
+  },
+  {
+    "full": "Hemos ofrecido café y pan dulce a todos.",
+    "blanked": "Hemos ____ café y pan dulce a todos.",
+    "subject": "nosotros",
+    "english": "We've offered everyone coffee and sweet bread."
+  },
+  {
+    "full": "Ustedes habían ofrecido llevarnos al aeropuerto.",
+    "blanked": "Ustedes habían ____ llevarnos al aeropuerto.",
+    "subject": "Uds.",
+    "english": "You all had offered to take us to the airport."
+  }
+]

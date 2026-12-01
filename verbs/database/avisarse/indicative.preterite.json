@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me avisé de que cerraban temprano",
+    "blanked": "Ayer ____ de que cerraban temprano",
+    "subject": "yo",
+    "english": "Yesterday I found out they were closing early."
+  },
+  {
+    "full": "Tú te avisaste del cambio de ruta por la app",
+    "blanked": "Tú ____ del cambio de ruta por la app",
+    "subject": "tú",
+    "english": "You found out about the route change through the app."
+  },
+  {
+    "full": "Ella se avisó de la reunión hasta la tarde",
+    "blanked": "Ella ____ de la reunión hasta la tarde",
+    "subject": "ella",
+    "english": "She didn't find out about the meeting until the afternoon."
+  },
+  {
+    "full": "Nos avisamos del retraso antes de salir",
+    "blanked": "____ del retraso antes de salir",
+    "subject": "nosotros",
+    "english": "We let each other know about the delay before leaving."
+  },
+  {
+    "full": "Los vecinos se avisaron del corte de agua",
+    "blanked": "Los vecinos ____ del corte de agua",
+    "subject": "ellos",
+    "english": "The neighbors let one another know about the water shutoff."
+  }
+]

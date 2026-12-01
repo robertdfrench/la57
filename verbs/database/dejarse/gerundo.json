@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy dejándome crecer el cabello",
+    "blanked": "Estoy ____ crecer el cabello",
+    "subject": "yo",
+    "english": "I'm letting my hair grow."
+  },
+  {
+    "full": "Estás dejándote llevar por los nervios",
+    "blanked": "Estás ____ llevar por los nervios",
+    "subject": "tú",
+    "english": "You're letting your nerves get the better of you."
+  },
+  {
+    "full": "Está dejándose ayudar por sus amigos",
+    "blanked": "Está ____ ayudar por sus amigos",
+    "subject": "él",
+    "english": "He's letting his friends help him."
+  },
+  {
+    "full": "Estamos dejándonos llevar por la música",
+    "blanked": "Estamos ____ llevar por la música",
+    "subject": "nosotros",
+    "english": "We're letting ourselves get carried away by the music."
+  },
+  {
+    "full": "Están dejándose convencer por el vendedor",
+    "blanked": "Están ____ convencer por el vendedor",
+    "subject": "Uds.",
+    "english": "You're all letting the salesperson convince you."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he esmerado en cada detalle del proyecto",
+    "blanked": "Me he ____ en cada detalle del proyecto",
+    "subject": "yo",
+    "english": "I've paid close attention to every detail of the project."
+  },
+  {
+    "full": "¿Te has esmerado en hacer la tarea?",
+    "blanked": "¿Te has ____ en hacer la tarea?",
+    "subject": "tú",
+    "english": "Have you made an effort to do the homework?"
+  },
+  {
+    "full": "Mi mamá se ha esmerado en preparar mole para la comida",
+    "blanked": "Mi mamá se ha ____ en preparar mole para la comida",
+    "subject": "ella",
+    "english": "My mom has gone out of her way to make mole for the meal."
+  },
+  {
+    "full": "Nos hemos esmerado para que los invitados se sientan cómodos",
+    "blanked": "Nos hemos ____ para que los invitados se sientan cómodos",
+    "subject": "nosotros",
+    "english": "We've made an effort to make the guests feel comfortable."
+  },
+  {
+    "full": "Los empleados se han esmerado en atendernos",
+    "blanked": "Los empleados se han ____ en atendernos",
+    "subject": "ellos",
+    "english": "The employees have made an effort to take care of us."
+  }
+]

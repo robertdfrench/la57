@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo representaría a mi colonia si me eligieran",
+    "blanked": "Yo ____ a mi colonia si me eligieran",
+    "subject": "yo",
+    "english": "I'd represent my neighborhood if they elected me."
+  },
+  {
+    "full": "Tú representarías muy bien a la escuela en ese evento",
+    "blanked": "Tú ____ muy bien a la escuela en ese evento",
+    "subject": "tú",
+    "english": "You would represent the school very well at that event."
+  },
+  {
+    "full": "Mi hermano representaría a su equipo en la junta si pudiera ir",
+    "blanked": "Mi hermano ____ a su equipo en la junta si pudiera ir",
+    "subject": "él",
+    "english": "My brother would represent his team at the meeting if he could go."
+  },
+  {
+    "full": "Nosotros representaríamos a México con mucho orgullo",
+    "blanked": "Nosotros ____ a México con mucho orgullo",
+    "subject": "nosotros",
+    "english": "We would represent Mexico with a lot of pride."
+  },
+  {
+    "full": "Las delegadas representarían a sus comunidades en el foro",
+    "blanked": "Las delegadas ____ a sus comunidades en el foro",
+    "subject": "ellas",
+    "english": "The delegates would represent their communities at the forum."
+  }
+]

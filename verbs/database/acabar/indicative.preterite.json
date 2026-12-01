@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Anoche acabé el libro que me prestaste.",
+    "english": "Last night I finished the book you lent me.",
+    "blanked": "Anoche ____ el libro que me prestaste.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya acabaste de barrer el patio?",
+    "english": "Have you finished sweeping the patio yet?",
+    "blanked": "¿Ya ____ de barrer el patio?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana acabó la carrera en junio.",
+    "english": "My sister finished her degree in June.",
+    "blanked": "Mi hermana ____ la carrera en junio.",
+    "subject": "ella"
+  },
+  {
+    "full": "Ayer acabamos de armar el librero.",
+    "english": "We finished putting the bookcase together yesterday.",
+    "blanked": "Ayer ____ de armar el librero.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primos acabaron empapados por la lluvia.",
+    "english": "My cousins ended up soaked in rain.",
+    "blanked": "Mis primos ____ empapados por la lluvia.",
+    "subject": "ellos"
+  }
+]

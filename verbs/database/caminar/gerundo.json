@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy caminando al tianguis, pero ya casi llego.",
+    "english": "I'm walking to the street market, and I'm almost there.",
+    "blanked": "Estoy ____ al tianguis, pero ya casi llego.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Sigues caminando por el parque?",
+    "english": "Are you still walking around the park?",
+    "blanked": "¿Sigues ____ por el parque?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana se fue caminando a la papelería.",
+    "english": "My sister walked to the stationery store.",
+    "blanked": "Mi hermana se fue ____ a la papelería.",
+    "subject": "ella"
+  },
+  {
+    "full": "Estamos caminando por la orilla del lago.",
+    "english": "We're walking along the lakeshore.",
+    "blanked": "Estamos ____ por la orilla del lago.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los vecinos venían caminando desde la plaza.",
+    "english": "The neighbors were walking from the square.",
+    "blanked": "Los vecinos venían ____ desde la plaza.",
+    "subject": "ellos"
+  }
+]

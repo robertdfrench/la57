@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me acabaría el pastel si no tuviera que compartirlo",
+    "blanked": "____ el pastel si no tuviera que compartirlo",
+    "subject": "yo",
+    "english": "I'd finish the cake if I didn't have to share it."
+  },
+  {
+    "full": "¿Te acabarías ese plato de chilaquiles aunque ya estés lleno?",
+    "blanked": "¿____ ese plato de chilaquiles aunque ya estés lleno?",
+    "subject": "tú",
+    "english": "Would you finish that plate of chilaquiles even if you're already full?"
+  },
+  {
+    "full": "La película se acabaría antes si no tuviera tantos anuncios",
+    "blanked": "La película ____ antes si no tuviera tantos anuncios",
+    "subject": "ella",
+    "english": "The movie would end sooner if it didn't have so many ads."
+  },
+  {
+    "full": "Nos acabaríamos la comida que sobró para no desperdiciarla",
+    "blanked": "____ la comida que sobró para no desperdiciarla",
+    "subject": "nosotros",
+    "english": "We'd finish the leftover food so it wouldn't go to waste."
+  },
+  {
+    "full": "Se acabarían las entradas si anuncian otra fecha",
+    "blanked": "____ las entradas si anuncian otra fecha",
+    "subject": "ellas",
+    "english": "The tickets would sell out if they announced another date."
+  }
+]

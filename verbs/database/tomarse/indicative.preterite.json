@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me tomé un chocolate caliente",
+    "blanked": "Ayer ____ un chocolate caliente",
+    "subject": "yo",
+    "english": "I had a hot chocolate yesterday."
+  },
+  {
+    "full": "¿Te tomaste la medicina anoche?",
+    "blanked": "¿____ la medicina anoche?",
+    "subject": "tú",
+    "english": "Did you take the medicine last night?"
+  },
+  {
+    "full": "Mi papá se tomó dos cervezas en la comida",
+    "blanked": "Mi papá ____ dos cervezas en la comida",
+    "subject": "él",
+    "english": "My dad had two beers with lunch."
+  },
+  {
+    "full": "Nos tomamos muchas fotos en la playa",
+    "blanked": "____ muchas fotos en la playa",
+    "subject": "nosotros",
+    "english": "We took lots of pictures at the beach."
+  },
+  {
+    "full": "Los invitados se tomaron todo el ponche",
+    "blanked": "Los invitados ____ todo el ponche",
+    "subject": "ellos",
+    "english": "The guests drank all the punch."
+  }
+]

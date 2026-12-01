@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy pidiéndome un café de olla",
+    "blanked": "Estoy ____ un café de olla",
+    "subject": "yo",
+    "english": "I'm ordering myself a café de olla."
+  },
+  {
+    "full": "Te estás pidiéndote otra ronda",
+    "blanked": "Te estás ____ otra ronda",
+    "subject": "tú",
+    "english": "You're ordering yourself another round."
+  },
+  {
+    "full": "Mi hermano está pidiéndose unos tacos al pastor",
+    "blanked": "Mi hermano está ____ unos tacos al pastor",
+    "subject": "él",
+    "english": "My brother is ordering himself some al pastor tacos."
+  },
+  {
+    "full": "Nos estamos pidiéndonos algo para cenar",
+    "blanked": "Nos estamos ____ algo para cenar",
+    "subject": "nosotros",
+    "english": "We're ordering ourselves something for dinner."
+  },
+  {
+    "full": "Ustedes siguen pidiéndose otra chela",
+    "blanked": "Ustedes siguen ____ otra chela",
+    "subject": "Uds.",
+    "english": "You all keep ordering yourselves another beer."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer comí un sope de frijoles en el mercado.",
+    "english": "I had a bean sope at the market yesterday.",
+    "blanked": "Ayer ____ un sope de frijoles en el mercado.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Qué comiste después del partido?",
+    "english": "What did you eat after the game?",
+    "blanked": "¿Qué ____ después del partido?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana comió pozole en casa de su suegra.",
+    "english": "My sister had pozole at her mother-in-law's house.",
+    "blanked": "Mi hermana ____ pozole en casa de su suegra.",
+    "subject": "ella"
+  },
+  {
+    "full": "El sábado comimos birria con mis tíos.",
+    "english": "On Saturday we had birria with my aunt and uncle.",
+    "blanked": "El sábado ____ birria con mis tíos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Dónde comieron ustedes cuando fueron a Oaxaca?",
+    "english": "Where did you eat when you went to Oaxaca?",
+    "blanked": "¿Dónde ____ ustedes cuando fueron a Oaxaca?",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer expliqué el problema al técnico",
+    "blanked": "Ayer ____ el problema al técnico",
+    "subject": "yo",
+    "english": "I explained the problem to the technician yesterday."
+  },
+  {
+    "full": "¿Explicaste por qué llegaste tarde?",
+    "blanked": "¿____ por qué llegaste tarde?",
+    "subject": "tú",
+    "english": "Did you explain why you arrived late?"
+  },
+  {
+    "full": "La doctora explicó los resultados con paciencia",
+    "blanked": "La doctora ____ los resultados con paciencia",
+    "subject": "ella",
+    "english": "The doctor explained the results patiently."
+  },
+  {
+    "full": "Nosotros explicamos el cambio en la junta de ayer",
+    "blanked": "Nosotros ____ el cambio en la junta de ayer",
+    "subject": "nosotros",
+    "english": "We explained the change at yesterday's meeting."
+  },
+  {
+    "full": "Los vecinos explicaron lo que pasó en la colonia",
+    "blanked": "Los vecinos ____ lo que pasó en la colonia",
+    "subject": "ellos",
+    "english": "The neighbors explained what happened in the neighborhood."
+  }
+]

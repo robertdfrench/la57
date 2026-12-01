@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desgañito cada domingo en la tribuna",
+    "blanked": "____ cada domingo en la tribuna",
+    "subject": "yo",
+    "english": "I shout myself hoarse in the stands every Sunday."
+  },
+  {
+    "full": "¿Te desgañitas cuando canta tu banda favorita?",
+    "blanked": "¿____ cuando canta tu banda favorita?",
+    "subject": "tú",
+    "english": "Do you shout yourself hoarse when your favorite band plays?"
+  },
+  {
+    "full": "Mi tía se desgañita para que la oigan sus nietos",
+    "blanked": "Mi tía ____ para que la oigan sus nietos",
+    "subject": "ella",
+    "english": "My aunt raises her voice so her grandchildren can hear her."
+  },
+  {
+    "full": "Nos desgañitamos para animar a los jugadores",
+    "blanked": "____ para animar a los jugadores",
+    "subject": "nosotros",
+    "english": "We shout ourselves hoarse cheering on the players."
+  },
+  {
+    "full": "Ustedes se desgañitan en cada partido de la selección",
+    "blanked": "Ustedes ____ en cada partido de la selección",
+    "subject": "Uds.",
+    "english": "You all shout yourselves hoarse at every national team game."
+  }
+]

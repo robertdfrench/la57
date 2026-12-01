@@ -1,0 +1,64 @@
+{
+  "infinitive": "usar",
+  "english": [
+    "to use",
+    "to wear (clothing)"
+  ],
+  "conjugations": {
+    "gerund": "usando",
+    "participle": "usado",
+    "indicative": {
+      "present": {
+        "yo": "uso",
+        "tú": "usas",
+        "él": "usa",
+        "nosotros": "usamos",
+        "Uds.": "usan"
+      },
+      "preterite": {
+        "yo": "usé",
+        "tú": "usaste",
+        "él": "usó",
+        "nosotros": "usamos",
+        "Uds.": "usaron"
+      },
+      "imperfect": {
+        "yo": "usaba",
+        "tú": "usabas",
+        "él": "usaba",
+        "nosotros": "usábamos",
+        "Uds.": "usaban"
+      },
+      "future": {
+        "yo": "usaré",
+        "tú": "usarás",
+        "él": "usará",
+        "nosotros": "usaremos",
+        "Uds.": "usarán"
+      },
+      "conditional": {
+        "yo": "usaría",
+        "tú": "usarías",
+        "él": "usaría",
+        "nosotros": "usaríamos",
+        "Uds.": "usarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "use",
+        "tú": "uses",
+        "él": "use",
+        "nosotros": "usemos",
+        "Uds.": "usen"
+      },
+      "imperfect": {
+        "yo": "usara",
+        "tú": " usaras",
+        "él": "usara",
+        "nosotros": "usáramos",
+        "Uds.": "usaran"
+      }
+    }
+  }
+}

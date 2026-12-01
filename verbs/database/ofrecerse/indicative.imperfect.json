@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me ofrecía para ayudar a mi mamá en la cocina",
+    "blanked": "De niña, ____ para ayudar a mi mamá en la cocina",
+    "subject": "yo",
+    "english": "When I was a girl, I used to offer to help my mom in the kitchen."
+  },
+  {
+    "full": "¿Te ofrecías para cuidar a tus primos en vacaciones?",
+    "blanked": "¿____ para cuidar a tus primos en vacaciones?",
+    "subject": "tú",
+    "english": "Did you used to offer to look after your cousins during school breaks?"
+  },
+  {
+    "full": "Mi papá se ofrecía para llevar a los vecinos al mercado",
+    "blanked": "Mi papá ____ para llevar a los vecinos al mercado",
+    "subject": "él",
+    "english": "My dad used to offer to take the neighbors to the market."
+  },
+  {
+    "full": "Nos ofrecíamos para atender la mesa cuando venía la familia",
+    "blanked": "____ para atender la mesa cuando venía la familia",
+    "subject": "nosotros",
+    "english": "We used to offer to wait on the table when the family came over."
+  },
+  {
+    "full": "Mis primas se ofrecían para vender boletos en la kermés",
+    "blanked": "Mis primas ____ para vender boletos en la kermés",
+    "subject": "ellas",
+    "english": "My cousins used to volunteer to sell tickets at the school fair."
+  }
+]

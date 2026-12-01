@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he tocado una guitarra eléctrica",
+    "blanked": "Nunca he ____ una guitarra eléctrica",
+    "subject": "yo",
+    "english": "I've never played an electric guitar."
+  },
+  {
+    "full": "¿Has tocado el timbre de la casa?",
+    "blanked": "¿Has ____ el timbre de la casa?",
+    "subject": "tú",
+    "english": "Have you rung the doorbell?"
+  },
+  {
+    "full": "Ya hemos tocado ese tema en clase",
+    "blanked": "Ya hemos ____ ese tema en clase",
+    "subject": "nosotros",
+    "english": "We've already discussed that topic in class."
+  },
+  {
+    "full": "Mi hermano ha tocado en varios bares de la ciudad",
+    "blanked": "Mi hermano ha ____ en varios bares de la ciudad",
+    "subject": "él",
+    "english": "My brother has played at several bars in the city."
+  },
+  {
+    "full": "¿Ustedes ya han tocado esa canción en vivo?",
+    "blanked": "¿Ustedes ya han ____ esa canción en vivo?",
+    "subject": "Uds.",
+    "english": "Have you all played that song live yet?"
+  }
+]

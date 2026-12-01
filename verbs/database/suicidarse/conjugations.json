@@ -1,0 +1,72 @@
+{
+  "infinitive": "suicidarse",
+  "english": [
+    "to kill oneself",
+    "to die by suicide"
+  ],
+  "conjugations": {
+    "gerund": "suicidando",
+    "participle": "suicidado",
+    "indicative": {
+      "present": {
+        "yo": "me suicido",
+        "tú": "te suicidas",
+        "él": "se suicida",
+        "nosotros": "nos suicidamos",
+        "Uds.": "se suicidan"
+      },
+      "preterite": {
+        "yo": "me suicidé",
+        "tú": "te suicidaste",
+        "él": "se suicidó",
+        "nosotros": "nos suicidamos",
+        "Uds.": "se suicidaron"
+      },
+      "imperfect": {
+        "yo": "me suicidaba",
+        "tú": "te suicidabas",
+        "él": "se suicidaba",
+        "nosotros": "nos suicidábamos",
+        "Uds.": "se suicidaban"
+      },
+      "future": {
+        "yo": "me suicidaré",
+        "tú": "te suicidarás",
+        "él": "se suicidará",
+        "nosotros": "nos suicidaremos",
+        "Uds.": "se suicidarán"
+      },
+      "conditional": {
+        "yo": "me suicidaría",
+        "tú": "te suicidarías",
+        "él": "se suicidaría",
+        "nosotros": "nos suicidaríamos",
+        "Uds.": "se suicidarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me suicide",
+        "tú": "te suicides",
+        "él": "se suicide",
+        "nosotros": "nos suicidemos",
+        "Uds.": "se suiciden"
+      },
+      "imperfect": {
+        "yo": "me suicidara",
+        "tú": "te suicidaras",
+        "él": "se suicidara",
+        "nosotros": "nos suicidáramos",
+        "Uds.": "se suicidaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "suicidándome",
+    "tú": "suicidándote",
+    "él": "suicidándose",
+    "nosotros": "suicidándonos",
+    "Uds.": "suicidándose"
+  }
+}

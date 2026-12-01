@@ -1,0 +1,73 @@
+{
+  "infinitive": "considerarse",
+  "english": [
+    "to consider oneself",
+    "to regard oneself as",
+    "to think of oneself as"
+  ],
+  "conjugations": {
+    "gerund": "considerando",
+    "participle": "considerado",
+    "indicative": {
+      "present": {
+        "yo": "me considero",
+        "tú": "te consideras",
+        "él": "se considera",
+        "nosotros": "nos consideramos",
+        "Uds.": "se consideran"
+      },
+      "preterite": {
+        "yo": "me consideré",
+        "tú": "te consideraste",
+        "él": "se consideró",
+        "nosotros": "nos consideramos",
+        "Uds.": "se consideraron"
+      },
+      "imperfect": {
+        "yo": "me consideraba",
+        "tú": "te considerabas",
+        "él": "se consideraba",
+        "nosotros": "nos considerábamos",
+        "Uds.": "se consideraban"
+      },
+      "future": {
+        "yo": "me consideraré",
+        "tú": "te considerarás",
+        "él": "se considerará",
+        "nosotros": "nos consideraremos",
+        "Uds.": "se considerarán"
+      },
+      "conditional": {
+        "yo": "me consideraría",
+        "tú": "te considerarías",
+        "él": "se consideraría",
+        "nosotros": "nos consideraríamos",
+        "Uds.": "se considerarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me considere",
+        "tú": "te consideres",
+        "él": "se considere",
+        "nosotros": "nos consideremos",
+        "Uds.": "se consideren"
+      },
+      "imperfect": {
+        "yo": "me considerara",
+        "tú": "te consideraras",
+        "él": "se considerara",
+        "nosotros": "nos consideráramos",
+        "Uds.": "se consideraran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "considerándome",
+    "tú": "considerándote",
+    "él": "considerándose",
+    "nosotros": "considerándonos",
+    "Uds.": "considerándose"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer pregunté por la vacante",
+    "blanked": "Ayer ____ por la vacante",
+    "subject": "yo",
+    "english": "I asked about the job opening yesterday."
+  },
+  {
+    "full": "¿Preguntaste si todavía había boletos?",
+    "blanked": "¿____ si todavía había boletos?",
+    "subject": "tú",
+    "english": "Did you ask whether there were still tickets?"
+  },
+  {
+    "full": "Mi tía preguntó dónde podía dejar el coche",
+    "blanked": "Mi tía ____ dónde podía dejar el coche",
+    "subject": "ella",
+    "english": "My aunt asked where she could leave the car."
+  },
+  {
+    "full": "Preguntamos por el camino más corto al pueblo",
+    "blanked": "____ por el camino más corto al pueblo",
+    "subject": "nosotros",
+    "english": "We asked for the shortest route to the town."
+  },
+  {
+    "full": "Los vecinos preguntaron cuándo iba a pasar el camión de la basura",
+    "blanked": "Los vecinos ____ cuándo iba a pasar el camión de la basura",
+    "subject": "ellos",
+    "english": "The neighbors asked when the garbage truck would come by."
+  }
+]

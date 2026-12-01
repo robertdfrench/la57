@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me recibí de enfermera el año pasado",
+    "blanked": "____ de enfermera el año pasado",
+    "subject": "yo",
+    "english": "I graduated with a nursing degree last year."
+  },
+  {
+    "full": "¿Te recibiste de arquitecto en Monterrey?",
+    "blanked": "¿____ de arquitecto en Monterrey?",
+    "subject": "tú",
+    "english": "Did you graduate with an architecture degree in Monterrey?"
+  },
+  {
+    "full": "Mi primo se recibió de odontólogo hace dos meses",
+    "blanked": "Mi primo ____ de odontólogo hace dos meses",
+    "subject": "él",
+    "english": "My cousin graduated with a dentistry degree two months ago."
+  },
+  {
+    "full": "Nos recibimos de economistas en la UNAM",
+    "blanked": "____ de economistas en la UNAM",
+    "subject": "nosotros",
+    "english": "We graduated with economics degrees from UNAM."
+  },
+  {
+    "full": "Ellas se recibieron de maestras antes de la pandemia",
+    "blanked": "Ellas ____ de maestras antes de la pandemia",
+    "subject": "ellas",
+    "english": "They graduated with teaching degrees before the pandemic."
+  }
+]

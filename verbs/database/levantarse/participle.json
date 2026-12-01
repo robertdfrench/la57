@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he levantado antes de que salga el sol",
+    "english": "I've gotten up before sunrise.",
+    "blanked": "Me he ____ antes de que salga el sol",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya te has levantado para desayunar?",
+    "english": "Have you gotten up for breakfast yet?",
+    "blanked": "¿Ya te has ____ para desayunar?",
+    "subject": "tú"
+  },
+  {
+    "full": "Él se ha levantado con mucha energía",
+    "english": "He got up feeling full of energy.",
+    "blanked": "Él se ha ____ con mucha energía",
+    "subject": "él"
+  },
+  {
+    "full": "Nos hemos levantado temprano para viajar a Guadalajara",
+    "english": "We've gotten up early to travel to Guadalajara.",
+    "blanked": "Nos hemos ____ temprano para viajar a Guadalajara",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes se han levantado tarde toda la semana",
+    "english": "You all have been getting up late all week.",
+    "blanked": "Ustedes se han ____ tarde toda la semana",
+    "subject": "Uds."
+  }
+]

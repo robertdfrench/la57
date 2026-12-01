@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me serviré un café antes de la junta",
+    "blanked": "Mañana ____ un café antes de la junta",
+    "subject": "yo",
+    "english": "Tomorrow I'll pour myself a coffee before the meeting."
+  },
+  {
+    "full": "¿Te servirás más arroz?",
+    "blanked": "¿____ más arroz?",
+    "subject": "tú",
+    "english": "Will you serve yourself more rice?"
+  },
+  {
+    "full": "Mi hermano se servirá una cerveza con la cena",
+    "blanked": "Mi hermano ____ una cerveza con la cena",
+    "subject": "él",
+    "english": "My brother will pour himself a beer with dinner."
+  },
+  {
+    "full": "Nos serviremos unos tacos al llegar a casa",
+    "blanked": "____ unos tacos al llegar a casa",
+    "subject": "nosotros",
+    "english": "We'll serve ourselves some tacos when we get home."
+  },
+  {
+    "full": "Ustedes se servirán el postre después del brindis",
+    "blanked": "Ustedes ____ el postre después del brindis",
+    "subject": "Uds.",
+    "english": "You all will serve yourselves dessert after the toast."
+  }
+]

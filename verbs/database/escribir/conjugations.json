@@ -1,0 +1,63 @@
+{
+  "infinitive": "escribir",
+  "english": [
+    "to write"
+  ],
+  "conjugations": {
+    "gerund": "escribiendo",
+    "participle": "escrito",
+    "indicative": {
+      "present": {
+        "yo": "escribo",
+        "tú": "escribes",
+        "él": "escribe",
+        "nosotros": "escribimos",
+        "Uds.": "escriben"
+      },
+      "preterite": {
+        "yo": "escribí",
+        "tú": "escribiste",
+        "él": "escribió",
+        "nosotros": "escribimos",
+        "Uds.": "escribieron"
+      },
+      "imperfect": {
+        "yo": "escribía",
+        "tú": "escribías",
+        "él": "escribía",
+        "nosotros": "escribíamos",
+        "Uds.": "escribían"
+      },
+      "future": {
+        "yo": "escribiré",
+        "tú": "escribirás",
+        "él": "escribirá",
+        "nosotros": "escribiremos",
+        "Uds.": "escribirán"
+      },
+      "conditional": {
+        "yo": "escribiría",
+        "tú": "escribirías",
+        "él": "escribiría",
+        "nosotros": "escribiríamos",
+        "Uds.": "escribirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "escriba",
+        "tú": "escribas",
+        "él": "escriba",
+        "nosotros": "escribamos",
+        "Uds.": "escriban"
+      },
+      "imperfect": {
+        "yo": "escribiera",
+        "tú": "escribieras",
+        "él": "escribiera",
+        "nosotros": "escribiéramos",
+        "Uds.": "escribieran"
+      }
+    }
+  }
+}

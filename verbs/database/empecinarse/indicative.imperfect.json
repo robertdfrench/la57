@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me empecinaba en hacer las cosas solo",
+    "blanked": "De joven, ____ en hacer las cosas solo",
+    "subject": "yo",
+    "english": "When I was young, I used to insist on doing things by myself."
+  },
+  {
+    "full": "Te empecinabas en usar siempre la misma ruta",
+    "blanked": "____ en usar siempre la misma ruta",
+    "subject": "tú",
+    "english": "You used to insist on taking the same route every time."
+  },
+  {
+    "full": "Mi abuelo se empecinaba en levantarse antes del amanecer",
+    "blanked": "Mi abuelo ____ en levantarse antes del amanecer",
+    "subject": "él",
+    "english": "My grandfather used to insist on getting up before dawn."
+  },
+  {
+    "full": "Nos empecinábamos en jugar aunque lloviera",
+    "blanked": "____ en jugar aunque lloviera",
+    "subject": "nosotros",
+    "english": "We used to insist on playing even when it rained."
+  },
+  {
+    "full": "Ustedes se empecinaban en comprar en esa tienda",
+    "blanked": "Ustedes ____ en comprar en esa tienda",
+    "subject": "Uds.",
+    "english": "You all used to insist on shopping at that store."
+  }
+]

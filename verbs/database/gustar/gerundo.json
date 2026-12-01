@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me está gustando mucho esta canción",
+    "blanked": "Me está ____ mucho esta canción",
+    "subject": "ella",
+    "english": "I'm really liking this song."
+  },
+  {
+    "full": "¿Te está gustando la comida?",
+    "blanked": "¿Te está ____ la comida?",
+    "subject": "ella",
+    "english": "Are you liking the food?"
+  },
+  {
+    "full": "Nos está gustando vivir en Guadalajara",
+    "blanked": "Nos está ____ vivir en Guadalajara",
+    "subject": "nosotros",
+    "english": "We're enjoying living in Guadalajara."
+  },
+  {
+    "full": "A mi hermano le está gustando su nueva escuela",
+    "blanked": "A mi hermano le está ____ su nueva escuela",
+    "subject": "ella",
+    "english": "My brother is liking his new school."
+  },
+  {
+    "full": "A ustedes les está gustando el concierto",
+    "blanked": "A ustedes les está ____ el concierto",
+    "subject": "él",
+    "english": "You all are enjoying the concert."
+  }
+]

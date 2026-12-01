@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De adolescente, me abstenía de comer carne los viernes",
+    "blanked": "De adolescente, ____ de comer carne los viernes",
+    "subject": "yo",
+    "english": "As a teenager, I used to abstain from eating meat on Fridays."
+  },
+  {
+    "full": "Antes te abstenías de tomar refresco",
+    "blanked": "Antes ____ de tomar refresco",
+    "subject": "tú",
+    "english": "You used to refrain from drinking soda."
+  },
+  {
+    "full": "Mi abuelo se abstenía de hablar de política en la mesa",
+    "blanked": "Mi abuelo ____ de hablar de política en la mesa",
+    "subject": "él",
+    "english": "My grandfather used to refrain from talking about politics at the table."
+  },
+  {
+    "full": "Nos absteníamos de comprar comida preparada para ahorrar",
+    "blanked": "____ de comprar comida preparada para ahorrar",
+    "subject": "nosotros",
+    "english": "We used to refrain from buying prepared food to save money."
+  },
+  {
+    "full": "Mis compañeros se abstenían de hacer preguntas durante la charla",
+    "blanked": "Mis compañeros ____ de hacer preguntas durante la charla",
+    "subject": "ellos",
+    "english": "My classmates used to refrain from asking questions during the talk."
+  }
+]

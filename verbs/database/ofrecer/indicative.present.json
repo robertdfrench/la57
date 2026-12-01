@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ofrezco clases de inglés los sábados.",
+    "blanked": "____ clases de inglés los sábados.",
+    "subject": "yo",
+    "english": "I offer English classes on Saturdays."
+  },
+  {
+    "full": "¿Ofreces café o té en tu oficina?",
+    "blanked": "¿____ café o té en tu oficina?",
+    "subject": "tú",
+    "english": "Do you offer coffee or tea at your office?"
+  },
+  {
+    "full": "El restaurante ofrece comida vegetariana todos los días.",
+    "blanked": "El restaurante ____ comida vegetariana todos los días.",
+    "subject": "él",
+    "english": "The restaurant offers vegetarian food every day."
+  },
+  {
+    "full": "Ofrecemos transporte gratuito desde el metro.",
+    "blanked": "____ transporte gratuito desde el metro.",
+    "subject": "nosotros",
+    "english": "We offer free transportation from the metro station."
+  },
+  {
+    "full": "¿Ustedes ofrecen garantía en sus productos?",
+    "blanked": "¿Ustedes ____ garantía en sus productos?",
+    "subject": "Uds.",
+    "english": "Do you all offer a warranty on your products?"
+  }
+]

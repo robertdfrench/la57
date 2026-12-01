@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo alcanzo el autobús de las ocho casi siempre.",
+    "subject": "yo",
+    "english": "I usually catch the eight o’clock bus.",
+    "blanked": "Yo ____ el autobús de las ocho casi siempre."
+  },
+  {
+    "full": "¿Tú alcanzas a ver el letrero desde aquí?",
+    "subject": "tú",
+    "english": "Can you see the sign from here?",
+    "blanked": "¿Tú ____ a ver el letrero desde aquí?"
+  },
+  {
+    "full": "Ella alcanza la repisa sin usar un banco.",
+    "subject": "ella",
+    "english": "She can reach the shelf without using a stool.",
+    "blanked": "Ella ____ la repisa sin usar un banco."
+  },
+  {
+    "full": "Nosotros alcanzamos a llegar antes de que cierre la taquilla.",
+    "subject": "nosotros",
+    "english": "We manage to get there before the ticket window closes.",
+    "blanked": "Nosotros ____ a llegar antes de que cierre la taquilla."
+  },
+  {
+    "full": "Uds. alcanzan a escuchar la música desde la calle.",
+    "subject": "Uds.",
+    "english": "You all can hear the music from the street.",
+    "blanked": "Uds. ____ a escuchar la música desde la calle."
+  }
+]

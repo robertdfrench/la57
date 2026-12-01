@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me debería más paciencia cuando algo no sale bien",
+    "blanked": "Yo ____ más paciencia cuando algo no sale bien",
+    "subject": "yo",
+    "english": "I should owe myself more patience when something doesn't go well."
+  },
+  {
+    "full": "Te deberías una tarde libre después de cerrar el negocio",
+    "blanked": "____ una tarde libre después de cerrar el negocio",
+    "subject": "tú",
+    "english": "You would owe yourself an afternoon off after closing the business."
+  },
+  {
+    "full": "Mi amigo se debería una oportunidad de empezar de nuevo",
+    "blanked": "Mi amigo ____ una oportunidad de empezar de nuevo",
+    "subject": "él",
+    "english": "My friend would owe himself a chance to start over."
+  },
+  {
+    "full": "Nos deberíamos más consideración en esta discusión",
+    "blanked": "____ más consideración en esta discusión",
+    "subject": "nosotros",
+    "english": "We would owe ourselves more consideration in this discussion."
+  },
+  {
+    "full": "Mis colegas se deberían una explicación por el retraso",
+    "blanked": "Mis colegas ____ una explicación por el retraso",
+    "subject": "ellos",
+    "english": "My colleagues would owe themselves an explanation for the delay."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me echaría en la cama un rato si no tuviera tanto trabajo",
+    "blanked": "Yo ____ en la cama un rato si no tuviera tanto trabajo",
+    "subject": "yo",
+    "english": "I'd lie down in bed for a while if I didn't have so much work."
+  },
+  {
+    "full": "¿Te echarías una siesta antes de la fiesta?",
+    "blanked": "¿____ una siesta antes de la fiesta?",
+    "subject": "tú",
+    "english": "Would you take a nap before the party?"
+  },
+  {
+    "full": "Mi papá se echaría un clavado en la alberca, pero está fría",
+    "blanked": "Mi papá ____ un clavado en la alberca, pero está fría",
+    "subject": "él",
+    "english": "My dad would dive into the pool, but it's cold."
+  },
+  {
+    "full": "Nos echaríamos a caminar por el centro si no estuviera lloviendo",
+    "blanked": "____ a caminar por el centro si no estuviera lloviendo",
+    "subject": "nosotros",
+    "english": "We'd start walking around downtown if it weren't raining."
+  },
+  {
+    "full": "Ustedes se echarían para atrás si supieran cuánto cuesta",
+    "blanked": "Ustedes ____ para atrás si supieran cuánto cuesta",
+    "subject": "Uds.",
+    "english": "You all would back out if you knew how much it costs."
+  }
+]

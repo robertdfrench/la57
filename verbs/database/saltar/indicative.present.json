@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Siempre salto la cuerda antes de entrenar.",
+    "english": "I always jump rope before training.",
+    "blanked": "Siempre ____ la cuerda antes de entrenar.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Por qué saltas de ese lado de la alberca?",
+    "english": "Why do you jump into the pool from that side?",
+    "blanked": "¿Por qué ____ de ese lado de la alberca?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi gato salta al sillón en cuanto me siento.",
+    "english": "My cat jumps onto the armchair as soon as I sit down.",
+    "blanked": "Mi gato ____ al sillón en cuanto me siento.",
+    "subject": "él"
+  },
+  {
+    "full": "En el calentamiento saltamos con los pies juntos.",
+    "english": "In the warm-up we jump with our feet together.",
+    "blanked": "En el calentamiento ____ con los pies juntos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes saltan la cuerda durante el recreo?",
+    "english": "Do you all jump rope at recess?",
+    "blanked": "¿Ustedes ____ la cuerda durante el recreo?",
+    "subject": "Uds."
+  }
+]

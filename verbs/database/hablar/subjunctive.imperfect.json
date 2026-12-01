@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que hablara con mi tía",
+    "blanked": "Mi mamá quería que ____ con mi tía",
+    "subject": "yo",
+    "english": "My mom wanted me to talk with my aunt."
+  },
+  {
+    "full": "Si hablaras con él, entenderías lo que pasó",
+    "blanked": "Si ____ con él, entenderías lo que pasó",
+    "subject": "tú",
+    "english": "If you talked to him, you'd understand what happened."
+  },
+  {
+    "full": "La maestra pidió que habláramos en español durante la actividad",
+    "blanked": "La maestra pidió que ____ en español durante la actividad",
+    "subject": "nosotros",
+    "english": "The teacher asked us to speak Spanish during the activity."
+  },
+  {
+    "full": "Mi papá quería que ella hablara con la directora",
+    "blanked": "Mi papá quería que ella ____ con la directora",
+    "subject": "ella",
+    "english": "My dad wanted her to talk with the principal."
+  },
+  {
+    "full": "Les pedí que hablaran con el encargado antes de irse",
+    "blanked": "Les pedí que ____ con el encargado antes de irse",
+    "subject": "Uds.",
+    "english": "I asked you all to talk with the person in charge before leaving."
+  }
+]

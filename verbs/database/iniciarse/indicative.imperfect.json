@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me iniciaba en cada deporte con mucho entusiasmo",
+    "blanked": "De niña, ____ en cada deporte con mucho entusiasmo",
+    "subject": "yo",
+    "english": "As a girl, I used to get started in every sport with a lot of enthusiasm."
+  },
+  {
+    "full": "Antes te iniciabas en la lectura con cuentos cortos",
+    "blanked": "Antes ____ en la lectura con cuentos cortos",
+    "subject": "tú",
+    "english": "You used to get started reading with short stories."
+  },
+  {
+    "full": "Mi papá se iniciaba en el trabajo muy temprano",
+    "blanked": "Mi papá ____ en el trabajo muy temprano",
+    "subject": "él",
+    "english": "My dad used to start work very early."
+  },
+  {
+    "full": "Nos iniciábamos en la clase repasando lo de ayer",
+    "blanked": "____ en la clase repasando lo de ayer",
+    "subject": "nosotros",
+    "english": "We used to get started in class by reviewing what we covered yesterday."
+  },
+  {
+    "full": "Mis primas se iniciaban en la costura con proyectos pequeños",
+    "blanked": "Mis primas ____ en la costura con proyectos pequeños",
+    "subject": "ellas",
+    "english": "My cousins used to get started sewing with small projects."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me guste mi nuevo corte de pelo.",
+    "blanked": "Espero que ____ mi nuevo corte de pelo.",
+    "subject": "yo",
+    "english": "I hope I like my new haircut."
+  },
+  {
+    "full": "Ojalá que te gustes más después de descansar.",
+    "blanked": "Ojalá que ____ más después de descansar.",
+    "subject": "tú",
+    "english": "I hope you like yourself more after getting some rest."
+  },
+  {
+    "full": "Mi mamá quiere que se guste tal como es.",
+    "blanked": "Mi mamá quiere que ____ tal como es.",
+    "subject": "él",
+    "english": "My mom wants him to like himself just as he is."
+  },
+  {
+    "full": "Es importante que nos gustemos como somos.",
+    "blanked": "Es importante que ____ como somos.",
+    "subject": "nosotros",
+    "english": "It's important that we like ourselves as we are."
+  },
+  {
+    "full": "Espero que se gusten con sus nuevos lentes.",
+    "blanked": "Espero que ____ con sus nuevos lentes.",
+    "subject": "Uds.",
+    "english": "I hope you all like yourselves in your new glasses."
+  }
+]

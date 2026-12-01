@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que añadas un poco de sal al guisado.",
+    "blanked": "Espero que ____ un poco de sal al guisado.",
+    "subject": "tú",
+    "english": "I hope you add a little salt to the stew."
+  },
+  {
+    "full": "Es importante que añadamos la dirección completa al paquete.",
+    "blanked": "Es importante que ____ la dirección completa al paquete.",
+    "subject": "nosotros",
+    "english": "It's important that we add the full address to the package."
+  },
+  {
+    "full": "Mi mamá quiere que añada más verduras a mi plato.",
+    "blanked": "Mi mamá quiere que ____ más verduras a mi plato.",
+    "subject": "yo",
+    "english": "My mom wants me to add more vegetables to my plate."
+  },
+  {
+    "full": "El doctor recomienda que él añada más fibra a su dieta.",
+    "blanked": "El doctor recomienda que él ____ más fibra a su dieta.",
+    "subject": "él",
+    "english": "The doctor recommends that he add more fiber to his diet."
+  },
+  {
+    "full": "Les pedimos que añadan sus datos antes de enviar el formulario.",
+    "blanked": "Les pedimos que ____ sus datos antes de enviar el formulario.",
+    "subject": "Uds.",
+    "english": "We asked you all to add your information before submitting the form."
+  }
+]

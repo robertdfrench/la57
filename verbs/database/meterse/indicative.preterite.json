@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me metí al mar con mis primos",
+    "blanked": "Ayer ____ al mar con mis primos",
+    "subject": "yo",
+    "english": "I got into the ocean with my cousins yesterday."
+  },
+  {
+    "full": "Te metiste en un problema por contestarle así",
+    "blanked": "____ en un problema por contestarle así",
+    "subject": "tú",
+    "english": "You got yourself into trouble by answering him that way."
+  },
+  {
+    "full": "Mi hermana se metió a la cocina para ayudar",
+    "blanked": "Mi hermana ____ a la cocina para ayudar",
+    "subject": "ella",
+    "english": "My sister went into the kitchen to help."
+  },
+  {
+    "full": "Nos metimos al museo antes de que empezara a llover",
+    "blanked": "____ al museo antes de que empezara a llover",
+    "subject": "nosotros",
+    "english": "We went into the museum before it started raining."
+  },
+  {
+    "full": "Los niños se metieron a la fuente en la plaza",
+    "blanked": "Los niños ____ a la fuente en la plaza",
+    "subject": "ellos",
+    "english": "The kids got into the fountain in the plaza."
+  }
+]

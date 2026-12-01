@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me querellé contra mi expareja por las amenazas que recibí.",
+    "blanked": "____ contra mi expareja por las amenazas que recibí.",
+    "subject": "yo",
+    "english": "I filed a complaint against my ex-partner over the threats I received."
+  },
+  {
+    "full": "¿Te querellaste contra la empresa después de que te despidieron?",
+    "blanked": "¿____ contra la empresa después de que te despidieron?",
+    "subject": "tú",
+    "english": "Did you sue the company after they fired you?"
+  },
+  {
+    "full": "El músico se querelló contra el productor por incumplimiento de contrato.",
+    "blanked": "El músico ____ contra el productor por incumplimiento de contrato.",
+    "subject": "él",
+    "english": "The musician filed a complaint against the producer for breach of contract."
+  },
+  {
+    "full": "Nos querellamos contra el hospital por negligencia.",
+    "blanked": "____ contra el hospital por negligencia.",
+    "subject": "nosotros",
+    "english": "We filed a complaint against the hospital for negligence."
+  },
+  {
+    "full": "Ustedes se querellaron contra el funcionario por abuso de autoridad.",
+    "blanked": "Ustedes ____ contra el funcionario por abuso de autoridad.",
+    "subject": "Uds.",
+    "english": "You all filed a complaint against the official for abuse of authority."
+  }
+]

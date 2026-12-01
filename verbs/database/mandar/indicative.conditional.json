@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mandaría el archivo ahorita, pero no tengo señal",
+    "blanked": "____ el archivo ahorita, pero no tengo señal",
+    "subject": "yo",
+    "english": "I'd send the file right now, but I don't have a signal."
+  },
+  {
+    "full": "¿Me mandarías la receta cuando tengas tiempo?",
+    "blanked": "¿Me ____ la receta cuando tengas tiempo?",
+    "subject": "tú",
+    "english": "Would you send me the recipe when you have time?"
+  },
+  {
+    "full": "Mi jefe mandaría a alguien a recoger los documentos",
+    "blanked": "Mi jefe ____ a alguien a recoger los documentos",
+    "subject": "él",
+    "english": "My boss would send someone to pick up the documents."
+  },
+  {
+    "full": "Mandaríamos una camioneta por ustedes si hiciera falta",
+    "blanked": "____ una camioneta por ustedes si hiciera falta",
+    "subject": "nosotros",
+    "english": "We'd send a van for you all if needed."
+  },
+  {
+    "full": "Los vecinos mandarían una carta al administrador si no arreglara la fuga",
+    "blanked": "Los vecinos ____ una carta al administrador si no arreglara la fuga",
+    "subject": "ellos",
+    "english": "The neighbors would send a letter to the property manager if he didn't fix the leak."
+  }
+]

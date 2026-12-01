@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me empeciné en arreglar la computadora sin ayuda",
+    "blanked": "____ en arreglar la computadora sin ayuda",
+    "subject": "yo",
+    "english": "I dug my heels in about fixing the computer without help."
+  },
+  {
+    "full": "Te empecinaste en manejar aunque estabas cansado",
+    "blanked": "____ en manejar aunque estabas cansado",
+    "subject": "tú",
+    "english": "You insisted on driving even though you were tired."
+  },
+  {
+    "full": "Se empecinó en no cambiar de opinión",
+    "blanked": "____ en no cambiar de opinión",
+    "subject": "ella",
+    "english": "She dug her heels in and refused to change her mind."
+  },
+  {
+    "full": "Nos empecinamos en buscar el perro hasta encontrarlo",
+    "blanked": "____ en buscar el perro hasta encontrarlo",
+    "subject": "nosotros",
+    "english": "We stubbornly kept looking for the dog until we found it."
+  },
+  {
+    "full": "¿Ustedes se empecinaron en quedarse hasta el final?",
+    "blanked": "¿Ustedes ____ en quedarse hasta el final?",
+    "subject": "Uds.",
+    "english": "Did you all insist on staying until the end?"
+  }
+]

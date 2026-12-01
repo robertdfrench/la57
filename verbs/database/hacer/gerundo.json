@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy haciendo la tarea en la mesa",
+    "blanked": "Estoy ____ la tarea en la mesa",
+    "subject": "yo",
+    "english": "I'm doing my homework at the table."
+  },
+  {
+    "full": "Mi hermano está haciendo salsa para los tacos",
+    "blanked": "Mi hermano está ____ salsa para los tacos",
+    "subject": "él",
+    "english": "My brother is making salsa for the tacos."
+  },
+  {
+    "full": "Estamos haciendo una carne asada este sábado",
+    "blanked": "Estamos ____ una carne asada este sábado",
+    "subject": "nosotros",
+    "english": "We're having a barbecue this Saturday."
+  },
+  {
+    "full": "¿Estás haciendo fila para comprar boletos?",
+    "blanked": "¿Estás ____ fila para comprar boletos?",
+    "subject": "tú",
+    "english": "Are you waiting in line to buy tickets?"
+  },
+  {
+    "full": "Ustedes siguen haciendo mucho ruido en el pasillo",
+    "blanked": "Ustedes siguen ____ mucho ruido en el pasillo",
+    "subject": "Uds.",
+    "english": "You all are still making a lot of noise in the hallway."
+  }
+]

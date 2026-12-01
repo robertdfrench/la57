@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Hoy ando con prisa porque ya se me hizo tarde.",
+    "english": "I'm in a hurry today because I'm already late.",
+    "blanked": "Hoy ____ con prisa porque ya se me hizo tarde.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Todavía andas buscando depa?",
+    "english": "Are you still looking for an apartment?",
+    "blanked": "¿Todavía ____ buscando depa?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá anda en bici todos los domingos.",
+    "english": "My dad rides a bike every Sunday.",
+    "blanked": "Mi papá ____ en bici todos los domingos.",
+    "subject": "él"
+  },
+  {
+    "full": "Nosotros andamos juntando dinero para el viaje.",
+    "english": "We're saving up for the trip.",
+    "blanked": "Nosotros ____ juntando dinero para el viaje.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes andan por el mercado? Se me olvidó comprar limones.",
+    "english": "Are you all near the market? I forgot to buy limes.",
+    "blanked": "¿Ustedes ____ por el mercado? Se me olvidó comprar limones.",
+    "subject": "Uds."
+  }
+]

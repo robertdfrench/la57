@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desentenderé de ese trámite si no me dan una respuesta clara",
+    "blanked": "____ de ese trámite si no me dan una respuesta clara",
+    "subject": "yo",
+    "english": "I'll walk away from that process if they don't give me a clear answer."
+  },
+  {
+    "full": "Tú te desentenderás del proyecto cuando encuentres otro trabajo",
+    "blanked": "Tú ____ del proyecto cuando encuentres otro trabajo",
+    "subject": "tú",
+    "english": "You'll disengage from the project when you find another job."
+  },
+  {
+    "full": "La empresa se desentenderá de los daños causados por el retraso",
+    "blanked": "La empresa ____ de los daños causados por el retraso",
+    "subject": "ella",
+    "english": "The company will disclaim responsibility for the damage caused by the delay."
+  },
+  {
+    "full": "Nosotros nos desentenderemos de la organización si nadie coopera",
+    "blanked": "Nosotros ____ de la organización si nadie coopera",
+    "subject": "nosotros",
+    "english": "We'll back away from organizing it if nobody cooperates."
+  },
+  {
+    "full": "Los directivos se desentenderán de las quejas si no hacemos presión",
+    "blanked": "Los directivos ____ de las quejas si no hacemos presión",
+    "subject": "ellos",
+    "english": "The executives will ignore the complaints if we don't put pressure on them."
+  }
+]

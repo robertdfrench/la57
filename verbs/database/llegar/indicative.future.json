@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana llegaré temprano para ayudarte",
+    "blanked": "Mañana ____ temprano para ayudarte",
+    "subject": "yo",
+    "english": "I'll arrive early tomorrow to help you."
+  },
+  {
+    "full": "¿Llegarás antes de que cierre el banco?",
+    "blanked": "¿____ antes de que cierre el banco?",
+    "subject": "tú",
+    "english": "Will you get there before the bank closes?"
+  },
+  {
+    "full": "El paquete llegará entre martes y miércoles",
+    "blanked": "El paquete ____ entre martes y miércoles",
+    "subject": "él",
+    "english": "The package will arrive between Tuesday and Wednesday."
+  },
+  {
+    "full": "Llegaremos a Querétaro por la tarde",
+    "blanked": "____ a Querétaro por la tarde",
+    "subject": "nosotros",
+    "english": "We'll get to Querétaro in the afternoon."
+  },
+  {
+    "full": "Ustedes llegarán al hotel en unos veinte minutos",
+    "blanked": "Ustedes ____ al hotel en unos veinte minutos",
+    "subject": "Uds.",
+    "english": "You'll all get to the hotel in about twenty minutes."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me dignaba a ayudar en la tienda familiar",
+    "blanked": "De joven, ____ a ayudar en la tienda familiar",
+    "subject": "yo",
+    "english": "When I was young, I would deign to help at the family store."
+  },
+  {
+    "full": "Antes te dignabas a platicar con nosotros",
+    "blanked": "Antes ____ a platicar con nosotros",
+    "subject": "tú",
+    "english": "You used to deign to chat with us."
+  },
+  {
+    "full": "El patrón rara vez se dignaba a explicar sus decisiones",
+    "blanked": "El patrón rara vez ____ a explicar sus decisiones",
+    "subject": "él",
+    "english": "The boss rarely deigned to explain his decisions."
+  },
+  {
+    "full": "Nos dignábamos a asistir a esas reuniones cada mes",
+    "blanked": "____ a asistir a esas reuniones cada mes",
+    "subject": "nosotros",
+    "english": "We used to deign to attend those meetings every month."
+  },
+  {
+    "full": "Los vecinos se dignaban a escuchar las quejas",
+    "blanked": "Los vecinos ____ a escuchar las quejas",
+    "subject": "ellos",
+    "english": "The neighbors would deign to hear the complaints."
+  }
+]

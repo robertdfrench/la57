@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo terminaría el informe hoy.",
+    "subject": "yo",
+    "english": "I would finish the report today.",
+    "blanked": "Yo ____ el informe hoy."
+  },
+  {
+    "full": "Tú terminarías la tarea antes de cenar.",
+    "subject": "tú",
+    "english": "You would finish the assignment before dinner.",
+    "blanked": "Tú ____ la tarea antes de cenar."
+  },
+  {
+    "full": "Él terminaría el trabajo si tuviera más tiempo.",
+    "subject": "él",
+    "english": "He would finish the work if he had more time.",
+    "blanked": "Él ____ el trabajo si tuviera más tiempo."
+  },
+  {
+    "full": "Nosotros terminaríamos la limpieza esta tarde.",
+    "subject": "nosotros",
+    "english": "We would finish the cleaning this afternoon.",
+    "blanked": "Nosotros ____ la limpieza esta tarde."
+  },
+  {
+    "full": "Uds. terminarían la reunión a las cinco.",
+    "subject": "Uds.",
+    "english": "You all would end the meeting at five.",
+    "blanked": "Uds. ____ la reunión a las cinco."
+  }
+]

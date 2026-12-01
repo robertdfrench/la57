@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ufanaré de este logro cuando termine el proyecto",
+    "blanked": "____ de este logro cuando termine el proyecto",
+    "subject": "yo",
+    "english": "I'll be proud of this achievement when I finish the project."
+  },
+  {
+    "full": "Te ufanarás de tu esfuerzo al ver el resultado",
+    "blanked": "____ de tu esfuerzo al ver el resultado",
+    "subject": "tú",
+    "english": "You'll take pride in your hard work when you see the result."
+  },
+  {
+    "full": "La directora se ufanará de los avances de la escuela",
+    "blanked": "La directora ____ de los avances de la escuela",
+    "subject": "ella",
+    "english": "The principal will boast about the school's progress."
+  },
+  {
+    "full": "Nos ufanaremos de representar a nuestro pueblo",
+    "blanked": "____ de representar a nuestro pueblo",
+    "subject": "nosotros",
+    "english": "We'll take pride in representing our town."
+  },
+  {
+    "full": "Los vecinos se ufanarán de su nuevo parque",
+    "blanked": "Los vecinos ____ de su nuevo parque",
+    "subject": "ellos",
+    "english": "The neighbors will be proud of their new park."
+  }
+]

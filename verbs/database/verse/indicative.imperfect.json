@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me veía en el espejo y hacía muecas",
+    "blanked": "De niño, ____ en el espejo y hacía muecas",
+    "subject": "yo",
+    "english": "As a kid, I used to look at myself in the mirror and make faces."
+  },
+  {
+    "full": "Antes te veías con tus primos todos los domingos",
+    "blanked": "Antes ____ con tus primos todos los domingos",
+    "subject": "tú",
+    "english": "You used to meet up with your cousins every Sunday."
+  },
+  {
+    "full": "Mi abuelo se veía muy elegante con su sombrero",
+    "blanked": "Mi abuelo ____ muy elegante con su sombrero",
+    "subject": "él",
+    "english": "My grandfather looked very elegant in his hat."
+  },
+  {
+    "full": "Nos veíamos en la biblioteca para estudiar",
+    "blanked": "____ en la biblioteca para estudiar",
+    "subject": "nosotros",
+    "english": "We used to meet at the library to study."
+  },
+  {
+    "full": "Mis tías se veían cada semana para platicar",
+    "blanked": "Mis tías ____ cada semana para platicar",
+    "subject": "ellas",
+    "english": "My aunts used to get together every week to chat."
+  }
+]

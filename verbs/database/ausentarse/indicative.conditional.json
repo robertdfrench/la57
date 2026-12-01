@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ausentaría del trabajo si tuviera que cuidar a mi mamá",
+    "blanked": "____ del trabajo si tuviera que cuidar a mi mamá",
+    "subject": "yo",
+    "english": "I'd miss work if I had to take care of my mom."
+  },
+  {
+    "full": "¿Te ausentarías de la reunión para acompañarme?",
+    "blanked": "¿____ de la reunión para acompañarme?",
+    "subject": "tú",
+    "english": "Would you leave the meeting to come with me?"
+  },
+  {
+    "full": "Mi jefe se ausentaría de la oficina si se sintiera mal",
+    "blanked": "Mi jefe ____ de la oficina si se sintiera mal",
+    "subject": "él",
+    "english": "My boss would be away from the office if he felt sick."
+  },
+  {
+    "full": "Nos ausentaríamos del evento si se hiciera muy tarde",
+    "blanked": "____ del evento si se hiciera muy tarde",
+    "subject": "nosotros",
+    "english": "We'd leave the event if it got too late."
+  },
+  {
+    "full": "Ustedes se ausentarían del curso si les dieran permiso",
+    "blanked": "Ustedes ____ del curso si les dieran permiso",
+    "subject": "Uds.",
+    "english": "You all would miss the course if you were given permission."
+  }
+]

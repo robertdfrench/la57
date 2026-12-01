@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que hables con tu mamá hoy",
+    "blanked": "Espero que ____ con tu mamá hoy",
+    "subject": "tú",
+    "english": "I hope you talk to your mom today."
+  },
+  {
+    "full": "Es importante que hablemos con la maestra antes de salir",
+    "blanked": "Es importante que ____ con la maestra antes de salir",
+    "subject": "nosotros",
+    "english": "It's important that we talk with the teacher before leaving."
+  },
+  {
+    "full": "Mi jefe quiere que hable con el cliente esta tarde",
+    "blanked": "Mi jefe quiere que ____ con el cliente esta tarde",
+    "subject": "yo",
+    "english": "My boss wants me to talk with the client this afternoon."
+  },
+  {
+    "full": "La doctora recomienda que él hable con un especialista",
+    "blanked": "La doctora recomienda que él ____ con un especialista",
+    "subject": "él",
+    "english": "The doctor recommends that he talk with a specialist."
+  },
+  {
+    "full": "Les pedimos que hablen más despacio",
+    "blanked": "Les pedimos que ____ más despacio",
+    "subject": "Uds.",
+    "english": "We asked you all to speak more slowly."
+  }
+]

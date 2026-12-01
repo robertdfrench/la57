@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo fijaría la cita para el viernes si hubiera espacio.",
+    "blanked": "Yo ____ la cita para el viernes si hubiera espacio.",
+    "subject": "yo",
+    "english": "I'd set the appointment for Friday if there were an opening."
+  },
+  {
+    "full": "Fijarías mejor el cuadro con un taquete.",
+    "blanked": "____ mejor el cuadro con un taquete.",
+    "subject": "tú",
+    "english": "You'd hang the picture more securely with a wall anchor."
+  },
+  {
+    "full": "La directora fijaría otra fecha si todos estuvieran de acuerdo.",
+    "blanked": "La directora ____ otra fecha si todos estuvieran de acuerdo.",
+    "subject": "ella",
+    "english": "The principal would set another date if everyone agreed."
+  },
+  {
+    "full": "Fijaríamos el precio después de hablar con los proveedores.",
+    "blanked": "____ el precio después de hablar con los proveedores.",
+    "subject": "nosotros",
+    "english": "We'd set the price after talking with the suppliers."
+  },
+  {
+    "full": "Los médicos fijarían la operación para la próxima semana si hubiera quirófano disponible.",
+    "blanked": "Los médicos ____ la operación para la próxima semana si hubiera quirófano disponible.",
+    "subject": "ellos",
+    "english": "The doctors would schedule the operation for next week if an operating room were available."
+  }
+]

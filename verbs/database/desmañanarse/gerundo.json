@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy desmañanándome toda la semana para alcanzar el camión",
+    "blanked": "Estoy ____ toda la semana para alcanzar el camión",
+    "subject": "yo",
+    "english": "I've been getting up early all week to catch the bus."
+  },
+  {
+    "full": "¿Estás desmañanándote para ir al mercado con tu mamá?",
+    "blanked": "¿Estás ____ para ir al mercado con tu mamá?",
+    "subject": "tú",
+    "english": "Are you getting up early to go to the market with your mom?"
+  },
+  {
+    "full": "Mi hermano sigue desmañanándose para entrenar antes del trabajo",
+    "blanked": "Mi hermano sigue ____ para entrenar antes del trabajo",
+    "subject": "él",
+    "english": "My brother keeps getting up early to train before work."
+  },
+  {
+    "full": "Estamos desmañanándonos para llegar temprano a la obra",
+    "blanked": "Estamos ____ para llegar temprano a la obra",
+    "subject": "nosotros",
+    "english": "We're getting up early to arrive at the job site on time."
+  },
+  {
+    "full": "Ustedes llevan varios días desmañanándose por la mudanza",
+    "blanked": "Ustedes llevan varios días ____ por la mudanza",
+    "subject": "Uds.",
+    "english": "You all have been getting up early for several days because of the move."
+  }
+]

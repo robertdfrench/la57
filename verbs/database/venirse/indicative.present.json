@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me vengo en cuanto acaba la reunión",
+    "blanked": "Yo ____ en cuanto acaba la reunión",
+    "subject": "yo",
+    "english": "I leave as soon as the meeting ends."
+  },
+  {
+    "full": "¿Te vienes con nosotros al mercado?",
+    "blanked": "¿____ con nosotros al mercado?",
+    "subject": "tú",
+    "english": "Are you coming with us to the market?"
+  },
+  {
+    "full": "Mi hermana se viene a vivir a Guadalajara este mes",
+    "blanked": "Mi hermana ____ a vivir a Guadalajara este mes",
+    "subject": "ella",
+    "english": "My sister is moving to Guadalajara this month."
+  },
+  {
+    "full": "Nos venimos juntos después del trabajo",
+    "blanked": "____ juntos después del trabajo",
+    "subject": "nosotros",
+    "english": "We head out together after work."
+  },
+  {
+    "full": "¿Ustedes se vienen en la camioneta o en el coche?",
+    "blanked": "¿Ustedes ____ en la camioneta o en el coche?",
+    "subject": "Uds.",
+    "english": "Are you all coming in the pickup or the car?"
+  }
+]

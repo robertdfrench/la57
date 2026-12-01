@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te esfuerces para mejorar tu inglés",
+    "blanked": "Espero que ____ para mejorar tu inglés",
+    "subject": "tú",
+    "english": "I hope you work hard to improve your English."
+  },
+  {
+    "full": "Es importante que nos esforcemos para cuidar el agua",
+    "blanked": "Es importante que ____ para cuidar el agua",
+    "subject": "nosotros",
+    "english": "It's important that we make an effort to conserve water."
+  },
+  {
+    "full": "Mi mamá quiere que me esfuerce más en la escuela",
+    "blanked": "Mi mamá quiere que ____ más en la escuela",
+    "subject": "yo",
+    "english": "My mom wants me to work harder at school."
+  },
+  {
+    "full": "El entrenador espera que su equipo se esfuerce hasta el final",
+    "blanked": "El entrenador espera que su equipo ____ hasta el final",
+    "subject": "él",
+    "english": "The coach hopes his team will give it their all to the end."
+  },
+  {
+    "full": "Les pedimos que se esfuercen para llegar puntuales",
+    "blanked": "Les pedimos que ____ para llegar puntuales",
+    "subject": "Uds.",
+    "english": "We asked you all to make an effort to arrive on time."
+  }
+]

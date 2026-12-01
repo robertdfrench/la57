@@ -1,0 +1,73 @@
+{
+  "infinitive": "tomarse",
+  "english": [
+    "to have (a drink)",
+    "to take (medicine)",
+    "to take oneself / get (in a state)"
+  ],
+  "conjugations": {
+    "gerund": "tomando",
+    "participle": "tomado",
+    "indicative": {
+      "present": {
+        "yo": "me tomo",
+        "tú": "te tomas",
+        "él": "se toma",
+        "nosotros": "nos tomamos",
+        "Uds.": "se toman"
+      },
+      "preterite": {
+        "yo": "me tomé",
+        "tú": "te tomaste",
+        "él": "se tomó",
+        "nosotros": "nos tomamos",
+        "Uds.": "se tomaron"
+      },
+      "imperfect": {
+        "yo": "me tomaba",
+        "tú": "te tomabas",
+        "él": "se tomaba",
+        "nosotros": "nos tomábamos",
+        "Uds.": "se tomaban"
+      },
+      "future": {
+        "yo": "me tomaré",
+        "tú": "te tomarás",
+        "él": "se tomará",
+        "nosotros": "nos tomaremos",
+        "Uds.": "se tomarán"
+      },
+      "conditional": {
+        "yo": "me tomaría",
+        "tú": "te tomarías",
+        "él": "se tomaría",
+        "nosotros": "nos tomaríamos",
+        "Uds.": "se tomarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me tome",
+        "tú": "te tomes",
+        "él": "se tome",
+        "nosotros": "nos tomemos",
+        "Uds.": "se tomen"
+      },
+      "imperfect": {
+        "yo": "me tomara",
+        "tú": "te tomaras",
+        "él": "se tomara",
+        "nosotros": "nos tomáramos",
+        "Uds.": "se tomaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "tomándome",
+    "tú": "tomándote",
+    "él": "tomándose",
+    "nosotros": "tomándonos",
+    "Uds.": "tomándose"
+  }
+}

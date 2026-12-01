@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me miré en el espejo de la peluquería",
+    "blanked": "Ayer ____ en el espejo de la peluquería",
+    "subject": "yo",
+    "english": "I looked at myself in the salon mirror yesterday."
+  },
+  {
+    "full": "¿Te miraste en la cámara antes de tomar la foto?",
+    "blanked": "¿____ en la cámara antes de tomar la foto?",
+    "subject": "tú",
+    "english": "Did you look at yourself on camera before taking the picture?"
+  },
+  {
+    "full": "Mi hermana se miró en el aparador de una tienda",
+    "blanked": "Mi hermana ____ en el aparador de una tienda",
+    "subject": "ella",
+    "english": "My sister looked at herself in a store window."
+  },
+  {
+    "full": "Nos miramos en el espejo después de cortarnos el pelo",
+    "blanked": "____ en el espejo después de cortarnos el pelo",
+    "subject": "nosotros",
+    "english": "We looked at ourselves in the mirror after getting our hair cut."
+  },
+  {
+    "full": "Los muchachos se miraron en el espejo del vestidor",
+    "blanked": "Los muchachos ____ en el espejo del vestidor",
+    "subject": "ellos",
+    "english": "The guys looked at themselves in the dressing room mirror."
+  }
+]

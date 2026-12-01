@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me presentaba con cada vecino de la cuadra",
+    "blanked": "De niña, ____ con cada vecino de la cuadra",
+    "subject": "yo",
+    "english": "When I was a girl, I used to introduce myself to every neighbor on the block."
+  },
+  {
+    "full": "Antes te presentabas con todos los clientes en persona",
+    "blanked": "Antes ____ con todos los clientes en persona",
+    "subject": "tú",
+    "english": "You used to introduce yourself to all the clients in person."
+  },
+  {
+    "full": "Mi abuelo se presentaba temprano en la oficina",
+    "blanked": "Mi abuelo ____ temprano en la oficina",
+    "subject": "él",
+    "english": "My grandfather used to show up early at the office."
+  },
+  {
+    "full": "Nos presentábamos con los vecinos cada vez que nos mudábamos",
+    "blanked": "____ con los vecinos cada vez que nos mudábamos",
+    "subject": "nosotros",
+    "english": "We used to introduce ourselves to the neighbors every time we moved."
+  },
+  {
+    "full": "Los candidatos se presentaban con el comité antes de la entrevista",
+    "blanked": "Los candidatos ____ con el comité antes de la entrevista",
+    "subject": "ellos",
+    "english": "The candidates used to introduce themselves to the committee before the interview."
+  }
+]

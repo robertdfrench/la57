@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy empezando a preparar la cena",
+    "blanked": "Estoy ____ a preparar la cena",
+    "subject": "yo",
+    "english": "I'm starting to make dinner."
+  },
+  {
+    "full": "Mi hermana está empezando un curso de francés",
+    "blanked": "Mi hermana está ____ un curso de francés",
+    "subject": "ella",
+    "english": "My sister is starting a French course."
+  },
+  {
+    "full": "Estamos empezando la reunión, ¿ya vienes?",
+    "blanked": "Estamos ____ la reunión, ¿ya vienes?",
+    "subject": "nosotros",
+    "english": "We're starting the meeting; are you coming yet?"
+  },
+  {
+    "full": "¿Estás empezando a sentirte mejor?",
+    "blanked": "¿Estás ____ a sentirte mejor?",
+    "subject": "tú",
+    "english": "Are you starting to feel better?"
+  },
+  {
+    "full": "Ustedes siguen empezando tarde las clases",
+    "blanked": "Ustedes siguen ____ tarde las clases",
+    "subject": "Uds.",
+    "english": "You all keep starting classes late."
+  }
+]

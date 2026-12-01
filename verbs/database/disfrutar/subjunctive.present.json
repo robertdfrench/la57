@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quiere que disfrute mis vacaciones y deje el celular un rato.",
+    "english": "My mom wants me to enjoy my vacation and put my phone down for a while.",
+    "blanked": "Mi mamá quiere que ____ mis vacaciones y deje el celular un rato.",
+    "subject": "yo"
+  },
+  {
+    "full": "Espero que disfrutes tu primer día en la escuela.",
+    "english": "I hope you enjoy your first day at school.",
+    "blanked": "Espero que ____ tu primer día en la escuela.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi tía quiere que su hija disfrute la fiesta con sus amigas.",
+    "english": "My aunt wants her daughter to enjoy the party with her friends.",
+    "blanked": "Mi tía quiere que su hija ____ la fiesta con sus amigas.",
+    "subject": "ella"
+  },
+  {
+    "full": "Ojalá que disfrutemos el camino aunque haya tráfico.",
+    "english": "I hope we enjoy the drive even if there's traffic.",
+    "blanked": "Ojalá que ____ el camino aunque haya tráfico.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les guardé una mesa en la terraza para que ustedes disfruten la vista.",
+    "english": "I reserved a table on the patio so you all could enjoy the view.",
+    "blanked": "Les guardé una mesa en la terraza para que ustedes ____ la vista.",
+    "subject": "Uds."
+  }
+]

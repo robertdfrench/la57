@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer llegué tarde a la junta",
+    "blanked": "Ayer ____ tarde a la junta",
+    "subject": "yo",
+    "english": "I arrived late to the meeting yesterday."
+  },
+  {
+    "full": "¿Llegaste bien a Guadalajara?",
+    "blanked": "¿____ bien a Guadalajara?",
+    "subject": "tú",
+    "english": "Did you get to Guadalajara safely?"
+  },
+  {
+    "full": "Mi hermana llegó justo cuando empezó la lluvia",
+    "blanked": "Mi hermana ____ justo cuando empezó la lluvia",
+    "subject": "ella",
+    "english": "My sister arrived just as it started raining."
+  },
+  {
+    "full": "Llegamos al estadio en taxi",
+    "blanked": "____ al estadio en taxi",
+    "subject": "nosotros",
+    "english": "We got to the stadium by taxi."
+  },
+  {
+    "full": "Los invitados llegaron después de la cena",
+    "blanked": "Los invitados ____ después de la cena",
+    "subject": "ellos",
+    "english": "The guests arrived after dinner."
+  }
+]

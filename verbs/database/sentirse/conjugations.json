@@ -1,0 +1,72 @@
+{
+  "infinitive": "sentirse",
+  "english": [
+    "to feel (emotionally or physically)",
+    "to feel a certain way; to be/feel (in a state)"
+  ],
+  "conjugations": {
+    "gerund": "sintiendo",
+    "participle": "sentido",
+    "indicative": {
+      "present": {
+        "yo": "me siento",
+        "tú": "te sientes",
+        "él": "se siente",
+        "nosotros": "nos sentimos",
+        "Uds.": "se sienten"
+      },
+      "preterite": {
+        "yo": "me sentí",
+        "tú": "te sentiste",
+        "él": "se sintió",
+        "nosotros": "nos sentimos",
+        "Uds.": "se sintieron"
+      },
+      "imperfect": {
+        "yo": "me sentía",
+        "tú": "te sentías",
+        "él": "se sentía",
+        "nosotros": "nos sentíamos",
+        "Uds.": "se sentían"
+      },
+      "future": {
+        "yo": "me sentiré",
+        "tú": "te sentirás",
+        "él": "se sentirá",
+        "nosotros": "nos sentiremos",
+        "Uds.": "se sentirán"
+      },
+      "conditional": {
+        "yo": "me sentiría",
+        "tú": "te sentirías",
+        "él": "se sentiría",
+        "nosotros": "nos sentiríamos",
+        "Uds.": "se sentirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me sienta",
+        "tú": "te sientas",
+        "él": "se sienta",
+        "nosotros": "nos sintamos",
+        "Uds.": "se sientan"
+      },
+      "imperfect": {
+        "yo": "me sintiera",
+        "tú": "te sintieras",
+        "él": "se sintiera",
+        "nosotros": "nos sintiéramos",
+        "Uds.": "se sintieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "sintiéndome",
+    "tú": "sintiéndote",
+    "él": "sintiéndose",
+    "nosotros": "sintiéndonos",
+    "Uds.": "sintiéndose"
+  }
+}

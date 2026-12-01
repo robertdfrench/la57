@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me escribo los pendientes en la agenda",
+    "blanked": "____ los pendientes en la agenda",
+    "subject": "yo",
+    "english": "I write my to-do items in my planner."
+  },
+  {
+    "full": "¿Te escribes recordatorios para tus citas?",
+    "blanked": "¿____ recordatorios para tus citas?",
+    "subject": "tú",
+    "english": "Do you write yourself reminders for your appointments?"
+  },
+  {
+    "full": "Mi papá se escribe notas para acordarse de todo",
+    "blanked": "Mi papá ____ notas para acordarse de todo",
+    "subject": "él",
+    "english": "My dad writes himself notes so he remembers everything."
+  },
+  {
+    "full": "Nos escribimos por correo cada semana",
+    "blanked": "____ por correo cada semana",
+    "subject": "nosotros",
+    "english": "We write to each other by email every week."
+  },
+  {
+    "full": "¿Ustedes se escriben seguido desde que se cambiaron de ciudad?",
+    "blanked": "¿Ustedes ____ seguido desde que se cambiaron de ciudad?",
+    "subject": "Uds.",
+    "english": "Do you all write to each other often since you moved to different cities?"
+  }
+]

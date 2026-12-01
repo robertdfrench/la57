@@ -1,0 +1,64 @@
+{
+  "infinitive": "estar",
+  "english": [
+    "to be (location, condition, or state)",
+    "to be doing something (with a gerund)"
+  ],
+  "conjugations": {
+    "gerund": "estando",
+    "participle": "estado",
+    "indicative": {
+      "present": {
+        "yo": "estoy",
+        "tú": "estás",
+        "él": "está",
+        "nosotros": "estamos",
+        "Uds.": "están"
+      },
+      "preterite": {
+        "yo": "estuve",
+        "tú": "estuviste",
+        "él": "estuvo",
+        "nosotros": "estuvimos",
+        "Uds.": "estuvieron"
+      },
+      "imperfect": {
+        "yo": "estaba",
+        "tú": "estabas",
+        "él": "estaba",
+        "nosotros": "estábamos",
+        "Uds.": "estaban"
+      },
+      "future": {
+        "yo": "estaré",
+        "tú": "estarás",
+        "él": "estará",
+        "nosotros": "estaremos",
+        "Uds.": "estarán"
+      },
+      "conditional": {
+        "yo": "estaría",
+        "tú": "estarías",
+        "él": "estaría",
+        "nosotros": "estaríamos",
+        "Uds.": "estarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "esté",
+        "tú": "estés",
+        "él": "esté",
+        "nosotros": "estemos",
+        "Uds.": "estén"
+      },
+      "imperfect": {
+        "yo": "estuviera",
+        "tú": "estuvieras",
+        "él": "estuviera",
+        "nosotros": "estuviéramos",
+        "Uds.": "estuvieran"
+      }
+    }
+  }
+}

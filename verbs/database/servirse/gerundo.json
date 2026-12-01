@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy sirviéndome un café antes de salir",
+    "blanked": "Estoy ____ un café antes de salir",
+    "subject": "yo",
+    "english": "I'm pouring myself a coffee before heading out."
+  },
+  {
+    "full": "Estás sirviéndote demasiada salsa",
+    "blanked": "Estás ____ demasiada salsa",
+    "subject": "tú",
+    "english": "You're serving yourself too much salsa."
+  },
+  {
+    "full": "Mi papá está sirviéndose otro plato de pozole",
+    "blanked": "Mi papá está ____ otro plato de pozole",
+    "subject": "él",
+    "english": "My dad is serving himself another bowl of pozole."
+  },
+  {
+    "full": "Estamos sirviéndonos agua fresca para la comida",
+    "blanked": "Estamos ____ agua fresca para la comida",
+    "subject": "nosotros",
+    "english": "We're pouring ourselves agua fresca to go with lunch."
+  },
+  {
+    "full": "Ustedes están sirviéndose el mole en la cocina",
+    "blanked": "Ustedes están ____ el mole en la cocina",
+    "subject": "Uds.",
+    "english": "You all are serving yourselves the mole in the kitchen."
+  }
+]

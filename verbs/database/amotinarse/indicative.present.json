@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me amotino cuando abusan de mis compañeros",
+    "blanked": "Yo ____ cuando abusan de mis compañeros",
+    "subject": "yo",
+    "english": "I revolt when they abuse my coworkers."
+  },
+  {
+    "full": "¿Te amotinas si el capitán no escucha?",
+    "blanked": "¿____ si el capitán no escucha?",
+    "subject": "tú",
+    "english": "Do you mutiny if the captain doesn't listen?"
+  },
+  {
+    "full": "El grupo se amotina por la falta de agua",
+    "blanked": "El grupo ____ por la falta de agua",
+    "subject": "él",
+    "english": "The group revolts over the lack of water."
+  },
+  {
+    "full": "Nos amotinamos cuando cambian las reglas sin avisar",
+    "blanked": "____ cuando cambian las reglas sin avisar",
+    "subject": "nosotros",
+    "english": "We rebel when they change the rules without warning."
+  },
+  {
+    "full": "Los trabajadores se amotinan frente a la fábrica",
+    "blanked": "Los trabajadores ____ frente a la fábrica",
+    "subject": "ellos",
+    "english": "The workers riot outside the factory."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Tendría un perro si tuviera más espacio",
+    "blanked": "____ un perro si tuviera más espacio",
+    "subject": "yo",
+    "english": "I'd have a dog if I had more space."
+  },
+  {
+    "full": "¿Tendrías ganas de ir al cine después de cenar?",
+    "blanked": "¿____ ganas de ir al cine después de cenar?",
+    "subject": "tú",
+    "english": "Would you feel like going to the movies after dinner?"
+  },
+  {
+    "full": "Mi mamá tendría más tiempo libre si trabajara menos",
+    "blanked": "Mi mamá ____ más tiempo libre si trabajara menos",
+    "subject": "ella",
+    "english": "My mom would have more free time if she worked less."
+  },
+  {
+    "full": "Tendríamos que salir ya para alcanzar el último camión",
+    "blanked": "____ que salir ya para alcanzar el último camión",
+    "subject": "nosotros",
+    "english": "We'd have to leave now to catch the last bus."
+  },
+  {
+    "full": "Ustedes tendrían mejores resultados con más práctica",
+    "blanked": "Ustedes ____ mejores resultados con más práctica",
+    "subject": "Uds.",
+    "english": "You all would get better results with more practice."
+  }
+]

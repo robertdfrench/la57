@@ -1,0 +1,72 @@
+{
+  "infinitive": "escribirse",
+  "english": [
+    "to write to each other",
+    "to write to oneself"
+  ],
+  "conjugations": {
+    "gerund": "escribiendo",
+    "participle": "escrito",
+    "indicative": {
+      "present": {
+        "yo": "me escribo",
+        "tú": "te escribes",
+        "él": "se escribe",
+        "nosotros": "nos escribimos",
+        "Uds.": "se escriben"
+      },
+      "preterite": {
+        "yo": "me escribí",
+        "tú": "te escribiste",
+        "él": "se escribió",
+        "nosotros": "nos escribimos",
+        "Uds.": "se escribieron"
+      },
+      "imperfect": {
+        "yo": "me escribía",
+        "tú": "te escribías",
+        "él": "se escribía",
+        "nosotros": "nos escribíamos",
+        "Uds.": "se escribían"
+      },
+      "future": {
+        "yo": "me escribiré",
+        "tú": "te escribirás",
+        "él": "se escribirá",
+        "nosotros": "nos escribiremos",
+        "Uds.": "se escribirán"
+      },
+      "conditional": {
+        "yo": "me escribiría",
+        "tú": "te escribirías",
+        "él": "se escribiría",
+        "nosotros": "nos escribiríamos",
+        "Uds.": "se escribirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me escriba",
+        "tú": "te escribas",
+        "él": "se escriba",
+        "nosotros": "nos escribamos",
+        "Uds.": "se escriban"
+      },
+      "imperfect": {
+        "yo": "me escribiera",
+        "tú": "te escribieras",
+        "él": "se escribiera",
+        "nosotros": "nos escribiéramos",
+        "Uds.": "se escribieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "escribiéndome",
+    "tú": "escribiéndote",
+    "él": "escribiéndose",
+    "nosotros": "escribiéndonos",
+    "Uds.": "escribiéndose"
+  }
+}

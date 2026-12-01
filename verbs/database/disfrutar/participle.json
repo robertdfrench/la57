@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He disfrutado mucho estos días con mi familia.",
+    "english": "I've really enjoyed these days with my family.",
+    "blanked": "He ____ mucho estos días con mi familia.",
+    "subject": "yo"
+  },
+  {
+    "full": "Espero que hayas disfrutado el recorrido por el centro.",
+    "english": "I hope you enjoyed the tour downtown.",
+    "blanked": "Espero que hayas ____ el recorrido por el centro.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá nunca había disfrutado tanto un partido.",
+    "english": "My dad had never enjoyed a game that much before.",
+    "blanked": "Mi papá nunca había ____ tanto un partido.",
+    "subject": "él"
+  },
+  {
+    "full": "Hemos disfrutado cada visita a este mercado.",
+    "english": "We have enjoyed every visit to this market.",
+    "blanked": "Hemos ____ cada visita a este mercado.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes han disfrutado su estancia en Mérida?",
+    "english": "Have you enjoyed your stay in Merida?",
+    "blanked": "¿Ustedes han ____ su estancia en Mérida?",
+    "subject": "Uds."
+  }
+]

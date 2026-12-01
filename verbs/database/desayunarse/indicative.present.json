@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desayuno un café y un pan dulce antes del trabajo",
+    "blanked": "____ un café y un pan dulce antes del trabajo",
+    "subject": "yo",
+    "english": "I have coffee and a sweet bread for breakfast before work."
+  },
+  {
+    "full": "¿Te desayunas unos chilaquiles los domingos?",
+    "blanked": "¿____ unos chilaquiles los domingos?",
+    "subject": "tú",
+    "english": "Do you have chilaquiles for breakfast on Sundays?"
+  },
+  {
+    "full": "Mi mamá se desayuna fruta y yogurt cada mañana",
+    "blanked": "Mi mamá ____ fruta y yogurt cada mañana",
+    "subject": "ella",
+    "english": "My mom has fruit and yogurt for breakfast every morning."
+  },
+  {
+    "full": "Nos desayunamos unos tacos de guisado en el puesto",
+    "blanked": "____ unos tacos de guisado en el puesto",
+    "subject": "nosotros",
+    "english": "We have some stewed-food tacos for breakfast at the stand."
+  },
+  {
+    "full": "¿Ustedes se desayunan antes de salir de viaje?",
+    "blanked": "¿Ustedes ____ antes de salir de viaje?",
+    "subject": "Uds.",
+    "english": "Do you all eat breakfast before leaving on a trip?"
+  }
+]

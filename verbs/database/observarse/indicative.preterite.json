@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me observé en el espejo y noté que traía el cabello despeinado",
+    "blanked": "Ayer ____ en el espejo y noté que traía el cabello despeinado",
+    "subject": "yo",
+    "english": "Yesterday I looked at myself in the mirror and noticed my hair was messy."
+  },
+  {
+    "full": "¿Te observaste en el video de la fiesta?",
+    "blanked": "¿____ en el video de la fiesta?",
+    "subject": "tú",
+    "english": "Did you see yourself in the party video?"
+  },
+  {
+    "full": "Mi papá se observó en las fotos del viaje",
+    "blanked": "Mi papá ____ en las fotos del viaje",
+    "subject": "él",
+    "english": "My dad looked at himself in the travel photos."
+  },
+  {
+    "full": "Nos observamos en la grabación para corregir los pasos",
+    "blanked": "____ en la grabación para corregir los pasos",
+    "subject": "nosotros",
+    "english": "We watched ourselves in the recording to correct the steps."
+  },
+  {
+    "full": "Ustedes se observaron en el monitor después de la presentación",
+    "blanked": "Ustedes ____ en el monitor después de la presentación",
+    "subject": "Uds.",
+    "english": "You all watched yourselves on the monitor after the presentation."
+  }
+]

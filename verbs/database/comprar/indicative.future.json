@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana compraré los materiales para la remodelación",
+    "blanked": "Mañana ____ los materiales para la remodelación",
+    "subject": "yo",
+    "english": "I'll buy the materials for the renovation tomorrow."
+  },
+  {
+    "full": "¿Comprarás pan para el desayuno?",
+    "blanked": "¿____ pan para el desayuno?",
+    "subject": "tú",
+    "english": "Will you buy bread for breakfast?"
+  },
+  {
+    "full": "Mi hermano comprará una bicicleta para su hija",
+    "blanked": "Mi hermano ____ una bicicleta para su hija",
+    "subject": "él",
+    "english": "My brother will buy a bicycle for his daughter."
+  },
+  {
+    "full": "Compraremos los boletos en la taquilla",
+    "blanked": "____ los boletos en la taquilla",
+    "subject": "nosotros",
+    "english": "We'll buy the tickets at the box office."
+  },
+  {
+    "full": "Ustedes comprarán recuerdos en el mercado de artesanías",
+    "blanked": "Ustedes ____ recuerdos en el mercado de artesanías",
+    "subject": "Uds.",
+    "english": "You all will buy souvenirs at the artisan market."
+  }
+]

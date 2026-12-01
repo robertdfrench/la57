@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gustaría conocer Chiapas algún día",
+    "blanked": "Me ____ conocer Chiapas algún día",
+    "subject": "yo",
+    "english": "I'd like to visit Chiapas someday."
+  },
+  {
+    "full": "¿Te gustaría venir a la fiesta?",
+    "blanked": "¿Te ____ venir a la fiesta?",
+    "subject": "tú",
+    "english": "Would you like to come to the party?"
+  },
+  {
+    "full": "A mi hermano le gustaría aprender náhuatl",
+    "blanked": "A mi hermano le ____ aprender náhuatl",
+    "subject": "él",
+    "english": "My brother would like to learn Nahuatl."
+  },
+  {
+    "full": "Nos gustaría apartar una mesa para cuatro",
+    "blanked": "Nos ____ apartar una mesa para cuatro",
+    "subject": "nosotros",
+    "english": "We'd like to reserve a table for four."
+  },
+  {
+    "full": "A ustedes les gustaría probar los chiles en nogada",
+    "blanked": "A ustedes les ____ probar los chiles en nogada",
+    "subject": "Uds.",
+    "english": "You all would like to try chiles en nogada."
+  }
+]

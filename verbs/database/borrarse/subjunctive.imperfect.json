@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefa quería que me borrara del turno extra",
+    "blanked": "Mi jefa quería que ____ del turno extra",
+    "subject": "yo",
+    "english": "My boss wanted me to take myself off the extra shift."
+  },
+  {
+    "full": "Te pedí que te borraras de la lista de espera",
+    "blanked": "Te pedí que ____ de la lista de espera",
+    "subject": "tú",
+    "english": "I asked you to take yourself off the waitlist."
+  },
+  {
+    "full": "Mi hermana quería que él se borrara el tatuaje",
+    "blanked": "Mi hermana quería que él ____ el tatuaje",
+    "subject": "él",
+    "english": "My sister wanted him to get his tattoo removed."
+  },
+  {
+    "full": "La coordinadora sugirió que nos borráramos del taller",
+    "blanked": "La coordinadora sugirió que ____ del taller",
+    "subject": "nosotros",
+    "english": "The coordinator suggested that we withdraw from the workshop."
+  },
+  {
+    "full": "Les pidieron que se borraran de la foto",
+    "blanked": "Les pidieron que ____ de la foto",
+    "subject": "Uds.",
+    "english": "They asked you all to step out of the photo."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana observaré las aves en la reserva",
+    "blanked": "Mañana ____ las aves en la reserva",
+    "subject": "yo",
+    "english": "Tomorrow I'll observe the birds at the preserve."
+  },
+  {
+    "full": "¿Observarás cómo cambia el color del cielo al atardecer?",
+    "blanked": "¿____ cómo cambia el color del cielo al atardecer?",
+    "subject": "tú",
+    "english": "Will you watch how the color of the sky changes at sunset?"
+  },
+  {
+    "full": "La especialista observará los resultados con cuidado",
+    "blanked": "La especialista ____ los resultados con cuidado",
+    "subject": "ella",
+    "english": "The specialist will examine the results carefully."
+  },
+  {
+    "full": "Observaremos el desfile desde el balcón",
+    "blanked": "____ el desfile desde el balcón",
+    "subject": "nosotros",
+    "english": "We'll watch the parade from the balcony."
+  },
+  {
+    "full": "Los estudiantes observarán las muestras en el laboratorio",
+    "blanked": "Los estudiantes ____ las muestras en el laboratorio",
+    "subject": "ellos",
+    "english": "The students will observe the samples in the lab."
+  }
+]

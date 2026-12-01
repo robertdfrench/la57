@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya estoy entrando al edificio; espérame tantito.",
+    "blanked": "Ya estoy ____ al edificio; espérame tantito.",
+    "subject": "yo",
+    "english": "I'm already going into the building; wait for me a second."
+  },
+  {
+    "full": "Mi hermana está entrando a la tienda por un café.",
+    "blanked": "Mi hermana está ____ a la tienda por un café.",
+    "subject": "ella",
+    "english": "My sister is going into the store to get a coffee."
+  },
+  {
+    "full": "Estamos entrando al estacionamiento por la salida de atrás.",
+    "blanked": "Estamos ____ al estacionamiento por la salida de atrás.",
+    "subject": "nosotros",
+    "english": "We're entering the parking lot through the back exit."
+  },
+  {
+    "full": "¿Estás entrando al grupo de WhatsApp de la familia?",
+    "blanked": "¿Estás ____ al grupo de WhatsApp de la familia?",
+    "subject": "tú",
+    "english": "Are you joining the family WhatsApp group?"
+  },
+  {
+    "full": "Los invitados siguen entrando al salón aunque ya empezó la fiesta.",
+    "blanked": "Los invitados siguen ____ al salón aunque ya empezó la fiesta.",
+    "subject": "ellos",
+    "english": "The guests are still coming into the hall even though the party has already started."
+  }
+]

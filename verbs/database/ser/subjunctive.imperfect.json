@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuelo quería que yo fuera médico.",
+    "english": "My grandfather wanted me to be a doctor.",
+    "blanked": "Mi abuelo quería que yo ____ médico.",
+    "subject": "yo"
+  },
+  {
+    "full": "Si fueras mi vecino, te invitaría a cenar más seguido.",
+    "english": "If you were my neighbor, I'd invite you to dinner more often.",
+    "blanked": "Si ____ mi vecino, te invitaría a cenar más seguido.",
+    "subject": "tú"
+  },
+  {
+    "full": "Me sorprendió que Laura fuera la única que llegó temprano.",
+    "english": "I was surprised that Laura was the only one who came early.",
+    "blanked": "Me sorprendió que Laura ____ la única que llegó temprano.",
+    "subject": "ella"
+  },
+  {
+    "full": "Si fuéramos vecinos, podríamos ir juntos al mercado.",
+    "english": "If we were neighbors, we could go to the market together.",
+    "blanked": "Si ____ vecinos, podríamos ir juntos al mercado.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "El entrenador quería que ustedes fueran más constantes con los entrenamientos.",
+    "english": "The coach wanted you all to be more consistent about coming to practice.",
+    "blanked": "El entrenador quería que ustedes ____ más constantes con los entrenamientos.",
+    "subject": "Uds."
+  }
+]

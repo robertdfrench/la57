@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que ofrezcas llevar a tu abuela al doctor.",
+    "blanked": "Espero que ____ llevar a tu abuela al doctor.",
+    "subject": "tú",
+    "english": "I hope you offer to take your grandma to the doctor."
+  },
+  {
+    "full": "Es importante que ofrezcamos opciones accesibles.",
+    "blanked": "Es importante que ____ opciones accesibles.",
+    "subject": "nosotros",
+    "english": "It's important that we offer affordable options."
+  },
+  {
+    "full": "Mi jefe quiere que ofrezca una solución hoy.",
+    "blanked": "Mi jefe quiere que ____ una solución hoy.",
+    "subject": "yo",
+    "english": "My boss wants me to offer a solution today."
+  },
+  {
+    "full": "La directora pide que el museo ofrezca visitas guiadas.",
+    "blanked": "La directora pide que el museo ____ visitas guiadas.",
+    "subject": "él",
+    "english": "The director asks that the museum offer guided tours."
+  },
+  {
+    "full": "Ojalá que ustedes ofrezcan algo de comer a los invitados.",
+    "blanked": "Ojalá que ustedes ____ algo de comer a los invitados.",
+    "subject": "Uds.",
+    "english": "I hope you all offer the guests something to eat."
+  }
+]

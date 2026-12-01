@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que pensara en las consecuencias.",
+    "blanked": "Mi papá quería que ____ en las consecuencias.",
+    "subject": "yo",
+    "english": "My dad wanted me to think about the consequences."
+  },
+  {
+    "full": "Si pensáramos con más calma, encontraríamos una solución.",
+    "blanked": "Si ____ con más calma, encontraríamos una solución.",
+    "subject": "nosotros",
+    "english": "If we thought more calmly, we'd find a solution."
+  },
+  {
+    "full": "Te pedí que pensaras antes de decidir.",
+    "blanked": "Te pedí que ____ antes de decidir.",
+    "subject": "tú",
+    "english": "I asked you to think before deciding."
+  },
+  {
+    "full": "La directora quería que su alumno pensara en su conducta.",
+    "blanked": "La directora quería que su alumno ____ en su conducta.",
+    "subject": "él",
+    "english": "The principal wanted her student to think about his behavior."
+  },
+  {
+    "full": "Les dije que pensaran en una fecha que les quedara bien.",
+    "blanked": "Les dije que ____ en una fecha que les quedara bien.",
+    "subject": "Uds.",
+    "english": "I told you all to think of a date that would work for you."
+  }
+]

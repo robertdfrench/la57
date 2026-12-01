@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he desperezado con calma antes de levantarme",
+    "blanked": "Me he ____ con calma antes de levantarme",
+    "subject": "yo",
+    "english": "I've stretched and yawned slowly before getting up."
+  },
+  {
+    "full": "¿Ya te has desperezado, o sigues con sueño?",
+    "blanked": "¿Ya te has ____, o sigues con sueño?",
+    "subject": "tú",
+    "english": "Have you shaken off your sleepiness yet, or are you still sleepy?"
+  },
+  {
+    "full": "Mi papá se ha desperezado en el patio",
+    "blanked": "Mi papá se ha ____ en el patio",
+    "subject": "él",
+    "english": "My dad has stretched and yawned in the patio."
+  },
+  {
+    "full": "Nos hemos desperezado con el ruido de la alarma",
+    "blanked": "Nos hemos ____ con el ruido de la alarma",
+    "subject": "nosotros",
+    "english": "We've shaken off our sleepiness at the sound of the alarm."
+  },
+  {
+    "full": "Ustedes se habían desperezado antes de que llegáramos",
+    "blanked": "Ustedes se habían ____ antes de que llegáramos",
+    "subject": "Uds.",
+    "english": "You all had stretched and yawned before we arrived."
+  }
+]

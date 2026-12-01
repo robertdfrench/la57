@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Debí pagar la multa ayer",
+    "blanked": "____ pagar la multa ayer",
+    "subject": "yo",
+    "english": "I had to pay the fine yesterday."
+  },
+  {
+    "full": "¿Debiste pedir permiso antes de salir?",
+    "blanked": "¿____ pedir permiso antes de salir?",
+    "subject": "tú",
+    "english": "Did you have to ask permission before leaving?"
+  },
+  {
+    "full": "Mi papá debió tomar un taxi por la lluvia",
+    "blanked": "Mi papá ____ tomar un taxi por la lluvia",
+    "subject": "él",
+    "english": "My dad had to take a taxi because of the rain."
+  },
+  {
+    "full": "Debimos esperar afuera hasta que abrieran",
+    "blanked": "____ esperar afuera hasta que abrieran",
+    "subject": "nosotros",
+    "english": "We had to wait outside until they opened."
+  },
+  {
+    "full": "Los empleados debieron quedarse después del cierre",
+    "blanked": "Los empleados ____ quedarse después del cierre",
+    "subject": "ellos",
+    "english": "The employees had to stay after closing."
+  }
+]

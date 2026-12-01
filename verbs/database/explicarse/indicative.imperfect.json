@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me explicaba con dibujos cuando me ponía nerviosa",
+    "blanked": "De niña, ____ con dibujos cuando me ponía nerviosa",
+    "subject": "yo",
+    "english": "As a girl, I used to explain myself with drawings when I got nervous."
+  },
+  {
+    "full": "Antes te explicabas con más paciencia",
+    "blanked": "Antes ____ con más paciencia",
+    "subject": "tú",
+    "english": "You used to explain yourself more patiently."
+  },
+  {
+    "full": "Mi papá se explicaba muy bien, aunque hablaba poco",
+    "blanked": "Mi papá ____ muy bien, aunque hablaba poco",
+    "subject": "él",
+    "english": "My dad explained himself very well, even though he didn't talk much."
+  },
+  {
+    "full": "Nos explicábamos con señas cuando no había señal en el celular",
+    "blanked": "____ con señas cuando no había señal en el celular",
+    "subject": "nosotros",
+    "english": "We used to communicate with gestures when there was no cell service."
+  },
+  {
+    "full": "Las alumnas se explicaban entre ellas antes del examen",
+    "blanked": "Las alumnas ____ entre ellas antes del examen",
+    "subject": "ellas",
+    "english": "The students used to explain things to one another before the exam."
+  }
+]

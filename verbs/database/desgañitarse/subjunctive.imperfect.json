@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me desgañitara menos",
+    "blanked": "Mi mamá quería que ____ menos",
+    "subject": "yo",
+    "english": "My mom wanted me to strain my voice less."
+  },
+  {
+    "full": "Si te desgañitaras menos, no acabarías ronco",
+    "blanked": "Si ____ menos, no acabarías ronco",
+    "subject": "tú",
+    "english": "If you shouted yourself hoarse less, you wouldn't end up hoarse."
+  },
+  {
+    "full": "El doctor recomendó que se desgañitara lo menos posible",
+    "blanked": "El doctor recomendó que ____ lo menos posible",
+    "subject": "él",
+    "english": "The doctor recommended that he strain his voice as little as possible."
+  },
+  {
+    "full": "Nos pidieron que nos desgañitáramos para animar al equipo",
+    "blanked": "Nos pidieron que ____ para animar al equipo",
+    "subject": "nosotros",
+    "english": "They asked us to shout ourselves hoarse to cheer on the team."
+  },
+  {
+    "full": "La directora quería que ustedes se desgañitaran menos durante el ensayo",
+    "blanked": "La directora quería que ustedes ____ menos durante el ensayo",
+    "subject": "Uds.",
+    "english": "The principal wanted you all to strain your voices less during rehearsal."
+  }
+]

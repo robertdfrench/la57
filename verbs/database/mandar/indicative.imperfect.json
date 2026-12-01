@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, mandaba cartas a mis primos cada verano",
+    "blanked": "De niño, ____ cartas a mis primos cada verano",
+    "subject": "yo",
+    "english": "When I was a kid, I used to send letters to my cousins every summer."
+  },
+  {
+    "full": "Antes mandabas mensajes de voz larguísimos",
+    "blanked": "Antes ____ mensajes de voz larguísimos",
+    "subject": "tú",
+    "english": "You used to send really long voice messages."
+  },
+  {
+    "full": "Mi papá mandaba dinero a sus hermanos cada mes",
+    "blanked": "Mi papá ____ dinero a sus hermanos cada mes",
+    "subject": "él",
+    "english": "My dad used to send money to his siblings every month."
+  },
+  {
+    "full": "Mandábamos comida a los familiares que se quedaban en el hospital",
+    "blanked": "____ comida a los familiares que se quedaban en el hospital",
+    "subject": "nosotros",
+    "english": "We used to send food to the relatives who were staying at the hospital."
+  },
+  {
+    "full": "Los maestros mandaban avisos a los papás por WhatsApp",
+    "blanked": "Los maestros ____ avisos a los papás por WhatsApp",
+    "subject": "ellos",
+    "english": "The teachers used to send notices to the parents over WhatsApp."
+  }
+]

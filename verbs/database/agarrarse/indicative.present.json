@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me agarro del tubo cuando el camión frena",
+    "blanked": "Yo ____ del tubo cuando el camión frena",
+    "subject": "yo",
+    "english": "I grab onto the bar when the bus brakes."
+  },
+  {
+    "full": "Nos agarramos de la mesa para moverla",
+    "blanked": "____ de la mesa para moverla",
+    "subject": "nosotros",
+    "english": "We grab onto the table to move it."
+  },
+  {
+    "full": "¿Te agarras bien del pasamanos?",
+    "blanked": "¿____ bien del pasamanos?",
+    "subject": "tú",
+    "english": "Are you holding tightly onto the handrail?"
+  },
+  {
+    "full": "Mi papá se agarra de la escalera para subir al techo",
+    "blanked": "Mi papá ____ de la escalera para subir al techo",
+    "subject": "él",
+    "english": "My dad grabs onto the ladder to climb onto the roof."
+  },
+  {
+    "full": "¿Ustedes se agarran de la cuerda cuando suben?",
+    "blanked": "¿Ustedes ____ de la cuerda cuando suben?",
+    "subject": "Uds.",
+    "english": "Do you all hold onto the rope when you climb?"
+  }
+]

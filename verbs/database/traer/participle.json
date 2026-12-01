@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he traído los documentos que me pediste",
+    "blanked": "Ya he ____ los documentos que me pediste",
+    "subject": "yo",
+    "english": "I've already brought the documents you asked me for."
+  },
+  {
+    "full": "¿Has traído tu credencial?",
+    "blanked": "¿Has ____ tu credencial?",
+    "subject": "tú",
+    "english": "Did you bring your ID?"
+  },
+  {
+    "full": "Mi papá ha traído pan dulce para el desayuno",
+    "blanked": "Mi papá ha ____ pan dulce para el desayuno",
+    "subject": "él",
+    "english": "My dad brought sweet bread for breakfast."
+  },
+  {
+    "full": "Hemos traído cobijas por si hace frío",
+    "blanked": "Hemos ____ cobijas por si hace frío",
+    "subject": "nosotros",
+    "english": "We've brought blankets in case it gets cold."
+  },
+  {
+    "full": "Ustedes habían traído todo lo necesario para la carne asada",
+    "blanked": "Ustedes habían ____ todo lo necesario para la carne asada",
+    "subject": "Uds.",
+    "english": "You all had brought everything needed for the cookout."
+  }
+]

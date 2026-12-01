@@ -1,0 +1,72 @@
+{
+  "infinitive": "desperezarse",
+  "english": [
+    "to stretch and yawn after waking up",
+    "to shake off sleep"
+  ],
+  "conjugations": {
+    "gerund": "desperezando",
+    "participle": "desperezado",
+    "indicative": {
+      "present": {
+        "yo": "me desperezo",
+        "tú": "te desperezas",
+        "él": "se despereza",
+        "nosotros": "nos desperezamos",
+        "Uds.": "se desperezan"
+      },
+      "preterite": {
+        "yo": "me desperecé",
+        "tú": "te desperezaste",
+        "él": "se desperezó",
+        "nosotros": "nos desperezamos",
+        "Uds.": "se desperezaron"
+      },
+      "imperfect": {
+        "yo": "me desperezaba",
+        "tú": "te desperezabas",
+        "él": "se desperezaba",
+        "nosotros": "nos desperezábamos",
+        "Uds.": "se desperezaban"
+      },
+      "future": {
+        "yo": "me desperezaré",
+        "tú": "te desperezarás",
+        "él": "se desperezará",
+        "nosotros": "nos desperezaremos",
+        "Uds.": "se desperezarán"
+      },
+      "conditional": {
+        "yo": "me desperezaría",
+        "tú": "te desperezarías",
+        "él": "se desperezaría",
+        "nosotros": "nos desperezaríamos",
+        "Uds.": "se desperezarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desperece",
+        "tú": "te despereces",
+        "él": "se desperece",
+        "nosotros": "nos desperecemos",
+        "Uds.": "se desperecen"
+      },
+      "imperfect": {
+        "yo": "me desperezara",
+        "tú": "te desperezaras",
+        "él": "se desperezara",
+        "nosotros": "nos desperezáramos",
+        "Uds.": "se desperezaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desperezándome",
+    "tú": "desperezándote",
+    "él": "desperezándose",
+    "nosotros": "desperezándonos",
+    "Uds.": "desperezándose"
+  }
+}

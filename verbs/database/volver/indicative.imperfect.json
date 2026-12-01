@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, volvía caminando de la escuela",
+    "blanked": "De niña, ____ caminando de la escuela",
+    "subject": "yo",
+    "english": "When I was a girl, I used to walk home from school."
+  },
+  {
+    "full": "¿Volvías a casa en bicicleta cuando vivías aquí?",
+    "blanked": "¿____ a casa en bicicleta cuando vivías aquí?",
+    "subject": "tú",
+    "english": "Did you use to bike home when you lived here?"
+  },
+  {
+    "full": "Mi abuelo volvía del trabajo justo a tiempo para cenar",
+    "blanked": "Mi abuelo ____ del trabajo justo a tiempo para cenar",
+    "subject": "él",
+    "english": "My grandfather used to come back from work just in time for dinner."
+  },
+  {
+    "full": "Volvíamos a ver a nuestros vecinos cada semana",
+    "blanked": "____ a ver a nuestros vecinos cada semana",
+    "subject": "nosotros",
+    "english": "We used to visit our neighbors again every week."
+  },
+  {
+    "full": "Ustedes volvían por esta calle para evitar el tráfico",
+    "blanked": "Ustedes ____ por esta calle para evitar el tráfico",
+    "subject": "Uds.",
+    "english": "You all used to take this street to avoid traffic."
+  }
+]

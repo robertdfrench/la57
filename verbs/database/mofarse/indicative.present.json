@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me mofo de sus excusas",
+    "blanked": "Yo ____ de sus excusas",
+    "subject": "yo",
+    "english": "I make fun of his excuses."
+  },
+  {
+    "full": "Tú te mofas de mi peinado",
+    "blanked": "Tú ____ de mi peinado",
+    "subject": "tú",
+    "english": "You make fun of my hairstyle."
+  },
+  {
+    "full": "Él se mofa de los políticos en sus videos",
+    "blanked": "Él ____ de los políticos en sus videos",
+    "subject": "él",
+    "english": "He makes fun of politicians in his videos."
+  },
+  {
+    "full": "Nosotros nos mofamos de ese comercial",
+    "blanked": "Nosotros ____ de ese comercial",
+    "subject": "nosotros",
+    "english": "We make fun of that commercial."
+  },
+  {
+    "full": "¿Ustedes se mofan de todo lo que digo?",
+    "blanked": "¿Ustedes ____ de todo lo que digo?",
+    "subject": "Uds.",
+    "english": "Do you all make fun of everything I say?"
+  }
+]

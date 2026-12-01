@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy yéndome a la oficina; nos vemos al rato.",
+    "english": "I'm heading out to the office. I'll see you later.",
+    "blanked": "Estoy ____ a la oficina; nos vemos al rato.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Estás yéndote ya de la fiesta?",
+    "english": "Are you leaving the party already?",
+    "blanked": "¿Estás ____ ya de la fiesta?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano está yéndose temprano del trabajo.",
+    "english": "My brother's leaving work early.",
+    "blanked": "Mi hermano está ____ temprano del trabajo.",
+    "subject": "él"
+  },
+  {
+    "full": "Estamos yéndonos en cuanto termine la película.",
+    "english": "We're leaving as soon as the movie is over.",
+    "blanked": "Estamos ____ en cuanto termine la película.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes siguen yéndose antes de que acabe la reunión.",
+    "english": "You guys are still leaving before the meeting is over.",
+    "blanked": "Ustedes siguen ____ antes de que acabe la reunión.",
+    "subject": "Uds."
+  }
+]

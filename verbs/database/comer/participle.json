@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he comido tamales de acelga.",
+    "english": "I've never eaten chard tamales.",
+    "blanked": "Nunca he ____ tamales de acelga.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya has comido en la fonda nueva?",
+    "english": "Have you eaten at the new little restaurant yet?",
+    "blanked": "¿Ya has ____ en la fonda nueva?",
+    "subject": "tú"
+  },
+  {
+    "full": "Don Luis ya había comido cuando llegamos.",
+    "english": "Don Luis had already eaten when we arrived.",
+    "blanked": "Don Luis ya había ____ cuando llegamos.",
+    "subject": "él"
+  },
+  {
+    "full": "Hemos comido ahí varias veces desde que abrió.",
+    "english": "We've eaten there several times since it opened.",
+    "blanked": "Hemos ____ ahí varias veces desde que abrió.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes ya habían comido antes de la junta?",
+    "english": "Had you all eaten before the meeting?",
+    "blanked": "¿Ustedes ya habían ____ antes de la junta?",
+    "subject": "Uds."
+  }
+]

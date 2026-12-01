@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, abría mis regalos antes de desayunar",
+    "blanked": "De niño, ____ mis regalos antes de desayunar",
+    "subject": "yo",
+    "english": "As a kid, I used to open my presents before breakfast."
+  },
+  {
+    "full": "¿Abrías las ventanas por la mañana?",
+    "blanked": "¿____ las ventanas por la mañana?",
+    "subject": "tú",
+    "english": "Did you used to open the windows in the morning?"
+  },
+  {
+    "full": "Mi abuelo abría su tienda antes de que saliera el sol",
+    "blanked": "Mi abuelo ____ su tienda antes de que saliera el sol",
+    "subject": "él",
+    "english": "My grandfather used to open his store before sunrise."
+  },
+  {
+    "full": "Abríamos las puertas para que corriera el aire",
+    "blanked": "____ las puertas para que corriera el aire",
+    "subject": "nosotros",
+    "english": "We used to open the doors to let the air circulate."
+  },
+  {
+    "full": "Mis primos abrían sus regalos juntos cada Navidad",
+    "blanked": "Mis primos ____ sus regalos juntos cada Navidad",
+    "subject": "ellos",
+    "english": "My cousins used to open their presents together every Christmas."
+  }
+]

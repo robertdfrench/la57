@@ -1,0 +1,73 @@
+{
+  "infinitive": "dejarse",
+  "english": [
+    "to let oneself",
+    "to allow oneself",
+    "to leave oneself (in a situation)"
+  ],
+  "conjugations": {
+    "gerund": "dejando",
+    "participle": "dejado",
+    "indicative": {
+      "present": {
+        "yo": "me dejo",
+        "tú": "te dejas",
+        "él": "se deja",
+        "nosotros": "nos dejamos",
+        "Uds.": "se dejan"
+      },
+      "preterite": {
+        "yo": "me dejé",
+        "tú": "te dejaste",
+        "él": "se dejó",
+        "nosotros": "nos dejamos",
+        "Uds.": "se dejaron"
+      },
+      "imperfect": {
+        "yo": "me dejaba",
+        "tú": "te dejabas",
+        "él": "se dejaba",
+        "nosotros": "nos dejábamos",
+        "Uds.": "se dejaban"
+      },
+      "future": {
+        "yo": "me dejaré",
+        "tú": "te dejarás",
+        "él": "se dejará",
+        "nosotros": "nos dejaremos",
+        "Uds.": "se dejarán"
+      },
+      "conditional": {
+        "yo": "me dejaría",
+        "tú": "te dejarías",
+        "él": "se dejaría",
+        "nosotros": "nos dejaríamos",
+        "Uds.": "se dejarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me deje",
+        "tú": "te dejes",
+        "él": "se deje",
+        "nosotros": "nos dejemos",
+        "Uds.": "se dejen"
+      },
+      "imperfect": {
+        "yo": "me dejara",
+        "tú": "te dejaras",
+        "él": "se dejara",
+        "nosotros": "nos dejáramos",
+        "Uds.": "se dejaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "dejándome",
+    "tú": "dejándote",
+    "él": "dejándose",
+    "nosotros": "dejándonos",
+    "Uds.": "dejándose"
+  }
+}

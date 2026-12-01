@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy entrometiéndome en una conversación ajena",
+    "blanked": "Estoy ____ en una conversación ajena",
+    "subject": "yo",
+    "english": "I'm butting into someone else's conversation."
+  },
+  {
+    "full": "Estás entrometiéndote en un asunto que no te corresponde",
+    "blanked": "Estás ____ en un asunto que no te corresponde",
+    "subject": "tú",
+    "english": "You're meddling in something that isn't your business."
+  },
+  {
+    "full": "Está entrometiéndose en los problemas de sus vecinos",
+    "blanked": "Está ____ en los problemas de sus vecinos",
+    "subject": "ella",
+    "english": "She's getting involved in her neighbors' problems."
+  },
+  {
+    "full": "Estamos entrometiéndonos en la discusión de nuestros amigos",
+    "blanked": "Estamos ____ en la discusión de nuestros amigos",
+    "subject": "nosotros",
+    "english": "We're butting into our friends' argument."
+  },
+  {
+    "full": "Están entrometiéndose en las decisiones de la familia",
+    "blanked": "Están ____ en las decisiones de la familia",
+    "subject": "Uds.",
+    "english": "You're getting involved in the family's decisions."
+  }
+]

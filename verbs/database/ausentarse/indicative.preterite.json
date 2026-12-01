@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ausenté del trabajo ayer por una cita médica",
+    "blanked": "____ del trabajo ayer por una cita médica",
+    "subject": "yo",
+    "english": "I missed work yesterday for a doctor's appointment."
+  },
+  {
+    "full": "Te ausentaste de la clase sin avisar",
+    "blanked": "____ de la clase sin avisar",
+    "subject": "tú",
+    "english": "You missed class without letting anyone know."
+  },
+  {
+    "full": "La directora se ausentó de la escuela por una semana",
+    "blanked": "La directora ____ de la escuela por una semana",
+    "subject": "ella",
+    "english": "The principal was away from school for a week."
+  },
+  {
+    "full": "Nos ausentamos de la reunión para atender una llamada",
+    "blanked": "____ de la reunión para atender una llamada",
+    "subject": "nosotros",
+    "english": "We stepped out of the meeting to take a call."
+  },
+  {
+    "full": "Ustedes se ausentaron del curso el lunes",
+    "blanked": "Ustedes ____ del curso el lunes",
+    "subject": "Uds.",
+    "english": "You all missed the course on Monday."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Con este trabajo ganaré más experiencia",
+    "blanked": "Con este trabajo ____ más experiencia",
+    "subject": "yo",
+    "english": "I'll gain more experience with this job."
+  },
+  {
+    "full": "¿Ganarás algo si vendes tu bici?",
+    "blanked": "¿____ algo si vendes tu bici?",
+    "subject": "tú",
+    "english": "Will you make any money if you sell your bike?"
+  },
+  {
+    "full": "Mi equipo ganará la final el sábado",
+    "blanked": "Mi equipo ____ la final el sábado",
+    "subject": "él",
+    "english": "My team will win the final on Saturday."
+  },
+  {
+    "full": "Ganaremos tiempo si salimos antes del tráfico",
+    "blanked": "____ tiempo si salimos antes del tráfico",
+    "subject": "nosotros",
+    "english": "We'll save time if we leave before traffic."
+  },
+  {
+    "full": "Ustedes ganarán un descuento al inscribirse hoy",
+    "blanked": "Ustedes ____ un descuento al inscribirse hoy",
+    "subject": "Uds.",
+    "english": "You'll get a discount by signing up today."
+  }
+]

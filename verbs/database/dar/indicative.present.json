@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Les doy de desayunar a mis hijos antes de llevarlos a la escuela.",
+    "english": "I give my kids breakfast before I take them to school.",
+    "blanked": "Les ____ de desayunar a mis hijos antes de llevarlos a la escuela.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Me das chance de pasar?",
+    "english": "Could you let me through?",
+    "blanked": "¿Me ____ chance de pasar?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá da clases de historia en una prepa.",
+    "english": "My dad teaches history at a high school.",
+    "blanked": "Mi papá ____ clases de historia en una prepa.",
+    "subject": "él"
+  },
+  {
+    "full": "En diciembre damos aguinaldos a los niños de la colonia.",
+    "english": "In December we give holiday treats to the kids in the neighborhood.",
+    "blanked": "En diciembre ____ aguinaldos a los niños de la colonia.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes dan descuento si pago en efectivo?",
+    "english": "Do you all offer a discount if I pay cash?",
+    "blanked": "¿Ustedes ____ descuento si pago en efectivo?",
+    "subject": "Uds."
+  }
+]

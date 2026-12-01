@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy trabajando desde casa hoy",
+    "blanked": "Estoy ____ desde casa hoy",
+    "subject": "yo",
+    "english": "I'm working from home today."
+  },
+  {
+    "full": "¿Estás trabajando en el centro?",
+    "blanked": "¿Estás ____ en el centro?",
+    "subject": "tú",
+    "english": "Are you working downtown?"
+  },
+  {
+    "full": "Mi hermana está trabajando en una clínica",
+    "blanked": "Mi hermana está ____ en una clínica",
+    "subject": "ella",
+    "english": "My sister is working at a clinic."
+  },
+  {
+    "full": "Estamos trabajando en un proyecto para la escuela",
+    "blanked": "Estamos ____ en un proyecto para la escuela",
+    "subject": "nosotros",
+    "english": "We're working on a project for school."
+  },
+  {
+    "full": "Ustedes siguen trabajando aunque ya es tarde",
+    "blanked": "Ustedes siguen ____ aunque ya es tarde",
+    "subject": "Uds.",
+    "english": "You all are still working even though it's already late."
+  }
+]

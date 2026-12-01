@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La ceremonia se realizará en el jardín de la casa",
+    "blanked": "La ceremonia ____ en el jardín de la casa",
+    "subject": "ella",
+    "english": "The ceremony will take place in the garden at the house."
+  },
+  {
+    "full": "Me realizaré más en un trabajo que me permita crear",
+    "blanked": "____ más en un trabajo que me permita crear",
+    "subject": "yo",
+    "english": "I'll feel more fulfilled in a job that lets me create."
+  },
+  {
+    "full": "¿Te realizarás con este nuevo puesto?",
+    "blanked": "¿____ con este nuevo puesto?",
+    "subject": "tú",
+    "english": "Will you feel fulfilled in this new position?"
+  },
+  {
+    "full": "Nos realizaremos como equipo con este proyecto",
+    "blanked": "____ como equipo con este proyecto",
+    "subject": "nosotros",
+    "english": "We'll grow as a team through this project."
+  },
+  {
+    "full": "Ustedes se realizarán como voluntarios en el programa",
+    "blanked": "Ustedes ____ como voluntarios en el programa",
+    "subject": "Uds.",
+    "english": "You all will find fulfillment as volunteers in the program."
+  }
+]

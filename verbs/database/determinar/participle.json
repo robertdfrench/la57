@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo he determinado el horario de la reunión.",
+    "subject": "yo",
+    "english": "I have set the meeting time.",
+    "blanked": "Yo he ____ el horario de la reunión."
+  },
+  {
+    "full": "Tú has determinado qué ruta tomar.",
+    "subject": "tú",
+    "english": "You have decided which route to take.",
+    "blanked": "Tú has ____ qué ruta tomar."
+  },
+  {
+    "full": "Él ha determinado la causa del problema.",
+    "subject": "él",
+    "english": "He has determined the cause of the problem.",
+    "blanked": "Él ha ____ la causa del problema."
+  },
+  {
+    "full": "Nosotros hemos determinado el presupuesto del proyecto.",
+    "subject": "nosotros",
+    "english": "We have set the project budget.",
+    "blanked": "Nosotros hemos ____ el presupuesto del proyecto."
+  },
+  {
+    "full": "Uds. han determinado la fecha de entrega.",
+    "subject": "Uds.",
+    "english": "You all have determined the delivery date.",
+    "blanked": "Uds. han ____ la fecha de entrega."
+  }
+]

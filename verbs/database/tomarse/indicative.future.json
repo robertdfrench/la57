@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me tomaré un día libre",
+    "blanked": "Mañana ____ un día libre",
+    "subject": "yo",
+    "english": "I'll take a day off tomorrow."
+  },
+  {
+    "full": "¿Te tomarás un café conmigo después de la junta?",
+    "blanked": "¿____ un café conmigo después de la junta?",
+    "subject": "tú",
+    "english": "Will you have a coffee with me after the meeting?"
+  },
+  {
+    "full": "Mi hermana se tomará la medicina antes de dormir",
+    "blanked": "Mi hermana ____ la medicina antes de dormir",
+    "subject": "ella",
+    "english": "My sister will take the medicine before bed."
+  },
+  {
+    "full": "Nos tomaremos unas vacaciones en diciembre",
+    "blanked": "____ unas vacaciones en diciembre",
+    "subject": "nosotros",
+    "english": "We'll take a vacation in December."
+  },
+  {
+    "full": "Los estudiantes se tomarán fotos al terminar la ceremonia",
+    "blanked": "Los estudiantes ____ fotos al terminar la ceremonia",
+    "subject": "ellos",
+    "english": "The students will take pictures when the ceremony ends."
+  }
+]

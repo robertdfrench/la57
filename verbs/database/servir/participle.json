@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he servido la cena",
+    "blanked": "Ya he ____ la cena",
+    "subject": "yo",
+    "english": "I've already served dinner."
+  },
+  {
+    "full": "Espero que hayas servido suficiente mole",
+    "blanked": "Espero que hayas ____ suficiente mole",
+    "subject": "tú",
+    "english": "I hope you've served enough mole."
+  },
+  {
+    "full": "Hemos servido comida en esta feria desde temprano",
+    "blanked": "Hemos ____ comida en esta feria desde temprano",
+    "subject": "nosotros",
+    "english": "We've been serving food at this fair since early this morning."
+  },
+  {
+    "full": "Los voluntarios habían servido café antes de que llegáramos",
+    "blanked": "Los voluntarios habían ____ café antes de que llegáramos",
+    "subject": "ellos",
+    "english": "The volunteers had served coffee before we arrived."
+  },
+  {
+    "full": "¿Alguna vez has servido una mesa en una boda?",
+    "blanked": "¿Alguna vez has ____ una mesa en una boda?",
+    "subject": "tú",
+    "english": "Have you ever waited on a table at a wedding?"
+  }
+]

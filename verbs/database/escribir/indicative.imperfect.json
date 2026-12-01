@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, escribía cuentos sobre animales.",
+    "blanked": "De niño, ____ cuentos sobre animales.",
+    "subject": "yo",
+    "english": "As a kid, I used to write stories about animals."
+  },
+  {
+    "full": "¿Escribías cartas a tus primos cuando vivías lejos?",
+    "blanked": "¿____ cartas a tus primos cuando vivías lejos?",
+    "subject": "tú",
+    "english": "Did you used to write letters to your cousins when you lived far away?"
+  },
+  {
+    "full": "Mi abuelo escribía recetas en un cuaderno viejo.",
+    "blanked": "Mi abuelo ____ recetas en un cuaderno viejo.",
+    "subject": "él",
+    "english": "My grandfather used to write recipes in an old notebook."
+  },
+  {
+    "full": "Escribíamos mensajes mientras esperábamos el camión.",
+    "blanked": "____ mensajes mientras esperábamos el camión.",
+    "subject": "nosotros",
+    "english": "We used to write messages while we waited for the bus."
+  },
+  {
+    "full": "Ustedes escribían en el pizarrón durante la clase.",
+    "blanked": "Ustedes ____ en el pizarrón durante la clase.",
+    "subject": "Uds.",
+    "english": "You all used to write on the board during class."
+  }
+]

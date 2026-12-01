@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana obtendré los resultados de mis análisis",
+    "blanked": "Mañana ____ los resultados de mis análisis",
+    "subject": "yo",
+    "english": "I'll get my test results tomorrow."
+  },
+  {
+    "full": "¿Obtendrás la información en la junta?",
+    "blanked": "¿____ la información en la junta?",
+    "subject": "tú",
+    "english": "Will you get the information at the meeting?"
+  },
+  {
+    "full": "La escuela obtendrá fondos para renovar los salones",
+    "blanked": "La escuela ____ fondos para renovar los salones",
+    "subject": "ella",
+    "english": "The school will obtain funds to renovate the classrooms."
+  },
+  {
+    "full": "Obtendremos la licencia en cuanto entreguemos los documentos",
+    "blanked": "____ la licencia en cuanto entreguemos los documentos",
+    "subject": "nosotros",
+    "english": "We'll get the license as soon as we submit the documents."
+  },
+  {
+    "full": "Los equipos obtendrán sus uniformes antes del torneo",
+    "blanked": "Los equipos ____ sus uniformes antes del torneo",
+    "subject": "ellos",
+    "english": "The teams will get their uniforms before the tournament."
+  }
+]

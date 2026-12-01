@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me presentaré con la nueva directora mañana",
+    "blanked": "____ con la nueva directora mañana",
+    "subject": "yo",
+    "english": "I'll introduce myself to the new principal tomorrow."
+  },
+  {
+    "full": "¿Te presentarás con la familia de tu pareja este fin de semana?",
+    "blanked": "¿____ con la familia de tu pareja este fin de semana?",
+    "subject": "tú",
+    "english": "Will you introduce yourself to your partner's family this weekend?"
+  },
+  {
+    "full": "Mi hermano se presentará en el juzgado a las nueve",
+    "blanked": "Mi hermano ____ en el juzgado a las nueve",
+    "subject": "él",
+    "english": "My brother will show up at the courthouse at nine."
+  },
+  {
+    "full": "Nos presentaremos con el equipo antes del torneo",
+    "blanked": "____ con el equipo antes del torneo",
+    "subject": "nosotros",
+    "english": "We'll introduce ourselves to the team before the tournament."
+  },
+  {
+    "full": "Ustedes se presentarán con la coordinadora al llegar",
+    "blanked": "Ustedes ____ con la coordinadora al llegar",
+    "subject": "Uds.",
+    "english": "You'll introduce yourselves to the coordinator when you arrive."
+  }
+]

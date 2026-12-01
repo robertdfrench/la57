@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que creyera en mí mismo",
+    "blanked": "Mi papá quería que ____ en mí mismo",
+    "subject": "yo",
+    "english": "My dad wanted me to believe in myself."
+  },
+  {
+    "full": "Si creyeras en el proyecto, lo apoyarías",
+    "blanked": "Si ____ en el proyecto, lo apoyarías",
+    "subject": "tú",
+    "english": "If you believed in the project, you'd support it."
+  },
+  {
+    "full": "La maestra pidió que él creyera en sus ideas",
+    "blanked": "La maestra pidió que él ____ en sus ideas",
+    "subject": "él",
+    "english": "The teacher asked him to believe in his ideas."
+  },
+  {
+    "full": "Queríamos que creyéramos en el equipo hasta el final",
+    "blanked": "Queríamos que ____ en el equipo hasta el final",
+    "subject": "nosotros",
+    "english": "We wanted us to believe in the team until the end."
+  },
+  {
+    "full": "Mi tía esperaba que ustedes creyeran en su palabra",
+    "blanked": "Mi tía esperaba que ustedes ____ en su palabra",
+    "subject": "Uds.",
+    "english": "My aunt hoped you all would believe her word."
+  }
+]

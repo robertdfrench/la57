@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he escrito varias notas para organizarme",
+    "blanked": "Me he ____ varias notas para organizarme",
+    "subject": "yo",
+    "english": "I've written myself several notes to get organized."
+  },
+  {
+    "full": "¿Te has escrito una lista de lo que necesitas comprar?",
+    "blanked": "¿Te has ____ una lista de lo que necesitas comprar?",
+    "subject": "tú",
+    "english": "Have you written yourself a list of what you need to buy?"
+  },
+  {
+    "full": "Mi mamá se ha escrito los datos en una hoja",
+    "blanked": "Mi mamá se ha ____ los datos en una hoja",
+    "subject": "ella",
+    "english": "My mom has written the information down on a sheet of paper."
+  },
+  {
+    "full": "Nos hemos escrito desde que te mudaste a Guadalajara",
+    "blanked": "Nos hemos ____ desde que te mudaste a Guadalajara",
+    "subject": "nosotros",
+    "english": "We've kept in touch in writing since you moved to Guadalajara."
+  },
+  {
+    "full": "Ustedes se han escrito cartas durante años",
+    "blanked": "Ustedes se han ____ cartas durante años",
+    "subject": "Uds.",
+    "english": "You all have written letters to each other for years."
+  }
+]

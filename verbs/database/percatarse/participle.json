@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he percatado del error",
+    "blanked": "Me he ____ del error",
+    "subject": "yo",
+    "english": "I've realized the mistake."
+  },
+  {
+    "full": "¿Te has percatado de quién llegó?",
+    "blanked": "¿Te has ____ de quién llegó?",
+    "subject": "tú",
+    "english": "Have you noticed who arrived?"
+  },
+  {
+    "full": "Él se ha percatado de la diferencia",
+    "blanked": "Él se ha ____ de la diferencia",
+    "subject": "él",
+    "english": "He's noticed the difference."
+  },
+  {
+    "full": "Nos hemos percatado de que falta una firma",
+    "blanked": "Nos hemos ____ de que falta una firma",
+    "subject": "nosotros",
+    "english": "We've realized that a signature is missing."
+  },
+  {
+    "full": "Ustedes se han percatado del cambio",
+    "blanked": "Ustedes se han ____ del cambio",
+    "subject": "Uds.",
+    "english": "You all have noticed the change."
+  }
+]

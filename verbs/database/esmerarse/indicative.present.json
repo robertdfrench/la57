@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me esmero en dejar limpia la cocina",
+    "blanked": "____ en dejar limpia la cocina",
+    "subject": "yo",
+    "english": "I make an effort to leave the kitchen clean."
+  },
+  {
+    "full": "Te esmeras mucho en tu presentación",
+    "blanked": "____ mucho en tu presentación",
+    "subject": "tú",
+    "english": "You put a lot of effort into your presentation."
+  },
+  {
+    "full": "Mi papá se esmera en cuidar el jardín",
+    "blanked": "Mi papá ____ en cuidar el jardín",
+    "subject": "él",
+    "english": "My dad takes great care to look after the garden."
+  },
+  {
+    "full": "Nos esmeramos en recibir bien a nuestros invitados",
+    "blanked": "____ en recibir bien a nuestros invitados",
+    "subject": "nosotros",
+    "english": "We make an effort to give our guests a warm welcome."
+  },
+  {
+    "full": "¿Ustedes se esmeran en ofrecer buen servicio?",
+    "blanked": "¿Ustedes ____ en ofrecer buen servicio?",
+    "subject": "Uds.",
+    "english": "Do you all make an effort to provide good service?"
+  }
+]

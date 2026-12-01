@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he dejado las llaves en la oficina",
+    "blanked": "Me he ____ las llaves en la oficina",
+    "subject": "yo",
+    "english": "I've left my keys at the office."
+  },
+  {
+    "full": "Espero que ya te hayas dejado de preocupar",
+    "blanked": "Espero que ya te hayas ____ de preocupar",
+    "subject": "tú",
+    "english": "I hope you've already stopped worrying."
+  },
+  {
+    "full": "Se ha dejado crecer la barba",
+    "blanked": "Se ha ____ crecer la barba",
+    "subject": "él",
+    "english": "He's let his beard grow."
+  },
+  {
+    "full": "Nos hemos dejado llevar por la emoción",
+    "blanked": "Nos hemos ____ llevar por la emoción",
+    "subject": "nosotros",
+    "english": "We've let ourselves get carried away by the excitement."
+  },
+  {
+    "full": "¿Se han dejado convencer por la propuesta?",
+    "blanked": "¿Se han ____ convencer por la propuesta?",
+    "subject": "Uds.",
+    "english": "Have you all let yourselves be convinced by the proposal?"
+  }
+]

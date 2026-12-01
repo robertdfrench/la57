@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, sacaba la basura con mi hermano",
+    "blanked": "De niño, ____ la basura con mi hermano",
+    "subject": "yo",
+    "english": "When I was a kid, I used to take out the trash with my brother."
+  },
+  {
+    "full": "¿Sacabas dinero para el pasaje antes de salir?",
+    "blanked": "¿____ dinero para el pasaje antes de salir?",
+    "subject": "tú",
+    "english": "Did you used to take out money for the fare before leaving?"
+  },
+  {
+    "full": "Mi abuelo sacaba fotos de todos en las reuniones familiares",
+    "blanked": "Mi abuelo ____ fotos de todos en las reuniones familiares",
+    "subject": "él",
+    "english": "My grandfather used to take pictures of everyone at family gatherings."
+  },
+  {
+    "full": "Sacábamos las mesas a la banqueta para vender comida",
+    "blanked": "____ las mesas a la banqueta para vender comida",
+    "subject": "nosotros",
+    "english": "We used to bring the tables out to the sidewalk to sell food."
+  },
+  {
+    "full": "Mis primos sacaban sus bicicletas después de hacer la tarea",
+    "blanked": "Mis primos ____ sus bicicletas después de hacer la tarea",
+    "subject": "ellos",
+    "english": "My cousins used to take out their bikes after doing their homework."
+  }
+]

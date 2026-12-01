@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desmañano cuando me toca abrir la cafetería",
+    "blanked": "____ cuando me toca abrir la cafetería",
+    "subject": "yo",
+    "english": "I get up early when it's my turn to open the café."
+  },
+  {
+    "full": "¿Te desmañanas para tomar el primer camión?",
+    "blanked": "¿____ para tomar el primer camión?",
+    "subject": "tú",
+    "english": "Do you get up early to catch the first bus?"
+  },
+  {
+    "full": "Mi papá se desmañana para ir a la central de abastos",
+    "blanked": "Mi papá ____ para ir a la central de abastos",
+    "subject": "él",
+    "english": "My dad gets up early to go to the wholesale market."
+  },
+  {
+    "full": "Nos desmañanamos cada domingo para desayunar barbacoa",
+    "blanked": "____ cada domingo para desayunar barbacoa",
+    "subject": "nosotros",
+    "english": "We get up early every Sunday to have barbacoa for breakfast."
+  },
+  {
+    "full": "¿Ustedes se desmañanan para alcanzar lugar en el estacionamiento?",
+    "blanked": "¿Ustedes ____ para alcanzar lugar en el estacionamiento?",
+    "subject": "Uds.",
+    "english": "Do you all get up early to find a parking spot?"
+  }
+]

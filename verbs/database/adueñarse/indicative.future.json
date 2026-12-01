@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me adueñaré de ese espacio para poner mi negocio",
+    "blanked": "____ de ese espacio para poner mi negocio",
+    "subject": "yo",
+    "english": "I'll take over that space to set up my business."
+  },
+  {
+    "full": "Te adueñarás de la computadora nueva cuando llegues",
+    "blanked": "____ de la computadora nueva cuando llegues",
+    "subject": "tú",
+    "english": "You'll take over the new computer when you arrive."
+  },
+  {
+    "full": "La asociación se adueñará del local el próximo mes",
+    "blanked": "La asociación ____ del local el próximo mes",
+    "subject": "ella",
+    "english": "The association will take possession of the premises next month."
+  },
+  {
+    "full": "Nos adueñaremos de una mesa cerca de la ventana",
+    "blanked": "____ de una mesa cerca de la ventana",
+    "subject": "nosotros",
+    "english": "We'll claim a table near the window."
+  },
+  {
+    "full": "Los vendedores se adueñarán de los mejores lugares del tianguis",
+    "blanked": "Los vendedores ____ de los mejores lugares del tianguis",
+    "subject": "ellos",
+    "english": "The vendors will take over the best spots at the street market."
+  }
+]

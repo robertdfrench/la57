@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te pavonees en la fiesta",
+    "blanked": "Espero que no ____ en la fiesta",
+    "subject": "tú",
+    "english": "I hope you don't show off at the party."
+  },
+  {
+    "full": "Mi mamá quiere que me pavonee un poco con mi vestido",
+    "blanked": "Mi mamá quiere que ____ un poco con mi vestido",
+    "subject": "yo",
+    "english": "My mom wants me to show off my dress a little."
+  },
+  {
+    "full": "Es mejor que mi hermano no se pavonee frente a sus compañeros",
+    "blanked": "Es mejor que mi hermano no ____ frente a sus compañeros",
+    "subject": "él",
+    "english": "It's better that my brother not show off in front of his classmates."
+  },
+  {
+    "full": "Ojalá nos pavoneemos con el premio en la foto",
+    "blanked": "Ojalá ____ con el premio en la foto",
+    "subject": "nosotros",
+    "english": "I hope we show off the prize in the photo."
+  },
+  {
+    "full": "Les pedí a ustedes que no se pavoneen con sus compras",
+    "blanked": "Les pedí a ustedes que no ____ con sus compras",
+    "subject": "Uds.",
+    "english": "I asked you all not to show off your purchases."
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "infinitive": "trabajar",
+  "english": [
+    "to work",
+    "to labor"
+  ],
+  "conjugations": {
+    "gerund": "trabajando",
+    "participle": "trabajado",
+    "indicative": {
+      "present": {
+        "yo": "trabajo",
+        "tú": "trabajas",
+        "él": "trabaja",
+        "nosotros": "trabajamos",
+        "Uds.": "trabajan"
+      },
+      "preterite": {
+        "yo": "trabajé",
+        "tú": "trabajaste",
+        "él": "trabajó",
+        "nosotros": "trabajamos",
+        "Uds.": "trabajaron"
+      },
+      "imperfect": {
+        "yo": "trabajaba",
+        "tú": "trabajabas",
+        "él": "trabajaba",
+        "nosotros": "trabajábamos",
+        "Uds.": "trabajaban"
+      },
+      "future": {
+        "yo": "trabajaré",
+        "tú": "trabajarás",
+        "él": "trabajará",
+        "nosotros": "trabajaremos",
+        "Uds.": "trabajarán"
+      },
+      "conditional": {
+        "yo": "trabajaría",
+        "tú": "trabajarías",
+        "él": "trabajaría",
+        "nosotros": "trabajaríamos",
+        "Uds.": "trabajarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "trabaje",
+        "tú": "trabajes",
+        "él": "trabaje",
+        "nosotros": "trabajemos",
+        "Uds.": "trabajen"
+      },
+      "imperfect": {
+        "yo": "trabajara",
+        "tú": "trabajaras",
+        "él": "trabajara",
+        "nosotros": "trabajáramos",
+        "Uds.": "trabajaran"
+      }
+    }
+  }
+}

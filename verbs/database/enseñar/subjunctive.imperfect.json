@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mis primos querían que yo les enseñara a patinar.",
+    "english": "My cousins wanted me to teach them how to skate.",
+    "blanked": "Mis primos querían que yo les ____ a patinar.",
+    "subject": "yo"
+  },
+  {
+    "full": "Te traje la blusa para que me enseñaras a pegarle el botón.",
+    "english": "I brought you the blouse so you could show me how to sew the button back on.",
+    "blanked": "Te traje la blusa para que me ____ a pegarle el botón.",
+    "subject": "tú"
+  },
+  {
+    "full": "Le pedí a mi abuelo que me enseñara a hacer una piñata.",
+    "english": "I asked my grandfather to teach me how to make a piñata.",
+    "blanked": "Le pedí a mi abuelo que me ____ a hacer una piñata.",
+    "subject": "él"
+  },
+  {
+    "full": "La directora propuso que enseñáramos primeros auxilios en el taller.",
+    "english": "The principal suggested that we teach first aid at the workshop.",
+    "blanked": "La directora propuso que ____ primeros auxilios en el taller.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Invitaron a las cocineras para que enseñaran a preparar mole.",
+    "english": "They invited the cooks to teach them how to prepare mole.",
+    "blanked": "Invitaron a las cocineras para que ____ a preparar mole.",
+    "subject": "ellas"
+  }
+]

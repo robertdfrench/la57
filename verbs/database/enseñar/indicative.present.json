@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Los sábados enseño guitarra en la casa de cultura.",
+    "english": "On Saturdays I teach guitar at the cultural center.",
+    "blanked": "Los sábados ____ guitarra en la casa de cultura.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Tú enseñas matemáticas en la prepa?",
+    "english": "Do you teach math in high school?",
+    "blanked": "¿Tú ____ matemáticas en la prepa?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana enseña a nadar a niños chiquitos.",
+    "english": "My sister teaches little kids to swim.",
+    "blanked": "Mi hermana ____ a nadar a niños chiquitos.",
+    "subject": "ella"
+  },
+  {
+    "full": "En cada taller enseñamos a hacer tortillas a mano.",
+    "english": "In each workshop we teach how to make tortillas by hand.",
+    "blanked": "En cada taller ____ a hacer tortillas a mano.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes también enseñan computación los sábados?",
+    "english": "Do you all teach computer classes on Saturdays, too?",
+    "blanked": "¿Ustedes también ____ computación los sábados?",
+    "subject": "Uds."
+  }
+]

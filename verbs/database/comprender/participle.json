@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He comprendido lo que me dijiste",
+    "blanked": "He ____ lo que me dijiste",
+    "subject": "yo",
+    "english": "I've understood what you told me."
+  },
+  {
+    "full": "¿Ya has comprendido cómo se usa esta aplicación?",
+    "blanked": "¿Ya has ____ cómo se usa esta aplicación?",
+    "subject": "tú",
+    "english": "Have you understood how to use this app yet?"
+  },
+  {
+    "full": "Hemos comprendido la importancia de cuidar el agua",
+    "blanked": "Hemos ____ la importancia de cuidar el agua",
+    "subject": "nosotros",
+    "english": "We've understood the importance of conserving water."
+  },
+  {
+    "full": "Mi papá nunca había comprendido por qué me gustaba esa música",
+    "blanked": "Mi papá nunca había ____ por qué me gustaba esa música",
+    "subject": "él",
+    "english": "My dad had never understood why I liked that music."
+  },
+  {
+    "full": "¿Han comprendido las indicaciones para llegar al centro?",
+    "blanked": "¿Han ____ las indicaciones para llegar al centro?",
+    "subject": "Uds.",
+    "english": "Have you all understood the directions to get downtown?"
+  }
+]

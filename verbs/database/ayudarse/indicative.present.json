@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ayudo con una lista para no olvidar nada del súper",
+    "blanked": "____ con una lista para no olvidar nada del súper",
+    "subject": "yo",
+    "english": "I help myself with a list so I don't forget anything at the grocery store."
+  },
+  {
+    "full": "¿Te ayudas con la aplicación para pedir un taxi?",
+    "blanked": "¿____ con la aplicación para pedir un taxi?",
+    "subject": "tú",
+    "english": "Do you help yourself with the app to order a taxi?"
+  },
+  {
+    "full": "Mi hermano se ayuda con un tutorial para arreglar su bicicleta",
+    "blanked": "Mi hermano ____ con un tutorial para arreglar su bicicleta",
+    "subject": "él",
+    "english": "My brother helps himself with a tutorial to fix his bike."
+  },
+  {
+    "full": "Nos ayudamos cuando alguno tiene un problema",
+    "blanked": "____ cuando alguno tiene un problema",
+    "subject": "nosotros",
+    "english": "We help each other whenever one of us has a problem."
+  },
+  {
+    "full": "¿Ustedes se ayudan con los gastos de la casa?",
+    "blanked": "¿Ustedes ____ con los gastos de la casa?",
+    "subject": "Uds.",
+    "english": "Do you all help each other with the household expenses?"
+  }
+]

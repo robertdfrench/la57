@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer compré un regalo para mi sobrino",
+    "blanked": "Ayer ____ un regalo para mi sobrino",
+    "subject": "yo",
+    "english": "I bought a gift for my nephew yesterday."
+  },
+  {
+    "full": "¿Compraste leche cuando fuiste al súper?",
+    "blanked": "¿____ leche cuando fuiste al súper?",
+    "subject": "tú",
+    "english": "Did you buy milk when you went to the supermarket?"
+  },
+  {
+    "full": "Mi hermana compró una blusa en el centro",
+    "blanked": "Mi hermana ____ una blusa en el centro",
+    "subject": "ella",
+    "english": "My sister bought a blouse downtown."
+  },
+  {
+    "full": "Compramos tacos para todos después del partido",
+    "blanked": "____ tacos para todos después del partido",
+    "subject": "nosotros",
+    "english": "We bought tacos for everyone after the game."
+  },
+  {
+    "full": "Ustedes compraron las entradas con descuento",
+    "blanked": "Ustedes ____ las entradas con descuento",
+    "subject": "Uds.",
+    "english": "You all bought the tickets at a discount."
+  }
+]

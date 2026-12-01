@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me escabullí de la fiesta cuando empezó la discusión",
+    "blanked": "____ de la fiesta cuando empezó la discusión",
+    "subject": "yo",
+    "english": "I slipped away from the party when the argument started."
+  },
+  {
+    "full": "¿Te escabulliste del salón antes del examen?",
+    "blanked": "¿____ del salón antes del examen?",
+    "subject": "tú",
+    "english": "Did you slip out of the classroom before the exam?"
+  },
+  {
+    "full": "Se escabulló por la puerta de servicio para evitar a los reporteros",
+    "blanked": "____ por la puerta de servicio para evitar a los reporteros",
+    "subject": "él",
+    "english": "He slipped out through the service entrance to avoid the reporters."
+  },
+  {
+    "full": "Nos escabullimos del restaurante antes de que llegara la cuenta",
+    "blanked": "____ del restaurante antes de que llegara la cuenta",
+    "subject": "nosotros",
+    "english": "We slipped out of the restaurant before the bill arrived."
+  },
+  {
+    "full": "Ustedes se escabulleron de la oficina durante el cambio de turno",
+    "blanked": "Ustedes ____ de la oficina durante el cambio de turno",
+    "subject": "Uds.",
+    "english": "You all slipped out of the office during the shift change."
+  }
+]

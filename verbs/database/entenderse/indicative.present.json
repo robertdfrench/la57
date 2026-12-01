@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me entiendo muy bien con mis vecinos",
+    "blanked": "Yo ____ muy bien con mis vecinos",
+    "subject": "yo",
+    "english": "I get along very well with my neighbors."
+  },
+  {
+    "full": "¿Tú te entiendes con tu nuevo jefe?",
+    "blanked": "¿Tú ____ con tu nuevo jefe?",
+    "subject": "tú",
+    "english": "Do you get along with your new boss?"
+  },
+  {
+    "full": "Mi hija se entiende mejor con su maestra",
+    "blanked": "Mi hija ____ mejor con su maestra",
+    "subject": "ella",
+    "english": "My daughter understands her teacher better."
+  },
+  {
+    "full": "Nos entendemos mejor cuando hablamos con calma",
+    "blanked": "____ mejor cuando hablamos con calma",
+    "subject": "nosotros",
+    "english": "We understand each other better when we talk calmly."
+  },
+  {
+    "full": "¿Ustedes se entienden bien con sus compañeros de casa?",
+    "blanked": "¿Ustedes ____ bien con sus compañeros de casa?",
+    "subject": "Uds.",
+    "english": "Do you all get along with your roommates?"
+  }
+]

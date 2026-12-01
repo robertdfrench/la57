@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he venido temprano para alcanzar el último camión",
+    "blanked": "Me he ____ temprano para alcanzar el último camión",
+    "subject": "yo",
+    "english": "I've left early to catch the last bus."
+  },
+  {
+    "full": "Espero que ya te hayas venido de la oficina",
+    "blanked": "Espero que ya te hayas ____ de la oficina",
+    "subject": "tú",
+    "english": "I hope you've already left the office."
+  },
+  {
+    "full": "Mi primo se había venido antes de que empezara la lluvia",
+    "blanked": "Mi primo se había ____ antes de que empezara la lluvia",
+    "subject": "él",
+    "english": "My cousin had left before the rain started."
+  },
+  {
+    "full": "Nos hemos venido en taxi porque no pasaba el camión",
+    "blanked": "Nos hemos ____ en taxi porque no pasaba el camión",
+    "subject": "nosotros",
+    "english": "We've come by taxi because the bus wasn't coming."
+  },
+  {
+    "full": "¿Ustedes ya se habían venido cuando llegamos?",
+    "blanked": "¿Ustedes ya se habían ____ cuando llegamos?",
+    "subject": "Uds.",
+    "english": "Had you all already left when we arrived?"
+  }
+]

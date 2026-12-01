@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, creaba historias para entretener a mis primos",
+    "blanked": "De niña, ____ historias para entretener a mis primos",
+    "subject": "yo",
+    "english": "When I was a girl, I used to make up stories to entertain my cousins."
+  },
+  {
+    "full": "¿Creabas dibujos en tus cuadernos de la escuela?",
+    "blanked": "¿____ dibujos en tus cuadernos de la escuela?",
+    "subject": "tú",
+    "english": "Did you used to make drawings in your school notebooks?"
+  },
+  {
+    "full": "Mi abuelo creaba juguetes de madera para sus nietos",
+    "blanked": "Mi abuelo ____ juguetes de madera para sus nietos",
+    "subject": "él",
+    "english": "My grandfather used to make wooden toys for his grandchildren."
+  },
+  {
+    "full": "Antes creábamos adornos para el árbol en familia",
+    "blanked": "Antes ____ adornos para el árbol en familia",
+    "subject": "nosotros",
+    "english": "We used to make ornaments for the tree as a family."
+  },
+  {
+    "full": "Mis tías creaban vestidos para las fiestas",
+    "blanked": "Mis tías ____ vestidos para las fiestas",
+    "subject": "ellas",
+    "english": "My aunts used to make dresses for parties."
+  }
+]

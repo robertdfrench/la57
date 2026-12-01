@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me echaba en el pasto a ver las nubes",
+    "blanked": "De niño, ____ en el pasto a ver las nubes",
+    "subject": "yo",
+    "english": "As a kid, I used to lie in the grass and watch the clouds."
+  },
+  {
+    "full": "Antes te echabas una siesta todos los domingos",
+    "blanked": "Antes ____ una siesta todos los domingos",
+    "subject": "tú",
+    "english": "You used to take a nap every Sunday."
+  },
+  {
+    "full": "Mi abuelo se echaba en su sillón después de comer",
+    "blanked": "Mi abuelo ____ en su sillón después de comer",
+    "subject": "él",
+    "english": "My grandfather used to lie down in his chair after lunch."
+  },
+  {
+    "full": "Nos echábamos crema para el sol antes de ir a la alberca",
+    "blanked": "____ crema para el sol antes de ir a la alberca",
+    "subject": "nosotros",
+    "english": "We used to put on sunscreen before going to the pool."
+  },
+  {
+    "full": "Ustedes se echaban a reír con cualquier chiste",
+    "blanked": "Ustedes ____ a reír con cualquier chiste",
+    "subject": "Uds.",
+    "english": "You all used to burst out laughing at any joke."
+  }
+]

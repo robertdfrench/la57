@@ -1,0 +1,72 @@
+{
+  "infinitive": "enseñarse",
+  "english": [
+    "to learn",
+    "to teach oneself"
+  ],
+  "conjugations": {
+    "gerund": "enseñando",
+    "participle": "enseñado",
+    "indicative": {
+      "present": {
+        "yo": "me enseño",
+        "tú": "te enseñas",
+        "él": "se enseña",
+        "nosotros": "nos enseñamos",
+        "Uds.": "se enseñan"
+      },
+      "preterite": {
+        "yo": "me enseñé",
+        "tú": "te enseñaste",
+        "él": "se enseñó",
+        "nosotros": "nos enseñamos",
+        "Uds.": "se enseñaron"
+      },
+      "imperfect": {
+        "yo": "me enseñaba",
+        "tú": "te enseñabas",
+        "él": "se enseñaba",
+        "nosotros": "nos enseñábamos",
+        "Uds.": "se enseñaban"
+      },
+      "future": {
+        "yo": "me enseñaré",
+        "tú": "te enseñarás",
+        "él": "se enseñará",
+        "nosotros": "nos enseñaremos",
+        "Uds.": "se enseñarán"
+      },
+      "conditional": {
+        "yo": "me enseñaría",
+        "tú": "te enseñarías",
+        "él": "se enseñaría",
+        "nosotros": "nos enseñaríamos",
+        "Uds.": "se enseñarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me enseñe",
+        "tú": "te enseñes",
+        "él": "se enseñe",
+        "nosotros": "nos enseñemos",
+        "Uds.": "se enseñen"
+      },
+      "imperfect": {
+        "yo": "me enseñara",
+        "tú": "te enseñaras",
+        "él": "se enseñara",
+        "nosotros": "nos enseñáramos",
+        "Uds.": "se enseñaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "enseñándome",
+    "tú": "enseñándote",
+    "él": "enseñándose",
+    "nosotros": "enseñándonos",
+    "Uds.": "enseñándose"
+  }
+}

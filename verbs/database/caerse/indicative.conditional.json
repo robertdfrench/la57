@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me caería si caminara con esos zapatos",
+    "blanked": "Yo ____ si caminara con esos zapatos",
+    "subject": "yo",
+    "english": "I'd fall if I walked in those shoes."
+  },
+  {
+    "full": "¿Te caerías al agua si te acercaras más?",
+    "blanked": "¿____ al agua si te acercaras más?",
+    "subject": "tú",
+    "english": "Would you fall into the water if you got any closer?"
+  },
+  {
+    "full": "Mi papá se caería de la silla si se quedara dormido sentado",
+    "blanked": "Mi papá ____ de la silla si se quedara dormido sentado",
+    "subject": "él",
+    "english": "My dad would fall out of the chair if he fell asleep sitting up."
+  },
+  {
+    "full": "Nos caeríamos de risa si viéramos esa película juntos",
+    "blanked": "____ de risa si viéramos esa película juntos",
+    "subject": "nosotros",
+    "english": "We'd crack up if we watched that movie together."
+  },
+  {
+    "full": "Ustedes se caerían bien si tuvieran oportunidad de platicar",
+    "blanked": "Ustedes ____ bien si tuvieran oportunidad de platicar",
+    "subject": "Uds.",
+    "english": "You all would get along if you had a chance to talk."
+  }
+]

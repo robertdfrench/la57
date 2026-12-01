@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he sacado mi acta de nacimiento",
+    "blanked": "Ya he ____ mi acta de nacimiento",
+    "subject": "yo",
+    "english": "I've already gotten my birth certificate."
+  },
+  {
+    "full": "¿Ya has sacado la ropa de la lavadora?",
+    "blanked": "¿Ya has ____ la ropa de la lavadora?",
+    "subject": "tú",
+    "english": "Have you taken the clothes out of the washing machine yet?"
+  },
+  {
+    "full": "Mi mamá ha sacado una cita con el doctor",
+    "blanked": "Mi mamá ha ____ una cita con el doctor",
+    "subject": "ella",
+    "english": "My mom has made an appointment with the doctor."
+  },
+  {
+    "full": "Hemos sacado buenas calificaciones este semestre",
+    "blanked": "Hemos ____ buenas calificaciones este semestre",
+    "subject": "nosotros",
+    "english": "We've gotten good grades this semester."
+  },
+  {
+    "full": "Ustedes ya habían sacado los boletos cuando llegamos",
+    "blanked": "Ustedes ya habían ____ los boletos cuando llegamos",
+    "subject": "Uds.",
+    "english": "You all had already gotten the tickets when we arrived."
+  }
+]

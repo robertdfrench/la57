@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me muestro tranquilo durante las entrevistas.",
+    "subject": "yo",
+    "english": "I come across as calm during interviews.",
+    "blanked": "Yo ____ tranquilo durante las entrevistas."
+  },
+  {
+    "full": "Tú te muestras muy amable con los vecinos.",
+    "subject": "tú",
+    "english": "You come across as very friendly with the neighbors.",
+    "blanked": "Tú ____ muy amable con los vecinos."
+  },
+  {
+    "full": "Ella se muestra segura al presentar sus ideas.",
+    "subject": "ella",
+    "english": "She comes across as confident when presenting her ideas.",
+    "blanked": "Ella ____ segura al presentar sus ideas."
+  },
+  {
+    "full": "Nosotros nos mostramos pacientes con los niños.",
+    "subject": "nosotros",
+    "english": "We come across as patient with the kids.",
+    "blanked": "Nosotros ____ pacientes con los niños."
+  },
+  {
+    "full": "Uds. se muestran interesados en el proyecto.",
+    "subject": "Uds.",
+    "english": "You all seem interested in the project.",
+    "blanked": "Uds. ____ interesados en el proyecto."
+  }
+]

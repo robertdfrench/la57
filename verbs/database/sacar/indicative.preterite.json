@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer saqué mi credencial para votar",
+    "blanked": "Ayer ____ mi credencial para votar",
+    "subject": "yo",
+    "english": "I got my voter ID yesterday."
+  },
+  {
+    "full": "¿Sacaste el coche del estacionamiento?",
+    "blanked": "¿____ el coche del estacionamiento?",
+    "subject": "tú",
+    "english": "Did you take the car out of the parking lot?"
+  },
+  {
+    "full": "Mi hermana sacó su título el año pasado",
+    "blanked": "Mi hermana ____ su título el año pasado",
+    "subject": "ella",
+    "english": "My sister got her degree last year."
+  },
+  {
+    "full": "Sacamos las fotos después de la ceremonia",
+    "blanked": "____ las fotos después de la ceremonia",
+    "subject": "nosotros",
+    "english": "We took the photos after the ceremony."
+  },
+  {
+    "full": "Los niños sacaron sus juguetes al patio",
+    "blanked": "Los niños ____ sus juguetes al patio",
+    "subject": "ellos",
+    "english": "The kids brought their toys out to the patio."
+  }
+]

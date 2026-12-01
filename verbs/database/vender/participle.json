@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he vendido varios libros por internet.",
+    "blanked": "Ya he ____ varios libros por internet.",
+    "subject": "yo",
+    "english": "I've already sold several books online."
+  },
+  {
+    "full": "¿Has vendido tu celular viejo?",
+    "blanked": "¿Has ____ tu celular viejo?",
+    "subject": "tú",
+    "english": "Have you sold your old phone?"
+  },
+  {
+    "full": "Hemos vendido todo el pan de la mañana.",
+    "blanked": "Hemos ____ todo el pan de la mañana.",
+    "subject": "nosotros",
+    "english": "We've sold all the bread from this morning."
+  },
+  {
+    "full": "La tienda ha vendido más café este mes.",
+    "blanked": "La tienda ha ____ más café este mes.",
+    "subject": "ella",
+    "english": "The store has sold more coffee this month."
+  },
+  {
+    "full": "Ustedes habían vendido la casa antes de mudarse.",
+    "blanked": "Ustedes habían ____ la casa antes de mudarse.",
+    "subject": "Uds.",
+    "english": "You all had sold the house before moving."
+  }
+]

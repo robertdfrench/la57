@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer estuve en el taller toda la mañana.",
+    "english": "Yesterday I was in the workshop all morning.",
+    "blanked": "Ayer ____ en el taller toda la mañana.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Cuánto tiempo estuviste en la fila?",
+    "english": "How long were you in line?",
+    "blanked": "¿Cuánto tiempo ____ en la fila?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano estuvo enfermo toda la semana pasada.",
+    "english": "My brother was sick all last week.",
+    "blanked": "Mi hermano ____ enfermo toda la semana pasada.",
+    "subject": "él"
+  },
+  {
+    "full": "El domingo estuvimos en casa de mis abuelos.",
+    "english": "We were at my grandparents' house on Sunday.",
+    "blanked": "El domingo ____ en casa de mis abuelos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas estuvieron en Mérida durante las vacaciones.",
+    "english": "My cousins were in Mérida on vacation.",
+    "blanked": "Mis primas ____ en Mérida durante las vacaciones.",
+    "subject": "ellas"
+  }
+]

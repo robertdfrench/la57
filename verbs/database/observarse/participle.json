@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he observado con más calma desde que empecé terapia",
+    "blanked": "Me he ____ con más calma desde que empecé terapia",
+    "subject": "yo",
+    "english": "I've observed myself more calmly since I started therapy."
+  },
+  {
+    "full": "¿Te has observado al hablar frente al grupo?",
+    "blanked": "¿Te has ____ al hablar frente al grupo?",
+    "subject": "tú",
+    "english": "Have you observed yourself while speaking in front of the group?"
+  },
+  {
+    "full": "Mi hermana se ha observado en los videos de su presentación",
+    "blanked": "Mi hermana se ha ____ en los videos de su presentación",
+    "subject": "ella",
+    "english": "My sister has watched herself in the videos of her presentation."
+  },
+  {
+    "full": "Nos hemos observado en las grabaciones del partido",
+    "blanked": "Nos hemos ____ en las grabaciones del partido",
+    "subject": "nosotros",
+    "english": "We've watched ourselves in the game recordings."
+  },
+  {
+    "full": "Ustedes se han observado en el espejo antes de salir",
+    "blanked": "Ustedes se han ____ en el espejo antes de salir",
+    "subject": "Uds.",
+    "english": "You all have looked at yourselves in the mirror before leaving."
+  }
+]

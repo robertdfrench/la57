@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me inicié en la música con clases de guitarra",
+    "blanked": "____ en la música con clases de guitarra",
+    "subject": "yo",
+    "english": "I got started in music with guitar lessons."
+  },
+  {
+    "full": "¿Te iniciaste en el trabajo nuevo el lunes?",
+    "blanked": "¿____ en el trabajo nuevo el lunes?",
+    "subject": "tú",
+    "english": "Did you start your new job on Monday?"
+  },
+  {
+    "full": "La función se inició después de que llegó el director",
+    "blanked": "La función ____ después de que llegó el director",
+    "subject": "ella",
+    "english": "The show began after the director arrived."
+  },
+  {
+    "full": "Nos iniciamos en el proyecto con una reunión breve",
+    "blanked": "____ en el proyecto con una reunión breve",
+    "subject": "nosotros",
+    "english": "We got started on the project with a brief meeting."
+  },
+  {
+    "full": "Los alumnos se iniciaron en el ajedrez durante el taller",
+    "blanked": "Los alumnos ____ en el ajedrez durante el taller",
+    "subject": "ellos",
+    "english": "The students got started in chess during the workshop."
+  }
+]

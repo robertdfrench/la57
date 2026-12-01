@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy esmerándome en preparar la cena para mi familia",
+    "blanked": "Estoy ____ en preparar la cena para mi familia",
+    "subject": "yo",
+    "english": "I'm going out of my way to make dinner for my family."
+  },
+  {
+    "full": "Estás esmerándote mucho en tu nuevo trabajo",
+    "blanked": "Estás ____ mucho en tu nuevo trabajo",
+    "subject": "tú",
+    "english": "You're making a real effort at your new job."
+  },
+  {
+    "full": "Mi hermana está esmerándose en decorar la casa para la fiesta",
+    "blanked": "Mi hermana está ____ en decorar la casa para la fiesta",
+    "subject": "ella",
+    "english": "My sister is going out of her way to decorate the house for the party."
+  },
+  {
+    "full": "Estamos esmerándonos para que todo salga bien",
+    "blanked": "Estamos ____ para que todo salga bien",
+    "subject": "nosotros",
+    "english": "We're making a real effort so everything turns out well."
+  },
+  {
+    "full": "Ustedes siguen esmerándose en atender a los clientes",
+    "blanked": "Ustedes siguen ____ en atender a los clientes",
+    "subject": "Uds.",
+    "english": "You all keep making an effort to take care of the customers."
+  }
+]

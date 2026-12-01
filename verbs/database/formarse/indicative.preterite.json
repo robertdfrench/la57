@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me formé como contador en la universidad estatal",
+    "blanked": "____ como contador en la universidad estatal",
+    "subject": "yo",
+    "english": "I trained as an accountant at the state university."
+  },
+  {
+    "full": "¿Te formaste en una escuela técnica?",
+    "blanked": "¿____ en una escuela técnica?",
+    "subject": "tú",
+    "english": "Did you train at a technical school?"
+  },
+  {
+    "full": "Mi hermano se formó como chef en Puebla",
+    "blanked": "Mi hermano ____ como chef en Puebla",
+    "subject": "él",
+    "english": "My brother trained as a chef in Puebla."
+  },
+  {
+    "full": "Nos formamos en la entrada antes de pasar",
+    "blanked": "____ en la entrada antes de pasar",
+    "subject": "nosotros",
+    "english": "We lined up at the entrance before going in."
+  },
+  {
+    "full": "Los nuevos empleados se formaron con el equipo de ventas",
+    "blanked": "Los nuevos empleados ____ con el equipo de ventas",
+    "subject": "ellos",
+    "english": "The new employees trained with the sales team."
+  }
+]

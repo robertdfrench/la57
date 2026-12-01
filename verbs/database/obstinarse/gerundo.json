@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy obstinándome en terminar el proyecto hoy",
+    "blanked": "Estoy ____ en terminar el proyecto hoy",
+    "subject": "yo",
+    "english": "I'm stubbornly insisting on finishing the project today."
+  },
+  {
+    "full": "Estás obstinándote en discutir por cualquier cosa",
+    "blanked": "Estás ____ en discutir por cualquier cosa",
+    "subject": "tú",
+    "english": "You're stubbornly insisting on arguing about everything."
+  },
+  {
+    "full": "Está obstinándose en hacerlo a su manera",
+    "blanked": "Está ____ en hacerlo a su manera",
+    "subject": "él",
+    "english": "He's stubbornly insisting on doing it his way."
+  },
+  {
+    "full": "Estamos obstinándonos en seguir con el plan original",
+    "blanked": "Estamos ____ en seguir con el plan original",
+    "subject": "nosotros",
+    "english": "We're stubbornly insisting on sticking with the original plan."
+  },
+  {
+    "full": "Están obstinándose en no escuchar las recomendaciones",
+    "blanked": "Están ____ en no escuchar las recomendaciones",
+    "subject": "Uds.",
+    "english": "You're all stubbornly refusing to listen to the recommendations."
+  }
+]

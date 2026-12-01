@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo tocaría en la fiesta si me invitaran",
+    "blanked": "Yo ____ en la fiesta si me invitaran",
+    "subject": "yo",
+    "english": "I'd play at the party if they invited me."
+  },
+  {
+    "full": "¿Tocarías esa canción para mi mamá?",
+    "blanked": "¿____ esa canción para mi mamá?",
+    "subject": "tú",
+    "english": "Would you play that song for my mom?"
+  },
+  {
+    "full": "Mi hermano tocaría la puerta, pero no trae las manos libres",
+    "blanked": "Mi hermano ____ la puerta, pero no trae las manos libres",
+    "subject": "él",
+    "english": "My brother would knock on the door, but his hands are full."
+  },
+  {
+    "full": "Nosotros tocaríamos en vivo si hubiera espacio en el escenario",
+    "blanked": "Nosotros ____ en vivo si hubiera espacio en el escenario",
+    "subject": "nosotros",
+    "english": "We'd play live if there were room on the stage."
+  },
+  {
+    "full": "Ustedes tocarían mejor con más ensayos",
+    "blanked": "Ustedes ____ mejor con más ensayos",
+    "subject": "Uds.",
+    "english": "You all would play better with more rehearsals."
+  }
+]

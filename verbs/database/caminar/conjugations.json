@@ -1,0 +1,64 @@
+{
+  "infinitive": "caminar",
+  "english": [
+    "to walk",
+    "to go on foot"
+  ],
+  "conjugations": {
+    "gerund": "caminando",
+    "participle": "caminado",
+    "indicative": {
+      "present": {
+        "yo": "camino",
+        "tú": "caminas",
+        "él": "camina",
+        "nosotros": "caminamos",
+        "Uds.": "caminan"
+      },
+      "preterite": {
+        "yo": "caminé",
+        "tú": "caminaste",
+        "él": "caminó",
+        "nosotros": "caminamos",
+        "Uds.": "caminaron"
+      },
+      "imperfect": {
+        "yo": "caminaba",
+        "tú": "caminabas",
+        "él": "caminaba",
+        "nosotros": "caminábamos",
+        "Uds.": "caminaban"
+      },
+      "future": {
+        "yo": "caminaré",
+        "tú": "caminarás",
+        "él": "caminará",
+        "nosotros": "caminaremos",
+        "Uds.": "caminarán"
+      },
+      "conditional": {
+        "yo": "caminaría",
+        "tú": "caminarías",
+        "él": "caminaría",
+        "nosotros": "caminaríamos",
+        "Uds.": "caminarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "camine",
+        "tú": "camines",
+        "él": "camine",
+        "nosotros": "caminemos",
+        "Uds.": "caminen"
+      },
+      "imperfect": {
+        "yo": "caminara",
+        "tú": "caminaras",
+        "él": "caminara",
+        "nosotros": "camináramos",
+        "Uds.": "caminaran"
+      }
+    }
+  }
+}

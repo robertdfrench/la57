@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que empieces pronto",
+    "blanked": "Espero que ____ pronto",
+    "subject": "tú",
+    "english": "I hope you start soon."
+  },
+  {
+    "full": "Es importante que empecemos a tiempo",
+    "blanked": "Es importante que ____ a tiempo",
+    "subject": "nosotros",
+    "english": "It's important that we start on time."
+  },
+  {
+    "full": "Mi mamá quiere que empiece la tarea ahora",
+    "blanked": "Mi mamá quiere que ____ la tarea ahora",
+    "subject": "yo",
+    "english": "My mom wants me to start the homework now."
+  },
+  {
+    "full": "El jefe pide que su asistente empiece la reunión",
+    "blanked": "El jefe pide que su asistente ____ la reunión",
+    "subject": "ella",
+    "english": "The boss asks that his assistant start the meeting."
+  },
+  {
+    "full": "Les recomiendo que empiecen por esta calle",
+    "blanked": "Les recomiendo que ____ por esta calle",
+    "subject": "Uds.",
+    "english": "I recommend that you all start on this street."
+  }
+]

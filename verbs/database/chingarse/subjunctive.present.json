@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te chingues la mano con el martillo",
+    "blanked": "Espero que no ____ la mano con el martillo",
+    "subject": "tú",
+    "english": "I hope you don't hurt your hand with the hammer."
+  },
+  {
+    "full": "Es mejor que nos chinguemos el desayuno antes de salir",
+    "blanked": "Es mejor que ____ el desayuno antes de salir",
+    "subject": "nosotros",
+    "english": "We'd better wolf down breakfast before leaving."
+  },
+  {
+    "full": "Mi mamá quiere que me chingue toda la sopa",
+    "blanked": "Mi mamá quiere que ____ toda la sopa",
+    "subject": "yo",
+    "english": "My mom wants me to finish all the soup."
+  },
+  {
+    "full": "Ojalá que se chingue el celular y deje de grabar",
+    "blanked": "Ojalá que ____ el celular y deje de grabar",
+    "subject": "él",
+    "english": "I hope his phone breaks and he stops recording."
+  },
+  {
+    "full": "No dejen que se chinguen los refrescos antes de la comida",
+    "blanked": "No dejen que ____ los refrescos antes de la comida",
+    "subject": "Uds.",
+    "english": "Don't let them drink all the sodas before the meal."
+  }
+]

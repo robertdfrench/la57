@@ -1,0 +1,65 @@
+{
+  "infinitive": "volver",
+  "english": [
+    "to return",
+    "to come back",
+    "to turn (something)"
+  ],
+  "conjugations": {
+    "gerund": "volviendo",
+    "participle": "vuelto",
+    "indicative": {
+      "present": {
+        "yo": "vuelvo",
+        "tú": "vuelves",
+        "él": "vuelve",
+        "nosotros": "volvemos",
+        "Uds.": "vuelven"
+      },
+      "preterite": {
+        "yo": "volví",
+        "tú": "volviste",
+        "él": "volvió",
+        "nosotros": "volvimos",
+        "Uds.": "volvieron"
+      },
+      "imperfect": {
+        "yo": "volvía",
+        "tú": "volvías",
+        "él": "volvía",
+        "nosotros": "volvíamos",
+        "Uds.": "volvían"
+      },
+      "future": {
+        "yo": "volveré",
+        "tú": "volverás",
+        "él": "volverá",
+        "nosotros": "volveremos",
+        "Uds.": "volverán"
+      },
+      "conditional": {
+        "yo": "volvería",
+        "tú": "volverías",
+        "él": "volvería",
+        "nosotros": "volveríamos",
+        "Uds.": "volverían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "vuelva",
+        "tú": "vuelvas",
+        "él": "vuelva",
+        "nosotros": "volvamos",
+        "Uds.": "vuelvan"
+      },
+      "imperfect": {
+        "yo": "volviera",
+        "tú": "volvieras",
+        "él": "volviera",
+        "nosotros": "volviéramos",
+        "Uds.": "volvieran"
+      }
+    }
+  }
+}

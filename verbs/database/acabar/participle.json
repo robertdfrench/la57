@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Todavía no he acabado de hacer la maleta.",
+    "english": "I'm not done packing yet.",
+    "blanked": "Todavía no he ____ de hacer la maleta.",
+    "subject": "yo"
+  },
+  {
+    "full": "Avísame cuando hayas acabado de usar la compu.",
+    "english": "Let me know when you're done using the computer.",
+    "blanked": "Avísame cuando hayas ____ de usar la compu.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano ya había acabado de desayunar cuando llegué.",
+    "english": "My brother was done having breakfast when I got here.",
+    "blanked": "Mi hermano ya había ____ de desayunar cuando llegué.",
+    "subject": "él"
+  },
+  {
+    "full": "Para el viernes ya habremos acabado la mudanza.",
+    "english": "By Friday we'll be done moving.",
+    "blanked": "Para el viernes ya habremos ____ la mudanza.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes ya habían acabado de cenar cuando se fue la luz?",
+    "english": "Had you all already finished dinner when the power went out?",
+    "blanked": "¿Ustedes ya habían ____ de cenar cuando se fue la luz?",
+    "subject": "Uds."
+  }
+]

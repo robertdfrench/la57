@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana recordaré llevar mi identificación",
+    "blanked": "Mañana ____ llevar mi identificación",
+    "subject": "yo",
+    "english": "I'll remember to bring my ID tomorrow."
+  },
+  {
+    "full": "¿Recordarás avisarle a tu mamá?",
+    "blanked": "¿____ avisarle a tu mamá?",
+    "subject": "tú",
+    "english": "Will you remember to let your mom know?"
+  },
+  {
+    "full": "Mi hermano recordará este día por mucho tiempo",
+    "blanked": "Mi hermano ____ este día por mucho tiempo",
+    "subject": "él",
+    "english": "My brother will remember this day for a long time."
+  },
+  {
+    "full": "Recordaremos con cariño la comida de la abuela",
+    "blanked": "____ con cariño la comida de la abuela",
+    "subject": "nosotros",
+    "english": "We'll fondly remember Grandma's cooking."
+  },
+  {
+    "full": "Ustedes recordarán la contraseña después de practicarla",
+    "blanked": "Ustedes ____ la contraseña después de practicarla",
+    "subject": "Uds.",
+    "english": "You all will remember the password after practicing it."
+  }
+]

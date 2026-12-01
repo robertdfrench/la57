@@ -1,0 +1,63 @@
+{
+  "infinitive": "nadar",
+  "english": [
+    "to swim"
+  ],
+  "conjugations": {
+    "gerund": "nadando",
+    "participle": "nadado",
+    "indicative": {
+      "present": {
+        "yo": "nado",
+        "tú": "nadas",
+        "él": "nada",
+        "nosotros": "nadamos",
+        "Uds.": "nadan"
+      },
+      "preterite": {
+        "yo": "nadé",
+        "tú": "nadaste",
+        "él": "nadó",
+        "nosotros": "nadamos",
+        "Uds.": "nadaron"
+      },
+      "imperfect": {
+        "yo": "nadaba",
+        "tú": "nadabas",
+        "él": "nadaba",
+        "nosotros": "nadábamos",
+        "Uds.": "nadaban"
+      },
+      "future": {
+        "yo": "nadaré",
+        "tú": "nadarás",
+        "él": "nadará",
+        "nosotros": "nadaremos",
+        "Uds.": "nadarán"
+      },
+      "conditional": {
+        "yo": "nadaría",
+        "tú": "nadarías",
+        "él": "nadaría",
+        "nosotros": "nadaríamos",
+        "Uds.": "nadarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "nade",
+        "tú": "nades",
+        "él": "nade",
+        "nosotros": "nademos",
+        "Uds.": "naden"
+      },
+      "imperfect": {
+        "yo": "nadara",
+        "tú": "nadaras",
+        "él": "nadara",
+        "nosotros": "nadáramos",
+        "Uds.": "nadaran"
+      }
+    }
+  }
+}

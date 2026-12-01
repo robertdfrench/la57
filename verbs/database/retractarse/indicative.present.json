@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me retracto de lo que dije en la junta",
+    "blanked": "____ de lo que dije en la junta",
+    "subject": "yo",
+    "english": "I take back what I said at the meeting."
+  },
+  {
+    "full": "¿Te retractas de la acusación que hiciste?",
+    "blanked": "¿____ de la acusación que hiciste?",
+    "subject": "tú",
+    "english": "Are you taking back the accusation you made?"
+  },
+  {
+    "full": "El funcionario se retracta de sus declaraciones",
+    "blanked": "El funcionario ____ de sus declaraciones",
+    "subject": "él",
+    "english": "The official retracts his statements."
+  },
+  {
+    "full": "Nos retractamos de la decisión después de escuchar sus argumentos",
+    "blanked": "____ de la decisión después de escuchar sus argumentos",
+    "subject": "nosotros",
+    "english": "We backtracked on the decision after hearing your arguments."
+  },
+  {
+    "full": "¿Ustedes se retractan de lo que publicaron?",
+    "blanked": "¿Ustedes ____ de lo que publicaron?",
+    "subject": "Uds.",
+    "english": "Are you all taking back what you posted?"
+  }
+]

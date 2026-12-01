@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que considerara estudiar en la universidad",
+    "blanked": "Mi papá quería que ____ estudiar en la universidad",
+    "subject": "yo",
+    "english": "My dad wanted me to consider going to college."
+  },
+  {
+    "full": "Si consideráramos todas las consecuencias, tomaríamos otra decisión",
+    "blanked": "Si ____ todas las consecuencias, tomaríamos otra decisión",
+    "subject": "nosotros",
+    "english": "If we considered all the consequences, we'd make a different decision."
+  },
+  {
+    "full": "Te sugerí que consideraras hablar con la maestra",
+    "blanked": "Te sugerí que ____ hablar con la maestra",
+    "subject": "tú",
+    "english": "I suggested that you consider talking to the teacher."
+  },
+  {
+    "full": "La jueza pidió que el acusado considerara el acuerdo",
+    "blanked": "La jueza pidió que el acusado ____ el acuerdo",
+    "subject": "él",
+    "english": "The judge asked that the defendant consider the agreement."
+  },
+  {
+    "full": "Les pedimos que consideraran nuestra propuesta antes de votar",
+    "blanked": "Les pedimos que ____ nuestra propuesta antes de votar",
+    "subject": "Uds.",
+    "english": "We asked you all to consider our proposal before voting."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo entendía la explicación, pero necesitaba más tiempo para responder.",
+    "subject": "yo",
+    "english": "I understood the explanation, but I needed more time to respond.",
+    "blanked": "Yo ____ la explicación, pero necesitaba más tiempo para responder."
+  },
+  {
+    "full": "Tú entendías por qué estaba preocupado.",
+    "subject": "tú",
+    "english": "You understood why I was worried.",
+    "blanked": "Tú ____ por qué estaba preocupado."
+  },
+  {
+    "full": "Él entendía las instrucciones aunque nadie se las repitiera.",
+    "subject": "él",
+    "english": "He understood the instructions even though no one repeated them to him.",
+    "blanked": "Él ____ las instrucciones aunque nadie se las repitiera."
+  },
+  {
+    "full": "Nosotros entendíamos que el cambio iba a tomar tiempo.",
+    "subject": "nosotros",
+    "english": "We understood that the change was going to take time.",
+    "blanked": "Nosotros ____ que el cambio iba a tomar tiempo."
+  },
+  {
+    "full": "Uds. entendían cómo funcionaba el sistema.",
+    "subject": "Uds.",
+    "english": "You all understood how the system worked.",
+    "blanked": "Uds. ____ cómo funcionaba el sistema."
+  }
+]

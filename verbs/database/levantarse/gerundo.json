@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy levantándome temprano para ir al trabajo",
+    "english": "I'm getting up early to go to work.",
+    "blanked": "Estoy ____ temprano para ir al trabajo",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Estás levantándote a tiempo para la escuela?",
+    "english": "Are you getting up in time for school?",
+    "blanked": "¿Estás ____ a tiempo para la escuela?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano está levantándose antes del amanecer",
+    "english": "My brother is getting up before dawn.",
+    "blanked": "Mi hermano está ____ antes del amanecer",
+    "subject": "él"
+  },
+  {
+    "full": "Estamos levantándonos temprano para alcanzar el camión",
+    "english": "We're getting up early to catch the bus.",
+    "blanked": "Estamos ____ temprano para alcanzar el camión",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes siguen levantándose tarde los fines de semana",
+    "english": "You guys keep getting up late on the weekends.",
+    "blanked": "Ustedes siguen ____ tarde los fines de semana",
+    "subject": "Uds."
+  }
+]

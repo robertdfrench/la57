@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer inicié el trámite en línea.",
+    "subject": "yo",
+    "english": "Yesterday, I started the application process online.",
+    "blanked": "Ayer ____ el trámite en línea."
+  },
+  {
+    "full": "Iniciaste la reunión a tiempo.",
+    "subject": "tú",
+    "english": "You started the meeting on time.",
+    "blanked": "____ la reunión a tiempo."
+  },
+  {
+    "full": "El curso inició el lunes pasado.",
+    "subject": "él",
+    "english": "The course started last Monday.",
+    "blanked": "El curso ____ el lunes pasado."
+  },
+  {
+    "full": "Iniciamos la mudanza temprano.",
+    "subject": "nosotros",
+    "english": "We started moving early.",
+    "blanked": "____ la mudanza temprano."
+  },
+  {
+    "full": "Uds. iniciaron la búsqueda desde la mañana.",
+    "subject": "Uds.",
+    "english": "You all started the search in the morning.",
+    "blanked": "Uds. ____ la búsqueda desde la mañana."
+  }
+]

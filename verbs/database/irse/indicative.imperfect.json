@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me iba caminando a la escuela.",
+    "english": "As a kid, I used to walk to school.",
+    "blanked": "De niño, ____ caminando a la escuela.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Te ibas de vacaciones con tus primos cada verano?",
+    "english": "Did you use to go on vacation with your cousins every summer?",
+    "blanked": "¿____ de vacaciones con tus primos cada verano?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo se iba al mercado muy temprano.",
+    "english": "My grandpa used to head to the market very early.",
+    "blanked": "Mi abuelo ____ al mercado muy temprano.",
+    "subject": "él"
+  },
+  {
+    "full": "Nos íbamos a casa cuando cerraba el parque.",
+    "english": "We used to head home when the park closed.",
+    "blanked": "____ a casa cuando cerraba el parque.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes se iban juntos en el mismo coche.",
+    "english": "You all used to leave together in the same car.",
+    "blanked": "Ustedes ____ juntos en el mismo coche.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana abriré la oficina más temprano",
+    "blanked": "Mañana ____ la oficina más temprano",
+    "subject": "yo",
+    "english": "I'll open the office earlier tomorrow."
+  },
+  {
+    "full": "¿Abrirás la ventana si empieza a hacer calor?",
+    "blanked": "¿____ la ventana si empieza a hacer calor?",
+    "subject": "tú",
+    "english": "Will you open the window if it starts getting hot?"
+  },
+  {
+    "full": "El museo abrirá una nueva sala este verano",
+    "blanked": "El museo ____ una nueva sala este verano",
+    "subject": "él",
+    "english": "The museum will open a new gallery this summer."
+  },
+  {
+    "full": "Abriremos los regalos cuando llegue toda la familia",
+    "blanked": "____ los regalos cuando llegue toda la familia",
+    "subject": "nosotros",
+    "english": "We'll open the presents when the whole family arrives."
+  },
+  {
+    "full": "Los bancos abrirán después del día festivo",
+    "blanked": "Los bancos ____ después del día festivo",
+    "subject": "ellos",
+    "english": "The banks will open after the holiday."
+  }
+]

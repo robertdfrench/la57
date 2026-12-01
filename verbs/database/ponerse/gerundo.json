@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy poniéndome una chamarra porque ya refrescó",
+    "blanked": "Estoy ____ una chamarra porque ya refrescó",
+    "subject": "yo",
+    "english": "I'm putting on a jacket because it has already gotten chilly."
+  },
+  {
+    "full": "¿Sigues poniéndote bloqueador cada dos horas?",
+    "blanked": "¿Sigues ____ bloqueador cada dos horas?",
+    "subject": "tú",
+    "english": "Are you still putting on sunscreen every two hours?"
+  },
+  {
+    "full": "Mi hermano está poniéndose nervioso antes del examen",
+    "blanked": "Mi hermano está ____ nervioso antes del examen",
+    "subject": "él",
+    "english": "My brother is getting nervous before the exam."
+  },
+  {
+    "full": "Estamos poniéndonos los zapatos para salir",
+    "blanked": "Estamos ____ los zapatos para salir",
+    "subject": "nosotros",
+    "english": "We're putting on our shoes to go out."
+  },
+  {
+    "full": "Los niños siguen poniéndose sus disfraces para la fiesta",
+    "blanked": "Los niños siguen ____ sus disfraces para la fiesta",
+    "subject": "ellos",
+    "english": "The kids are still putting on their costumes for the party."
+  }
+]

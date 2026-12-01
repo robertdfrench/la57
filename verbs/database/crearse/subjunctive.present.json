@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te crees un perfil antes de la entrevista",
+    "blanked": "Espero que ____ un perfil antes de la entrevista",
+    "subject": "tú",
+    "english": "I hope you create a profile for yourself before the interview."
+  },
+  {
+    "full": "Es importante que nos creemos un plan para ahorrar",
+    "blanked": "Es importante que ____ un plan para ahorrar",
+    "subject": "nosotros",
+    "english": "It's important that we make a plan for ourselves to save money."
+  },
+  {
+    "full": "Mi mamá quiere que me cree una rutina de sueño",
+    "blanked": "Mi mamá quiere que ____ una rutina de sueño",
+    "subject": "yo",
+    "english": "My mom wants me to create a sleep routine for myself."
+  },
+  {
+    "full": "El jefe prefiere que su equipo se cree un calendario compartido",
+    "blanked": "El jefe prefiere que su equipo ____ un calendario compartido",
+    "subject": "él",
+    "english": "The boss prefers that his team create a shared calendar for themselves."
+  },
+  {
+    "full": "Les recomiendo que se creen una cuenta antes del viernes",
+    "blanked": "Les recomiendo que ____ una cuenta antes del viernes",
+    "subject": "Uds.",
+    "english": "I recommend that you all create an account before Friday."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela me pidió que fuera por tortillas.",
+    "english": "My grandma asked me to go get tortillas.",
+    "blanked": "Mi abuela me pidió que ____ por tortillas.",
+    "subject": "yo"
+  },
+  {
+    "full": "Me dio gusto que fueras a la graduación de mi hermana.",
+    "english": "I was glad you went to my sister's graduation.",
+    "blanked": "Me dio gusto que ____ a la graduación de mi hermana.",
+    "subject": "tú"
+  },
+  {
+    "full": "Le recomendé a mi tía que fuera al mercado antes del mediodía.",
+    "english": "I told my aunt to go to the market before noon.",
+    "blanked": "Le recomendé a mi tía que ____ al mercado antes del mediodía.",
+    "subject": "ella"
+  },
+  {
+    "full": "Si fuéramos en metro, llegaríamos más rápido.",
+    "english": "If we took the subway, we'd get there faster.",
+    "blanked": "Si ____ en metro, llegaríamos más rápido.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les pedí a mis vecinos que fueran a la junta de la colonia.",
+    "english": "I asked my neighbors to go to the neighborhood meeting.",
+    "blanked": "Les pedí a mis vecinos que ____ a la junta de la colonia.",
+    "subject": "ellos"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que mostrara mi cuarto limpio",
+    "blanked": "Mi mamá quería que ____ mi cuarto limpio",
+    "subject": "yo",
+    "english": "My mom wanted me to show her my clean room."
+  },
+  {
+    "full": "Si mostraras tu credencial, te dejarían pasar",
+    "blanked": "Si ____ tu credencial, te dejarían pasar",
+    "subject": "tú",
+    "english": "If you showed your ID, they'd let you in."
+  },
+  {
+    "full": "El director pidió que mostráramos el avance del proyecto",
+    "blanked": "El director pidió que ____ el avance del proyecto",
+    "subject": "nosotros",
+    "english": "The director asked us to show the project's progress."
+  },
+  {
+    "full": "La doctora esperaba que su paciente mostrara los estudios",
+    "blanked": "La doctora esperaba que su paciente ____ los estudios",
+    "subject": "él",
+    "english": "The doctor hoped her patient would show the test results."
+  },
+  {
+    "full": "Les pidieron que mostraran sus boletos al abordar",
+    "blanked": "Les pidieron que ____ sus boletos al abordar",
+    "subject": "Uds.",
+    "english": "They asked you all to show your tickets when boarding."
+  }
+]

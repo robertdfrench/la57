@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana conoceré a la familia de mi novio",
+    "blanked": "Mañana ____ a la familia de mi novio",
+    "subject": "yo",
+    "english": "Tomorrow I'll meet my boyfriend's family."
+  },
+  {
+    "full": "¿Conocerás el centro histórico durante tu viaje?",
+    "blanked": "¿____ el centro histórico durante tu viaje?",
+    "subject": "tú",
+    "english": "Will you get to know the historic center during your trip?"
+  },
+  {
+    "full": "Mi prima conocerá a sus nuevos compañeros el lunes",
+    "blanked": "Mi prima ____ a sus nuevos compañeros el lunes",
+    "subject": "ella",
+    "english": "My cousin will meet her new coworkers on Monday."
+  },
+  {
+    "full": "Conoceremos el mercado de San Juan después de comer",
+    "blanked": "____ el mercado de San Juan después de comer",
+    "subject": "nosotros",
+    "english": "We'll visit the San Juan Market after lunch."
+  },
+  {
+    "full": "Ustedes conocerán a la maestra antes de que empiecen las clases",
+    "blanked": "Ustedes ____ a la maestra antes de que empiecen las clases",
+    "subject": "Uds.",
+    "english": "You'll meet the teacher before classes start."
+  }
+]

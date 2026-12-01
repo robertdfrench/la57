@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he entrometido demasiado en su vida",
+    "blanked": "Me he ____ demasiado en su vida",
+    "subject": "yo",
+    "english": "I've meddled too much in their life."
+  },
+  {
+    "full": "¿Te has entrometido en la pelea de tus hermanos?",
+    "blanked": "¿Te has ____ en la pelea de tus hermanos?",
+    "subject": "tú",
+    "english": "Have you gotten involved in your siblings' fight?"
+  },
+  {
+    "full": "Se ha entrometido en un tema delicado",
+    "blanked": "Se ha ____ en un tema delicado",
+    "subject": "él",
+    "english": "He's meddled in a sensitive subject."
+  },
+  {
+    "full": "Nos hemos entrometido donde no nos llaman",
+    "blanked": "Nos hemos ____ donde no nos llaman",
+    "subject": "nosotros",
+    "english": "We've stuck our noses in where we weren't invited."
+  },
+  {
+    "full": "Se han entrometido en el pleito de sus vecinos",
+    "blanked": "Se han ____ en el pleito de sus vecinos",
+    "subject": "ellos",
+    "english": "They've meddled in their neighbors' dispute."
+  }
+]

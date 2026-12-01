@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer le enseñé a mi papá a mandar audios por WhatsApp.",
+    "english": "Yesterday I taught my dad how to send voice messages on WhatsApp.",
+    "blanked": "Ayer le ____ a mi papá a mandar audios por WhatsApp.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya le enseñaste a tu hermana dónde guardamos las llaves?",
+    "english": "Have you shown your sister where we keep the keys yet?",
+    "blanked": "¿Ya le ____ a tu hermana dónde guardamos las llaves?",
+    "subject": "tú"
+  },
+  {
+    "full": "El señor de la tlapalería me enseñó a cambiar la chapa.",
+    "english": "The man at the hardware store showed me how to change the lock.",
+    "blanked": "El señor de la tlapalería me ____ a cambiar la chapa.",
+    "subject": "él"
+  },
+  {
+    "full": "La semana pasada les enseñamos a los niños a hacer papalotes.",
+    "english": "Last week we taught the kids how to make kites.",
+    "blanked": "La semana pasada les ____ a los niños a hacer papalotes.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas me enseñaron un video de la posada.",
+    "english": "My cousins showed me a video of the posada.",
+    "blanked": "Mis primas me ____ un video de la posada.",
+    "subject": "ellas"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, cambiaba estampas con mis compañeros",
+    "blanked": "De niño, ____ estampas con mis compañeros",
+    "subject": "yo",
+    "english": "When I was a kid, I used to trade stickers with my classmates."
+  },
+  {
+    "full": "Antes cambiabas de camión en esa estación",
+    "blanked": "Antes ____ de camión en esa estación",
+    "subject": "tú",
+    "english": "You used to switch buses at that station."
+  },
+  {
+    "full": "Mi abuelo cambiaba el aceite del coche cada seis meses",
+    "blanked": "Mi abuelo ____ el aceite del coche cada seis meses",
+    "subject": "él",
+    "english": "My grandfather used to change the car's oil every six months."
+  },
+  {
+    "full": "Cambiábamos de mesa cuando llegaba más gente",
+    "blanked": "____ de mesa cuando llegaba más gente",
+    "subject": "nosotros",
+    "english": "We used to switch tables when more people arrived."
+  },
+  {
+    "full": "Mis primos cambiaban de canal durante los comerciales",
+    "blanked": "Mis primos ____ de canal durante los comerciales",
+    "subject": "ellos",
+    "english": "My cousins used to change the channel during commercials."
+  }
+]

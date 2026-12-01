@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me desperezara antes de salir",
+    "blanked": "Mi abuela quería que ____ antes de salir",
+    "subject": "yo",
+    "english": "My grandmother wanted me to stretch and yawn before leaving."
+  },
+  {
+    "full": "Si te desperezaras más temprano, alcanzarías el camión",
+    "blanked": "Si ____ más temprano, alcanzarías el camión",
+    "subject": "tú",
+    "english": "If you stretched and yawned earlier, you'd catch the bus."
+  },
+  {
+    "full": "El entrenador pidió que su jugador se desperezara antes del calentamiento",
+    "blanked": "El entrenador pidió que su jugador ____ antes del calentamiento",
+    "subject": "él",
+    "english": "The coach asked his player to stretch and yawn before warm-ups."
+  },
+  {
+    "full": "Mi tía prefería que nos desperezáramos en el patio",
+    "blanked": "Mi tía prefería que ____ en el patio",
+    "subject": "nosotros",
+    "english": "My aunt preferred that we stretch and yawn in the patio."
+  },
+  {
+    "full": "Les pedí que se desperezaran antes de levantarse",
+    "blanked": "Les pedí que ____ antes de levantarse",
+    "subject": "Uds.",
+    "english": "I asked you all to stretch and yawn before getting up."
+  }
+]

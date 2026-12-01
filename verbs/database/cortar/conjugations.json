@@ -1,0 +1,65 @@
+{
+  "infinitive": "cortar",
+  "english": [
+    "to cut",
+    "to chop",
+    "to trim"
+  ],
+  "conjugations": {
+    "gerund": "cortando",
+    "participle": "cortado",
+    "indicative": {
+      "present": {
+        "yo": "corto",
+        "tú": "cortas",
+        "él": "corta",
+        "nosotros": "cortamos",
+        "Uds.": "cortan"
+      },
+      "preterite": {
+        "yo": "corté",
+        "tú": "cortaste",
+        "él": "cortó",
+        "nosotros": "cortamos",
+        "Uds.": "cortaron"
+      },
+      "imperfect": {
+        "yo": "cortaba",
+        "tú": "cortabas",
+        "él": "cortaba",
+        "nosotros": "cortábamos",
+        "Uds.": "cortaban"
+      },
+      "future": {
+        "yo": "cortaré",
+        "tú": "cortarás",
+        "él": "cortará",
+        "nosotros": "cortaremos",
+        "Uds.": "cortarán"
+      },
+      "conditional": {
+        "yo": "cortaría",
+        "tú": "cortarías",
+        "él": "cortaría",
+        "nosotros": "cortaríamos",
+        "Uds.": "cortarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "corte",
+        "tú": "cortes",
+        "él": "corte",
+        "nosotros": "cortemos",
+        "Uds.": "corten"
+      },
+      "imperfect": {
+        "yo": "cortara",
+        "tú": "cortaras",
+        "él": "cortara",
+        "nosotros": "cortáramos",
+        "Uds.": "cortaran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que sepas manejar en carretera",
+    "blanked": "Espero que ____ manejar en carretera",
+    "subject": "tú",
+    "english": "I hope you know how to drive on the highway."
+  },
+  {
+    "full": "Es importante que sepamos la hora de salida",
+    "blanked": "Es importante que ____ la hora de salida",
+    "subject": "nosotros",
+    "english": "It's important that we know the departure time."
+  },
+  {
+    "full": "Mi mamá quiere que yo sepa la dirección de la clínica",
+    "blanked": "Mi mamá quiere que yo ____ la dirección de la clínica",
+    "subject": "yo",
+    "english": "My mom wants me to know the clinic's address."
+  },
+  {
+    "full": "Ojalá que ella sepa dónde dejaron las llaves",
+    "blanked": "Ojalá que ella ____ dónde dejaron las llaves",
+    "subject": "ella",
+    "english": "Hopefully she knows where they left the keys."
+  },
+  {
+    "full": "Les mando la ubicación para que sepan llegar",
+    "blanked": "Les mando la ubicación para que ____ llegar",
+    "subject": "Uds.",
+    "english": "I'm sending you all the location so you know how to get there."
+  }
+]

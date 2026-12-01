@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te conozcas mejor con el tiempo",
+    "blanked": "Espero que ____ mejor con el tiempo",
+    "subject": "tú",
+    "english": "I hope you get to know yourself better over time."
+  },
+  {
+    "full": "Es importante que nos conozcamos antes de empezar el proyecto",
+    "blanked": "Es importante que ____ antes de empezar el proyecto",
+    "subject": "nosotros",
+    "english": "It's important that we get to know each other before starting the project."
+  },
+  {
+    "full": "Mi terapeuta quiere que me conozca mejor",
+    "blanked": "Mi terapeuta quiere que ____ mejor",
+    "subject": "yo",
+    "english": "My therapist wants me to get to know myself better."
+  },
+  {
+    "full": "Quiero que él se conozca antes de tomar una decisión",
+    "blanked": "Quiero que él ____ antes de tomar una decisión",
+    "subject": "él",
+    "english": "I want him to get to know himself before making a decision."
+  },
+  {
+    "full": "Ojalá que ustedes se conozcan pronto",
+    "blanked": "Ojalá que ustedes ____ pronto",
+    "subject": "Uds.",
+    "english": "I hope you all meet soon."
+  }
+]

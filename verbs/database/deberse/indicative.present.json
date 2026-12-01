@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me debo una tarde tranquila después de esta semana",
+    "blanked": "Yo ____ una tarde tranquila después de esta semana",
+    "subject": "yo",
+    "english": "I owe myself a quiet afternoon after this week."
+  },
+  {
+    "full": "Te debes un descanso después de manejar tantas horas",
+    "blanked": "____ un descanso después de manejar tantas horas",
+    "subject": "tú",
+    "english": "You owe yourself a break after driving for so many hours."
+  },
+  {
+    "full": "Mi hermano se debe una explicación antes de tomar una decisión",
+    "blanked": "Mi hermano ____ una explicación antes de tomar una decisión",
+    "subject": "él",
+    "english": "My brother owes himself an explanation before making a decision."
+  },
+  {
+    "full": "Nos debemos una plática con calma",
+    "blanked": "____ una plática con calma",
+    "subject": "nosotros",
+    "english": "We owe ourselves a calm conversation."
+  },
+  {
+    "full": "¿Ustedes se deben una celebración después de terminar el proyecto?",
+    "blanked": "¿Ustedes ____ una celebración después de terminar el proyecto?",
+    "subject": "Uds.",
+    "english": "Do you all owe yourselves a celebration after finishing the project?"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "infinitive": "determinar",
+  "english": [
+    "to determine",
+    "to decide; to settle",
+    "to establish; to specify",
+    "to cause; to bring about"
+  ],
+  "conjugations": {
+    "gerund": "determinando",
+    "participle": "determinado",
+    "indicative": {
+      "present": {
+        "yo": "determino",
+        "tú": "determinas",
+        "él": "determina",
+        "nosotros": "determinamos",
+        "Uds.": "determinan"
+      },
+      "preterite": {
+        "yo": "determiné",
+        "tú": "determinaste",
+        "él": "determinó",
+        "nosotros": "determinamos",
+        "Uds.": "determinaron"
+      },
+      "imperfect": {
+        "yo": "determinaba",
+        "tú": "determinabas",
+        "él": "determinaba",
+        "nosotros": "determinábamos",
+        "Uds.": "determinaban"
+      },
+      "future": {
+        "yo": "determinaré",
+        "tú": "determinarás",
+        "él": "determinará",
+        "nosotros": "determinaremos",
+        "Uds.": "determinarán"
+      },
+      "conditional": {
+        "yo": "determinaría",
+        "tú": "determinarías",
+        "él": "determinaría",
+        "nosotros": "determinaríamos",
+        "Uds.": "determinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "determine",
+        "tú": "determines",
+        "él": "determine",
+        "nosotros": "determinemos",
+        "Uds.": "determinen"
+      },
+      "imperfect": {
+        "yo": "determinara",
+        "tú": "determinaras",
+        "él": "determinara",
+        "nosotros": "determináramos",
+        "Uds.": "determinaran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he caminado tanto en un solo día.",
+    "english": "I've never walked so much in one day.",
+    "blanked": "Nunca he ____ tanto en un solo día.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Has caminado por el centro de noche?",
+    "english": "Have you walked around downtown at night?",
+    "blanked": "¿Has ____ por el centro de noche?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá ya había caminado dos kilómetros cuando empezó a llover.",
+    "english": "My dad had already walked two kilometers when it started raining.",
+    "blanked": "Mi papá ya había ____ dos kilómetros cuando empezó a llover.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya hemos caminado por este sendero varias veces.",
+    "english": "We've walked this path several times.",
+    "blanked": "Ya hemos ____ por este sendero varias veces.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes habían caminado hasta el mirador antes de hoy?",
+    "english": "Had you all walked to the lookout before today?",
+    "blanked": "¿Ustedes habían ____ hasta el mirador antes de hoy?",
+    "subject": "Uds."
+  }
+]

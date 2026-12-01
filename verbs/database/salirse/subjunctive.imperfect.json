@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefe quería que me saliera antes de las cinco",
+    "blanked": "Mi jefe quería que ____ antes de las cinco",
+    "subject": "yo",
+    "english": "My boss wanted me to leave before five."
+  },
+  {
+    "full": "Si te salieras más temprano, alcanzarías el camión",
+    "blanked": "Si ____ más temprano, alcanzarías el camión",
+    "subject": "tú",
+    "english": "If you left earlier, you'd catch the bus."
+  },
+  {
+    "full": "Mi papá prefería que él se saliera de la discusión",
+    "blanked": "Mi papá prefería que él ____ de la discusión",
+    "subject": "él",
+    "english": "My dad preferred that he leave the argument."
+  },
+  {
+    "full": "La maestra pidió que nos saliéramos del patio",
+    "blanked": "La maestra pidió que ____ del patio",
+    "subject": "nosotros",
+    "english": "The teacher asked us to leave the playground."
+  },
+  {
+    "full": "Les sugerí que se salieran por la entrada de atrás",
+    "blanked": "Les sugerí que ____ por la entrada de atrás",
+    "subject": "Uds.",
+    "english": "I suggested that you all leave through the back entrance."
+  }
+]

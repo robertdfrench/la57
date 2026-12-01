@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, vendía periódicos en la esquina.",
+    "blanked": "De joven, ____ periódicos en la esquina.",
+    "subject": "yo",
+    "english": "When I was young, I used to sell newspapers on the corner."
+  },
+  {
+    "full": "Antes vendías dulces afuera de la escuela.",
+    "blanked": "Antes ____ dulces afuera de la escuela.",
+    "subject": "tú",
+    "english": "You used to sell candy outside the school."
+  },
+  {
+    "full": "Mi abuelo vendía herramientas en el mercado.",
+    "blanked": "Mi abuelo ____ herramientas en el mercado.",
+    "subject": "él",
+    "english": "My grandfather used to sell tools at the market."
+  },
+  {
+    "full": "Vendíamos pan recién hecho todas las mañanas.",
+    "blanked": "____ pan recién hecho todas las mañanas.",
+    "subject": "nosotros",
+    "english": "We used to sell freshly baked bread every morning."
+  },
+  {
+    "full": "Mis tías vendían vestidos hechos a mano.",
+    "blanked": "Mis tías ____ vestidos hechos a mano.",
+    "subject": "ellas",
+    "english": "My aunts used to sell handmade dresses."
+  }
+]

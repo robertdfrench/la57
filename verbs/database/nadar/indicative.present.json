@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo nado antes de ir al trabajo.",
+    "english": "I swim before I go to work.",
+    "blanked": "Yo ____ antes de ir al trabajo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Tú nadas con goggles?",
+    "english": "Do you swim with goggles?",
+    "blanked": "¿Tú ____ con goggles?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi prima nada tres veces por semana.",
+    "english": "My cousin swims three times a week.",
+    "blanked": "Mi prima ____ tres veces por semana.",
+    "subject": "ella"
+  },
+  {
+    "full": "Los domingos nadamos un rato en el deportivo.",
+    "english": "On Sundays we swim for a while at the recreation center.",
+    "blanked": "Los domingos ____ un rato en el deportivo.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes nadan en la misma alberca que Sofía?",
+    "english": "Do you all swim in the same pool as Sofía?",
+    "blanked": "¿Ustedes ____ en la misma alberca que Sofía?",
+    "subject": "Uds."
+  }
+]

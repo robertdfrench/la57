@@ -1,0 +1,73 @@
+{
+  "infinitive": "escabullirse",
+  "english": [
+    "to slip away",
+    "to sneak off",
+    "to make oneself scarce"
+  ],
+  "conjugations": {
+    "gerund": "escabullendo",
+    "participle": "escabullido",
+    "indicative": {
+      "present": {
+        "yo": "me escabullo",
+        "tú": "te escabulles",
+        "él": "se escabulle",
+        "nosotros": "nos escabullimos",
+        "Uds.": "se escabullen"
+      },
+      "preterite": {
+        "yo": "me escabullí",
+        "tú": "te escabulliste",
+        "él": "se escabulló",
+        "nosotros": "nos escabullimos",
+        "Uds.": "se escabulleron"
+      },
+      "imperfect": {
+        "yo": "me escabullía",
+        "tú": "te escabullías",
+        "él": "se escabullía",
+        "nosotros": "nos escabullíamos",
+        "Uds.": "se escabullían"
+      },
+      "future": {
+        "yo": "me escabulliré",
+        "tú": "te escabullirás",
+        "él": "se escabullirá",
+        "nosotros": "nos escabulliremos",
+        "Uds.": "se escabullirán"
+      },
+      "conditional": {
+        "yo": "me escabulliría",
+        "tú": "te escabullirías",
+        "él": "se escabulliría",
+        "nosotros": "nos escabulliríamos",
+        "Uds.": "se escabullirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me escabulla",
+        "tú": "te escabullas",
+        "él": "se escabulla",
+        "nosotros": "nos escabullamos",
+        "Uds.": "se escabullan"
+      },
+      "imperfect": {
+        "yo": "me escabullera",
+        "tú": "te escabulleras",
+        "él": "se escabullera",
+        "nosotros": "nos escabulléramos",
+        "Uds.": "se escabulleran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "escabulléndome",
+    "tú": "escabulléndote",
+    "él": "escabulléndose",
+    "nosotros": "escabulléndonos",
+    "Uds.": "escabulléndose"
+  }
+}

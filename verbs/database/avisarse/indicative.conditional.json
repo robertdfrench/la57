@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me avisaría del resultado si tuviera internet",
+    "blanked": "____ del resultado si tuviera internet",
+    "subject": "yo",
+    "english": "I'd find out the result if I had internet."
+  },
+  {
+    "full": "Te avisarías de la oferta si revisaras el correo",
+    "blanked": "____ de la oferta si revisaras el correo",
+    "subject": "tú",
+    "english": "You'd find out about the deal if you checked your email."
+  },
+  {
+    "full": "Mi hermana se avisaría de la fecha con más tiempo",
+    "blanked": "Mi hermana ____ de la fecha con más tiempo",
+    "subject": "ella",
+    "english": "My sister would find out about the date sooner."
+  },
+  {
+    "full": "Nos avisaríamos de los cambios si alguien nos escribiera",
+    "blanked": "____ de los cambios si alguien nos escribiera",
+    "subject": "nosotros",
+    "english": "We'd let each other know about the changes if someone wrote to us."
+  },
+  {
+    "full": "Mis compañeros se avisarían por mensaje si hubiera algún problema",
+    "blanked": "Mis compañeros ____ por mensaje si hubiera algún problema",
+    "subject": "ellos",
+    "english": "My coworkers would let one another know by text if there were a problem."
+  }
+]

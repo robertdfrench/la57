@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me atreveré a contarle lo que pasó",
+    "blanked": "Mañana ____ a contarle lo que pasó",
+    "subject": "yo",
+    "english": "Tomorrow I'll dare to tell him what happened."
+  },
+  {
+    "full": "¿Te atreverás a hablar con tu jefe?",
+    "blanked": "¿____ a hablar con tu jefe?",
+    "subject": "tú",
+    "english": "Will you dare to talk to your boss?"
+  },
+  {
+    "full": "Mi hermano se atreverá a manejar hasta Guadalajara",
+    "blanked": "Mi hermano ____ a manejar hasta Guadalajara",
+    "subject": "él",
+    "english": "My brother will dare to drive all the way to Guadalajara."
+  },
+  {
+    "full": "Nos atreveremos a poner un negocio propio",
+    "blanked": "____ a poner un negocio propio",
+    "subject": "nosotros",
+    "english": "We'll dare to start our own business."
+  },
+  {
+    "full": "Ustedes se atreverán a competir contra los campeones",
+    "blanked": "Ustedes ____ a competir contra los campeones",
+    "subject": "Uds.",
+    "english": "You all will dare to compete against the champions."
+  }
+]

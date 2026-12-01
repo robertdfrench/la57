@@ -1,0 +1,65 @@
+{
+  "infinitive": "comer",
+  "english": [
+    "to eat",
+    "to have a meal",
+    "to have lunch"
+  ],
+  "conjugations": {
+    "gerund": "comiendo",
+    "participle": "comido",
+    "indicative": {
+      "present": {
+        "yo": "como",
+        "tú": "comes",
+        "él": "come",
+        "nosotros": "comemos",
+        "Uds.": "comen"
+      },
+      "preterite": {
+        "yo": "comí",
+        "tú": "comiste",
+        "él": "comió",
+        "nosotros": "comimos",
+        "Uds.": "comieron"
+      },
+      "imperfect": {
+        "yo": "comía",
+        "tú": "comías",
+        "él": "comía",
+        "nosotros": "comíamos",
+        "Uds.": "comían"
+      },
+      "future": {
+        "yo": "comeré",
+        "tú": "comerás",
+        "él": "comerá",
+        "nosotros": "comeremos",
+        "Uds.": "comerán"
+      },
+      "conditional": {
+        "yo": "comería",
+        "tú": "comerías",
+        "él": "comería",
+        "nosotros": "comeríamos",
+        "Uds.": "comerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "coma",
+        "tú": "comas",
+        "él": "coma",
+        "nosotros": "comamos",
+        "Uds.": "coman"
+      },
+      "imperfect": {
+        "yo": "comiera",
+        "tú": "comieras",
+        "él": "comiera",
+        "nosotros": "comiéramos",
+        "Uds.": "comieran"
+      }
+    }
+  }
+}

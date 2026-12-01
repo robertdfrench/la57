@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me conocí mejor durante el año que viví en Oaxaca",
+    "blanked": "____ mejor durante el año que viví en Oaxaca",
+    "subject": "yo",
+    "english": "I got to know myself better during the year I lived in Oaxaca."
+  },
+  {
+    "full": "¿Te conociste con tus vecinos en la posada?",
+    "blanked": "¿____ con tus vecinos en la posada?",
+    "subject": "tú",
+    "english": "Did you meet your neighbors at the posada?"
+  },
+  {
+    "full": "Mi hermano se conoció mejor después de cambiar de trabajo",
+    "blanked": "Mi hermano ____ mejor después de cambiar de trabajo",
+    "subject": "él",
+    "english": "My brother got to know himself better after changing jobs."
+  },
+  {
+    "full": "Nos conocimos en una fiesta de cumpleaños",
+    "blanked": "____ en una fiesta de cumpleaños",
+    "subject": "nosotros",
+    "english": "We met at a birthday party."
+  },
+  {
+    "full": "Ustedes se conocieron en la universidad",
+    "blanked": "Ustedes ____ en la universidad",
+    "subject": "Uds.",
+    "english": "You all met in college."
+  }
+]

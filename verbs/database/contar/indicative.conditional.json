@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo contaría los frijoles si de verdad hiciera falta",
+    "blanked": "Yo ____ los frijoles si de verdad hiciera falta",
+    "subject": "yo",
+    "english": "I'd count the beans if it were really necessary."
+  },
+  {
+    "full": "¿Contarías tu experiencia en la entrevista?",
+    "blanked": "¿____ tu experiencia en la entrevista?",
+    "subject": "tú",
+    "english": "Would you talk about your experience in the interview?"
+  },
+  {
+    "full": "Mi abuela contaría esa historia otra vez si se la pidiéramos",
+    "blanked": "Mi abuela ____ esa historia otra vez si se la pidiéramos",
+    "subject": "ella",
+    "english": "My grandmother would tell that story again if we asked her."
+  },
+  {
+    "full": "Contaríamos con más tiempo si saliéramos temprano",
+    "blanked": "____ con más tiempo si saliéramos temprano",
+    "subject": "nosotros",
+    "english": "We'd have more time if we left early."
+  },
+  {
+    "full": "Ustedes contarían los productos antes de cerrar la tienda",
+    "blanked": "Ustedes ____ los productos antes de cerrar la tienda",
+    "subject": "Uds.",
+    "english": "You all would count the products before closing the store."
+  }
+]

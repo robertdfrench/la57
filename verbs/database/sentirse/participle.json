@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he sentido mejor desde que empecé a caminar.",
+    "subject": "yo",
+    "english": "I’ve felt better since I started walking.",
+    "blanked": "Me he ____ mejor desde que empecé a caminar."
+  },
+  {
+    "full": "Te has sentido con más energía esta semana.",
+    "subject": "tú",
+    "english": "You’ve felt more energetic this week.",
+    "blanked": "Te has ____ con más energía esta semana."
+  },
+  {
+    "full": "Se ha sentido incómodo durante la reunión.",
+    "subject": "él",
+    "english": "He’s felt uncomfortable during the meeting.",
+    "blanked": "Se ha ____ incómodo durante la reunión."
+  },
+  {
+    "full": "Nos hemos sentido bienvenidos en este barrio.",
+    "subject": "nosotros",
+    "english": "We’ve felt welcome in this neighborhood.",
+    "blanked": "Nos hemos ____ bienvenidos en este barrio."
+  },
+  {
+    "full": "Se han sentido orgullosos de su trabajo.",
+    "subject": "Uds.",
+    "english": "You’ve felt proud of your work.",
+    "blanked": "Se han ____ orgullosos de su trabajo."
+  }
+]

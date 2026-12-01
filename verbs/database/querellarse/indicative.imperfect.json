@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me querellaba contra quienes publicaban rumores sobre mí.",
+    "blanked": "De joven, ____ contra quienes publicaban rumores sobre mí.",
+    "subject": "yo",
+    "english": "When I was young, I used to sue people who published rumors about me."
+  },
+  {
+    "full": "Antes te querellabas contra cualquier medio que te criticara.",
+    "blanked": "Antes ____ contra cualquier medio que te criticara.",
+    "subject": "tú",
+    "english": "You used to file complaints against any media outlet that criticized you."
+  },
+  {
+    "full": "El empresario se querellaba contra sus competidores por difamación.",
+    "blanked": "El empresario ____ contra sus competidores por difamación.",
+    "subject": "él",
+    "english": "The businessman used to sue his competitors for defamation."
+  },
+  {
+    "full": "Nos querellábamos contra la compañía cada vez que incumplía el contrato.",
+    "blanked": "____ contra la compañía cada vez que incumplía el contrato.",
+    "subject": "nosotros",
+    "english": "We used to file a complaint against the company whenever it breached the contract."
+  },
+  {
+    "full": "Los vecinos se querellaban contra la constructora por el ruido y los daños.",
+    "blanked": "Los vecinos ____ contra la constructora por el ruido y los daños.",
+    "subject": "ellos",
+    "english": "The neighbors used to sue the construction company over the noise and damage."
+  }
+]

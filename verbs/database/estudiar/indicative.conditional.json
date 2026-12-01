@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estudiaría más si tuviera más tiempo",
+    "blanked": "____ más si tuviera más tiempo",
+    "subject": "yo",
+    "english": "I'd study more if I had more time."
+  },
+  {
+    "full": "¿Estudiarías en la biblioteca conmigo?",
+    "blanked": "¿____ en la biblioteca conmigo?",
+    "subject": "tú",
+    "english": "Would you study at the library with me?"
+  },
+  {
+    "full": "Mi hermano estudiaría medicina si consiguiera una beca",
+    "blanked": "Mi hermano ____ medicina si consiguiera una beca",
+    "subject": "él",
+    "english": "My brother would study medicine if he got a scholarship."
+  },
+  {
+    "full": "Estudiaríamos en casa de Ana si sus papás nos dejaran",
+    "blanked": "____ en casa de Ana si sus papás nos dejaran",
+    "subject": "nosotros",
+    "english": "We'd study at Ana's house if her parents let us."
+  },
+  {
+    "full": "Mis amigos estudiarían juntos si vivieran más cerca",
+    "blanked": "Mis amigos ____ juntos si vivieran más cerca",
+    "subject": "ellos",
+    "english": "My friends would study together if they lived closer."
+  }
+]

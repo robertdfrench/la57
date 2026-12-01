@@ -1,0 +1,72 @@
+{
+  "infinitive": "empecinarse",
+  "english": [
+    "to dig one's heels in",
+    "to stubbornly insist"
+  ],
+  "conjugations": {
+    "gerund": "empecinando",
+    "participle": "empecinado",
+    "indicative": {
+      "present": {
+        "yo": "me empecino",
+        "tú": "te empecinas",
+        "él": "se empecina",
+        "nosotros": "nos empecinamos",
+        "Uds.": "se empecinan"
+      },
+      "preterite": {
+        "yo": "me empeciné",
+        "tú": "te empecinaste",
+        "él": "se empecinó",
+        "nosotros": "nos empecinamos",
+        "Uds.": "se empecinaron"
+      },
+      "imperfect": {
+        "yo": "me empecinaba",
+        "tú": "te empecinabas",
+        "él": "se empecinaba",
+        "nosotros": "nos empecinábamos",
+        "Uds.": "se empecinaban"
+      },
+      "future": {
+        "yo": "me empecinaré",
+        "tú": "te empecinarás",
+        "él": "se empecinará",
+        "nosotros": "nos empecinaremos",
+        "Uds.": "se empecinarán"
+      },
+      "conditional": {
+        "yo": "me empecinaría",
+        "tú": "te empecinarías",
+        "él": "se empecinaría",
+        "nosotros": "nos empecinaríamos",
+        "Uds.": "se empecinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me empecine",
+        "tú": "te empecines",
+        "él": "se empecine",
+        "nosotros": "nos empecinemos",
+        "Uds.": "se empecinen"
+      },
+      "imperfect": {
+        "yo": "me empecinara",
+        "tú": "te empecinaras",
+        "él": "se empecinara",
+        "nosotros": "nos empecináramos",
+        "Uds.": "se empecinaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "empecinándome",
+    "tú": "empecinándote",
+    "él": "empecinándose",
+    "nosotros": "empecinándonos",
+    "Uds.": "empecinándose"
+  }
+}

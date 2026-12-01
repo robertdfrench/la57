@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me miraré en el espejo antes de la entrevista",
+    "blanked": "Mañana ____ en el espejo antes de la entrevista",
+    "subject": "yo",
+    "english": "I'll look at myself in the mirror before the interview tomorrow."
+  },
+  {
+    "full": "¿Te mirarás en la cámara para revisar la iluminación?",
+    "blanked": "¿____ en la cámara para revisar la iluminación?",
+    "subject": "tú",
+    "english": "Will you look at yourself on camera to check the lighting?"
+  },
+  {
+    "full": "Mi hija se mirará en el espejo antes de la fiesta",
+    "blanked": "Mi hija ____ en el espejo antes de la fiesta",
+    "subject": "ella",
+    "english": "My daughter will look at herself in the mirror before the party."
+  },
+  {
+    "full": "Nos miraremos en las fotos cuando nos las manden",
+    "blanked": "____ en las fotos cuando nos las manden",
+    "subject": "nosotros",
+    "english": "We'll look at ourselves in the photos when they send them to us."
+  },
+  {
+    "full": "Ustedes se mirarán en el espejo de cuerpo completo",
+    "blanked": "Ustedes ____ en el espejo de cuerpo completo",
+    "subject": "Uds.",
+    "english": "You'll look at yourselves in the full-length mirror."
+  }
+]

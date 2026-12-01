@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer tomé un taxi para llegar a tiempo.",
+    "blanked": "Ayer ____ un taxi para llegar a tiempo.",
+    "subject": "yo",
+    "english": "I took a taxi yesterday to arrive on time."
+  },
+  {
+    "full": "¿Tomaste el último boleto?",
+    "blanked": "¿____ el último boleto?",
+    "subject": "tú",
+    "english": "Did you take the last ticket?"
+  },
+  {
+    "full": "Mi hermano tomó una cerveza con sus amigos.",
+    "blanked": "Mi hermano ____ una cerveza con sus amigos.",
+    "subject": "él",
+    "english": "My brother had a beer with his friends."
+  },
+  {
+    "full": "Tomamos fotos en el Zócalo durante el viaje.",
+    "blanked": "____ fotos en el Zócalo durante el viaje.",
+    "subject": "nosotros",
+    "english": "We took pictures in the Zócalo during the trip."
+  },
+  {
+    "full": "Los vecinos tomaron agua de jamaica en la comida.",
+    "blanked": "Los vecinos ____ agua de jamaica en la comida.",
+    "subject": "ellos",
+    "english": "The neighbors drank hibiscus water at lunch."
+  }
+]

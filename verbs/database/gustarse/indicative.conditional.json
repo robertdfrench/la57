@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gustaría más si durmiera mejor.",
+    "blanked": "____ más si durmiera mejor.",
+    "subject": "yo",
+    "english": "I'd like myself more if I slept better."
+  },
+  {
+    "full": "¿Te gustarías con el cabello teñido?",
+    "blanked": "¿____ con el cabello teñido?",
+    "subject": "tú",
+    "english": "Would you like yourself with dyed hair?"
+  },
+  {
+    "full": "Se gustaría más si dejara de compararse con los demás.",
+    "blanked": "____ más si dejara de compararse con los demás.",
+    "subject": "él",
+    "english": "He'd like himself more if he stopped comparing himself to others."
+  },
+  {
+    "full": "Nos gustaríamos más si dejáramos de criticarnos tanto.",
+    "blanked": "____ más si dejáramos de criticarnos tanto.",
+    "subject": "nosotros",
+    "english": "We'd like ourselves more if we stopped criticizing ourselves so much."
+  },
+  {
+    "full": "Se gustarían más con un cambio de look.",
+    "blanked": "____ más con un cambio de look.",
+    "subject": "Uds.",
+    "english": "You all would like yourselves more with a new look."
+  }
+]

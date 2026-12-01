@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, casaba a las parejas en el pueblo",
+    "blanked": "De joven, ____ a las parejas en el pueblo",
+    "subject": "yo",
+    "english": "When I was young, I used to marry couples in the town."
+  },
+  {
+    "full": "Antes te casabas cada vez que cambiabas de ciudad en la obra",
+    "blanked": "Antes te ____ cada vez que cambiabas de ciudad en la obra",
+    "subject": "tú",
+    "english": "In the play, you used to get married every time you moved to a new city."
+  },
+  {
+    "full": "Mi abuelo casaba a las parejas de la comunidad",
+    "blanked": "Mi abuelo ____ a las parejas de la comunidad",
+    "subject": "él",
+    "english": "My grandfather used to marry couples in the community."
+  },
+  {
+    "full": "Nosotros casábamos los tonos de pintura antes de decorar la casa",
+    "blanked": "Nosotros ____ los tonos de pintura antes de decorar la casa",
+    "subject": "nosotros",
+    "english": "We used to match the paint shades before decorating the house."
+  },
+  {
+    "full": "Los organizadores casaban a los participantes según sus intereses",
+    "blanked": "Los organizadores ____ a los participantes según sus intereses",
+    "subject": "ellos",
+    "english": "The organizers used to pair the participants according to their interests."
+  }
+]

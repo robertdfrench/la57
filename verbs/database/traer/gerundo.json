@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo estoy trayendo tortillas para la comida",
+    "blanked": "Yo estoy ____ tortillas para la comida",
+    "subject": "yo",
+    "english": "I'm bringing tortillas for the meal."
+  },
+  {
+    "full": "¿Estás trayendo tu chamarra?",
+    "blanked": "¿Estás ____ tu chamarra?",
+    "subject": "tú",
+    "english": "Are you bringing your jacket?"
+  },
+  {
+    "full": "Mi hermana está trayendo agua fresca para todos",
+    "blanked": "Mi hermana está ____ agua fresca para todos",
+    "subject": "ella",
+    "english": "My sister is bringing aguas frescas for everyone."
+  },
+  {
+    "full": "Estamos trayendo sillas del patio",
+    "blanked": "Estamos ____ sillas del patio",
+    "subject": "nosotros",
+    "english": "We're bringing chairs in from the patio."
+  },
+  {
+    "full": "Ustedes siguen trayendo buenas ideas a la reunión",
+    "blanked": "Ustedes siguen ____ buenas ideas a la reunión",
+    "subject": "Uds.",
+    "english": "You all keep bringing good ideas to the meeting."
+  }
+]

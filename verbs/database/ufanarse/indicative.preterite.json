@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ufané de mi equipo después del campeonato",
+    "blanked": "____ de mi equipo después del campeonato",
+    "subject": "yo",
+    "english": "I bragged about my team after the championship."
+  },
+  {
+    "full": "Te ufanaste de tu ascenso en la oficina",
+    "blanked": "____ de tu ascenso en la oficina",
+    "subject": "tú",
+    "english": "You bragged about your promotion at the office."
+  },
+  {
+    "full": "Mi hermana se ufanó de su receta de birria",
+    "blanked": "Mi hermana ____ de su receta de birria",
+    "subject": "ella",
+    "english": "My sister bragged about her birria recipe."
+  },
+  {
+    "full": "Nos ufanamos de haber organizado la fiesta",
+    "blanked": "____ de haber organizado la fiesta",
+    "subject": "nosotros",
+    "english": "We took pride in having organized the party."
+  },
+  {
+    "full": "Los jugadores se ufanaron de su victoria",
+    "blanked": "Los jugadores ____ de su victoria",
+    "subject": "ellos",
+    "english": "The players bragged about their victory."
+  }
+]

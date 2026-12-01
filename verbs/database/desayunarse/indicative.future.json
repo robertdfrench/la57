@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me desayunaré unos huevos antes de la junta",
+    "blanked": "Mañana ____ unos huevos antes de la junta",
+    "subject": "yo",
+    "english": "I'll have some eggs for breakfast before the meeting tomorrow."
+  },
+  {
+    "full": "¿Te desayunarás en casa o en la oficina?",
+    "blanked": "¿____ en casa o en la oficina?",
+    "subject": "tú",
+    "english": "Will you eat breakfast at home or at the office?"
+  },
+  {
+    "full": "Mi hermana se desayunará un licuado después de correr",
+    "blanked": "Mi hermana ____ un licuado después de correr",
+    "subject": "ella",
+    "english": "My sister will have a smoothie for breakfast after running."
+  },
+  {
+    "full": "Nos desayunaremos unos tacos antes de salir",
+    "blanked": "____ unos tacos antes de salir",
+    "subject": "nosotros",
+    "english": "We'll have some tacos for breakfast before heading out."
+  },
+  {
+    "full": "Ustedes se desayunarán en el hotel antes del tour",
+    "blanked": "Ustedes ____ en el hotel antes del tour",
+    "subject": "Uds.",
+    "english": "You all will eat breakfast at the hotel before the tour."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo compraría una casa cerca de mis papás si pudiera",
+    "blanked": "Yo ____ una casa cerca de mis papás si pudiera",
+    "subject": "yo",
+    "english": "I'd buy a house near my parents if I could."
+  },
+  {
+    "full": "¿Comprarías una chamarra más gruesa para el viaje?",
+    "blanked": "¿____ una chamarra más gruesa para el viaje?",
+    "subject": "tú",
+    "english": "Would you buy a heavier jacket for the trip?"
+  },
+  {
+    "full": "Mi tía compraría ese sillón si estuviera en oferta",
+    "blanked": "Mi tía ____ ese sillón si estuviera en oferta",
+    "subject": "ella",
+    "english": "My aunt would buy that couch if it were on sale."
+  },
+  {
+    "full": "Compraríamos una mesa más grande si tuviéramos espacio",
+    "blanked": "____ una mesa más grande si tuviéramos espacio",
+    "subject": "nosotros",
+    "english": "We'd buy a bigger table if we had space."
+  },
+  {
+    "full": "Ustedes comprarían más productos locales si costaran menos",
+    "blanked": "Ustedes ____ más productos locales si costaran menos",
+    "subject": "Uds.",
+    "english": "You all would buy more local products if they cost less."
+  }
+]

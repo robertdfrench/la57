@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me cortaría el pelo más seguido si tuviera tiempo",
+    "blanked": "____ el pelo más seguido si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd get my hair cut more often if I had time."
+  },
+  {
+    "full": "¿Te cortarías el cabello así de corto?",
+    "blanked": "¿____ el cabello así de corto?",
+    "subject": "tú",
+    "english": "Would you cut your hair that short?"
+  },
+  {
+    "full": "Mi papá se cortaría la barba si se lo pidieran",
+    "blanked": "Mi papá ____ la barba si se lo pidieran",
+    "subject": "él",
+    "english": "My dad would shave his beard if they asked him to."
+  },
+  {
+    "full": "Nos cortaríamos las uñas antes de la consulta",
+    "blanked": "____ las uñas antes de la consulta",
+    "subject": "nosotros",
+    "english": "We would trim our nails before the appointment."
+  },
+  {
+    "full": "Ustedes se cortarían el pelo en casa si tuvieran máquina",
+    "blanked": "Ustedes ____ el pelo en casa si tuvieran máquina",
+    "subject": "Uds.",
+    "english": "You all would cut your hair at home if you had clippers."
+  }
+]

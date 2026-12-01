@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he añadido todos los ingredientes a la salsa.",
+    "blanked": "Ya he ____ todos los ingredientes a la salsa.",
+    "subject": "yo",
+    "english": "I've already added all the ingredients to the salsa."
+  },
+  {
+    "full": "¿Has añadido tu nombre a la lista?",
+    "blanked": "¿Has ____ tu nombre a la lista?",
+    "subject": "tú",
+    "english": "Have you added your name to the list?"
+  },
+  {
+    "full": "Hemos añadido una parada al recorrido por el centro.",
+    "blanked": "Hemos ____ una parada al recorrido por el centro.",
+    "subject": "nosotros",
+    "english": "We've added a stop to the tour of downtown."
+  },
+  {
+    "full": "La maestra ya había añadido las instrucciones al pizarrón.",
+    "blanked": "La maestra ya había ____ las instrucciones al pizarrón.",
+    "subject": "ella",
+    "english": "The teacher had already added the instructions to the board."
+  },
+  {
+    "full": "¿Ya han añadido hielo a la jarra de agua?",
+    "blanked": "¿Ya han ____ hielo a la jarra de agua?",
+    "subject": "Uds.",
+    "english": "Have you all added ice to the pitcher of water yet?"
+  }
+]

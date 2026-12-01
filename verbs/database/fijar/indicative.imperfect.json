@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, fijaba la mirada en los aviones que pasaban.",
+    "blanked": "De niño, ____ la mirada en los aviones que pasaban.",
+    "subject": "yo",
+    "english": "When I was a kid, I used to keep my eyes on the planes passing by."
+  },
+  {
+    "full": "Antes fijabas la fecha de tus viajes con mucha anticipación.",
+    "blanked": "Antes ____ la fecha de tus viajes con mucha anticipación.",
+    "subject": "tú",
+    "english": "You used to set the dates for your trips well in advance."
+  },
+  {
+    "full": "Mi abuelo fijaba el precio de la fruta según la temporada.",
+    "blanked": "Mi abuelo ____ el precio de la fruta según la temporada.",
+    "subject": "él",
+    "english": "My grandfather used to set the price of the fruit according to the season."
+  },
+  {
+    "full": "Fijábamos una hora para cenar juntos todos los domingos.",
+    "blanked": "____ una hora para cenar juntos todos los domingos.",
+    "subject": "nosotros",
+    "english": "We used to set a time to have dinner together every Sunday."
+  },
+  {
+    "full": "Los vecinos fijaban sus puestos desde temprano en el tianguis.",
+    "blanked": "Los vecinos ____ sus puestos desde temprano en el tianguis.",
+    "subject": "ellos",
+    "english": "The neighbors used to set up their stalls early at the street market."
+  }
+]

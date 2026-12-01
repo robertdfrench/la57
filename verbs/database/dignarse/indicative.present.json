@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Por fin me digno a pedir ayuda",
+    "blanked": "Por fin ____ a pedir ayuda",
+    "subject": "yo",
+    "english": "At last, I deign to ask for help."
+  },
+  {
+    "full": "¿Te dignas a saludar a los invitados?",
+    "blanked": "¿____ a saludar a los invitados?",
+    "subject": "tú",
+    "english": "Do you deign to greet the guests?"
+  },
+  {
+    "full": "El jefe se digna a contestar nuestras preguntas",
+    "blanked": "El jefe ____ a contestar nuestras preguntas",
+    "subject": "él",
+    "english": "The boss deigns to answer our questions."
+  },
+  {
+    "full": "Nos dignamos a participar en la ceremonia",
+    "blanked": "____ a participar en la ceremonia",
+    "subject": "nosotros",
+    "english": "We deign to take part in the ceremony."
+  },
+  {
+    "full": "¿Ustedes se dignan a explicar lo que pasó?",
+    "blanked": "¿Ustedes ____ a explicar lo que pasó?",
+    "subject": "Uds.",
+    "english": "Do you all deign to explain what happened?"
+  }
+]

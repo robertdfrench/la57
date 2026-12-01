@@ -1,0 +1,73 @@
+{
+  "infinitive": "comprarse",
+  "english": [
+    "to buy oneself something",
+    "to buy for oneself",
+    "to buy"
+  ],
+  "conjugations": {
+    "gerund": "comprando",
+    "participle": "comprado",
+    "indicative": {
+      "present": {
+        "yo": "me compro",
+        "tú": "te compras",
+        "él": "se compra",
+        "nosotros": "nos compramos",
+        "Uds.": "se compran"
+      },
+      "preterite": {
+        "yo": "me compré",
+        "tú": "te compraste",
+        "él": "se compró",
+        "nosotros": "nos compramos",
+        "Uds.": "se compraron"
+      },
+      "imperfect": {
+        "yo": "me compraba",
+        "tú": "te comprabas",
+        "él": "se compraba",
+        "nosotros": "nos comprábamos",
+        "Uds.": "se compraban"
+      },
+      "future": {
+        "yo": "me compraré",
+        "tú": "te comprarás",
+        "él": "se comprará",
+        "nosotros": "nos compraremos",
+        "Uds.": "se comprarán"
+      },
+      "conditional": {
+        "yo": "me compraría",
+        "tú": "te comprarías",
+        "él": "se compraría",
+        "nosotros": "nos compraríamos",
+        "Uds.": "se comprarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me compre",
+        "tú": "te compres",
+        "él": "se compre",
+        "nosotros": "nos compremos",
+        "Uds.": "se compren"
+      },
+      "imperfect": {
+        "yo": "me comprara",
+        "tú": "te compraras",
+        "él": "se comprara",
+        "nosotros": "nos compráramos",
+        "Uds.": "se compraran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "comprándome",
+    "tú": "comprándote",
+    "él": "comprándose",
+    "nosotros": "comprándonos",
+    "Uds.": "comprándose"
+  }
+}

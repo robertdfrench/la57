@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana casaré a mi prima y a su novio en el registro civil",
+    "blanked": "Mañana ____ a mi prima y a su novio en el registro civil",
+    "subject": "yo",
+    "english": "I'll marry my cousin and her boyfriend at the civil registry tomorrow."
+  },
+  {
+    "full": "¿Te casarás en la playa o en la ciudad?",
+    "blanked": "¿Te ____ en la playa o en la ciudad?",
+    "subject": "tú",
+    "english": "Will you get married on the beach or in the city?"
+  },
+  {
+    "full": "El juez casará a la pareja después de la ceremonia",
+    "blanked": "El juez ____ a la pareja después de la ceremonia",
+    "subject": "él",
+    "english": "The judge will marry the couple after the ceremony."
+  },
+  {
+    "full": "Nos casaremos en primavera, cuando termine la remodelación",
+    "blanked": "Nos ____ en primavera, cuando termine la remodelación",
+    "subject": "nosotros",
+    "english": "We'll get married in the spring, when the renovation is finished."
+  },
+  {
+    "full": "Mis tíos casarán a su hija en Guadalajara",
+    "blanked": "Mis tíos ____ a su hija en Guadalajara",
+    "subject": "ellos",
+    "english": "My aunt and uncle will marry off their daughter in Guadalajara."
+  }
+]

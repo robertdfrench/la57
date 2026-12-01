@@ -1,0 +1,65 @@
+{
+  "infinitive": "cambiar",
+  "english": [
+    "to change",
+    "to switch",
+    "to exchange"
+  ],
+  "conjugations": {
+    "gerund": "cambiando",
+    "participle": "cambiado",
+    "indicative": {
+      "present": {
+        "yo": "cambio",
+        "tú": "cambias",
+        "él": "cambia",
+        "nosotros": "cambiamos",
+        "Uds.": "cambian"
+      },
+      "preterite": {
+        "yo": "cambié",
+        "tú": "cambiaste",
+        "él": "cambió",
+        "nosotros": "cambiamos",
+        "Uds.": "cambiaron"
+      },
+      "imperfect": {
+        "yo": "cambiaba",
+        "tú": "cambiabas",
+        "él": "cambiaba",
+        "nosotros": "cambiábamos",
+        "Uds.": "cambiaban"
+      },
+      "future": {
+        "yo": "cambiaré",
+        "tú": "cambiarás",
+        "él": "cambiará",
+        "nosotros": "cambiaremos",
+        "Uds.": "cambiarán"
+      },
+      "conditional": {
+        "yo": "cambiaría",
+        "tú": "cambiarías",
+        "él": "cambiaría",
+        "nosotros": "cambiaríamos",
+        "Uds.": "cambiarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "cambie",
+        "tú": "cambies",
+        "él": "cambie",
+        "nosotros": "cambiemos",
+        "Uds.": "cambien"
+      },
+      "imperfect": {
+        "yo": "cambiara",
+        "tú": "cambiaras",
+        "él": "cambiara",
+        "nosotros": "cambiáramos",
+        "Uds.": "cambiaran"
+      }
+    }
+  }
+}

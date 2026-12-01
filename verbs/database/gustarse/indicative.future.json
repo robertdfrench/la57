@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gustaré más cuando me sienta con más confianza.",
+    "blanked": "____ más cuando me sienta con más confianza.",
+    "subject": "yo",
+    "english": "I'll like myself more when I feel more confident."
+  },
+  {
+    "full": "¿Te gustarás con el nuevo corte?",
+    "blanked": "¿____ con el nuevo corte?",
+    "subject": "tú",
+    "english": "Will you like yourself with the new haircut?"
+  },
+  {
+    "full": "Se gustará más cuando vea las fotos retocadas.",
+    "blanked": "____ más cuando vea las fotos retocadas.",
+    "subject": "él",
+    "english": "He'll like himself more when he sees the retouched photos."
+  },
+  {
+    "full": "Nos gustaremos más cuando encontremos un estilo que nos quede.",
+    "blanked": "____ más cuando encontremos un estilo que nos quede.",
+    "subject": "nosotros",
+    "english": "We'll like ourselves more when we find a style that suits us."
+  },
+  {
+    "full": "Se gustarán más después de probarse los trajes nuevos.",
+    "blanked": "____ más después de probarse los trajes nuevos.",
+    "subject": "Uds.",
+    "english": "You'll all like yourselves more after trying on the new suits."
+  }
+]

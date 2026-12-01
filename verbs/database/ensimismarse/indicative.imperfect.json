@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me ensimismaba dibujando en mi cuarto",
+    "blanked": "De niña, ____ dibujando en mi cuarto",
+    "subject": "yo",
+    "english": "As a girl, I used to get lost in thought while drawing in my room."
+  },
+  {
+    "full": "Antes te ensimismabas mucho cuando escuchabas discos",
+    "blanked": "Antes ____ mucho cuando escuchabas discos",
+    "subject": "tú",
+    "english": "You used to get really absorbed when you listened to records."
+  },
+  {
+    "full": "Mi abuelo se ensimismaba leyendo el periódico después de comer",
+    "blanked": "Mi abuelo ____ leyendo el periódico después de comer",
+    "subject": "él",
+    "english": "My grandfather would get absorbed in the newspaper after lunch."
+  },
+  {
+    "full": "Nos ensimismábamos mirando las estrellas en el campo",
+    "blanked": "____ mirando las estrellas en el campo",
+    "subject": "nosotros",
+    "english": "We used to get lost watching the stars in the countryside."
+  },
+  {
+    "full": "Ustedes se ensimismaban tanto en la plática que no notaban la hora",
+    "blanked": "Ustedes ____ tanto en la plática que no notaban la hora",
+    "subject": "Uds.",
+    "english": "You all would get so absorbed in the conversation that you didn't notice the time."
+  }
+]

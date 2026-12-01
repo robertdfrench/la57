@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy observando las aves en el parque",
+    "blanked": "Estoy ____ las aves en el parque",
+    "subject": "yo",
+    "english": "I'm watching the birds in the park."
+  },
+  {
+    "full": "¿Estás observando cómo prepara la salsa?",
+    "blanked": "¿Estás ____ cómo prepara la salsa?",
+    "subject": "tú",
+    "english": "Are you watching how she makes the salsa?"
+  },
+  {
+    "full": "Estamos observando las estrellas desde la azotea",
+    "blanked": "Estamos ____ las estrellas desde la azotea",
+    "subject": "nosotros",
+    "english": "We're observing the stars from the rooftop."
+  },
+  {
+    "full": "La doctora está observando la reacción del paciente",
+    "blanked": "La doctora está ____ la reacción del paciente",
+    "subject": "ella",
+    "english": "The doctor is observing the patient's reaction."
+  },
+  {
+    "full": "Los vecinos siguen observando la obra desde la banqueta",
+    "blanked": "Los vecinos siguen ____ la obra desde la banqueta",
+    "subject": "ellos",
+    "english": "The neighbors are still watching the construction from the sidewalk."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me desentendí del problema y dejé que ellos lo resolvieran",
+    "blanked": "Ayer ____ del problema y dejé que ellos lo resolvieran",
+    "subject": "yo",
+    "english": "Yesterday I washed my hands of the problem and let them solve it."
+  },
+  {
+    "full": "Tú te desentendiste de la deuda después de vender el coche",
+    "blanked": "Tú ____ de la deuda después de vender el coche",
+    "subject": "tú",
+    "english": "You walked away from the debt after selling the car."
+  },
+  {
+    "full": "El encargado se desentendió del accidente y no llamó a nadie",
+    "blanked": "El encargado ____ del accidente y no llamó a nadie",
+    "subject": "él",
+    "english": "The person in charge washed his hands of the accident and didn't call anyone."
+  },
+  {
+    "full": "Nosotros nos desentendimos de la discusión para no meternos en problemas",
+    "blanked": "Nosotros ____ de la discusión para no meternos en problemas",
+    "subject": "nosotros",
+    "english": "We stayed out of the argument so we wouldn't get into trouble."
+  },
+  {
+    "full": "Los vecinos se desentendieron del ruido hasta que llegó la policía",
+    "blanked": "Los vecinos ____ del ruido hasta que llegó la policía",
+    "subject": "ellos",
+    "english": "The neighbors ignored the noise until the police arrived."
+  }
+]

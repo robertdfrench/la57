@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo disfrutaría más el café si tuviera tiempo de sentarme a tomarlo.",
+    "english": "I'd enjoy coffee more if I had time to sit down and drink it.",
+    "blanked": "Yo ____ más el café si tuviera tiempo de sentarme a tomarlo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Crees que disfrutarías vivir en un pueblo pequeño?",
+    "english": "Do you think you'd enjoy living in a small town?",
+    "blanked": "¿Crees que ____ vivir en un pueblo pequeño?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá disfrutaría más el partido si se oyera bien la narración.",
+    "english": "My dad would enjoy the game more if he could hear the commentary clearly.",
+    "blanked": "Mi papá ____ más el partido si se oyera bien la narración.",
+    "subject": "él"
+  },
+  {
+    "full": "Disfrutaríamos más el viaje si pudiéramos quedarnos otro día.",
+    "english": "We'd enjoy the trip more if we could stay another day.",
+    "blanked": "____ más el viaje si pudiéramos quedarnos otro día.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis sobrinos disfrutarían el paseo si hubiera tiempo para subir a la lancha.",
+    "english": "My nephews would enjoy the outing if there were time to get on the boat.",
+    "blanked": "Mis sobrinos ____ el paseo si hubiera tiempo para subir a la lancha.",
+    "subject": "ellos"
+  }
+]

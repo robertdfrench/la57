@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana veré a la doctora en la clínica",
+    "blanked": "Mañana ____ a la doctora en la clínica",
+    "subject": "yo",
+    "english": "I'll see the doctor at the clinic tomorrow."
+  },
+  {
+    "full": "¿Verás el partido con tus amigos?",
+    "blanked": "¿____ el partido con tus amigos?",
+    "subject": "tú",
+    "english": "Will you watch the game with your friends?"
+  },
+  {
+    "full": "Mi hermana verá los resultados en internet",
+    "blanked": "Mi hermana ____ los resultados en internet",
+    "subject": "ella",
+    "english": "My sister will see the results online."
+  },
+  {
+    "full": "Veremos a la familia durante las vacaciones",
+    "blanked": "____ a la familia durante las vacaciones",
+    "subject": "nosotros",
+    "english": "We'll see the family during the holidays."
+  },
+  {
+    "full": "Ustedes verán el desfile desde la plaza",
+    "blanked": "Ustedes ____ el desfile desde la plaza",
+    "subject": "Uds.",
+    "english": "You'll all watch the parade from the plaza."
+  }
+]

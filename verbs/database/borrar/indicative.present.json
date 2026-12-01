@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Siempre borro los mensajes de publicidad.",
+    "english": "I always delete advertising messages.",
+    "blanked": "Siempre ____ los mensajes de publicidad.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Por qué borras todas las fotos que te mando?",
+    "english": "Why do you erase all the pictures I send you?",
+    "blanked": "¿Por qué ____ todas las fotos que te mando?",
+    "subject": "tú"
+  },
+  {
+    "full": "La maestra borra el pizarrón al final de cada clase.",
+    "english": "The teacher erases the board at the end of each class.",
+    "blanked": "La maestra ____ el pizarrón al final de cada clase.",
+    "subject": "ella"
+  },
+  {
+    "full": "Cada viernes borramos los archivos que ya no usamos.",
+    "english": "Every Friday we delete files that we no longer use.",
+    "blanked": "Cada viernes ____ los archivos que ya no usamos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes borran los audios después de escucharlos?",
+    "english": "Do you all delete voice messages after listening to them?",
+    "blanked": "¿Ustedes ____ los audios después de escucharlos?",
+    "subject": "Uds."
+  }
+]

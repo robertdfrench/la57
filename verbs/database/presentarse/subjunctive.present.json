@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me presente con tu familia pronto",
+    "blanked": "Espero que ____ con tu familia pronto",
+    "subject": "yo",
+    "english": "I hope I introduce myself to your family soon."
+  },
+  {
+    "full": "Quiero que te presentes con mis amigos en la fiesta",
+    "blanked": "Quiero que ____ con mis amigos en la fiesta",
+    "subject": "tú",
+    "english": "I want you to introduce yourself to my friends at the party."
+  },
+  {
+    "full": "Es mejor que se presente con la encargada antes de entrar",
+    "blanked": "Es mejor que ____ con la encargada antes de entrar",
+    "subject": "Ud",
+    "english": "It's best for you to introduce yourself to the person in charge before going in."
+  },
+  {
+    "full": "La maestra pide que nos presentemos al grupo",
+    "blanked": "La maestra pide que ____ al grupo",
+    "subject": "nosotros",
+    "english": "The teacher asks us to introduce ourselves to the group."
+  },
+  {
+    "full": "Es importante que se presenten con el personal de seguridad",
+    "blanked": "Es importante que ____ con el personal de seguridad",
+    "subject": "Uds.",
+    "english": "It's important that you all introduce yourselves to security staff."
+  }
+]

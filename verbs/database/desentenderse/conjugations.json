@@ -1,0 +1,73 @@
+{
+  "infinitive": "desentenderse",
+  "english": [
+    "to wash one's hands of",
+    "to disengage from",
+    "to distance oneself from"
+  ],
+  "conjugations": {
+    "gerund": "desentendiendo",
+    "participle": "desentendido",
+    "indicative": {
+      "present": {
+        "yo": "me desentiendo",
+        "tú": "te desentiendes",
+        "él": "se desentiende",
+        "nosotros": "nos desentendemos",
+        "Uds.": "se desentienden"
+      },
+      "preterite": {
+        "yo": "me desentendí",
+        "tú": "te desentendiste",
+        "él": "se desentendió",
+        "nosotros": "nos desentendimos",
+        "Uds.": "se desentendieron"
+      },
+      "imperfect": {
+        "yo": "me desentendía",
+        "tú": "te desentendías",
+        "él": "se desentendía",
+        "nosotros": "nos desentendíamos",
+        "Uds.": "se desentendían"
+      },
+      "future": {
+        "yo": "me desentenderé",
+        "tú": "te desentenderás",
+        "él": "se desentenderá",
+        "nosotros": "nos desentenderemos",
+        "Uds.": "se desentenderán"
+      },
+      "conditional": {
+        "yo": "me desentendería",
+        "tú": "te desentenderías",
+        "él": "se desentendería",
+        "nosotros": "nos desentenderíamos",
+        "Uds.": "se desentenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desentienda",
+        "tú": "te desentiendas",
+        "él": "se desentienda",
+        "nosotros": "nos desentendamos",
+        "Uds.": "se desentiendan"
+      },
+      "imperfect": {
+        "yo": "me desentendiera",
+        "tú": "te desentendieras",
+        "él": "se desentendiera",
+        "nosotros": "nos desentendiéramos",
+        "Uds.": "se desentendieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desentendiéndome",
+    "tú": "desentendiéndote",
+    "él": "desentendiéndose",
+    "nosotros": "desentendiéndonos",
+    "Uds.": "desentendiéndose"
+  }
+}

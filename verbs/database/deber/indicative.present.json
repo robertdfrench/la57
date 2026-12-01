@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Debo pagar el recibo del agua hoy",
+    "blanked": "____ pagar el recibo del agua hoy",
+    "subject": "yo",
+    "english": "I have to pay the water bill today."
+  },
+  {
+    "full": "¿Debes entregar la tarea mañana?",
+    "blanked": "¿____ entregar la tarea mañana?",
+    "subject": "tú",
+    "english": "Do you have to turn in the homework tomorrow?"
+  },
+  {
+    "full": "Mi hermano debe cuidar a los niños esta tarde",
+    "blanked": "Mi hermano ____ cuidar a los niños esta tarde",
+    "subject": "él",
+    "english": "My brother has to watch the kids this afternoon."
+  },
+  {
+    "full": "Debemos llevar algo para la comida",
+    "blanked": "____ llevar algo para la comida",
+    "subject": "nosotros",
+    "english": "We should bring something for the meal."
+  },
+  {
+    "full": "¿Ustedes deben apartar lugar para la consulta?",
+    "blanked": "¿Ustedes ____ apartar lugar para la consulta?",
+    "subject": "Uds.",
+    "english": "Do you all have to reserve a spot for the appointment?"
+  }
+]

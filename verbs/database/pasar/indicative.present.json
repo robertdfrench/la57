@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Paso por la tiendita antes de llegar a casa",
+    "blanked": "____ por la tiendita antes de llegar a casa",
+    "subject": "yo",
+    "english": "I stop by the corner store before getting home."
+  },
+  {
+    "full": "¿Pasas mucho tiempo en el tráfico?",
+    "blanked": "¿____ mucho tiempo en el tráfico?",
+    "subject": "tú",
+    "english": "Do you spend a lot of time in traffic?"
+  },
+  {
+    "full": "A mi hermano le pasa lo mismo cada invierno",
+    "blanked": "A mi hermano le ____ lo mismo cada invierno",
+    "subject": "él",
+    "english": "The same thing happens to my brother every winter."
+  },
+  {
+    "full": "Pasamos por el mercado cuando vamos al centro",
+    "blanked": "____ por el mercado cuando vamos al centro",
+    "subject": "nosotros",
+    "english": "We go by the market when we go downtown."
+  },
+  {
+    "full": "¿Ustedes pasan por la oficina después de comer?",
+    "blanked": "¿Ustedes ____ por la oficina después de comer?",
+    "subject": "Uds.",
+    "english": "Do you all stop by the office after lunch?"
+  }
+]

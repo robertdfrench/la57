@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo permitía que mis hijos vieran la tele después de hacer la tarea.",
+    "subject": "yo",
+    "english": "I used to let my kids watch TV after they finished their homework.",
+    "blanked": "Yo ____ que mis hijos vieran la tele después de hacer la tarea."
+  },
+  {
+    "full": "Tú permitías que tus amigos se quedaran a dormir en tu casa.",
+    "subject": "tú",
+    "english": "You used to let your friends spend the night at your place.",
+    "blanked": "Tú ____ que tus amigos se quedaran a dormir en tu casa."
+  },
+  {
+    "full": "Él permitía que su perro anduviera suelto en el patio.",
+    "subject": "él",
+    "english": "He used to let his dog roam loose in the yard.",
+    "blanked": "Él ____ que su perro anduviera suelto en el patio."
+  },
+  {
+    "full": "Nosotros permitíamos que los niños jugaran afuera hasta que oscureciera.",
+    "subject": "nosotros",
+    "english": "We used to let the kids play outside until it got dark.",
+    "blanked": "Nosotros ____ que los niños jugaran afuera hasta que oscureciera."
+  },
+  {
+    "full": "Uds. permitían que sus empleados trabajaran desde casa los viernes.",
+    "subject": "Uds.",
+    "english": "You all used to let your employees work from home on Fridays.",
+    "blanked": "Uds. ____ que sus empleados trabajaran desde casa los viernes."
+  }
+]

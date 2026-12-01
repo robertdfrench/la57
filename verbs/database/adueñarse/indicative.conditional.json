@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me adueñaría de ese terreno si tuviera dinero",
+    "blanked": "____ de ese terreno si tuviera dinero",
+    "subject": "yo",
+    "english": "I'd take possession of that land if I had the money."
+  },
+  {
+    "full": "¿Te adueñarías del puesto si te lo ofrecieran?",
+    "blanked": "¿____ del puesto si te lo ofrecieran?",
+    "subject": "tú",
+    "english": "Would you take over the stand if they offered it to you?"
+  },
+  {
+    "full": "Mi tía se adueñaría del proyecto si la dejaran",
+    "blanked": "Mi tía ____ del proyecto si la dejaran",
+    "subject": "ella",
+    "english": "My aunt would take over the project if they let her."
+  },
+  {
+    "full": "Nos adueñaríamos de la terraza si no estuviera apartada",
+    "blanked": "____ de la terraza si no estuviera apartada",
+    "subject": "nosotros",
+    "english": "We'd claim the terrace if it weren't reserved."
+  },
+  {
+    "full": "Los vecinos se adueñarían del jardín si nadie lo cuidara",
+    "blanked": "Los vecinos ____ del jardín si nadie lo cuidara",
+    "subject": "ellos",
+    "english": "The neighbors would take over the garden if no one looked after it."
+  }
+]

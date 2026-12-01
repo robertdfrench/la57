@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te abras a escuchar otras ideas",
+    "blanked": "Espero que ____ a escuchar otras ideas",
+    "subject": "tú",
+    "english": "I hope you open yourself up to hearing other ideas."
+  },
+  {
+    "full": "Es importante que nos abramos al diálogo",
+    "blanked": "Es importante que ____ al diálogo",
+    "subject": "nosotros",
+    "english": "It's important that we open ourselves up to dialogue."
+  },
+  {
+    "full": "Mi mamá quiere que me abra más con ella",
+    "blanked": "Mi mamá quiere que ____ más con ella",
+    "subject": "yo",
+    "english": "My mom wants me to open up more to her."
+  },
+  {
+    "full": "Ojalá que la ventana se abra pronto",
+    "blanked": "Ojalá que la ventana ____ pronto",
+    "subject": "ella",
+    "english": "I hope the window opens soon."
+  },
+  {
+    "full": "El director pidió que se abran las puertas a las ocho",
+    "blanked": "El director pidió que ____ las puertas a las ocho",
+    "subject": "Uds.",
+    "english": "The principal asked that the doors be opened at eight."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer salté un charco y terminé con los tenis empapados.",
+    "english": "I jumped over a puddle yesterday and ended up with soaked sneakers.",
+    "blanked": "Ayer ____ un charco y terminé con los tenis empapados.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Desde dónde saltaste al agua?",
+    "english": "Where did you jump into the water?",
+    "blanked": "¿Desde dónde ____ al agua?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana saltó de gusto cuando le dieron la noticia.",
+    "english": "My sister jumped for joy when she heard the news.",
+    "blanked": "Mi hermana ____ de gusto cuando le dieron la noticia.",
+    "subject": "ella"
+  },
+  {
+    "full": "En la clase de ayer saltamos con un pie.",
+    "english": "Yesterday in class we hopped on one foot.",
+    "blanked": "En la clase de ayer ____ con un pie.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los niños saltaron al agua en cuanto abrió la alberca.",
+    "english": "The kids jumped into the water as soon as the pool opened.",
+    "blanked": "Los niños ____ al agua en cuanto abrió la alberca.",
+    "subject": "ellos"
+  }
+]

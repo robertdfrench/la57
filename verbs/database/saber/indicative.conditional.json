@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo sabría la respuesta si hubiera estudiado",
+    "blanked": "Yo ____ la respuesta si hubiera estudiado",
+    "subject": "yo",
+    "english": "I'd know the answer if I had studied."
+  },
+  {
+    "full": "¿Sabrías llegar al centro sin usar el GPS?",
+    "blanked": "¿____ llegar al centro sin usar el GPS?",
+    "subject": "tú",
+    "english": "Would you know how to get downtown without using GPS?"
+  },
+  {
+    "full": "Mi hermano sabría arreglar la bici con las herramientas adecuadas",
+    "blanked": "Mi hermano ____ arreglar la bici con las herramientas adecuadas",
+    "subject": "él",
+    "english": "My brother would know how to fix the bike with the right tools."
+  },
+  {
+    "full": "Nosotros sabríamos qué hacer si nos avisaran a tiempo",
+    "blanked": "Nosotros ____ qué hacer si nos avisaran a tiempo",
+    "subject": "nosotros",
+    "english": "We'd know what to do if they let us know in time."
+  },
+  {
+    "full": "Los maestros sabrían explicar el tema con más ejemplos",
+    "blanked": "Los maestros ____ explicar el tema con más ejemplos",
+    "subject": "ellos",
+    "english": "The teachers would know how to explain the topic with more examples."
+  }
+]

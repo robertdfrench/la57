@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me levantaba temprano para ayudar a mi mamá",
+    "english": "As a girl, I used to get up early to help my mom.",
+    "blanked": "De niña, ____ temprano para ayudar a mi mamá",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Te levantabas a las siete cuando ibas a la secundaria?",
+    "english": "Did you get up at seven when you were in middle school?",
+    "blanked": "¿____ a las siete cuando ibas a la secundaria?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo se levantaba antes de que amaneciera",
+    "english": "My grandfather would get up before dawn.",
+    "blanked": "Mi abuelo ____ antes de que amaneciera",
+    "subject": "él"
+  },
+  {
+    "full": "Nos levantábamos tarde durante las vacaciones",
+    "english": "We used to get up late during vacation.",
+    "blanked": "____ tarde durante las vacaciones",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primos se levantaban temprano para jugar futbol",
+    "english": "My cousins used to get up early to play soccer.",
+    "blanked": "Mis primos ____ temprano para jugar futbol",
+    "subject": "ellos"
+  }
+]

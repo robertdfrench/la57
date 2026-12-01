@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero que presentes a tu amiga con mis papás",
+    "blanked": "Quiero que ____ a tu amiga con mis papás",
+    "subject": "tú",
+    "english": "I want you to introduce your friend to my parents."
+  },
+  {
+    "full": "Es importante que presentemos la solicitud antes del viernes",
+    "blanked": "Es importante que ____ la solicitud antes del viernes",
+    "subject": "nosotros",
+    "english": "It's important that we submit the application before Friday."
+  },
+  {
+    "full": "Mi jefa pide que presente el informe esta tarde",
+    "blanked": "Mi jefa pide que ____ el informe esta tarde",
+    "subject": "yo",
+    "english": "My boss is asking me to present the report this afternoon."
+  },
+  {
+    "full": "La maestra quiere que su alumno presente su trabajo al grupo",
+    "blanked": "La maestra quiere que su alumno ____ su trabajo al grupo",
+    "subject": "él",
+    "english": "The teacher wants her student to present his work to the class."
+  },
+  {
+    "full": "Les recomiendo que presenten su credencial en recepción",
+    "blanked": "Les recomiendo que ____ su credencial en recepción",
+    "subject": "Uds.",
+    "english": "I recommend that you all show your ID at reception."
+  }
+]

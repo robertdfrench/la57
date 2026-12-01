@@ -1,0 +1,64 @@
+{
+  "infinitive": "desayunar",
+  "english": [
+    "to have breakfast",
+    "to eat breakfast"
+  ],
+  "conjugations": {
+    "gerund": "desayunando",
+    "participle": "desayunado",
+    "indicative": {
+      "present": {
+        "yo": "desayuno",
+        "tú": "desayunas",
+        "él": "desayuna",
+        "nosotros": "desayunamos",
+        "Uds.": "desayunan"
+      },
+      "preterite": {
+        "yo": "desayuné",
+        "tú": "desayunaste",
+        "él": "desayunó",
+        "nosotros": "desayunamos",
+        "Uds.": "desayunaron"
+      },
+      "imperfect": {
+        "yo": "desayunaba",
+        "tú": "desayunabas",
+        "él": "desayunaba",
+        "nosotros": "desayunábamos",
+        "Uds.": "desayunaban"
+      },
+      "future": {
+        "yo": "desayunaré",
+        "tú": "desayunarás",
+        "él": "desayunará",
+        "nosotros": "desayunaremos",
+        "Uds.": "desayunarán"
+      },
+      "conditional": {
+        "yo": "desayunaría",
+        "tú": "desayunarías",
+        "él": "desayunaría",
+        "nosotros": "desayunaríamos",
+        "Uds.": "desayunarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "desayune",
+        "tú": "desayunes",
+        "él": "desayune",
+        "nosotros": "desayunemos",
+        "Uds.": "desayunen"
+      },
+      "imperfect": {
+        "yo": "desayunara",
+        "tú": "desayunaras",
+        "él": "desayunara",
+        "nosotros": "desayunáramos",
+        "Uds.": "desayunaran"
+      }
+    }
+  }
+}

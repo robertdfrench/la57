@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy preguntándome si ya cerraron la farmacia",
+    "blanked": "Estoy ____ si ya cerraron la farmacia",
+    "subject": "yo",
+    "english": "I'm wondering whether the pharmacy has closed yet."
+  },
+  {
+    "full": "Estás preguntándote qué vamos a hacer el fin de semana",
+    "blanked": "Estás ____ qué vamos a hacer el fin de semana",
+    "subject": "tú",
+    "english": "You're wondering what we're going to do this weekend."
+  },
+  {
+    "full": "Mi hermano está preguntándose dónde dejó las llaves",
+    "blanked": "Mi hermano está ____ dónde dejó las llaves",
+    "subject": "él",
+    "english": "My brother is wondering where he left his keys."
+  },
+  {
+    "full": "Estamos preguntándonos si conviene tomar el metro",
+    "blanked": "Estamos ____ si conviene tomar el metro",
+    "subject": "nosotros",
+    "english": "We're wondering whether it's a good idea to take the subway."
+  },
+  {
+    "full": "Ustedes están preguntándose cuánto cuesta la entrada",
+    "blanked": "Ustedes están ____ cuánto cuesta la entrada",
+    "subject": "Uds.",
+    "english": "You all are wondering how much admission costs."
+  }
+]

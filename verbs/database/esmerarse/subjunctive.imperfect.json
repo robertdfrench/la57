@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me esmerara más en mis estudios",
+    "blanked": "Mi papá quería que ____ más en mis estudios",
+    "subject": "yo",
+    "english": "My dad wanted me to apply myself more in my studies."
+  },
+  {
+    "full": "Si te esmeraras un poco más, terminarías pronto",
+    "blanked": "Si ____ un poco más, terminarías pronto",
+    "subject": "tú",
+    "english": "If you made a little more of an effort, you'd finish soon."
+  },
+  {
+    "full": "La directora pidió que su equipo se esmerara en el proyecto",
+    "blanked": "La directora pidió que su equipo ____ en el proyecto",
+    "subject": "él",
+    "english": "The principal asked her team to make an effort on the project."
+  },
+  {
+    "full": "Nos aconsejaron que nos esmeráramos en la presentación",
+    "blanked": "Nos aconsejaron que ____ en la presentación",
+    "subject": "nosotros",
+    "english": "They advised us to put effort into the presentation."
+  },
+  {
+    "full": "Les recomendé que se esmeraran en atender a los vecinos",
+    "blanked": "Les recomendé que ____ en atender a los vecinos",
+    "subject": "Uds.",
+    "english": "I recommended that you all make an effort to help the neighbors."
+  }
+]

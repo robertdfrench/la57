@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me congraciaba con los maestros participando en clase.",
+    "blanked": "De joven, ____ con los maestros participando en clase.",
+    "subject": "yo",
+    "english": "When I was young, I used to get on my teachers' good side by participating in class."
+  },
+  {
+    "full": "Antes te congraciabas con todos invitándolos a tus fiestas.",
+    "blanked": "Antes ____ con todos invitándolos a tus fiestas.",
+    "subject": "tú",
+    "english": "You used to win everyone over by inviting them to your parties."
+  },
+  {
+    "full": "Mi vecino se congraciaba con los clientes recordando sus nombres.",
+    "blanked": "Mi vecino ____ con los clientes recordando sus nombres.",
+    "subject": "él",
+    "english": "My neighbor used to ingratiate himself with the customers by remembering their names."
+  },
+  {
+    "full": "Nos congraciábamos con los organizadores ofreciendo nuestro apoyo.",
+    "blanked": "____ con los organizadores ofreciendo nuestro apoyo.",
+    "subject": "nosotros",
+    "english": "We used to win the organizers' favor by offering our support."
+  },
+  {
+    "full": "Las voluntarias se congraciaban con las familias escuchándolas con paciencia.",
+    "blanked": "Las voluntarias ____ con las familias escuchándolas con paciencia.",
+    "subject": "ellas",
+    "english": "The volunteers used to build goodwill with the families by listening patiently."
+  }
+]

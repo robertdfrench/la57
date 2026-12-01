@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana iré por las llaves antes de entrar a trabajar.",
+    "english": "I'll go get the keys tomorrow before work.",
+    "blanked": "Mañana ____ por las llaves antes de entrar a trabajar.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Con quién irás al partido del domingo?",
+    "english": "Who are you going to the game with on Sunday?",
+    "blanked": "¿Con quién ____ al partido del domingo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano irá al aeropuerto por mi tía.",
+    "english": "My brother will pick up my aunt at the airport.",
+    "blanked": "Mi hermano ____ al aeropuerto por mi tía.",
+    "subject": "él"
+  },
+  {
+    "full": "Si deja de llover, iremos a caminar al parque.",
+    "english": "If it stops raining, we'll go for a walk in the park.",
+    "blanked": "Si deja de llover, ____ a caminar al parque.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas irán a Oaxaca en diciembre.",
+    "english": "My cousins are going to Oaxaca in December.",
+    "blanked": "Mis primas ____ a Oaxaca en diciembre.",
+    "subject": "ellas"
+  }
+]

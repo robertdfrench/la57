@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo determinaré el horario de la reunión mañana.",
+    "subject": "yo",
+    "english": "I will determine the meeting time tomorrow.",
+    "blanked": "Yo ____ el horario de la reunión mañana."
+  },
+  {
+    "full": "Tú determinarás qué ruta conviene más.",
+    "subject": "tú",
+    "english": "You will determine which route works best.",
+    "blanked": "Tú ____ qué ruta conviene más."
+  },
+  {
+    "full": "Él determinará el presupuesto con el equipo.",
+    "subject": "él",
+    "english": "He will determine the budget with the team.",
+    "blanked": "Él ____ el presupuesto con el equipo."
+  },
+  {
+    "full": "Nosotros determinaremos los siguientes pasos esta semana.",
+    "subject": "nosotros",
+    "english": "We will determine the next steps this week.",
+    "blanked": "Nosotros ____ los siguientes pasos esta semana."
+  },
+  {
+    "full": "Uds. determinarán si hace falta cambiar el plan.",
+    "subject": "Uds.",
+    "english": "You all will determine whether the plan needs to change.",
+    "blanked": "Uds. ____ si hace falta cambiar el plan."
+  }
+]

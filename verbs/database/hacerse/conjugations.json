@@ -1,0 +1,73 @@
+{
+  "infinitive": "hacerse",
+  "english": [
+    "to become",
+    "to make oneself",
+    "to get (in a change of state)"
+  ],
+  "conjugations": {
+    "gerund": "haciendo",
+    "participle": "hecho",
+    "indicative": {
+      "present": {
+        "yo": "me hago",
+        "tú": "te haces",
+        "él": "se hace",
+        "nosotros": "nos hacemos",
+        "Uds.": "se hacen"
+      },
+      "preterite": {
+        "yo": "me hice",
+        "tú": "te hiciste",
+        "él": "se hizo",
+        "nosotros": "nos hicimos",
+        "Uds.": "se hicieron"
+      },
+      "imperfect": {
+        "yo": "me hacía",
+        "tú": "te hacías",
+        "él": "se hacía",
+        "nosotros": "nos hacíamos",
+        "Uds.": "se hacían"
+      },
+      "future": {
+        "yo": "me haré",
+        "tú": "te harás",
+        "él": "se hará",
+        "nosotros": "nos haremos",
+        "Uds.": "se harán"
+      },
+      "conditional": {
+        "yo": "me haría",
+        "tú": "te harías",
+        "él": "se haría",
+        "nosotros": "nos haríamos",
+        "Uds.": "se harían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me haga",
+        "tú": "te hagas",
+        "él": "se haga",
+        "nosotros": "nos hagamos",
+        "Uds.": "se hagan"
+      },
+      "imperfect": {
+        "yo": "me hiciera",
+        "tú": "te hicieras",
+        "él": "se hiciera",
+        "nosotros": "nos hiciéramos",
+        "Uds.": "se hicieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "haciéndome",
+    "tú": "haciéndote",
+    "él": "haciéndose",
+    "nosotros": "haciéndonos",
+    "Uds.": "haciéndose"
+  }
+}

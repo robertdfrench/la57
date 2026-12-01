@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo abriría la puerta, pero no encuentro las llaves",
+    "blanked": "Yo ____ la puerta, pero no encuentro las llaves",
+    "subject": "yo",
+    "english": "I'd open the door, but I can't find the keys."
+  },
+  {
+    "full": "¿Abrirías la ventana para que entre aire?",
+    "blanked": "¿____ la ventana para que entre aire?",
+    "subject": "tú",
+    "english": "Would you open the window to let some air in?"
+  },
+  {
+    "full": "Mi hermano abriría un restaurante si tuviera suficiente dinero",
+    "blanked": "Mi hermano ____ un restaurante si tuviera suficiente dinero",
+    "subject": "él",
+    "english": "My brother would open a restaurant if he had enough money."
+  },
+  {
+    "full": "Abriríamos la tienda los domingos si hubiera más clientes",
+    "blanked": "____ la tienda los domingos si hubiera más clientes",
+    "subject": "nosotros",
+    "english": "We'd open the store on Sundays if there were more customers."
+  },
+  {
+    "full": "Los organizadores abrirían las puertas a las seis",
+    "blanked": "Los organizadores ____ las puertas a las seis",
+    "subject": "ellos",
+    "english": "The organizers would open the doors at six."
+  }
+]

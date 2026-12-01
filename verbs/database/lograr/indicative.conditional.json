@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo lograría terminar hoy si tuviera más tiempo",
+    "blanked": "Yo ____ terminar hoy si tuviera más tiempo",
+    "subject": "yo",
+    "english": "I'd manage to finish today if I had more time."
+  },
+  {
+    "full": "¿Lograrías aprenderte el discurso para mañana?",
+    "blanked": "¿____ aprenderte el discurso para mañana?",
+    "subject": "tú",
+    "english": "Would you manage to memorize the speech by tomorrow?"
+  },
+  {
+    "full": "Mi hermano lograría correr cinco kilómetros si entrenara",
+    "blanked": "Mi hermano ____ correr cinco kilómetros si entrenara",
+    "subject": "él",
+    "english": "My brother would be able to run five kilometers if he trained."
+  },
+  {
+    "full": "Lograríamos ahorrar más si cocináramos en casa",
+    "blanked": "____ ahorrar más si cocináramos en casa",
+    "subject": "nosotros",
+    "english": "We'd manage to save more if we cooked at home."
+  },
+  {
+    "full": "Los alumnos lograrían mejorar sus calificaciones con más apoyo",
+    "blanked": "Los alumnos ____ mejorar sus calificaciones con más apoyo",
+    "subject": "ellos",
+    "english": "The students would manage to improve their grades with more support."
+  }
+]

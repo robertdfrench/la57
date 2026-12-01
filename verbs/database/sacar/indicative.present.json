@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Saco la basura todas las noches",
+    "blanked": "____ la basura todas las noches",
+    "subject": "yo",
+    "english": "I take out the trash every night."
+  },
+  {
+    "full": "¿Tú sacas a pasear al perro por las mañanas?",
+    "blanked": "¿Tú ____ a pasear al perro por las mañanas?",
+    "subject": "tú",
+    "english": "Do you take the dog for a walk in the mornings?"
+  },
+  {
+    "full": "Mi papá saca dinero del cajero cada viernes",
+    "blanked": "Mi papá ____ dinero del cajero cada viernes",
+    "subject": "él",
+    "english": "My dad takes money out of the ATM every Friday."
+  },
+  {
+    "full": "Sacamos las sillas al patio cuando hace buen tiempo",
+    "blanked": "____ las sillas al patio cuando hace buen tiempo",
+    "subject": "nosotros",
+    "english": "We bring the chairs out to the patio when the weather is nice."
+  },
+  {
+    "full": "¿Ustedes sacan copias en la papelería de la esquina?",
+    "blanked": "¿Ustedes ____ copias en la papelería de la esquina?",
+    "subject": "Uds.",
+    "english": "Do you all make copies at the stationery shop on the corner?"
+  }
+]

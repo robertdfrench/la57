@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La junta se terminaba siempre a la misma hora.",
+    "blanked": "La junta ____ siempre a la misma hora.",
+    "subject": "ella",
+    "english": "The meeting always used to end at the same time."
+  },
+  {
+    "full": "De niño, me terminaba la leche aunque no me gustara.",
+    "blanked": "De niño, ____ la leche aunque no me gustara.",
+    "subject": "yo",
+    "english": "As a kid, I used to finish my milk even though I didn't like it."
+  },
+  {
+    "full": "¿Te terminabas los libros que te dejaban en la escuela?",
+    "blanked": "¿____ los libros que te dejaban en la escuela?",
+    "subject": "tú",
+    "english": "Did you used to finish the books they assigned at school?"
+  },
+  {
+    "full": "Nos terminábamos las tortillas antes de que llegara la comida.",
+    "blanked": "____ las tortillas antes de que llegara la comida.",
+    "subject": "nosotros",
+    "english": "We used to finish the tortillas before the food arrived."
+  },
+  {
+    "full": "Mis primos se terminaban las palomitas durante los avances.",
+    "blanked": "Mis primos ____ las palomitas durante los avances.",
+    "subject": "ellos",
+    "english": "My cousins used to finish the popcorn during the previews."
+  }
+]

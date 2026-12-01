@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ausento del trabajo los viernes por la tarde",
+    "blanked": "____ del trabajo los viernes por la tarde",
+    "subject": "yo",
+    "english": "I leave work on Friday afternoons."
+  },
+  {
+    "full": "¿Te ausentas de la oficina para comer?",
+    "blanked": "¿____ de la oficina para comer?",
+    "subject": "tú",
+    "english": "Do you step away from the office to eat?"
+  },
+  {
+    "full": "Mi hermano se ausenta de casa por semanas",
+    "blanked": "Mi hermano ____ de casa por semanas",
+    "subject": "él",
+    "english": "My brother is away from home for weeks at a time."
+  },
+  {
+    "full": "Nos ausentamos de la ciudad cada verano",
+    "blanked": "____ de la ciudad cada verano",
+    "subject": "nosotros",
+    "english": "We leave town every summer."
+  },
+  {
+    "full": "¿Se ausentan ustedes de la reunión antes de que termine?",
+    "blanked": "¿____ ustedes de la reunión antes de que termine?",
+    "subject": "Uds.",
+    "english": "Do you all leave the meeting before it ends?"
+  }
+]

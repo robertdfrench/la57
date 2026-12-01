@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Puedo pasar por ti después del trabajo.",
+    "blanked": "____ pasar por ti después del trabajo.",
+    "subject": "yo",
+    "english": "I can pick you up after work."
+  },
+  {
+    "full": "¿Puedes traer tortillas para la cena?",
+    "blanked": "¿____ traer tortillas para la cena?",
+    "subject": "tú",
+    "english": "Can you bring tortillas for dinner?"
+  },
+  {
+    "full": "Mi mamá puede quedarse con los niños esta tarde.",
+    "blanked": "Mi mamá ____ quedarse con los niños esta tarde.",
+    "subject": "ella",
+    "english": "My mom can watch the kids this afternoon."
+  },
+  {
+    "full": "Podemos tomar el metro desde aquí.",
+    "blanked": "____ tomar el metro desde aquí.",
+    "subject": "nosotros",
+    "english": "We can take the subway from here."
+  },
+  {
+    "full": "¿Ustedes pueden ayudarnos con las cajas?",
+    "blanked": "¿Ustedes ____ ayudarnos con las cajas?",
+    "subject": "Uds.",
+    "english": "Can you all help us with the boxes?"
+  }
+]

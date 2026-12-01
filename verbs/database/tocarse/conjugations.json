@@ -1,0 +1,73 @@
+{
+  "infinitive": "tocarse",
+  "english": [
+    "to touch oneself",
+    "to touch each other",
+    "to feel or touch something"
+  ],
+  "conjugations": {
+    "gerund": "tocando",
+    "participle": "tocado",
+    "indicative": {
+      "present": {
+        "yo": "me toco",
+        "tú": "te tocas",
+        "él": "se toca",
+        "nosotros": "nos tocamos",
+        "Uds.": "se tocan"
+      },
+      "preterite": {
+        "yo": "me toqué",
+        "tú": "te tocaste",
+        "él": "se tocó",
+        "nosotros": "nos tocamos",
+        "Uds.": "se tocaron"
+      },
+      "imperfect": {
+        "yo": "me tocaba",
+        "tú": "te tocabas",
+        "él": "se tocaba",
+        "nosotros": "nos tocábamos",
+        "Uds.": "se tocaban"
+      },
+      "future": {
+        "yo": "me tocaré",
+        "tú": "te tocarás",
+        "él": "se tocará",
+        "nosotros": "nos tocaremos",
+        "Uds.": "se tocarán"
+      },
+      "conditional": {
+        "yo": "me tocaría",
+        "tú": "te tocarías",
+        "él": "se tocaría",
+        "nosotros": "nos tocaríamos",
+        "Uds.": "se tocarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me toque",
+        "tú": "te toques",
+        "él": "se toque",
+        "nosotros": "nos toquemos",
+        "Uds.": "se toquen"
+      },
+      "imperfect": {
+        "yo": "me tocara",
+        "tú": "te tocaras",
+        "él": "se tocara",
+        "nosotros": "nos tocáramos",
+        "Uds.": "se tocaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "tocándome",
+    "tú": "tocándote",
+    "él": "tocándose",
+    "nosotros": "tocándonos",
+    "Uds.": "tocándose"
+  }
+}

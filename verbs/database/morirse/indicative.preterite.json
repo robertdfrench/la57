@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me morí de risa cuando vi el video",
+    "blanked": "____ de risa cuando vi el video",
+    "subject": "yo",
+    "english": "I died laughing when I saw the video."
+  },
+  {
+    "full": "¿Te moriste de miedo cuando se fue la luz?",
+    "blanked": "¿____ de miedo cuando se fue la luz?",
+    "subject": "tú",
+    "english": "Were you scared to death when the power went out?"
+  },
+  {
+    "full": "Mi vecino se murió el año pasado",
+    "blanked": "Mi vecino ____ el año pasado",
+    "subject": "él",
+    "english": "My neighbor passed away last year."
+  },
+  {
+    "full": "Nos morimos de calor esperando el camión",
+    "blanked": "____ de calor esperando el camión",
+    "subject": "nosotros",
+    "english": "We were dying of heat while waiting for the bus."
+  },
+  {
+    "full": "Mis tíos se murieron antes de que yo naciera",
+    "blanked": "Mis tíos ____ antes de que yo naciera",
+    "subject": "ellos",
+    "english": "My aunt and uncle died before I was born."
+  }
+]

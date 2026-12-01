@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana traeré los papeles a la oficina",
+    "blanked": "Mañana ____ los papeles a la oficina",
+    "subject": "yo",
+    "english": "I'll bring the papers to the office tomorrow."
+  },
+  {
+    "full": "¿Traerás algo para compartir en la comida?",
+    "blanked": "¿____ algo para compartir en la comida?",
+    "subject": "tú",
+    "english": "Will you bring something to share at the meal?"
+  },
+  {
+    "full": "Mi tía traerá un pastel para el cumpleaños",
+    "blanked": "Mi tía ____ un pastel para el cumpleaños",
+    "subject": "ella",
+    "english": "My aunt will bring a cake for the birthday."
+  },
+  {
+    "full": "Traeremos las bebidas para la fiesta",
+    "blanked": "____ las bebidas para la fiesta",
+    "subject": "nosotros",
+    "english": "We'll bring the drinks for the party."
+  },
+  {
+    "full": "Ustedes traerán sus boletos en el celular",
+    "blanked": "Ustedes ____ sus boletos en el celular",
+    "subject": "Uds.",
+    "english": "You all will have your tickets on your phones."
+  }
+]

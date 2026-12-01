@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Cuando trabajaba en el mercado, descansaba los martes.",
+    "english": "When I worked at the market, I used to take Tuesdays off.",
+    "blanked": "Cuando trabajaba en el mercado, ____ los martes.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Dónde descansabas cuando te tocaba el turno de noche?",
+    "english": "Where did you rest when you had the night shift?",
+    "blanked": "¿Dónde ____ cuando te tocaba el turno de noche?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela descansaba en su mecedora todas las tardes.",
+    "english": "My grandma used to rest in her rocking chair every afternoon.",
+    "blanked": "Mi abuela ____ en su mecedora todas las tardes.",
+    "subject": "ella"
+  },
+  {
+    "full": "Cuando íbamos al cerro, siempre descansábamos al llegar al mirador.",
+    "english": "When we went to the hill, we always rested when we arrived at the viewpoint.",
+    "blanked": "Cuando íbamos al cerro, siempre ____ al llegar al mirador.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis vecinos descansaban en el patio cuando bajaba el sol.",
+    "english": "My neighbors used to rest in the yard as the sun went down.",
+    "blanked": "Mis vecinos ____ en el patio cuando bajaba el sol.",
+    "subject": "ellos"
+  }
+]

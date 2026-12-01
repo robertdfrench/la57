@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me recordaré de pedir la factura mañana",
+    "blanked": "____ de pedir la factura mañana",
+    "subject": "yo",
+    "english": "I'll remember to ask for the receipt tomorrow."
+  },
+  {
+    "full": "¿Te recordarás de llevar chamarra por si hace frío?",
+    "blanked": "¿____ de llevar chamarra por si hace frío?",
+    "subject": "tú",
+    "english": "Will you remember to bring a jacket in case it gets cold?"
+  },
+  {
+    "full": "Mi mamá se recordará de comprar café en el súper",
+    "blanked": "Mi mamá ____ de comprar café en el súper",
+    "subject": "ella",
+    "english": "My mom will remember to buy coffee at the supermarket."
+  },
+  {
+    "full": "Nos recordaremos de llamarles después de la comida",
+    "blanked": "____ de llamarles después de la comida",
+    "subject": "nosotros",
+    "english": "We'll remember to call you all after lunch."
+  },
+  {
+    "full": "Ustedes se recordarán de esta tarde cuando vean las fotos",
+    "blanked": "Ustedes ____ de esta tarde cuando vean las fotos",
+    "subject": "Uds.",
+    "english": "You all will remember this afternoon when you see the photos."
+  }
+]

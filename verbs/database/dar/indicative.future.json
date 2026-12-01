@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana te daré el cambio cuando pases por la tienda.",
+    "english": "I'll give you the change tomorrow when you come by the store.",
+    "blanked": "Mañana te ____ el cambio cuando pases por la tienda.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Le darás la noticia a tu mamá cuando llegue?",
+    "english": "Will you give the news to your mom when she gets here?",
+    "blanked": "¿Le ____ la noticia a tu mamá cuando llegue?",
+    "subject": "tú"
+  },
+  {
+    "full": "La directora dará los resultados el viernes.",
+    "english": "The principal will announce the results on Friday.",
+    "blanked": "La directora ____ los resultados el viernes.",
+    "subject": "ella"
+  },
+  {
+    "full": "Les daremos los boletos en la entrada del auditorio.",
+    "english": "We'll give you all the tickets at the entrance to the auditorium.",
+    "blanked": "Les ____ los boletos en la entrada del auditorio.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes darán servicio el próximo lunes?",
+    "english": "Will you all be open for service next Monday?",
+    "blanked": "¿Ustedes ____ servicio el próximo lunes?",
+    "subject": "Uds."
+  }
+]

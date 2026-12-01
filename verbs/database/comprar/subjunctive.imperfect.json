@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que comprara una despensa más grande",
+    "blanked": "Mi papá quería que ____ una despensa más grande",
+    "subject": "yo",
+    "english": "My dad wanted me to buy a larger pantry."
+  },
+  {
+    "full": "Si compraras el boleto hoy, te saldría más barato",
+    "blanked": "Si ____ el boleto hoy, te saldría más barato",
+    "subject": "tú",
+    "english": "If you bought the ticket today, it would be cheaper."
+  },
+  {
+    "full": "La maestra pidió que él comprara los materiales para el proyecto",
+    "blanked": "La maestra pidió que él ____ los materiales para el proyecto",
+    "subject": "él",
+    "english": "The teacher asked him to buy the materials for the project."
+  },
+  {
+    "full": "Nos convenía que compráramos los muebles durante la venta nocturna",
+    "blanked": "Nos convenía que ____ los muebles durante la venta nocturna",
+    "subject": "nosotros",
+    "english": "It worked out better for us to buy the furniture during the late-night sale."
+  },
+  {
+    "full": "Les pedí que compraran comida para la reunión",
+    "blanked": "Les pedí que ____ comida para la reunión",
+    "subject": "Uds.",
+    "english": "I asked you all to buy food for the gathering."
+  }
+]

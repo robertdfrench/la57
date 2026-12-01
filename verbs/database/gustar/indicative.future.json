@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gustará probar ese mole oaxaqueño",
+    "blanked": "Me ____ probar ese mole oaxaqueño",
+    "subject": "yo",
+    "english": "I'll like trying that Oaxacan mole."
+  },
+  {
+    "full": "¿Te gustarán las playas de Veracruz?",
+    "blanked": "¿Te ____ las playas de Veracruz?",
+    "subject": "ellas",
+    "english": "Will you like the beaches in Veracruz?"
+  },
+  {
+    "full": "A mi mamá le gustará conocer a tu familia",
+    "blanked": "A mi mamá le ____ conocer a tu familia",
+    "subject": "ella",
+    "english": "My mom will like meeting your family."
+  },
+  {
+    "full": "Nos gustará vivir cerca del metro",
+    "blanked": "Nos ____ vivir cerca del metro",
+    "subject": "nosotros",
+    "english": "We'll like living near the subway."
+  },
+  {
+    "full": "A ustedes les gustarán estos restaurantes",
+    "blanked": "A ustedes les ____ estos restaurantes",
+    "subject": "ellos",
+    "english": "You all will like these restaurants."
+  }
+]

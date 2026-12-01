@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi hermano dice que prefiere que yo no lo chingue con lo de su ex.",
+    "english": "My brother says he'd rather I didn't give him shit about his ex.",
+    "blanked": "Mi hermano dice que prefiere que yo no lo ____ con lo de su ex.",
+    "subject": "yo"
+  },
+  {
+    "full": "Ya te pedí que no me chingues con eso enfrente de mi mamá.",
+    "english": "I already asked you not to give me shit about that in front of my mom.",
+    "blanked": "Ya te pedí que no me ____ con eso enfrente de mi mamá.",
+    "subject": "tú"
+  },
+  {
+    "full": "Apaga la licuadora antes de que mi papá la chingue con tanto hielo.",
+    "english": "Turn off the blender before my dad fucks it up with all that ice.",
+    "blanked": "Apaga la licuadora antes de que mi papá la ____ con tanto hielo.",
+    "subject": "él"
+  },
+  {
+    "full": "Mi mamá quiere que ya no chinguemos a mi hermano con su nuevo corte.",
+    "english": "My mom wants us to stop giving my brother shit about his new haircut.",
+    "blanked": "Mi mamá quiere que ya no ____ a mi hermano con su nuevo corte.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les pido que no me chinguen con sus mensajes mientras manejo.",
+    "english": "Please quit bugging me with texts while I'm driving.",
+    "blanked": "Les pido que no me ____ con sus mensajes mientras manejo.",
+    "subject": "Uds."
+  }
+]

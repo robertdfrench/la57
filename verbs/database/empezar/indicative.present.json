@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo empiezo a trabajar a las ocho",
+    "blanked": "Yo ____ a trabajar a las ocho",
+    "subject": "yo",
+    "english": "I start work at eight."
+  },
+  {
+    "full": "¿Tú empiezas tus clases hoy?",
+    "blanked": "¿Tú ____ tus clases hoy?",
+    "subject": "tú",
+    "english": "Are you starting your classes today?"
+  },
+  {
+    "full": "Mi mamá empieza a preparar el mole desde temprano",
+    "blanked": "Mi mamá ____ a preparar el mole desde temprano",
+    "subject": "ella",
+    "english": "My mom starts making the mole early."
+  },
+  {
+    "full": "Empezamos la película en cuanto lleguen todos",
+    "blanked": "____ la película en cuanto lleguen todos",
+    "subject": "nosotros",
+    "english": "We'll start the movie as soon as everyone gets here."
+  },
+  {
+    "full": "Ustedes empiezan el partido a las seis",
+    "blanked": "Ustedes ____ el partido a las seis",
+    "subject": "Uds.",
+    "english": "You all start the game at six."
+  }
+]

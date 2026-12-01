@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te veas bien en la foto",
+    "blanked": "Espero que ____ bien en la foto",
+    "subject": "tú",
+    "english": "I hope you look good in the photo."
+  },
+  {
+    "full": "Es importante que nos veamos antes de la reunión",
+    "blanked": "Es importante que ____ antes de la reunión",
+    "subject": "nosotros",
+    "english": "It's important that we meet before the meeting."
+  },
+  {
+    "full": "Mi mamá quiere que me vea con el doctor hoy",
+    "blanked": "Mi mamá quiere que ____ con el doctor hoy",
+    "subject": "yo",
+    "english": "My mom wants me to see the doctor today."
+  },
+  {
+    "full": "Mi tía prefiere que su hijo se vea presentable para la entrevista",
+    "blanked": "Mi tía prefiere que su hijo ____ presentable para la entrevista",
+    "subject": "él",
+    "english": "My aunt prefers that her son look presentable for the interview."
+  },
+  {
+    "full": "Les aviso cuando se vean en el centro",
+    "blanked": "Les aviso cuando ____ en el centro",
+    "subject": "Uds.",
+    "english": "I'll let you all know when you meet downtown."
+  }
+]

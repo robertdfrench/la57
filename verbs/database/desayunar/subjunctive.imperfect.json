@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela insistía en que yo desayunara antes de irme a la escuela.",
+    "english": "My grandma used to insist I have breakfast before I left for school.",
+    "blanked": "Mi abuela insistía en que yo ____ antes de irme a la escuela.",
+    "subject": "yo"
+  },
+  {
+    "full": "Te dejé unos tamales para que desayunaras antes del viaje.",
+    "english": "I left you some tamales to have breakfast before the trip.",
+    "blanked": "Te dejé unos tamales para que ____ antes del viaje.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá quería que mi hermana desayunara con nosotros.",
+    "english": "My mom wanted my sister to have breakfast with us.",
+    "blanked": "Mi mamá quería que mi hermana ____ con nosotros.",
+    "subject": "ella"
+  },
+  {
+    "full": "Si desayunáramos más temprano, alcanzaríamos el primer camión.",
+    "english": "If we ate breakfast earlier, we'd catch the first bus.",
+    "blanked": "Si ____ más temprano, alcanzaríamos el primer camión.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "La maestra pidió que los niños desayunaran antes de la excursión.",
+    "english": "The teacher asked the kids to have breakfast before the field trip.",
+    "blanked": "La maestra pidió que los niños ____ antes de la excursión.",
+    "subject": "ellos"
+  }
+]

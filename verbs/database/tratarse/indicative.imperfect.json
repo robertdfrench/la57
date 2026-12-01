@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, la serie se trataba de una familia de Guadalajara",
+    "blanked": "De niña, la serie ____ de una familia de Guadalajara",
+    "subject": "ella",
+    "english": "When it was new, the series was about a family from Guadalajara."
+  },
+  {
+    "full": "Antes me trataba con demasiada dureza cuando me equivocaba",
+    "blanked": "Antes ____ con demasiada dureza cuando me equivocaba",
+    "subject": "yo",
+    "english": "I used to treat myself too harshly when I made a mistake."
+  },
+  {
+    "full": "¿Te tratabas con el dentista de la colonia?",
+    "blanked": "¿____ con el dentista de la colonia?",
+    "subject": "tú",
+    "english": "Did you used to see the neighborhood dentist?"
+  },
+  {
+    "full": "Nos tratábamos de tú desde que éramos estudiantes",
+    "blanked": "____ de tú desde que éramos estudiantes",
+    "subject": "nosotros",
+    "english": "We addressed each other informally ever since we were students."
+  },
+  {
+    "full": "Mis abuelos se trataban con mucho cariño",
+    "blanked": "Mis abuelos ____ con mucho cariño",
+    "subject": "ellos",
+    "english": "My grandparents treated each other with a lot of affection."
+  }
+]

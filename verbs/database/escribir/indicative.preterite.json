@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer escribí una nota para mi vecina.",
+    "blanked": "Ayer ____ una nota para mi vecina.",
+    "subject": "yo",
+    "english": "I wrote a note to my neighbor yesterday."
+  },
+  {
+    "full": "¿Escribiste el recado antes de salir?",
+    "blanked": "¿____ el recado antes de salir?",
+    "subject": "tú",
+    "english": "Did you write the note before leaving?"
+  },
+  {
+    "full": "Mi hermana escribió un poema para la escuela.",
+    "blanked": "Mi hermana ____ un poema para la escuela.",
+    "subject": "ella",
+    "english": "My sister wrote a poem for school."
+  },
+  {
+    "full": "Escribimos la lista de compras entre todos.",
+    "blanked": "____ la lista de compras entre todos.",
+    "subject": "nosotros",
+    "english": "We wrote the shopping list together."
+  },
+  {
+    "full": "Ustedes escribieron sus nombres en la entrada.",
+    "blanked": "Ustedes ____ sus nombres en la entrada.",
+    "subject": "Uds.",
+    "english": "You all wrote your names at the entrance."
+  }
+]

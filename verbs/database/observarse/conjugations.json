@@ -1,0 +1,72 @@
+{
+  "infinitive": "observarse",
+  "english": [
+    "to observe oneself",
+    "to be observed"
+  ],
+  "conjugations": {
+    "gerund": "observando",
+    "participle": "observado",
+    "indicative": {
+      "present": {
+        "yo": "me observo",
+        "tú": "te observas",
+        "él": "se observa",
+        "nosotros": "nos observamos",
+        "Uds.": "se observan"
+      },
+      "preterite": {
+        "yo": "me observé",
+        "tú": "te observaste",
+        "él": "se observó",
+        "nosotros": "nos observamos",
+        "Uds.": "se observaron"
+      },
+      "imperfect": {
+        "yo": "me observaba",
+        "tú": "te observabas",
+        "él": "se observaba",
+        "nosotros": "nos observábamos",
+        "Uds.": "se observaban"
+      },
+      "future": {
+        "yo": "me observaré",
+        "tú": "te observarás",
+        "él": "se observará",
+        "nosotros": "nos observaremos",
+        "Uds.": "se observarán"
+      },
+      "conditional": {
+        "yo": "me observaría",
+        "tú": "te observarías",
+        "él": "se observaría",
+        "nosotros": "nos observaríamos",
+        "Uds.": "se observarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me observe",
+        "tú": "te observes",
+        "él": "se observe",
+        "nosotros": "nos observemos",
+        "Uds.": "se observen"
+      },
+      "imperfect": {
+        "yo": "me observara",
+        "tú": "te observaras",
+        "él": "se observara",
+        "nosotros": "nos observáramos",
+        "Uds.": "se observaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "observándome",
+    "tú": "observándote",
+    "él": "observándose",
+    "nosotros": "observándonos",
+    "Uds.": "observándose"
+  }
+}

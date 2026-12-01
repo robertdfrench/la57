@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me avisaré de la hora exacta de la cita",
+    "blanked": "Mañana ____ de la hora exacta de la cita",
+    "subject": "yo",
+    "english": "Tomorrow I'll find out the exact time of the appointment."
+  },
+  {
+    "full": "Te avisarás del resultado en cuanto publiquen la lista",
+    "blanked": "____ del resultado en cuanto publiquen la lista",
+    "subject": "tú",
+    "english": "You'll find out the result as soon as they publish the list."
+  },
+  {
+    "full": "Él se avisará de los cambios en la junta",
+    "blanked": "Él ____ de los cambios en la junta",
+    "subject": "él",
+    "english": "He'll find out about the changes at the meeting."
+  },
+  {
+    "full": "Nos avisaremos por mensaje cuando salgamos",
+    "blanked": "____ por mensaje cuando salgamos",
+    "subject": "nosotros",
+    "english": "We'll text each other when we leave."
+  },
+  {
+    "full": "Ustedes se avisarán si cambia el lugar del evento",
+    "blanked": "Ustedes ____ si cambia el lugar del evento",
+    "subject": "Uds.",
+    "english": "You'll all let each other know if the event location changes."
+  }
+]

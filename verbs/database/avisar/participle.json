@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Todavía no le he avisado a mi papá que ya llegué.",
+    "english": "I haven't told my dad yet that I'm here.",
+    "blanked": "Todavía no le he ____ a mi papá que ya llegué.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya le habías avisado a tu hermana que la comida era en casa de la abuela?",
+    "english": "Had you already told your sister we were eating at Grandma's?",
+    "blanked": "¿Ya le habías ____ a tu hermana que la comida era en casa de la abuela?",
+    "subject": "tú"
+  },
+  {
+    "full": "El entrenador ya les había avisado a los jugadores que llevaran agua.",
+    "english": "The coach had already warned the players to bring water.",
+    "blanked": "El entrenador ya les había ____ a los jugadores que llevaran agua.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya les hemos avisado a todos que el local cierra temprano los sábados.",
+    "english": "We've already told everyone the place closes early on Saturdays.",
+    "blanked": "Ya les hemos ____ a todos que el local cierra temprano los sábados.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes ya les habían avisado a los vecinos del corte de luz?",
+    "english": "Had you all already told the neighbors about the power outage?",
+    "blanked": "¿Ustedes ya les habían ____ a los vecinos del corte de luz?",
+    "subject": "Uds."
+  }
+]

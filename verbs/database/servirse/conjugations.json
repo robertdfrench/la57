@@ -1,0 +1,73 @@
+{
+  "infinitive": "servirse",
+  "english": [
+    "to serve oneself",
+    "to help oneself (to food or drink)",
+    "to be served"
+  ],
+  "conjugations": {
+    "gerund": "sirviendo",
+    "participle": "servido",
+    "indicative": {
+      "present": {
+        "yo": "me sirvo",
+        "tú": "te sirves",
+        "él": "se sirve",
+        "nosotros": "nos servimos",
+        "Uds.": "se sirven"
+      },
+      "preterite": {
+        "yo": "me serví",
+        "tú": "te serviste",
+        "él": "se sirvió",
+        "nosotros": "nos servimos",
+        "Uds.": "se sirvieron"
+      },
+      "imperfect": {
+        "yo": "me servía",
+        "tú": "te servías",
+        "él": "se servía",
+        "nosotros": "nos servíamos",
+        "Uds.": "se servían"
+      },
+      "future": {
+        "yo": "me serviré",
+        "tú": "te servirás",
+        "él": "se servirá",
+        "nosotros": "nos serviremos",
+        "Uds.": "se servirán"
+      },
+      "conditional": {
+        "yo": "me serviría",
+        "tú": "te servirías",
+        "él": "se serviría",
+        "nosotros": "nos serviríamos",
+        "Uds.": "se servirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me sirva",
+        "tú": "te sirvas",
+        "él": "se sirva",
+        "nosotros": "nos sirvamos",
+        "Uds.": "se sirvan"
+      },
+      "imperfect": {
+        "yo": "me sirviera",
+        "tú": "te sirvieras",
+        "él": "se sirviera",
+        "nosotros": "nos sirviéramos",
+        "Uds.": "se sirvieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "sirviéndome",
+    "tú": "sirviéndote",
+    "él": "sirviéndose",
+    "nosotros": "sirviéndonos",
+    "Uds.": "sirviéndose"
+  }
+}

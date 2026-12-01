@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, preguntaba mucho en clase",
+    "blanked": "De niño, ____ mucho en clase",
+    "subject": "yo",
+    "english": "As a kid, I used to ask a lot of questions in class."
+  },
+  {
+    "full": "¿Preguntabas por tu abuela cada vez que llamabas?",
+    "blanked": "¿____ por tu abuela cada vez que llamabas?",
+    "subject": "tú",
+    "english": "Did you used to ask about your grandmother every time you called?"
+  },
+  {
+    "full": "Mi abuelo preguntaba la hora a cada rato",
+    "blanked": "Mi abuelo ____ la hora a cada rato",
+    "subject": "él",
+    "english": "My grandfather used to ask what time it was all the time."
+  },
+  {
+    "full": "Antes preguntábamos por las ofertas antes de pedir",
+    "blanked": "Antes ____ por las ofertas antes de pedir",
+    "subject": "nosotros",
+    "english": "We used to ask about the specials before ordering."
+  },
+  {
+    "full": "Los clientes preguntaban si podían pagar en efectivo",
+    "blanked": "Los clientes ____ si podían pagar en efectivo",
+    "subject": "ellos",
+    "english": "The customers used to ask whether they could pay in cash."
+  }
+]

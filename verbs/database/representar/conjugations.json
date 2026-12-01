@@ -1,0 +1,65 @@
+{
+  "infinitive": "representar",
+  "english": [
+    "to represent",
+    "to portray",
+    "to stand for"
+  ],
+  "conjugations": {
+    "gerund": "representando",
+    "participle": "representado",
+    "indicative": {
+      "present": {
+        "yo": "represento",
+        "tú": "representas",
+        "él": "representa",
+        "nosotros": "representamos",
+        "Uds.": "representan"
+      },
+      "preterite": {
+        "yo": "representé",
+        "tú": "representaste",
+        "él": "representó",
+        "nosotros": "representamos",
+        "Uds.": "representaron"
+      },
+      "imperfect": {
+        "yo": "representaba",
+        "tú": "representabas",
+        "él": "representaba",
+        "nosotros": "representábamos",
+        "Uds.": "representaban"
+      },
+      "future": {
+        "yo": "representaré",
+        "tú": "representarás",
+        "él": "representará",
+        "nosotros": "representaremos",
+        "Uds.": "representarán"
+      },
+      "conditional": {
+        "yo": "representaría",
+        "tú": "representarías",
+        "él": "representaría",
+        "nosotros": "representaríamos",
+        "Uds.": "representarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "represente",
+        "tú": "representes",
+        "él": "represente",
+        "nosotros": "representemos",
+        "Uds.": "representen"
+      },
+      "imperfect": {
+        "yo": "representara",
+        "tú": "representaras",
+        "él": "representara",
+        "nosotros": "representáramos",
+        "Uds.": "representaran"
+      }
+    }
+  }
+}

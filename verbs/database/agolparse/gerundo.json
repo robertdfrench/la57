@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy agolpándome con mis compañeros frente a la entrada",
+    "blanked": "Estoy ____ con mis compañeros frente a la entrada",
+    "subject": "yo",
+    "english": "I'm crowding together with my classmates in front of the entrance."
+  },
+  {
+    "full": "La gente está agolpándose afuera del estadio",
+    "blanked": "La gente está ____ afuera del estadio",
+    "subject": "ella",
+    "english": "People are crowding together outside the stadium."
+  },
+  {
+    "full": "Estamos agolpándonos cerca del escenario para ver mejor",
+    "blanked": "Estamos ____ cerca del escenario para ver mejor",
+    "subject": "nosotros",
+    "english": "We're crowding together near the stage to get a better view."
+  },
+  {
+    "full": "Los pasajeros están agolpándose junto a la puerta del camión",
+    "blanked": "Los pasajeros están ____ junto a la puerta del camión",
+    "subject": "ellos",
+    "english": "The passengers are crowding together by the bus door."
+  },
+  {
+    "full": "¿Estás agolpándote con los demás para alcanzar lugar?",
+    "blanked": "¿Estás ____ con los demás para alcanzar lugar?",
+    "subject": "tú",
+    "english": "Are you crowding together with everyone else to get a spot?"
+  }
+]

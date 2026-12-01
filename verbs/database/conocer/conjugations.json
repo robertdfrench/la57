@@ -1,0 +1,66 @@
+{
+  "infinitive": "conocer",
+  "english": [
+    "to know",
+    "to be familiar with",
+    "to meet",
+    "to get to know"
+  ],
+  "conjugations": {
+    "gerund": "conociendo",
+    "participle": "conocido",
+    "indicative": {
+      "present": {
+        "yo": "conozco",
+        "tú": "conoces",
+        "él": "conoce",
+        "nosotros": "conocemos",
+        "Uds.": "conocen"
+      },
+      "preterite": {
+        "yo": "conocí",
+        "tú": "conociste",
+        "él": "conoció",
+        "nosotros": "conocimos",
+        "Uds.": "conocieron"
+      },
+      "imperfect": {
+        "yo": "conocía",
+        "tú": "conocías",
+        "él": "conocía",
+        "nosotros": "conocíamos",
+        "Uds.": "conocían"
+      },
+      "future": {
+        "yo": "conoceré",
+        "tú": "conocerás",
+        "él": "conocerá",
+        "nosotros": "conoceremos",
+        "Uds.": "conocerán"
+      },
+      "conditional": {
+        "yo": "conocería",
+        "tú": "conocerías",
+        "él": "conocería",
+        "nosotros": "conoceríamos",
+        "Uds.": "conocerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "conozca",
+        "tú": "conozcas",
+        "él": "conozca",
+        "nosotros": "conozcamos",
+        "Uds.": "conozcan"
+      },
+      "imperfect": {
+        "yo": "conociera",
+        "tú": "conocieras",
+        "él": "conociera",
+        "nosotros": "conociéramos",
+        "Uds.": "conocieran"
+      }
+    }
+  }
+}

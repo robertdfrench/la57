@@ -1,0 +1,73 @@
+{
+  "infinitive": "avisarse",
+  "english": [
+    "to find out",
+    "to be informed",
+    "to notify one another"
+  ],
+  "conjugations": {
+    "gerund": "avisando",
+    "participle": "avisado",
+    "indicative": {
+      "present": {
+        "yo": "me aviso",
+        "tú": "te avisas",
+        "él": "se avisa",
+        "nosotros": "nos avisamos",
+        "Uds.": "se avisan"
+      },
+      "preterite": {
+        "yo": "me avisé",
+        "tú": "te avisaste",
+        "él": "se avisó",
+        "nosotros": "nos avisamos",
+        "Uds.": "se avisaron"
+      },
+      "imperfect": {
+        "yo": "me avisaba",
+        "tú": "te avisabas",
+        "él": "se avisaba",
+        "nosotros": "nos avisábamos",
+        "Uds.": "se avisaban"
+      },
+      "future": {
+        "yo": "me avisaré",
+        "tú": "te avisarás",
+        "él": "se avisará",
+        "nosotros": "nos avisaremos",
+        "Uds.": "se avisarán"
+      },
+      "conditional": {
+        "yo": "me avisaría",
+        "tú": "te avisarías",
+        "él": "se avisaría",
+        "nosotros": "nos avisaríamos",
+        "Uds.": "se avisarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me avise",
+        "tú": "te avises",
+        "él": "se avise",
+        "nosotros": "nos avisemos",
+        "Uds.": "se avisen"
+      },
+      "imperfect": {
+        "yo": "me avisara",
+        "tú": "te avisaras",
+        "él": "se avisara",
+        "nosotros": "nos avisáramos",
+        "Uds.": "se avisaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "avisándome",
+    "tú": "avisándote",
+    "él": "avisándose",
+    "nosotros": "avisándonos",
+    "Uds.": "avisándose"
+  }
+}

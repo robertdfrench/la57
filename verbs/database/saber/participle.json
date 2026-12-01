@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he sabido la verdad sobre ese asunto",
+    "blanked": "Nunca he ____ la verdad sobre ese asunto",
+    "subject": "yo",
+    "english": "I've never known the truth about that matter."
+  },
+  {
+    "full": "Espero que ya hayas sabido de la reunión",
+    "blanked": "Espero que ya hayas ____ de la reunión",
+    "subject": "tú",
+    "english": "I hope you've already heard about the meeting."
+  },
+  {
+    "full": "Hemos sabido cuidar el agua desde chicos",
+    "blanked": "Hemos ____ cuidar el agua desde chicos",
+    "subject": "nosotros",
+    "english": "We've known how to conserve water since we were kids."
+  },
+  {
+    "full": "Ellos habían sabido del cambio antes que nosotros",
+    "blanked": "Ellos habían ____ del cambio antes que nosotros",
+    "subject": "ellos",
+    "english": "They had known about the change before we did."
+  },
+  {
+    "full": "¿Has sabido algo de tu prima últimamente?",
+    "blanked": "¿Has ____ algo de tu prima últimamente?",
+    "subject": "tú",
+    "english": "Have you heard anything from your cousin lately?"
+  }
+]

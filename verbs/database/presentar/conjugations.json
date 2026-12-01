@@ -1,0 +1,66 @@
+{
+  "infinitive": "presentar",
+  "english": [
+    "to present",
+    "to introduce",
+    "to submit",
+    "to show"
+  ],
+  "conjugations": {
+    "gerund": "presentando",
+    "participle": "presentado",
+    "indicative": {
+      "present": {
+        "yo": "presento",
+        "tú": "presentas",
+        "él": "presenta",
+        "nosotros": "presentamos",
+        "Uds.": "presentan"
+      },
+      "preterite": {
+        "yo": "presenté",
+        "tú": "presentaste",
+        "él": "presentó",
+        "nosotros": "presentamos",
+        "Uds.": "presentaron"
+      },
+      "imperfect": {
+        "yo": "presentaba",
+        "tú": "presentabas",
+        "él": "presentaba",
+        "nosotros": "presentábamos",
+        "Uds.": "presentaban"
+      },
+      "future": {
+        "yo": "presentaré",
+        "tú": "presentarás",
+        "él": "presentará",
+        "nosotros": "presentaremos",
+        "Uds.": "presentarán"
+      },
+      "conditional": {
+        "yo": "presentaría",
+        "tú": "presentarías",
+        "él": "presentaría",
+        "nosotros": "presentaríamos",
+        "Uds.": "presentarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "presente",
+        "tú": "presentes",
+        "él": "presente",
+        "nosotros": "presentemos",
+        "Uds.": "presenten"
+      },
+      "imperfect": {
+        "yo": "presentara",
+        "tú": "presentaras",
+        "él": "presentara",
+        "nosotros": "presentáramos",
+        "Uds.": "presentaran"
+      }
+    }
+  }
+}

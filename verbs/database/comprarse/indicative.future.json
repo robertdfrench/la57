@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me compraré unos lentes de sol",
+    "blanked": "Mañana ____ unos lentes de sol",
+    "subject": "yo",
+    "english": "I'll buy myself some sunglasses tomorrow."
+  },
+  {
+    "full": "¿Te comprarás una chamarra antes del viaje?",
+    "blanked": "¿____ una chamarra antes del viaje?",
+    "subject": "tú",
+    "english": "Will you buy yourself a jacket before the trip?"
+  },
+  {
+    "full": "Mi hermano se comprará una bicicleta para ir al trabajo",
+    "blanked": "Mi hermano ____ una bicicleta para ir al trabajo",
+    "subject": "él",
+    "english": "My brother will buy himself a bike to get to work."
+  },
+  {
+    "full": "Nos compraremos una pantalla nueva cuando haya ofertas",
+    "blanked": "____ una pantalla nueva cuando haya ofertas",
+    "subject": "nosotros",
+    "english": "We'll buy ourselves a new TV when there are sales."
+  },
+  {
+    "full": "Los invitados se comprarán algo de comer en la terminal",
+    "blanked": "Los invitados ____ algo de comer en la terminal",
+    "subject": "ellos",
+    "english": "The guests will buy themselves something to eat at the terminal."
+  }
+]

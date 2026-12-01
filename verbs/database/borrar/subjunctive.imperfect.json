@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi hermano me pidió que borrara el mensaje del grupo.",
+    "english": "My brother asked me to delete the group's message.",
+    "blanked": "Mi hermano me pidió que ____ el mensaje del grupo.",
+    "subject": "yo"
+  },
+  {
+    "full": "Te presté una goma para que borraras la respuesta.",
+    "english": "I lent you an eraser so you could erase the answer.",
+    "blanked": "Te presté una goma para que ____ la respuesta.",
+    "subject": "tú"
+  },
+  {
+    "full": "El entrenador quería que Sofía borrara el video del entrenamiento.",
+    "english": "Coach wanted Sofia to delete the training video.",
+    "blanked": "El entrenador quería que Sofía ____ el video del entrenamiento.",
+    "subject": "ella"
+  },
+  {
+    "full": "Si borráramos esas fotos, tendríamos más espacio en el celular.",
+    "english": "If we deleted those photos, we'd have more cell phone space.",
+    "blanked": "Si ____ esas fotos, tendríamos más espacio en el celular.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "La maestra les pidió a los alumnos que borraran sus nombres del pizarrón.",
+    "english": "The teacher asked the students to erase their names from the blackboard.",
+    "blanked": "La maestra les pidió a los alumnos que ____ sus nombres del pizarrón.",
+    "subject": "ellos"
+  }
+]

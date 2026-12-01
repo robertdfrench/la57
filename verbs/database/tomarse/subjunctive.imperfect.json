@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me tomara el jarabe",
+    "blanked": "Mi mamá quería que ____ el jarabe",
+    "subject": "yo",
+    "english": "My mom wanted me to take the syrup."
+  },
+  {
+    "full": "Si nos tomáramos el día libre, podríamos ir a la playa",
+    "blanked": "Si ____ el día libre, podríamos ir a la playa",
+    "subject": "nosotros",
+    "english": "If we took the day off, we could go to the beach."
+  },
+  {
+    "full": "Te recomendé que te tomaras algo para el dolor",
+    "blanked": "Te recomendé que ____ algo para el dolor",
+    "subject": "tú",
+    "english": "I recommended that you take something for the pain."
+  },
+  {
+    "full": "La doctora prefería que se tomara la presión en casa",
+    "blanked": "La doctora prefería que ____ la presión en casa",
+    "subject": "él",
+    "english": "The doctor preferred that he check his blood pressure at home."
+  },
+  {
+    "full": "Les pedimos que se tomaran un descanso antes de seguir",
+    "blanked": "Les pedimos que ____ un descanso antes de seguir",
+    "subject": "Uds.",
+    "english": "We asked you all to take a break before continuing."
+  }
+]

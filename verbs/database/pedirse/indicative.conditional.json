@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me pediría un pozole si no hubiera comido",
+    "blanked": "Yo ____ un pozole si no hubiera comido",
+    "subject": "yo",
+    "english": "I'd order myself some pozole if I hadn't eaten."
+  },
+  {
+    "full": "¿Te pedirías una torta ahogada si fuéramos a Guadalajara?",
+    "blanked": "¿____ una torta ahogada si fuéramos a Guadalajara?",
+    "subject": "tú",
+    "english": "Would you order yourself a torta ahogada if we went to Guadalajara?"
+  },
+  {
+    "full": "Mi hermano se pediría otro café si tuviera tiempo",
+    "blanked": "Mi hermano ____ otro café si tuviera tiempo",
+    "subject": "él",
+    "english": "My brother would order himself another coffee if he had time."
+  },
+  {
+    "full": "Nos pediríamos algo para compartir si vinieran nuestros amigos",
+    "blanked": "____ algo para compartir si vinieran nuestros amigos",
+    "subject": "nosotros",
+    "english": "We'd order ourselves something to share if our friends came over."
+  },
+  {
+    "full": "Mis primas se pedirían unos elotes si encontraran un puesto abierto",
+    "blanked": "Mis primas ____ unos elotes si encontraran un puesto abierto",
+    "subject": "ellas",
+    "english": "My cousins would order themselves some Mexican street corn if they found an open stand."
+  }
+]

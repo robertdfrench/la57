@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he salido temprano de la oficina",
+    "blanked": "Me he ____ temprano de la oficina",
+    "subject": "yo",
+    "english": "I've left the office early."
+  },
+  {
+    "full": "Espero que ya te hayas salido del tráfico",
+    "blanked": "Espero que ya te hayas ____ del tráfico",
+    "subject": "tú",
+    "english": "I hope you've already gotten out of traffic."
+  },
+  {
+    "full": "Se ha salido de la reunión sin despedirse",
+    "blanked": "Se ha ____ de la reunión sin despedirse",
+    "subject": "él",
+    "english": "He's left the meeting without saying goodbye."
+  },
+  {
+    "full": "Nos hemos salido del camino por error",
+    "blanked": "Nos hemos ____ del camino por error",
+    "subject": "nosotros",
+    "english": "We've accidentally gone off the road."
+  },
+  {
+    "full": "¿Ya se han salido de la casa?",
+    "blanked": "¿Ya se han ____ de la casa?",
+    "subject": "Uds.",
+    "english": "Have you all left the house yet?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ensimismo cuando necesito pensar con calma",
+    "blanked": "____ cuando necesito pensar con calma",
+    "subject": "yo",
+    "english": "I get lost in thought when I need to think things through."
+  },
+  {
+    "full": "¿Te ensimismas cuando lees una novela?",
+    "blanked": "¿____ cuando lees una novela?",
+    "subject": "tú",
+    "english": "Do you get absorbed in a novel when you read?"
+  },
+  {
+    "full": "Mi hermana se ensimisma con la música clásica",
+    "blanked": "Mi hermana ____ con la música clásica",
+    "subject": "ella",
+    "english": "My sister gets absorbed in classical music."
+  },
+  {
+    "full": "Nos ensimismamos viendo el atardecer desde la azotea",
+    "blanked": "____ viendo el atardecer desde la azotea",
+    "subject": "nosotros",
+    "english": "We get lost watching the sunset from the rooftop."
+  },
+  {
+    "full": "¿Ustedes se ensimisman cuando trabajan en silencio?",
+    "blanked": "¿Ustedes ____ cuando trabajan en silencio?",
+    "subject": "Uds.",
+    "english": "Do you all get absorbed when you work in silence?"
+  }
+]

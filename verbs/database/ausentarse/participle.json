@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he ausentado de la oficina toda la mañana",
+    "blanked": "Me he ____ de la oficina toda la mañana",
+    "subject": "yo",
+    "english": "I've been away from the office all morning."
+  },
+  {
+    "full": "Te has ausentado varias veces este mes",
+    "blanked": "Te has ____ varias veces este mes",
+    "subject": "tú",
+    "english": "You've been absent several times this month."
+  },
+  {
+    "full": "Se ha ausentado de la junta por una emergencia",
+    "blanked": "Se ha ____ de la junta por una emergencia",
+    "subject": "ella",
+    "english": "She's missed the meeting because of an emergency."
+  },
+  {
+    "full": "Nos hemos ausentado del pueblo por unos días",
+    "blanked": "Nos hemos ____ del pueblo por unos días",
+    "subject": "nosotros",
+    "english": "We've been away from town for a few days."
+  },
+  {
+    "full": "Se han ausentado del curso sin avisar",
+    "blanked": "Se han ____ del curso sin avisar",
+    "subject": "Uds.",
+    "english": "You've all missed the course without letting anyone know."
+  }
+]

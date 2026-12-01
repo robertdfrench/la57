@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me veré con el gerente para hablar del horario",
+    "blanked": "Mañana ____ con el gerente para hablar del horario",
+    "subject": "yo",
+    "english": "Tomorrow I'll meet with the manager to talk about the schedule."
+  },
+  {
+    "full": "¿Te verás con tus compañeros después de clase?",
+    "blanked": "¿____ con tus compañeros después de clase?",
+    "subject": "tú",
+    "english": "Will you meet up with your classmates after class?"
+  },
+  {
+    "full": "Mi hermana se verá con su abogada la próxima semana",
+    "blanked": "Mi hermana ____ con su abogada la próxima semana",
+    "subject": "ella",
+    "english": "My sister will meet with her lawyer next week."
+  },
+  {
+    "full": "Nos veremos en la terminal antes de que salga el autobús",
+    "blanked": "____ en la terminal antes de que salga el autobús",
+    "subject": "nosotros",
+    "english": "We'll meet at the bus station before the bus leaves."
+  },
+  {
+    "full": "Ustedes se verán en la junta del lunes",
+    "blanked": "Ustedes ____ en la junta del lunes",
+    "subject": "Uds.",
+    "english": "You all will see each other at Monday's meeting."
+  }
+]

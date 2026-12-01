@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me cortaba el pelo mi mamá",
+    "blanked": "De niño, ____ el pelo mi mamá",
+    "subject": "yo",
+    "english": "When I was a kid, my mom used to cut my hair."
+  },
+  {
+    "full": "¿Te cortabas el cabello tan corto en la prepa?",
+    "blanked": "¿____ el cabello tan corto en la prepa?",
+    "subject": "tú",
+    "english": "Did you used to wear your hair that short in high school?"
+  },
+  {
+    "full": "Mi abuelo se cortaba la barba cada domingo",
+    "blanked": "Mi abuelo ____ la barba cada domingo",
+    "subject": "él",
+    "english": "My grandfather used to trim his beard every Sunday."
+  },
+  {
+    "full": "Nos cortábamos las uñas en la sala después de cenar",
+    "blanked": "____ las uñas en la sala después de cenar",
+    "subject": "nosotros",
+    "english": "We used to cut our nails in the living room after dinner."
+  },
+  {
+    "full": "Ustedes se cortaban el pelo en la misma estética",
+    "blanked": "Ustedes ____ el pelo en la misma estética",
+    "subject": "Uds.",
+    "english": "You all used to get your hair cut at the same beauty salon."
+  }
+]

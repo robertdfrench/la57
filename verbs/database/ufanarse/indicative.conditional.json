@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ufanaría de ese premio si lo ganara",
+    "blanked": "____ de ese premio si lo ganara",
+    "subject": "yo",
+    "english": "I'd brag about that award if I won it."
+  },
+  {
+    "full": "Te ufanarías de tu trabajo si vieras cuánto ayuda",
+    "blanked": "____ de tu trabajo si vieras cuánto ayuda",
+    "subject": "tú",
+    "english": "You'd take pride in your work if you saw how much it helps."
+  },
+  {
+    "full": "Mi hermano se ufanaría de su coche nuevo",
+    "blanked": "Mi hermano ____ de su coche nuevo",
+    "subject": "él",
+    "english": "My brother would brag about his new car."
+  },
+  {
+    "full": "Nos ufanaríamos de nuestro equipo si llegara a la final",
+    "blanked": "____ de nuestro equipo si llegara a la final",
+    "subject": "nosotros",
+    "english": "We'd be proud of our team if it made it to the final."
+  },
+  {
+    "full": "Los alumnos se ufanarían de sus proyectos",
+    "blanked": "Los alumnos ____ de sus proyectos",
+    "subject": "ellos",
+    "english": "The students would take pride in their projects."
+  }
+]

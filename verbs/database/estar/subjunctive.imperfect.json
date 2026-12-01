@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi hermana me pidió que estuviera pendiente del teléfono.",
+    "english": "My sister asked me to keep an eye on the phone.",
+    "blanked": "Mi hermana me pidió que ____ pendiente del teléfono.",
+    "subject": "yo"
+  },
+  {
+    "full": "Si estuvieras aquí, podríamos ir por unos tacos.",
+    "english": "If you were here, we could go get some tacos.",
+    "blanked": "Si ____ aquí, podríamos ir por unos tacos.",
+    "subject": "tú"
+  },
+  {
+    "full": "Me sorprendió que mi abuela estuviera despierta tan tarde.",
+    "english": "I was surprised my grandmother was up so late.",
+    "blanked": "Me sorprendió que mi abuela ____ despierta tan tarde.",
+    "subject": "ella"
+  },
+  {
+    "full": "Nos pidieron que estuviéramos en la terminal media hora antes.",
+    "english": "We were asked to be in the terminal half an hour earlier.",
+    "blanked": "Nos pidieron que ____ en la terminal media hora antes.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "La directora pidió que los maestros estuvieran en el patio a las ocho.",
+    "english": "The principal asked the teachers to be in the yard at eight.",
+    "blanked": "La directora pidió que los maestros ____ en el patio a las ocho.",
+    "subject": "ellos"
+  }
+]

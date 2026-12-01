@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer descansé un rato antes de salir al mandado.",
+    "english": "Yesterday I rested a while before I went out on the errand.",
+    "blanked": "Ayer ____ un rato antes de salir al mandado.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Descansaste bien anoche con tanto ruido?",
+    "english": "Did you rest well last night with all that noise?",
+    "blanked": "¿____ bien anoche con tanto ruido?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana descansó toda la tarde después del turno de la mañana.",
+    "english": "My sister rested all afternoon after the morning shift.",
+    "blanked": "Mi hermana ____ toda la tarde después del turno de la mañana.",
+    "subject": "ella"
+  },
+  {
+    "full": "Durante la caminata, descansamos diez minutos junto al arroyo.",
+    "english": "During the walk, we rested ten minutes by the stream.",
+    "blanked": "Durante la caminata, ____ diez minutos junto al arroyo.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los muchachos descansaron un rato antes del segundo partido.",
+    "english": "The boys rested a while before the second game.",
+    "blanked": "Los muchachos ____ un rato antes del segundo partido.",
+    "subject": "ellos"
+  }
+]

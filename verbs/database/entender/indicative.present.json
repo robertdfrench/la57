@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo entiendo la pregunta.",
+    "subject": "yo",
+    "english": "I understand the question.",
+    "blanked": "Yo ____ la pregunta."
+  },
+  {
+    "full": "Tú entiendes lo que digo.",
+    "subject": "tú",
+    "english": "You understand what I’m saying.",
+    "blanked": "Tú ____ lo que digo."
+  },
+  {
+    "full": "Él entiende las instrucciones.",
+    "subject": "él",
+    "english": "He understands the instructions.",
+    "blanked": "Él ____ las instrucciones."
+  },
+  {
+    "full": "Nosotros entendemos el problema.",
+    "subject": "nosotros",
+    "english": "We understand the problem.",
+    "blanked": "Nosotros ____ el problema."
+  },
+  {
+    "full": "Uds. entienden por qué pasó.",
+    "subject": "Uds.",
+    "english": "You understand why it happened.",
+    "blanked": "Uds. ____ por qué pasó."
+  }
+]

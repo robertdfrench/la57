@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he debido varias mensualidades de la tarjeta",
+    "blanked": "Ya he ____ varias mensualidades de la tarjeta",
+    "subject": "yo",
+    "english": "I've already owed several monthly credit card payments."
+  },
+  {
+    "full": "¿Has debido algo en la tienda de la esquina?",
+    "blanked": "¿Has ____ algo en la tienda de la esquina?",
+    "subject": "tú",
+    "english": "Have you owed anything at the store on the corner?"
+  },
+  {
+    "full": "Hemos debido dinero por una emergencia familiar",
+    "blanked": "Hemos ____ dinero por una emergencia familiar",
+    "subject": "nosotros",
+    "english": "We've owed money because of a family emergency."
+  },
+  {
+    "full": "Mi hermana ha debido parte de la colegiatura",
+    "blanked": "Mi hermana ha ____ parte de la colegiatura",
+    "subject": "ella",
+    "english": "My sister has owed part of the tuition."
+  },
+  {
+    "full": "Los vecinos habían debido varias cuotas antes de ponerse al corriente",
+    "blanked": "Los vecinos habían ____ varias cuotas antes de ponerse al corriente",
+    "subject": "ellos",
+    "english": "The neighbors had owed several installments before catching up."
+  }
+]

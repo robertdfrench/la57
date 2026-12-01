@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me arremolinaría con mis amigos si también fueran al concierto",
+    "blanked": "Yo ____ con mis amigos si también fueran al concierto",
+    "subject": "yo",
+    "english": "I'd gather with my friends if they were going to the concert too."
+  },
+  {
+    "full": "Nos arremolinaríamos bajo el techo si cayera un aguacero",
+    "blanked": "____ bajo el techo si cayera un aguacero",
+    "subject": "nosotros",
+    "english": "We'd crowd together under the roof if a downpour started."
+  },
+  {
+    "full": "¿Te arremolinarías con la gente para saludar al cantante?",
+    "blanked": "¿____ con la gente para saludar al cantante?",
+    "subject": "tú",
+    "english": "Would you gather with everyone to greet the singer?"
+  },
+  {
+    "full": "Mi hermano se arremolinaría con sus amigos cerca de la cancha",
+    "blanked": "Mi hermano ____ con sus amigos cerca de la cancha",
+    "subject": "él",
+    "english": "My brother would gather with his friends near the field."
+  },
+  {
+    "full": "Mis primas se arremolinarían alrededor de la mesa si hubiera más espacio",
+    "blanked": "Mis primas ____ alrededor de la mesa si hubiera más espacio",
+    "subject": "ellas",
+    "english": "My cousins would gather around the table if there were more room."
+  }
+]

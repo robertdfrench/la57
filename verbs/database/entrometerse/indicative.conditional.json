@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me entrometería, pero no conozco bien la situación",
+    "blanked": "Yo ____, pero no conozco bien la situación",
+    "subject": "yo",
+    "english": "I'd get involved, but I don't know the situation well."
+  },
+  {
+    "full": "¿Te entrometerías si vieras que alguien necesita ayuda?",
+    "blanked": "¿____ si vieras que alguien necesita ayuda?",
+    "subject": "tú",
+    "english": "Would you step in if you saw that someone needed help?"
+  },
+  {
+    "full": "Mi mamá se entrometería para defender a mi hermana",
+    "blanked": "Mi mamá ____ para defender a mi hermana",
+    "subject": "ella",
+    "english": "My mom would intervene to defend my sister."
+  },
+  {
+    "full": "Nos entrometeríamos menos si respetáramos la privacidad de los demás",
+    "blanked": "____ menos si respetáramos la privacidad de los demás",
+    "subject": "nosotros",
+    "english": "We'd meddle less if we respected other people's privacy."
+  },
+  {
+    "full": "Mis primos se entrometerían en la conversación si los dejaran",
+    "blanked": "Mis primos ____ en la conversación si los dejaran",
+    "subject": "ellos",
+    "english": "My cousins would butt into the conversation if they were allowed."
+  }
+]

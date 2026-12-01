@@ -1,0 +1,63 @@
+{
+  "infinitive": "vender",
+  "english": [
+    "to sell"
+  ],
+  "conjugations": {
+    "gerund": "vendiendo",
+    "participle": "vendido",
+    "indicative": {
+      "present": {
+        "yo": "vendo",
+        "tú": "vendes",
+        "él": "vende",
+        "nosotros": "vendemos",
+        "Uds.": "venden"
+      },
+      "preterite": {
+        "yo": "vendí",
+        "tú": "vendiste",
+        "él": "vendió",
+        "nosotros": "vendimos",
+        "Uds.": "vendieron"
+      },
+      "imperfect": {
+        "yo": "vendía",
+        "tú": "vendías",
+        "él": "vendía",
+        "nosotros": "vendíamos",
+        "Uds.": "vendían"
+      },
+      "future": {
+        "yo": "venderé",
+        "tú": "venderás",
+        "él": "venderá",
+        "nosotros": "venderemos",
+        "Uds.": "venderán"
+      },
+      "conditional": {
+        "yo": "vendería",
+        "tú": "venderías",
+        "él": "vendería",
+        "nosotros": "venderíamos",
+        "Uds.": "venderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "venda",
+        "tú": "vendas",
+        "él": "venda",
+        "nosotros": "vendamos",
+        "Uds.": "vendan"
+      },
+      "imperfect": {
+        "yo": "vendiera",
+        "tú": "vendieras",
+        "él": "vendiera",
+        "nosotros": "vendiéramos",
+        "Uds.": "vendieran"
+      }
+    }
+  }
+}

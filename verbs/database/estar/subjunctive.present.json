@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quiere que esté en casa antes de que anochezca.",
+    "english": "My mom wants me to be home before dark.",
+    "blanked": "Mi mamá quiere que ____ en casa antes de que anochezca.",
+    "subject": "yo"
+  },
+  {
+    "full": "Avísame cuando estés en la entrada del metro.",
+    "english": "Let me know when you're at the subway entrance.",
+    "blanked": "Avísame cuando ____ en la entrada del metro.",
+    "subject": "tú"
+  },
+  {
+    "full": "Ojalá que mi primo esté libre el domingo.",
+    "english": "I hope my cousin is free on Sunday.",
+    "blanked": "Ojalá que mi primo ____ libre el domingo.",
+    "subject": "él"
+  },
+  {
+    "full": "Salgamos temprano para que estemos allá antes del mediodía.",
+    "english": "Let's leave early so we're there before noon.",
+    "blanked": "Salgamos temprano para que ____ allá antes del mediodía.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les pido que estén en la entrada a las siete, por favor.",
+    "english": "Please be at the entrance at seven.",
+    "blanked": "Les pido que ____ en la entrada a las siete, por favor.",
+    "subject": "Uds."
+  }
+]

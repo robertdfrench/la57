@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Laura me pidió que le dijera si quedaban boletos.",
+    "english": "Laura asked me to tell her if there were any tickets left.",
+    "blanked": "Laura me pidió que le ____ si quedaban boletos.",
+    "subject": "yo"
+  },
+  {
+    "full": "Te marqué para que me dijeras a qué hora cerraba el mercado.",
+    "english": "I called you to ask what time the market closed.",
+    "blanked": "Te marqué para que me ____ a qué hora cerraba el mercado.",
+    "subject": "tú"
+  },
+  {
+    "full": "Le pedí a mi hermana que me dijera cómo preparaba la salsa.",
+    "english": "I asked my sister to tell me how she makes the salsa.",
+    "blanked": "Le pedí a mi hermana que me ____ cómo preparaba la salsa.",
+    "subject": "ella"
+  },
+  {
+    "full": "El maestro nos pidió que dijéramos qué nos había parecido la película.",
+    "english": "The teacher asked us to say what we thought of the movie.",
+    "blanked": "El maestro nos pidió que ____ qué nos había parecido la película.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "La encargada quería que ustedes le dijeran cuántas sillas necesitaban.",
+    "english": "The manager wanted you all to tell her how many chairs you needed.",
+    "blanked": "La encargada quería que ustedes le ____ cuántas sillas necesitaban.",
+    "subject": "Uds."
+  }
+]

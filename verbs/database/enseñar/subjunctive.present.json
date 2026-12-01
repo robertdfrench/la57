@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi vecino quiere que yo le enseñe a usar la computadora.",
+    "english": "My neighbor wants me to teach him how to use the computer.",
+    "blanked": "Mi vecino quiere que yo le ____ a usar la computadora.",
+    "subject": "yo"
+  },
+  {
+    "full": "Quiero que me enseñes cómo preparas el pozole.",
+    "english": "I want you to show me how you prepare the pozole.",
+    "blanked": "Quiero que me ____ cómo preparas el pozole.",
+    "subject": "tú"
+  },
+  {
+    "full": "Ojalá que mi tía nos enseñe a hacer su salsa de cacahuate.",
+    "english": "I hope my aunt teaches us how to make her peanut sauce.",
+    "blanked": "Ojalá que mi tía nos ____ a hacer su salsa de cacahuate.",
+    "subject": "ella"
+  },
+  {
+    "full": "La directora quiere que les enseñemos a los alumnos a buscar fuentes confiables.",
+    "english": "The principal wants us to teach students how to find reliable sources.",
+    "blanked": "La directora quiere que les ____ a los alumnos a buscar fuentes confiables.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Espero que ustedes nos enseñen las fotos de la boda.",
+    "english": "I hope you guys show us the wedding photos.",
+    "blanked": "Espero que ustedes nos ____ las fotos de la boda.",
+    "subject": "Uds."
+  }
+]

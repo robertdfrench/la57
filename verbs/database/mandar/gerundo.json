@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy mandando la ubicación por WhatsApp",
+    "blanked": "Estoy ____ la ubicación por WhatsApp",
+    "subject": "yo",
+    "english": "I'm sending the location over WhatsApp."
+  },
+  {
+    "full": "Mi mamá está mandando un paquete a Guadalajara",
+    "blanked": "Mi mamá está ____ un paquete a Guadalajara",
+    "subject": "ella",
+    "english": "My mom is sending a package to Guadalajara."
+  },
+  {
+    "full": "Estamos mandando los documentos por correo electrónico",
+    "blanked": "Estamos ____ los documentos por correo electrónico",
+    "subject": "nosotros",
+    "english": "We're sending the documents by email."
+  },
+  {
+    "full": "¿Estás mandando el mensaje al grupo de la familia?",
+    "blanked": "¿Estás ____ el mensaje al grupo de la familia?",
+    "subject": "tú",
+    "english": "Are you sending the message to the family group?"
+  },
+  {
+    "full": "Los encargados siguen mandando gente a la fila equivocada",
+    "blanked": "Los encargados siguen ____ gente a la fila equivocada",
+    "subject": "ellos",
+    "english": "The people in charge keep sending people to the wrong line."
+  }
+]

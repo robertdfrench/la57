@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ufano de haber aprendido a cocinar mole",
+    "blanked": "____ de haber aprendido a cocinar mole",
+    "subject": "yo",
+    "english": "I pride myself on having learned to cook mole."
+  },
+  {
+    "full": "¿Te ufanas de conocer bien la ciudad?",
+    "blanked": "¿____ de conocer bien la ciudad?",
+    "subject": "tú",
+    "english": "Do you pride yourself on knowing the city well?"
+  },
+  {
+    "full": "Mi primo se ufana de su colección de discos",
+    "blanked": "Mi primo ____ de su colección de discos",
+    "subject": "él",
+    "english": "My cousin brags about his record collection."
+  },
+  {
+    "full": "Nos ufanamos de apoyar a los negocios locales",
+    "blanked": "____ de apoyar a los negocios locales",
+    "subject": "nosotros",
+    "english": "We take pride in supporting local businesses."
+  },
+  {
+    "full": "¿Ustedes se ufanan de sus tradiciones?",
+    "blanked": "¿Ustedes ____ de sus tradiciones?",
+    "subject": "Uds.",
+    "english": "Do you all take pride in your traditions?"
+  }
+]

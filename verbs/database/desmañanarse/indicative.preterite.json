@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me desmañané para hacer el trámite en el centro",
+    "blanked": "Ayer ____ para hacer el trámite en el centro",
+    "subject": "yo",
+    "english": "I got up early yesterday to take care of the paperwork downtown."
+  },
+  {
+    "full": "¿Te desmañanaste para comprar boletos?",
+    "blanked": "¿____ para comprar boletos?",
+    "subject": "tú",
+    "english": "Did you get up early to buy tickets?"
+  },
+  {
+    "full": "Mi tía se desmañanó para preparar el desayuno de todos",
+    "blanked": "Mi tía ____ para preparar el desayuno de todos",
+    "subject": "ella",
+    "english": "My aunt got up early to make breakfast for everyone."
+  },
+  {
+    "full": "Nos desmañanamos para salir rumbo a Puebla antes del tráfico",
+    "blanked": "____ para salir rumbo a Puebla antes del tráfico",
+    "subject": "nosotros",
+    "english": "We got up early to head to Puebla before traffic."
+  },
+  {
+    "full": "Los muchachos se desmañanaron para llegar a tiempo al partido",
+    "blanked": "Los muchachos ____ para llegar a tiempo al partido",
+    "subject": "ellos",
+    "english": "The guys got up early to make it to the game on time."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy ofreciendo café de olla a los clientes.",
+    "blanked": "Estoy ____ café de olla a los clientes.",
+    "subject": "yo",
+    "english": "I'm offering the customers café de olla."
+  },
+  {
+    "full": "¿Estás ofreciendo tus servicios de traducción por internet?",
+    "blanked": "¿Estás ____ tus servicios de traducción por internet?",
+    "subject": "tú",
+    "english": "Are you offering your translation services online?"
+  },
+  {
+    "full": "La clínica está ofreciendo consultas gratuitas este mes.",
+    "blanked": "La clínica está ____ consultas gratuitas este mes.",
+    "subject": "ella",
+    "english": "The clinic is offering free appointments this month."
+  },
+  {
+    "full": "Estamos ofreciendo comida corrida hasta las cuatro.",
+    "blanked": "Estamos ____ comida corrida hasta las cuatro.",
+    "subject": "nosotros",
+    "english": "We're serving a set lunch until four."
+  },
+  {
+    "full": "Los vecinos siguen ofreciendo ayuda después de la inundación.",
+    "blanked": "Los vecinos siguen ____ ayuda después de la inundación.",
+    "subject": "ellos",
+    "english": "The neighbors are still offering help after the flood."
+  }
+]

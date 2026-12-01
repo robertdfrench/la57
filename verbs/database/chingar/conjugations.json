@@ -1,0 +1,65 @@
+{
+  "infinitive": "chingar",
+  "english": [
+    "to fuck with or mess with (vulgar)",
+    "to fuck up or ruin (vulgar)",
+    "to screw someone over (vulgar)"
+  ],
+  "conjugations": {
+    "gerund": "chingando",
+    "participle": "chingado",
+    "indicative": {
+      "present": {
+        "yo": "chingo",
+        "tú": "chingas",
+        "él": "chinga",
+        "nosotros": "chingamos",
+        "Uds.": "chingan"
+      },
+      "preterite": {
+        "yo": "chingué",
+        "tú": "chingaste",
+        "él": "chingó",
+        "nosotros": "chingamos",
+        "Uds.": "chingaron"
+      },
+      "imperfect": {
+        "yo": "chingaba",
+        "tú": "chingabas",
+        "él": "chingaba",
+        "nosotros": "chingábamos",
+        "Uds.": "chingaban"
+      },
+      "future": {
+        "yo": "chingaré",
+        "tú": "chingarás",
+        "él": "chingará",
+        "nosotros": "chingaremos",
+        "Uds.": "chingarán"
+      },
+      "conditional": {
+        "yo": "chingaría",
+        "tú": "chingarías",
+        "él": "chingaría",
+        "nosotros": "chingaríamos",
+        "Uds.": "chingarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "chingue",
+        "tú": "chingues",
+        "él": "chingue",
+        "nosotros": "chinguemos",
+        "Uds.": "chinguen"
+      },
+      "imperfect": {
+        "yo": "chingara",
+        "tú": "chingaras",
+        "él": "chingara",
+        "nosotros": "chingáramos",
+        "Uds.": "chingaran"
+      }
+    }
+  }
+}

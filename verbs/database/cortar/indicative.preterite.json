@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer corté las ramas secas del árbol",
+    "blanked": "Ayer ____ las ramas secas del árbol",
+    "subject": "yo",
+    "english": "I cut the dry branches off the tree yesterday."
+  },
+  {
+    "full": "¿Cortaste la carne para el guisado?",
+    "blanked": "¿____ la carne para el guisado?",
+    "subject": "tú",
+    "english": "Did you cut the meat for the stew?"
+  },
+  {
+    "full": "Mi mamá cortó las etiquetas de la camisa",
+    "blanked": "Mi mamá ____ las etiquetas de la camisa",
+    "subject": "ella",
+    "english": "My mom cut the tags off the shirt."
+  },
+  {
+    "full": "Cortamos la piñata en pedazos para guardarla",
+    "blanked": "____ la piñata en pedazos para guardarla",
+    "subject": "nosotros",
+    "english": "We cut the piñata into pieces to put it away."
+  },
+  {
+    "full": "Los técnicos cortaron el servicio por falta de pago",
+    "blanked": "Los técnicos ____ el servicio por falta de pago",
+    "subject": "ellos",
+    "english": "The technicians cut off the service for nonpayment."
+  }
+]

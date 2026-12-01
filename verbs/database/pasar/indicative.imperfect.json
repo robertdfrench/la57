@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, pasaba las tardes jugando en la calle",
+    "blanked": "De niño, ____ las tardes jugando en la calle",
+    "subject": "yo",
+    "english": "When I was a kid, I used to spend the afternoons playing outside."
+  },
+  {
+    "full": "Antes pasábamos cada verano en casa de mis abuelos",
+    "blanked": "Antes ____ cada verano en casa de mis abuelos",
+    "subject": "nosotros",
+    "english": "We used to spend every summer at my grandparents' house."
+  },
+  {
+    "full": "De chica, ¿pasabas por aquí al salir de la escuela?",
+    "blanked": "De chica, ¿____ por aquí al salir de la escuela?",
+    "subject": "tú",
+    "english": "When you were a girl, did you used to come by here after school?"
+  },
+  {
+    "full": "A mi papá le pasaba lo mismo cuando trabajaba de noche",
+    "blanked": "A mi papá le ____ lo mismo cuando trabajaba de noche",
+    "subject": "él",
+    "english": "The same thing used to happen to my dad when he worked nights."
+  },
+  {
+    "full": "Mis vecinos pasaban por el parque camino al trabajo",
+    "blanked": "Mis vecinos ____ por el parque camino al trabajo",
+    "subject": "ellos",
+    "english": "My neighbors used to go through the park on their way to work."
+  }
+]

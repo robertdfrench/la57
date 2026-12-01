@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo inicio la reunión a las nueve.",
+    "subject": "yo",
+    "english": "I start the meeting at nine.",
+    "blanked": "Yo ____ la reunión a las nueve."
+  },
+  {
+    "full": "Tú inicias el trámite en línea.",
+    "subject": "tú",
+    "english": "You start the process online.",
+    "blanked": "Tú ____ el trámite en línea."
+  },
+  {
+    "full": "Ella inicia su turno después de comer.",
+    "subject": "ella",
+    "english": "She starts her shift after lunch.",
+    "blanked": "Ella ____ su turno después de comer."
+  },
+  {
+    "full": "Nosotros iniciamos el curso la próxima semana.",
+    "subject": "nosotros",
+    "english": "We start the course next week.",
+    "blanked": "Nosotros ____ el curso la próxima semana."
+  },
+  {
+    "full": "Uds. inician la capacitación mañana.",
+    "subject": "Uds.",
+    "english": "You all start the training tomorrow.",
+    "blanked": "Uds. ____ la capacitación mañana."
+  }
+]

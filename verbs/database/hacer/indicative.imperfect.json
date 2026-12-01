@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, hacía pulseras para mis amigas",
+    "blanked": "De niña, ____ pulseras para mis amigas",
+    "subject": "yo",
+    "english": "When I was a girl, I used to make bracelets for my friends."
+  },
+  {
+    "full": "¿Hacías la comida mientras tu familia ponía la mesa?",
+    "blanked": "¿____ la comida mientras tu familia ponía la mesa?",
+    "subject": "tú",
+    "english": "Would you cook while your family set the table?"
+  },
+  {
+    "full": "Mi abuelo hacía figuras de madera en su taller",
+    "blanked": "Mi abuelo ____ figuras de madera en su taller",
+    "subject": "él",
+    "english": "My grandfather used to make wooden figures in his workshop."
+  },
+  {
+    "full": "Hacíamos la tarea en casa de mi prima después de clases",
+    "blanked": "____ la tarea en casa de mi prima después de clases",
+    "subject": "nosotros",
+    "english": "We used to do our homework at my cousin's house after class."
+  },
+  {
+    "full": "Ustedes hacían ejercicio en el deportivo todas las tardes",
+    "blanked": "Ustedes ____ ejercicio en el deportivo todas las tardes",
+    "subject": "Uds.",
+    "english": "You all used to exercise at the sports center every afternoon."
+  }
+]

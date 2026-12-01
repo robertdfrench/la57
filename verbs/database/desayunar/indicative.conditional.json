@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo desayunaría en casa si me diera tiempo.",
+    "english": "I'd have breakfast at home if I had time.",
+    "blanked": "Yo ____ en casa si me diera tiempo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Desayunarías chilaquiles conmigo si pasaras por aquí?",
+    "english": "Would you have chilaquiles with me if you came by?",
+    "blanked": "¿____ chilaquiles conmigo si pasaras por aquí?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá desayunaría menudo todos los domingos si pudiera.",
+    "english": "My dad would have menudo for breakfast every Sunday if he could.",
+    "blanked": "Mi papá ____ menudo todos los domingos si pudiera.",
+    "subject": "él"
+  },
+  {
+    "full": "Desayunaríamos en el patio si no hiciera tanto frío.",
+    "english": "We'd have breakfast in the yard if it wasn't so cold.",
+    "blanked": "____ en el patio si no hiciera tanto frío.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas desayunarían con nosotros si vivieran más cerca.",
+    "english": "My cousins would have breakfast with us if they lived closer.",
+    "blanked": "Mis primas ____ con nosotros si vivieran más cerca.",
+    "subject": "ellas"
+  }
+]

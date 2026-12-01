@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me pidiera un suéter",
+    "blanked": "Mi abuela quería que ____ un suéter",
+    "subject": "yo",
+    "english": "My grandmother wanted me to get myself a sweater."
+  },
+  {
+    "full": "Si te pidieras un taxi, llegarías a tiempo",
+    "blanked": "Si ____ un taxi, llegarías a tiempo",
+    "subject": "tú",
+    "english": "If you got yourself a taxi, you'd arrive on time."
+  },
+  {
+    "full": "Mi papá prefería que ella se pidiera una sopa",
+    "blanked": "Mi papá prefería que ella ____ una sopa",
+    "subject": "ella",
+    "english": "My dad preferred that she order herself a soup."
+  },
+  {
+    "full": "Queríamos que nos pidiéramos algo para llevar",
+    "blanked": "Queríamos que ____ algo para llevar",
+    "subject": "nosotros",
+    "english": "We wanted us to order ourselves something to go."
+  },
+  {
+    "full": "La maestra sugirió que ustedes se pidieran una copia del material",
+    "blanked": "La maestra sugirió que ustedes ____ una copia del material",
+    "subject": "Uds.",
+    "english": "The teacher suggested that you all get yourselves a copy of the materials."
+  }
+]

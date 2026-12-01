@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Gano lo suficiente para ayudar en la casa",
+    "blanked": "____ lo suficiente para ayudar en la casa",
+    "subject": "yo",
+    "english": "I earn enough to help out at home."
+  },
+  {
+    "full": "¿Ganas puntos extra si entregas la tarea temprano?",
+    "blanked": "¿____ puntos extra si entregas la tarea temprano?",
+    "subject": "tú",
+    "english": "Do you earn extra points if you turn in the assignment early?"
+  },
+  {
+    "full": "Mi hermana gana todos sus partidos de tenis",
+    "blanked": "Mi hermana ____ todos sus partidos de tenis",
+    "subject": "ella",
+    "english": "My sister wins all her tennis matches."
+  },
+  {
+    "full": "Nosotros ganamos bien con nuestro puesto de comida",
+    "blanked": "Nosotros ____ bien con nuestro puesto de comida",
+    "subject": "nosotros",
+    "english": "We earn a good living with our food stand."
+  },
+  {
+    "full": "¿Ustedes ganan algo por participar en el concurso?",
+    "blanked": "¿Ustedes ____ algo por participar en el concurso?",
+    "subject": "Uds.",
+    "english": "Do you all get anything for taking part in the contest?"
+  }
+]

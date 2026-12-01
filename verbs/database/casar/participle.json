@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mis papás ya han casado a tres de mis tíos",
+    "blanked": "Mis papás ya han ____ a tres de mis tíos",
+    "subject": "ellos",
+    "english": "My parents have already married off three of my uncles."
+  },
+  {
+    "full": "Espero que ya te hayas casado por el civil",
+    "blanked": "Espero que ya te hayas ____ por el civil",
+    "subject": "tú",
+    "english": "I hope you've already gotten legally married."
+  },
+  {
+    "full": "Nos hemos casado en una ceremonia pequeña en Oaxaca",
+    "blanked": "Nos hemos ____ en una ceremonia pequeña en Oaxaca",
+    "subject": "nosotros",
+    "english": "We got married in a small ceremony in Oaxaca."
+  },
+  {
+    "full": "Mi prima se había casado antes de mudarse a Guadalajara",
+    "blanked": "Mi prima se había ____ antes de mudarse a Guadalajara",
+    "subject": "ella",
+    "english": "My cousin had gotten married before moving to Guadalajara."
+  },
+  {
+    "full": "¿Alguna vez te has casado en una playa?",
+    "blanked": "¿Alguna vez te has ____ en una playa?",
+    "subject": "tú",
+    "english": "Have you ever gotten married on a beach?"
+  }
+]

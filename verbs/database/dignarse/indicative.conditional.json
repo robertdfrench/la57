@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me dignaría a aceptar la invitación si tuviera tiempo",
+    "blanked": "____ a aceptar la invitación si tuviera tiempo",
+    "subject": "yo",
+    "english": "I would deign to accept the invitation if I had time."
+  },
+  {
+    "full": "¿Te dignarías a escucharme un momento?",
+    "blanked": "¿____ a escucharme un momento?",
+    "subject": "tú",
+    "english": "Would you deign to listen to me for a moment?"
+  },
+  {
+    "full": "La directora se dignaría a responder si le escribiéramos",
+    "blanked": "La directora ____ a responder si le escribiéramos",
+    "subject": "ella",
+    "english": "The director would deign to answer if we wrote to her."
+  },
+  {
+    "full": "Nos dignaríamos a colaborar si nos tomaran en cuenta",
+    "blanked": "____ a colaborar si nos tomaran en cuenta",
+    "subject": "nosotros",
+    "english": "We would deign to collaborate if they took us into account."
+  },
+  {
+    "full": "Los invitados se dignarían a esperar si les avisáramos",
+    "blanked": "Los invitados ____ a esperar si les avisáramos",
+    "subject": "ellos",
+    "english": "The guests would deign to wait if we let them know."
+  }
+]

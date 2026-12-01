@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, usaba botas para jugar en el lodo",
+    "blanked": "De niño, ____ botas para jugar en el lodo",
+    "subject": "yo",
+    "english": "When I was a kid, I used to wear boots to play in the mud."
+  },
+  {
+    "full": "Antes usabas el teléfono de tu mamá para llamar",
+    "blanked": "Antes ____ el teléfono de tu mamá para llamar",
+    "subject": "tú",
+    "english": "You used to use your mom's phone to call."
+  },
+  {
+    "full": "Mi abuelo usaba sombrero todos los días",
+    "blanked": "Mi abuelo ____ sombrero todos los días",
+    "subject": "él",
+    "english": "My grandfather used to wear a hat every day."
+  },
+  {
+    "full": "Usábamos una libreta para anotar los pedidos",
+    "blanked": "____ una libreta para anotar los pedidos",
+    "subject": "nosotros",
+    "english": "We used to use a notebook to write down the orders."
+  },
+  {
+    "full": "Mis tías usaban el mismo camino para llegar al mercado",
+    "blanked": "Mis tías ____ el mismo camino para llegar al mercado",
+    "subject": "ellas",
+    "english": "My aunts used to take the same route to get to the market."
+  }
+]

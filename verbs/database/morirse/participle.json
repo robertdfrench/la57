@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he muerto de risa con tus ocurrencias",
+    "blanked": "Me he ____ de risa con tus ocurrencias",
+    "subject": "yo",
+    "english": "I've been laughing my head off at your antics."
+  },
+  {
+    "full": "¿Te has muerto de miedo en una película de terror?",
+    "blanked": "¿Te has ____ de miedo en una película de terror?",
+    "subject": "tú",
+    "english": "Have you ever been scared to death by a horror movie?"
+  },
+  {
+    "full": "Mi tío se ha muerto después de una larga enfermedad",
+    "blanked": "Mi tío se ha ____ después de una larga enfermedad",
+    "subject": "él",
+    "english": "My uncle has passed away after a long illness."
+  },
+  {
+    "full": "Nos hemos muerto de calor durante la caminata",
+    "blanked": "Nos hemos ____ de calor durante la caminata",
+    "subject": "nosotros",
+    "english": "We've been sweltering during the hike."
+  },
+  {
+    "full": "Mis plantas se han muerto por falta de agua",
+    "blanked": "Mis plantas se han ____ por falta de agua",
+    "subject": "ellas",
+    "english": "My plants have died from lack of water."
+  }
+]

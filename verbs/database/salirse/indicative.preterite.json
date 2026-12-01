@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me salí de la fiesta antes de medianoche",
+    "blanked": "Ayer ____ de la fiesta antes de medianoche",
+    "subject": "yo",
+    "english": "I left the party before midnight yesterday."
+  },
+  {
+    "full": "Te saliste del grupo sin decir nada",
+    "blanked": "____ del grupo sin decir nada",
+    "subject": "tú",
+    "english": "You left the group without saying anything."
+  },
+  {
+    "full": "Mi papá se salió de la junta muy molesto",
+    "blanked": "Mi papá ____ de la junta muy molesto",
+    "subject": "él",
+    "english": "My dad stormed out of the meeting very upset."
+  },
+  {
+    "full": "Nos salimos del camino equivocado y tuvimos que regresar",
+    "blanked": "____ del camino equivocado y tuvimos que regresar",
+    "subject": "nosotros",
+    "english": "We took the wrong turn and had to go back."
+  },
+  {
+    "full": "Mis primos se salieron de la casa después de la cena",
+    "blanked": "Mis primos ____ de la casa después de la cena",
+    "subject": "ellos",
+    "english": "My cousins left the house after dinner."
+  }
+]

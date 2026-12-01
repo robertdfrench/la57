@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quería que me desmañanara para ayudar en la cocina",
+    "blanked": "Quería que ____ para ayudar en la cocina",
+    "subject": "yo",
+    "english": "She wanted me to get up early to help in the kitchen."
+  },
+  {
+    "full": "Si te desmañanaras, alcanzarías el primer camión",
+    "blanked": "Si ____, alcanzarías el primer camión",
+    "subject": "tú",
+    "english": "If you got up early, you'd catch the first bus."
+  },
+  {
+    "full": "Mi papá prefería que se desmañanara para evitar el tráfico",
+    "blanked": "Mi papá prefería que ____ para evitar el tráfico",
+    "subject": "él",
+    "english": "My dad preferred that he get up early to avoid traffic."
+  },
+  {
+    "full": "Nos pidieron que nos desmañanáramos para salir antes del amanecer",
+    "blanked": "Nos pidieron que ____ para salir antes del amanecer",
+    "subject": "nosotros",
+    "english": "They asked us to get up early so we could leave before dawn."
+  },
+  {
+    "full": "La maestra quería que ustedes se desmañanaran para llegar temprano al festival",
+    "blanked": "La maestra quería que ustedes ____ para llegar temprano al festival",
+    "subject": "Uds.",
+    "english": "The teacher wanted you all to get up early to arrive at the festival on time."
+  }
+]

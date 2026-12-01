@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Te marco al rato, que acabo de llegar a la oficina.",
+    "english": "I'll call you in a bit. I just got to the office.",
+    "blanked": "Te marco al rato, que ____ de llegar a la oficina.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿A qué hora acabas de trabajar los viernes?",
+    "english": "What time do you get off work on Fridays?",
+    "blanked": "¿A qué hora ____ de trabajar los viernes?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá siempre acaba el crucigrama antes del desayuno.",
+    "english": "My dad always finishes the crossword before breakfast.",
+    "blanked": "Mi papá siempre ____ el crucigrama antes del desayuno.",
+    "subject": "él"
+  },
+  {
+    "full": "Los domingos acabamos de comer como a las cuatro.",
+    "english": "On Sundays we finish eating around four.",
+    "blanked": "Los domingos ____ de comer como a las cuatro.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes acaban de llegar de Puebla?",
+    "english": "You guys just got here from Puebla?",
+    "blanked": "¿Ustedes ____ de llegar de Puebla?",
+    "subject": "Uds."
+  }
+]

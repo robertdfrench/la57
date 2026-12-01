@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He vuelto a ver a mis primos después de mucho tiempo",
+    "blanked": "He ____ a ver a mis primos después de mucho tiempo",
+    "subject": "yo",
+    "english": "I've seen my cousins again after a long time."
+  },
+  {
+    "full": "¿Ya has vuelto de la tienda?",
+    "blanked": "¿Ya has ____ de la tienda?",
+    "subject": "tú",
+    "english": "Have you come back from the store yet?"
+  },
+  {
+    "full": "Mi papá ha vuelto a trabajar en la oficina",
+    "blanked": "Mi papá ha ____ a trabajar en la oficina",
+    "subject": "él",
+    "english": "My dad has gone back to working at the office."
+  },
+  {
+    "full": "Hemos vuelto a pedir comida de ese lugar",
+    "blanked": "Hemos ____ a pedir comida de ese lugar",
+    "subject": "nosotros",
+    "english": "We've ordered food from that place again."
+  },
+  {
+    "full": "Ustedes han vuelto a llegar tarde a la junta",
+    "blanked": "Ustedes han ____ a llegar tarde a la junta",
+    "subject": "Uds.",
+    "english": "You all have shown up late to the meeting again."
+  }
+]

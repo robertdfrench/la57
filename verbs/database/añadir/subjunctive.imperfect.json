@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que añadiera más agua al arroz.",
+    "blanked": "Mi abuela quería que ____ más agua al arroz.",
+    "subject": "yo",
+    "english": "My grandmother wanted me to add more water to the rice."
+  },
+  {
+    "full": "Si añadiéramos una parada en Puebla, el viaje sería más largo.",
+    "blanked": "Si ____ una parada en Puebla, el viaje sería más largo.",
+    "subject": "nosotros",
+    "english": "If we added a stop in Puebla, the trip would be longer."
+  },
+  {
+    "full": "Te pedí que añadieras una nota para el repartidor.",
+    "blanked": "Te pedí que ____ una nota para el repartidor.",
+    "subject": "tú",
+    "english": "I asked you to add a note for the delivery driver."
+  },
+  {
+    "full": "El maestro esperaba que él añadiera su nombre a la lista.",
+    "blanked": "El maestro esperaba que él ____ su nombre a la lista.",
+    "subject": "él",
+    "english": "The teacher hoped he would add his name to the list."
+  },
+  {
+    "full": "Les sugerimos que añadieran más sillas antes de la reunión.",
+    "blanked": "Les sugerimos que ____ más sillas antes de la reunión.",
+    "subject": "Uds.",
+    "english": "We suggested you all add more chairs before the meeting."
+  }
+]

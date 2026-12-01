@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me ausentara de la escuela por un día",
+    "blanked": "Mi mamá quería que ____ de la escuela por un día",
+    "subject": "yo",
+    "english": "My mom wanted me to miss school for a day."
+  },
+  {
+    "full": "Te pedí que te ausentaras de la junta un momento",
+    "blanked": "Te pedí que ____ de la junta un momento",
+    "subject": "tú",
+    "english": "I asked you to step out of the meeting for a moment."
+  },
+  {
+    "full": "El doctor sugirió que se ausentara del trabajo unos días",
+    "blanked": "El doctor sugirió que ____ del trabajo unos días",
+    "subject": "ella",
+    "english": "The doctor suggested that she take a few days off work."
+  },
+  {
+    "full": "Nos convenía que nos ausentáramos de la ciudad ese fin de semana",
+    "blanked": "Nos convenía que ____ de la ciudad ese fin de semana",
+    "subject": "nosotros",
+    "english": "It worked out for us to be out of town that weekend."
+  },
+  {
+    "full": "La maestra pidió que se ausentaran del salón mientras limpiaban",
+    "blanked": "La maestra pidió que ____ del salón mientras limpiaban",
+    "subject": "Uds.",
+    "english": "The teacher asked you all to leave the room while they cleaned."
+  }
+]

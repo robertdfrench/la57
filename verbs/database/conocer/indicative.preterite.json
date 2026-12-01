@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Conocí a mi mejor amiga en la universidad",
+    "blanked": "____ a mi mejor amiga en la universidad",
+    "subject": "yo",
+    "english": "I met my best friend at college."
+  },
+  {
+    "full": "El sábado conociste a mis vecinos en la carne asada",
+    "blanked": "El sábado ____ a mis vecinos en la carne asada",
+    "subject": "tú",
+    "english": "You met my neighbors at the cookout on Saturday."
+  },
+  {
+    "full": "Mi hermana conoció a su esposo en Guadalajara",
+    "blanked": "Mi hermana ____ a su esposo en Guadalajara",
+    "subject": "ella",
+    "english": "My sister met her husband in Guadalajara."
+  },
+  {
+    "full": "Conocimos el Museo de Antropología durante las vacaciones",
+    "blanked": "____ el Museo de Antropología durante las vacaciones",
+    "subject": "nosotros",
+    "english": "We visited the Anthropology Museum during vacation."
+  },
+  {
+    "full": "¿Ustedes conocieron a la familia de Ana en la boda?",
+    "blanked": "¿Ustedes ____ a la familia de Ana en la boda?",
+    "subject": "Uds.",
+    "english": "Did you all meet Ana's family at the wedding?"
+  }
+]

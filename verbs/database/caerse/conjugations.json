@@ -1,0 +1,72 @@
+{
+  "infinitive": "caerse",
+  "english": [
+    "to fall",
+    "to fall down"
+  ],
+  "conjugations": {
+    "gerund": "cayendo",
+    "participle": "caído",
+    "indicative": {
+      "present": {
+        "yo": "me caigo",
+        "tú": "te caes",
+        "él": "se cae",
+        "nosotros": "nos caemos",
+        "Uds.": "se caen"
+      },
+      "preterite": {
+        "yo": "me caí",
+        "tú": "te caíste",
+        "él": "se cayó",
+        "nosotros": "nos caímos",
+        "Uds.": "se cayeron"
+      },
+      "imperfect": {
+        "yo": "me caía",
+        "tú": "te caías",
+        "él": "se caía",
+        "nosotros": "nos caíamos",
+        "Uds.": "se caían"
+      },
+      "future": {
+        "yo": "me caeré",
+        "tú": "te caerás",
+        "él": "se caerá",
+        "nosotros": "nos caeremos",
+        "Uds.": "se caerán"
+      },
+      "conditional": {
+        "yo": "me caería",
+        "tú": "te caerías",
+        "él": "se caería",
+        "nosotros": "nos caeríamos",
+        "Uds.": "se caerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me caiga",
+        "tú": "te caigas",
+        "él": "se caiga",
+        "nosotros": "nos caigamos",
+        "Uds.": "se caigan"
+      },
+      "imperfect": {
+        "yo": "me cayera",
+        "tú": "te cayeras",
+        "él": "se cayera",
+        "nosotros": "nos cayéramos",
+        "Uds.": "se cayeran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "cayéndome",
+    "tú": "cayéndote",
+    "él": "cayéndose",
+    "nosotros": "cayéndonos",
+    "Uds.": "cayéndose"
+  }
+}

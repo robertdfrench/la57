@@ -1,0 +1,72 @@
+{
+  "infinitive": "ensañarse",
+  "english": [
+    "to take one's anger out (on someone)",
+    "to be relentless or merciless (toward someone)"
+  ],
+  "conjugations": {
+    "gerund": "ensañando",
+    "participle": "ensañado",
+    "indicative": {
+      "present": {
+        "yo": "me ensaño",
+        "tú": "te ensañas",
+        "él": "se ensaña",
+        "nosotros": "nos ensañamos",
+        "Uds.": "se ensañan"
+      },
+      "preterite": {
+        "yo": "me ensañé",
+        "tú": "te ensañaste",
+        "él": "se ensañó",
+        "nosotros": "nos ensañamos",
+        "Uds.": "se ensañaron"
+      },
+      "imperfect": {
+        "yo": "me ensañaba",
+        "tú": "te ensañabas",
+        "él": "se ensañaba",
+        "nosotros": "nos ensañábamos",
+        "Uds.": "se ensañaban"
+      },
+      "future": {
+        "yo": "me ensañaré",
+        "tú": "te ensañarás",
+        "él": "se ensañará",
+        "nosotros": "nos ensañaremos",
+        "Uds.": "se ensañarán"
+      },
+      "conditional": {
+        "yo": "me ensañaría",
+        "tú": "te ensañarías",
+        "él": "se ensañaría",
+        "nosotros": "nos ensañaríamos",
+        "Uds.": "se ensañarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ensañe",
+        "tú": "te ensañes",
+        "él": "se ensañe",
+        "nosotros": "nos ensañemos",
+        "Uds.": "se ensañen"
+      },
+      "imperfect": {
+        "yo": "me ensañara",
+        "tú": "te ensañaras",
+        "él": "se ensañara",
+        "nosotros": "nos ensañáramos",
+        "Uds.": "se ensañaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ensañándome",
+    "tú": "ensañándote",
+    "él": "ensañándose",
+    "nosotros": "ensañándonos",
+    "Uds.": "ensañándose"
+  }
+}

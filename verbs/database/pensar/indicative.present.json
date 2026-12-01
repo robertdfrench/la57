@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Pienso que mañana va a llover.",
+    "blanked": "____ que mañana va a llover.",
+    "subject": "yo",
+    "english": "I think it's going to rain tomorrow."
+  },
+  {
+    "full": "¿Piensas ir al mercado después del trabajo?",
+    "blanked": "¿____ ir al mercado después del trabajo?",
+    "subject": "tú",
+    "english": "Are you planning to go to the market after work?"
+  },
+  {
+    "full": "Mi hermano piensa estudiar ingeniería.",
+    "blanked": "Mi hermano ____ estudiar ingeniería.",
+    "subject": "él",
+    "english": "My brother plans to study engineering."
+  },
+  {
+    "full": "Pensamos que esta opción es la mejor.",
+    "blanked": "____ que esta opción es la mejor.",
+    "subject": "nosotros",
+    "english": "We think this option is the best."
+  },
+  {
+    "full": "Ustedes piensan viajar en diciembre.",
+    "blanked": "Ustedes ____ viajar en diciembre.",
+    "subject": "Uds.",
+    "english": "You all are planning to travel in December."
+  }
+]

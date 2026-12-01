@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he presentado los documentos en la oficina",
+    "blanked": "Ya he ____ los documentos en la oficina",
+    "subject": "yo",
+    "english": "I've already submitted the documents at the office."
+  },
+  {
+    "full": "Espero que hayas presentado tu identificación en la entrada",
+    "blanked": "Espero que hayas ____ tu identificación en la entrada",
+    "subject": "tú",
+    "english": "I hope you've shown your ID at the entrance."
+  },
+  {
+    "full": "Hemos presentado a nuestros vecinos nuevos en la fiesta",
+    "blanked": "Hemos ____ a nuestros vecinos nuevos en la fiesta",
+    "subject": "nosotros",
+    "english": "We've introduced our new neighbors at the party."
+  },
+  {
+    "full": "Mi hermana había presentado su proyecto antes de la fecha límite",
+    "blanked": "Mi hermana había ____ su proyecto antes de la fecha límite",
+    "subject": "ella",
+    "english": "My sister had presented her project before the deadline."
+  },
+  {
+    "full": "¿Ya han presentado la queja en la delegación?",
+    "blanked": "¿Ya han ____ la queja en la delegación?",
+    "subject": "Uds.",
+    "english": "Have you all filed the complaint at the local government office yet?"
+  }
+]

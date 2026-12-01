@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te observes en el video antes de subirlo",
+    "blanked": "Espero que ____ en el video antes de subirlo",
+    "subject": "tú",
+    "english": "I hope you watch yourself in the video before posting it."
+  },
+  {
+    "full": "Es importante que nos observemos con atención durante la práctica",
+    "blanked": "Es importante que ____ con atención durante la práctica",
+    "subject": "nosotros",
+    "english": "It's important that we observe ourselves carefully during practice."
+  },
+  {
+    "full": "Mi mamá quiere que me observe en el espejo antes de salir",
+    "blanked": "Mi mamá quiere que ____ en el espejo antes de salir",
+    "subject": "yo",
+    "english": "My mom wants me to look at myself in the mirror before going out."
+  },
+  {
+    "full": "El entrenador pide que él se observe en la grabación",
+    "blanked": "El entrenador pide que él ____ en la grabación",
+    "subject": "él",
+    "english": "The coach asks him to watch himself in the recording."
+  },
+  {
+    "full": "La directora recomienda que ustedes se observen en el monitor",
+    "blanked": "La directora recomienda que ustedes ____ en el monitor",
+    "subject": "Uds.",
+    "english": "The director recommends that you all watch yourselves on the monitor."
+  }
+]

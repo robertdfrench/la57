@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Vendo fruta fresca en el mercado los sábados.",
+    "blanked": "____ fruta fresca en el mercado los sábados.",
+    "subject": "yo",
+    "english": "I sell fresh fruit at the market on Saturdays."
+  },
+  {
+    "full": "¿Vendes café de olla en tu puesto?",
+    "blanked": "¿____ café de olla en tu puesto?",
+    "subject": "tú",
+    "english": "Do you sell Mexican spiced coffee at your stand?"
+  },
+  {
+    "full": "Mi hermana vende ropa por internet.",
+    "blanked": "Mi hermana ____ ropa por internet.",
+    "subject": "ella",
+    "english": "My sister sells clothes online."
+  },
+  {
+    "full": "Vendemos artesanías en el centro de Oaxaca.",
+    "blanked": "____ artesanías en el centro de Oaxaca.",
+    "subject": "nosotros",
+    "english": "We sell handicrafts in downtown Oaxaca."
+  },
+  {
+    "full": "¿Ustedes venden boletos para el concierto?",
+    "blanked": "¿Ustedes ____ boletos para el concierto?",
+    "subject": "Uds.",
+    "english": "Do you all sell tickets to the concert?"
+  }
+]

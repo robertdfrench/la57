@@ -1,0 +1,74 @@
+{
+  "infinitive": "meterse",
+  "english": [
+    "to get into",
+    "to put oneself into",
+    "to get involved",
+    "to meddle"
+  ],
+  "conjugations": {
+    "gerund": "metiendo",
+    "participle": "metido",
+    "indicative": {
+      "present": {
+        "yo": "me meto",
+        "tú": "te metes",
+        "él": "se mete",
+        "nosotros": "nos metemos",
+        "Uds.": "se meten"
+      },
+      "preterite": {
+        "yo": "me metí",
+        "tú": "te metiste",
+        "él": "se metió",
+        "nosotros": "nos metimos",
+        "Uds.": "se metieron"
+      },
+      "imperfect": {
+        "yo": "me metía",
+        "tú": "te metías",
+        "él": "se metía",
+        "nosotros": "nos metíamos",
+        "Uds.": "se metían"
+      },
+      "future": {
+        "yo": "me meteré",
+        "tú": "te meterás",
+        "él": "se meterá",
+        "nosotros": "nos meteremos",
+        "Uds.": "se meterán"
+      },
+      "conditional": {
+        "yo": "me metería",
+        "tú": "te meterías",
+        "él": "se metería",
+        "nosotros": "nos meteríamos",
+        "Uds.": "se meterían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me meta",
+        "tú": "te metas",
+        "él": "se meta",
+        "nosotros": "nos metamos",
+        "Uds.": "se metan"
+      },
+      "imperfect": {
+        "yo": "me metiera",
+        "tú": "te metieras",
+        "él": "se metiera",
+        "nosotros": "nos metiéramos",
+        "Uds.": "se metieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "metiéndome",
+    "tú": "metiéndote",
+    "él": "metiéndose",
+    "nosotros": "metiéndonos",
+    "Uds.": "metiéndose"
+  }
+}

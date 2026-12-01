@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer pasé por la farmacia después del trabajo",
+    "blanked": "Ayer ____ por la farmacia después del trabajo",
+    "subject": "yo",
+    "english": "I stopped by the pharmacy after work yesterday."
+  },
+  {
+    "full": "Ellos pasaron toda la tarde en el parque",
+    "blanked": "Ellos ____ toda la tarde en el parque",
+    "subject": "ellos",
+    "english": "They spent the whole afternoon at the park."
+  },
+  {
+    "full": "¿Pasaste el examen de manejo?",
+    "blanked": "¿____ el examen de manejo?",
+    "subject": "tú",
+    "english": "Did you pass the driving test?"
+  },
+  {
+    "full": "Mi prima pasó por mi casa antes de la cena",
+    "blanked": "Mi prima ____ por mi casa antes de la cena",
+    "subject": "ella",
+    "english": "My cousin stopped by my house before dinner."
+  },
+  {
+    "full": "El domingo pasamos por Puebla rumbo a Veracruz",
+    "blanked": "El domingo ____ por Puebla rumbo a Veracruz",
+    "subject": "nosotros",
+    "english": "On Sunday we went through Puebla on our way to Veracruz."
+  }
+]

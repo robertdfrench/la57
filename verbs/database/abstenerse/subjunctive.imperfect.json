@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi doctora quería que me abstuviera de tomar alcohol por un tiempo",
+    "blanked": "Mi doctora quería que ____ de tomar alcohol por un tiempo",
+    "subject": "yo",
+    "english": "My doctor wanted me to refrain from drinking alcohol for a while."
+  },
+  {
+    "full": "Si te abstuvieras de gastar tanto, podrías ahorrar para el viaje",
+    "blanked": "Si ____ de gastar tanto, podrías ahorrar para el viaje",
+    "subject": "tú",
+    "english": "If you refrained from spending so much, you could save for the trip."
+  },
+  {
+    "full": "La maestra pidió que su alumno se abstuviera de interrumpir",
+    "blanked": "La maestra pidió que su alumno ____ de interrumpir",
+    "subject": "él",
+    "english": "The teacher asked her student to refrain from interrupting."
+  },
+  {
+    "full": "Preferíamos que nos abstuviéramos de discutir frente a los niños",
+    "blanked": "Preferíamos que ____ de discutir frente a los niños",
+    "subject": "nosotros",
+    "english": "We preferred that we refrain from arguing in front of the kids."
+  },
+  {
+    "full": "El juez pidió que los testigos se abstuvieran de hablar entre ellos",
+    "blanked": "El juez pidió que los testigos ____ de hablar entre ellos",
+    "subject": "ellos",
+    "english": "The judge asked the witnesses to refrain from talking among themselves."
+  }
+]

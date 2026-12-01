@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, debía ayudar a mi mamá en la cocina",
+    "blanked": "De niña, ____ ayudar a mi mamá en la cocina",
+    "subject": "yo",
+    "english": "As a girl, I used to have to help my mom in the kitchen."
+  },
+  {
+    "full": "¿Debías tomar el camión para llegar a la escuela?",
+    "blanked": "¿____ tomar el camión para llegar a la escuela?",
+    "subject": "tú",
+    "english": "Did you used to have to take the bus to get to school?"
+  },
+  {
+    "full": "Mi abuela debía descansar después de comer",
+    "blanked": "Mi abuela ____ descansar después de comer",
+    "subject": "ella",
+    "english": "My grandmother was supposed to rest after eating."
+  },
+  {
+    "full": "Debíamos comprar tortillas antes de que cerrara la tienda",
+    "blanked": "____ comprar tortillas antes de que cerrara la tienda",
+    "subject": "nosotros",
+    "english": "We had to buy tortillas before the store closed."
+  },
+  {
+    "full": "Los alumnos debían llegar temprano a los honores",
+    "blanked": "Los alumnos ____ llegar temprano a los honores",
+    "subject": "ellos",
+    "english": "The students were supposed to arrive early for the flag ceremony."
+  }
+]

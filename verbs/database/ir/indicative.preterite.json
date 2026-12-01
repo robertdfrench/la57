@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer fui al centro a recoger mis lentes.",
+    "english": "Yesterday I went downtown to pick up my glasses.",
+    "blanked": "Ayer ____ al centro a recoger mis lentes.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Con quién fuiste al concierto?",
+    "english": "Who did you go to the concert with?",
+    "blanked": "¿Con quién ____ al concierto?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá fue por hielo antes de que llegaran los invitados.",
+    "english": "My dad went for ice before the guests arrived.",
+    "blanked": "Mi papá ____ por hielo antes de que llegaran los invitados.",
+    "subject": "él"
+  },
+  {
+    "full": "El sábado fuimos a comer barbacoa al mercado.",
+    "english": "On Saturday we went to the market to eat barbacoa.",
+    "blanked": "El sábado ____ a comer barbacoa al mercado.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas fueron a Puebla el fin de semana pasado.",
+    "english": "My cousins went to Puebla last weekend.",
+    "blanked": "Mis primas ____ a Puebla el fin de semana pasado.",
+    "subject": "ellas"
+  }
+]

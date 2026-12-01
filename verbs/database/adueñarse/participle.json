@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he adueñado de una parte del terreno",
+    "blanked": "Me he ____ de una parte del terreno",
+    "subject": "yo",
+    "english": "I've taken possession of part of the land."
+  },
+  {
+    "full": "¿Te has adueñado de la cuenta de la oficina?",
+    "blanked": "¿Te has ____ de la cuenta de la oficina?",
+    "subject": "tú",
+    "english": "Have you taken over the office account?"
+  },
+  {
+    "full": "La empresa se ha adueñado de varias marcas mexicanas",
+    "blanked": "La empresa se ha ____ de varias marcas mexicanas",
+    "subject": "ella",
+    "english": "The company has taken over several Mexican brands."
+  },
+  {
+    "full": "Nos hemos adueñado de la cancha para jugar un rato",
+    "blanked": "Nos hemos ____ de la cancha para jugar un rato",
+    "subject": "nosotros",
+    "english": "We've taken over the court to play for a while."
+  },
+  {
+    "full": "Los vecinos se habían adueñado del parqueadero antes de que llegáramos",
+    "blanked": "Los vecinos se habían ____ del parqueadero antes de que llegáramos",
+    "subject": "ellos",
+    "english": "The neighbors had taken over the parking lot before we arrived."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo soy de Puebla, pero vivo en Querétaro.",
+    "english": "I'm from Puebla, but I live in Querétaro.",
+    "blanked": "Yo ____ de Puebla, pero vivo en Querétaro.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Tú eres el hermano de Toño?",
+    "english": "Are you Toño's brother?",
+    "blanked": "¿Tú ____ el hermano de Toño?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá es maestra de primaria.",
+    "english": "My mom's an elementary school teacher.",
+    "blanked": "Mi mamá ____ maestra de primaria.",
+    "subject": "ella"
+  },
+  {
+    "full": "Somos vecinos desde hace seis años.",
+    "english": "We've been neighbors for six years.",
+    "blanked": "____ vecinos desde hace seis años.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes son del grupo de los sábados?",
+    "english": "Are you all in the Saturday group?",
+    "blanked": "¿Ustedes ____ del grupo de los sábados?",
+    "subject": "Uds."
+  }
+]

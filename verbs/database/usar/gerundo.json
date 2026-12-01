@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy usando la computadora para hacer la tarea",
+    "blanked": "Estoy ____ la computadora para hacer la tarea",
+    "subject": "yo",
+    "english": "I'm using the computer to do my homework."
+  },
+  {
+    "full": "¿Estás usando la chamarra que te regalé?",
+    "blanked": "¿Estás ____ la chamarra que te regalé?",
+    "subject": "tú",
+    "english": "Are you wearing the jacket I gave you?"
+  },
+  {
+    "full": "Estamos usando el metro para llegar al centro",
+    "blanked": "Estamos ____ el metro para llegar al centro",
+    "subject": "nosotros",
+    "english": "We're taking the subway to get downtown."
+  },
+  {
+    "full": "Mi hermana está usando una aplicación para aprender inglés",
+    "blanked": "Mi hermana está ____ una aplicación para aprender inglés",
+    "subject": "ella",
+    "english": "My sister is using an app to learn English."
+  },
+  {
+    "full": "Los trabajadores siguen usando herramientas antiguas",
+    "blanked": "Los trabajadores siguen ____ herramientas antiguas",
+    "subject": "ellos",
+    "english": "The workers are still using old tools."
+  }
+]

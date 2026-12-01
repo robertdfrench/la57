@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me pavoneo con mis tenis nuevos en la escuela",
+    "blanked": "____ con mis tenis nuevos en la escuela",
+    "subject": "yo",
+    "english": "I show off my new sneakers at school."
+  },
+  {
+    "full": "¿Te pavoneas cuando llega tu jefe?",
+    "blanked": "¿____ cuando llega tu jefe?",
+    "subject": "tú",
+    "english": "Do you show off when your boss arrives?"
+  },
+  {
+    "full": "Mi primo se pavonea cada vez que cuenta sus viajes",
+    "blanked": "Mi primo ____ cada vez que cuenta sus viajes",
+    "subject": "él",
+    "english": "My cousin shows off every time he talks about his trips."
+  },
+  {
+    "full": "Nos pavoneamos cuando nos queda bien el uniforme",
+    "blanked": "____ cuando nos queda bien el uniforme",
+    "subject": "nosotros",
+    "english": "We show off when our uniform looks good on us."
+  },
+  {
+    "full": "¿Ustedes se pavonean con sus celulares nuevos?",
+    "blanked": "¿Ustedes ____ con sus celulares nuevos?",
+    "subject": "Uds.",
+    "english": "Do you all show off your new phones?"
+  }
+]

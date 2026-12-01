@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que compres todo lo de la lista",
+    "blanked": "Espero que ____ todo lo de la lista",
+    "subject": "tú",
+    "english": "I hope you buy everything on the list."
+  },
+  {
+    "full": "Es importante que compremos los boletos con tiempo",
+    "blanked": "Es importante que ____ los boletos con tiempo",
+    "subject": "nosotros",
+    "english": "It's important that we buy the tickets ahead of time."
+  },
+  {
+    "full": "Mi mamá quiere que compre fruta para la casa",
+    "blanked": "Mi mamá quiere que ____ fruta para la casa",
+    "subject": "yo",
+    "english": "My mom wants me to buy fruit for the house."
+  },
+  {
+    "full": "Ojalá que él compre una camisa que le quede bien",
+    "blanked": "Ojalá que él ____ una camisa que le quede bien",
+    "subject": "él",
+    "english": "I hope he buys a shirt that fits him well."
+  },
+  {
+    "full": "Les recomiendo que compren sus pases en línea",
+    "blanked": "Les recomiendo que ____ sus pases en línea",
+    "subject": "Uds.",
+    "english": "I recommend that you all buy your passes online."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana explicaré el plan en la oficina",
+    "blanked": "Mañana ____ el plan en la oficina",
+    "subject": "yo",
+    "english": "I'll explain the plan at the office tomorrow."
+  },
+  {
+    "full": "¿Explicarás cómo se llena el formulario?",
+    "blanked": "¿____ cómo se llena el formulario?",
+    "subject": "tú",
+    "english": "Will you explain how to fill out the form?"
+  },
+  {
+    "full": "La maestra explicará el tema con más detalle",
+    "blanked": "La maestra ____ el tema con más detalle",
+    "subject": "ella",
+    "english": "The teacher will explain the topic in more detail."
+  },
+  {
+    "full": "Nosotros explicaremos las opciones antes de decidir",
+    "blanked": "Nosotros ____ las opciones antes de decidir",
+    "subject": "nosotros",
+    "english": "We'll explain the options before deciding."
+  },
+  {
+    "full": "Los abogados explicarán los pasos del trámite",
+    "blanked": "Los abogados ____ los pasos del trámite",
+    "subject": "ellos",
+    "english": "The lawyers will explain the steps of the process."
+  }
+]

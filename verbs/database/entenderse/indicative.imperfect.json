@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me entendía muy bien con mis primas",
+    "blanked": "De niña, ____ muy bien con mis primas",
+    "subject": "yo",
+    "english": "When I was a girl, I got along very well with my cousins."
+  },
+  {
+    "full": "Antes te entendías mejor con tus compañeros",
+    "blanked": "Antes ____ mejor con tus compañeros",
+    "subject": "tú",
+    "english": "You used to get along better with your coworkers."
+  },
+  {
+    "full": "Mi abuelo se entendía con todos en el pueblo",
+    "blanked": "Mi abuelo ____ con todos en el pueblo",
+    "subject": "él",
+    "english": "My grandfather got along with everyone in town."
+  },
+  {
+    "full": "Nos entendíamos sin tener que explicarlo todo",
+    "blanked": "____ sin tener que explicarlo todo",
+    "subject": "nosotros",
+    "english": "We understood each other without having to explain everything."
+  },
+  {
+    "full": "Ustedes se entendían muy bien cuando trabajaban juntos",
+    "blanked": "Ustedes ____ muy bien cuando trabajaban juntos",
+    "subject": "Uds.",
+    "english": "You all got along very well when you worked together."
+  }
+]

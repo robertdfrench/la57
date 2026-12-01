@@ -1,0 +1,65 @@
+{
+  "infinitive": "sacar",
+  "english": [
+    "to take out",
+    "to remove",
+    "to get (a document or result)"
+  ],
+  "conjugations": {
+    "gerund": "sacando",
+    "participle": "sacado",
+    "indicative": {
+      "present": {
+        "yo": "saco",
+        "tú": "sacas",
+        "él": "saca",
+        "nosotros": "sacamos",
+        "Uds.": "sacan"
+      },
+      "preterite": {
+        "yo": "saqué",
+        "tú": "sacaste",
+        "él": "sacó",
+        "nosotros": "sacamos",
+        "Uds.": "sacaron"
+      },
+      "imperfect": {
+        "yo": "sacaba",
+        "tú": "sacabas",
+        "él": "sacaba",
+        "nosotros": "sacábamos",
+        "Uds.": "sacaban"
+      },
+      "future": {
+        "yo": "sacaré",
+        "tú": "sacarás",
+        "él": "sacará",
+        "nosotros": "sacaremos",
+        "Uds.": "sacarán"
+      },
+      "conditional": {
+        "yo": "sacaría",
+        "tú": "sacarías",
+        "él": "sacaría",
+        "nosotros": "sacaríamos",
+        "Uds.": "sacarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "saque",
+        "tú": "saques",
+        "él": "saque",
+        "nosotros": "saquemos",
+        "Uds.": "saquen"
+      },
+      "imperfect": {
+        "yo": "sacara",
+        "tú": "sacaras",
+        "él": "sacara",
+        "nosotros": "sacáramos",
+        "Uds.": "sacaran"
+      }
+    }
+  }
+}

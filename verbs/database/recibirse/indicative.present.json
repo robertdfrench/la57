@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me recibo de ingeniero este año si termino la tesis",
+    "blanked": "____ de ingeniero este año si termino la tesis",
+    "subject": "yo",
+    "english": "I'm graduating with an engineering degree this year if I finish my thesis."
+  },
+  {
+    "full": "¿Te recibes de maestra en diciembre?",
+    "blanked": "¿____ de maestra en diciembre?",
+    "subject": "tú",
+    "english": "Are you graduating with a teaching degree in December?"
+  },
+  {
+    "full": "Mi hermana se recibe de abogada en la universidad pública",
+    "blanked": "Mi hermana ____ de abogada en la universidad pública",
+    "subject": "ella",
+    "english": "My sister is graduating with a law degree from the public university."
+  },
+  {
+    "full": "Nos recibimos de diseñadores en la misma generación",
+    "blanked": "____ de diseñadores en la misma generación",
+    "subject": "nosotros",
+    "english": "We graduate with design degrees in the same class."
+  },
+  {
+    "full": "¿Ustedes se reciben de médicos este verano?",
+    "blanked": "¿Ustedes ____ de médicos este verano?",
+    "subject": "Uds.",
+    "english": "Are you all graduating with medical degrees this summer?"
+  }
+]

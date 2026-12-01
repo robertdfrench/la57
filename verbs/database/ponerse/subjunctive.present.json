@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te pongas bloqueador antes de salir",
+    "blanked": "Espero que ____ bloqueador antes de salir",
+    "subject": "tú",
+    "english": "I hope you put on sunscreen before going out."
+  },
+  {
+    "full": "Es importante que nos pongamos de acuerdo hoy",
+    "blanked": "Es importante que ____ de acuerdo hoy",
+    "subject": "nosotros",
+    "english": "It's important that we reach an agreement today."
+  },
+  {
+    "full": "Mi mamá quiere que me ponga el suéter",
+    "blanked": "Mi mamá quiere que ____ el suéter",
+    "subject": "yo",
+    "english": "My mom wants me to put on the sweater."
+  },
+  {
+    "full": "El doctor recomienda que él se ponga de pie despacio",
+    "blanked": "El doctor recomienda que él ____ de pie despacio",
+    "subject": "él",
+    "english": "The doctor recommends that he stand up slowly."
+  },
+  {
+    "full": "Les sugiero que se pongan cómodos mientras esperan",
+    "blanked": "Les sugiero que ____ cómodos mientras esperan",
+    "subject": "Uds.",
+    "english": "I suggest you all get comfortable while you wait."
+  }
+]

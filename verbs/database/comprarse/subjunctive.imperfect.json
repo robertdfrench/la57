@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me comprara una chamarra más abrigadora",
+    "blanked": "Mi papá quería que ____ una chamarra más abrigadora",
+    "subject": "yo",
+    "english": "My dad wanted me to buy myself a warmer jacket."
+  },
+  {
+    "full": "Si te compraras un celular nuevo, podrías tomar mejores fotos",
+    "blanked": "Si ____ un celular nuevo, podrías tomar mejores fotos",
+    "subject": "tú",
+    "english": "If you bought yourself a new phone, you could take better pictures."
+  },
+  {
+    "full": "La maestra esperaba que su alumno se comprara los materiales",
+    "blanked": "La maestra esperaba que su alumno ____ los materiales",
+    "subject": "él",
+    "english": "The teacher hoped her student would buy himself the supplies."
+  },
+  {
+    "full": "Nos pidieron que nos compráramos comida antes de subir al autobús",
+    "blanked": "Nos pidieron que ____ comida antes de subir al autobús",
+    "subject": "nosotros",
+    "english": "They asked us to buy ourselves food before getting on the bus."
+  },
+  {
+    "full": "Mi tía quería que sus hijas se compraran ropa para la fiesta",
+    "blanked": "Mi tía quería que sus hijas ____ ropa para la fiesta",
+    "subject": "ellas",
+    "english": "My aunt wanted her daughters to buy themselves clothes for the party."
+  }
+]

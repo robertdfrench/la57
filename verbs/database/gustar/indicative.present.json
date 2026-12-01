@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me gusta mucho el café de olla",
+    "blanked": "Me ____ mucho el café de olla",
+    "subject": "él",
+    "english": "I really like café de olla."
+  },
+  {
+    "full": "¿Te gustan los tacos al pastor?",
+    "blanked": "¿Te ____ los tacos al pastor?",
+    "subject": "ellos",
+    "english": "Do you like al pastor tacos?"
+  },
+  {
+    "full": "A mi hermana le gusta bailar cumbia",
+    "blanked": "A mi hermana le ____ bailar cumbia",
+    "subject": "ella",
+    "english": "My sister likes dancing to cumbia."
+  },
+  {
+    "full": "Nos gusta salir a caminar por el centro",
+    "blanked": "Nos ____ salir a caminar por el centro",
+    "subject": "nosotros",
+    "english": "We like going for walks downtown."
+  },
+  {
+    "full": "¿A ustedes les gustan las películas de Guillermo del Toro?",
+    "blanked": "¿A ustedes les ____ las películas de Guillermo del Toro?",
+    "subject": "ellos",
+    "english": "Do you all like Guillermo del Toro's movies?"
+  }
+]

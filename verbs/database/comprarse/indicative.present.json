@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me compro café en la cafetería de la esquina",
+    "blanked": "Yo ____ café en la cafetería de la esquina",
+    "subject": "yo",
+    "english": "I buy myself coffee at the café on the corner."
+  },
+  {
+    "full": "¿Te compras ropa en el tianguis?",
+    "blanked": "¿____ ropa en el tianguis?",
+    "subject": "tú",
+    "english": "Do you buy yourself clothes at the street market?"
+  },
+  {
+    "full": "Mi papá se compra un periódico los domingos",
+    "blanked": "Mi papá ____ un periódico los domingos",
+    "subject": "él",
+    "english": "My dad buys himself a newspaper on Sundays."
+  },
+  {
+    "full": "Nos compramos fruta fresca en el mercado",
+    "blanked": "____ fruta fresca en el mercado",
+    "subject": "nosotros",
+    "english": "We buy ourselves fresh fruit at the market."
+  },
+  {
+    "full": "¿Ustedes se compran boletos por internet?",
+    "blanked": "¿Ustedes ____ boletos por internet?",
+    "subject": "Uds.",
+    "english": "Do you all buy yourselves tickets online?"
+  }
+]

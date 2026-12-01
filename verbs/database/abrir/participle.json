@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he abierto el correo que me mandaste",
+    "blanked": "Ya he ____ el correo que me mandaste",
+    "subject": "yo",
+    "english": "I've already opened the mail you sent me."
+  },
+  {
+    "full": "¿Has abierto la llave del agua?",
+    "blanked": "¿Has ____ la llave del agua?",
+    "subject": "tú",
+    "english": "Have you turned on the water tap?"
+  },
+  {
+    "full": "La oficina ha abierto una vacante para el puesto",
+    "blanked": "La oficina ha ____ una vacante para el puesto",
+    "subject": "ella",
+    "english": "The office has opened a position for the job."
+  },
+  {
+    "full": "Hemos abierto las ventanas para que entre aire fresco",
+    "blanked": "Hemos ____ las ventanas para que entre aire fresco",
+    "subject": "nosotros",
+    "english": "We've opened the windows to let in some fresh air."
+  },
+  {
+    "full": "Los vecinos habían abierto la puerta antes de que llegáramos",
+    "blanked": "Los vecinos habían ____ la puerta antes de que llegáramos",
+    "subject": "ellos",
+    "english": "The neighbors had opened the door before we arrived."
+  }
+]

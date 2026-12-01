@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que abriera la ventana",
+    "blanked": "Mi papá quería que ____ la ventana",
+    "subject": "yo",
+    "english": "My dad wanted me to open the window."
+  },
+  {
+    "full": "Si abrieras la puerta, entraría más aire",
+    "blanked": "Si ____ la puerta, entraría más aire",
+    "subject": "tú",
+    "english": "If you opened the door, more air would come in."
+  },
+  {
+    "full": "La maestra pidió que su alumno abriera el libro",
+    "blanked": "La maestra pidió que su alumno ____ el libro",
+    "subject": "él",
+    "english": "The teacher asked her student to open the book."
+  },
+  {
+    "full": "Queríamos que abrieran la tienda un poco más tarde",
+    "blanked": "Queríamos que ____ la tienda un poco más tarde",
+    "subject": "Uds.",
+    "english": "We wanted you all to open the store a little later."
+  },
+  {
+    "full": "Mi abuela prefería que abriéramos los regalos en familia",
+    "blanked": "Mi abuela prefería que ____ los regalos en familia",
+    "subject": "nosotros",
+    "english": "My grandmother preferred that we open the presents as a family."
+  }
+]

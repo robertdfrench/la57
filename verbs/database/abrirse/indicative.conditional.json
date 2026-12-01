@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me abriría más si hubiera confianza",
+    "blanked": "____ más si hubiera confianza",
+    "subject": "yo",
+    "english": "I'd open up more if there were trust."
+  },
+  {
+    "full": "¿Te abrirías a una oportunidad así?",
+    "blanked": "¿____ a una oportunidad así?",
+    "subject": "tú",
+    "english": "Would you open yourself up to an opportunity like that?"
+  },
+  {
+    "full": "La flor se abriría con un poco más de sol",
+    "blanked": "La flor ____ con un poco más de sol",
+    "subject": "ella",
+    "english": "The flower would open with a little more sun."
+  },
+  {
+    "full": "Nos abriríamos paso si no hubiera tanta gente",
+    "blanked": "____ paso si no hubiera tanta gente",
+    "subject": "nosotros",
+    "english": "We'd make our way through if there weren't so many people."
+  },
+  {
+    "full": "Las puertas se abrirían con una llave especial",
+    "blanked": "Las puertas ____ con una llave especial",
+    "subject": "ellas",
+    "english": "The doors would open with a special key."
+  }
+]

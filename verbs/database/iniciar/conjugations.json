@@ -1,0 +1,63 @@
+{
+  "infinitive": "iniciar",
+  "english": [
+    "to begin; to start; to initiate"
+  ],
+  "conjugations": {
+    "gerund": "iniciando",
+    "participle": "iniciado",
+    "indicative": {
+      "present": {
+        "yo": "inicio",
+        "tú": "inicias",
+        "él": "inicia",
+        "nosotros": "iniciamos",
+        "Uds.": "inician"
+      },
+      "preterite": {
+        "yo": "inicié",
+        "tú": "iniciaste",
+        "él": "inició",
+        "nosotros": "iniciamos",
+        "Uds.": "iniciaron"
+      },
+      "imperfect": {
+        "yo": "iniciaba",
+        "tú": "iniciabas",
+        "él": "iniciaba",
+        "nosotros": "iniciábamos",
+        "Uds.": "iniciaban"
+      },
+      "future": {
+        "yo": "iniciaré",
+        "tú": "iniciarás",
+        "él": "iniciará",
+        "nosotros": "iniciaremos",
+        "Uds.": "iniciarán"
+      },
+      "conditional": {
+        "yo": "iniciaría",
+        "tú": "iniciarías",
+        "él": "iniciaría",
+        "nosotros": "iniciaríamos",
+        "Uds.": "iniciarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "inicie",
+        "tú": "inicies",
+        "él": "inicie",
+        "nosotros": "iniciemos",
+        "Uds.": "inicien"
+      },
+      "imperfect": {
+        "yo": "iniciara",
+        "tú": "iniciaras",
+        "él": "iniciara",
+        "nosotros": "iniciáramos",
+        "Uds.": "iniciaran"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "infinitive": "amotinarse",
+  "english": [
+    "to mutiny",
+    "to riot",
+    "to revolt"
+  ],
+  "conjugations": {
+    "gerund": "amotinando",
+    "participle": "amotinado",
+    "indicative": {
+      "present": {
+        "yo": "me amotino",
+        "tú": "te amotinas",
+        "él": "se amotina",
+        "nosotros": "nos amotinamos",
+        "Uds.": "se amotinan"
+      },
+      "preterite": {
+        "yo": "me amotiné",
+        "tú": "te amotinaste",
+        "él": "se amotinó",
+        "nosotros": "nos amotinamos",
+        "Uds.": "se amotinaron"
+      },
+      "imperfect": {
+        "yo": "me amotinaba",
+        "tú": "te amotinabas",
+        "él": "se amotinaba",
+        "nosotros": "nos amotinábamos",
+        "Uds.": "se amotinaban"
+      },
+      "future": {
+        "yo": "me amotinaré",
+        "tú": "te amotinarás",
+        "él": "se amotinará",
+        "nosotros": "nos amotinaremos",
+        "Uds.": "se amotinarán"
+      },
+      "conditional": {
+        "yo": "me amotinaría",
+        "tú": "te amotinarías",
+        "él": "se amotinaría",
+        "nosotros": "nos amotinaríamos",
+        "Uds.": "se amotinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me amotine",
+        "tú": "te amotines",
+        "él": "se amotine",
+        "nosotros": "nos amotinemos",
+        "Uds.": "se amotinen"
+      },
+      "imperfect": {
+        "yo": "me amotinara",
+        "tú": "te amotinaras",
+        "él": "se amotinara",
+        "nosotros": "nos amotináramos",
+        "Uds.": "se amotinaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "amotinandome",
+    "tú": "amotinándote",
+    "él": "amotinándose",
+    "nosotros": "amotinándonos",
+    "Uds.": "amotinándose"
+  }
+}

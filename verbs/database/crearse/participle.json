@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he creado una cuenta para el trámite",
+    "blanked": "Me he ____ una cuenta para el trámite",
+    "subject": "yo",
+    "english": "I've created an account for the application."
+  },
+  {
+    "full": "¿Te has creado un perfil en la página de la escuela?",
+    "blanked": "¿Te has ____ un perfil en la página de la escuela?",
+    "subject": "tú",
+    "english": "Have you created a profile on the school's website?"
+  },
+  {
+    "full": "Mi primo se ha creado una rutina para estudiar mejor",
+    "blanked": "Mi primo se ha ____ una rutina para estudiar mejor",
+    "subject": "él",
+    "english": "My cousin has created a routine to study better."
+  },
+  {
+    "full": "Nos hemos creado un espacio cómodo en la azotea",
+    "blanked": "Nos hemos ____ un espacio cómodo en la azotea",
+    "subject": "nosotros",
+    "english": "We've created a comfortable space for ourselves on the roof."
+  },
+  {
+    "full": "Ustedes se habían creado muchas expectativas para el viaje",
+    "blanked": "Ustedes se habían ____ muchas expectativas para el viaje",
+    "subject": "Uds.",
+    "english": "You all had built up a lot of expectations for the trip."
+  }
+]

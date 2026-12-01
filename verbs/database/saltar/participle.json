@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Nunca he saltado desde un trampolín tan alto.",
+    "english": "I've never jumped from a diving board that high.",
+    "blanked": "Nunca he ____ desde un trampolín tan alto.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Alguna vez has saltado en paracaídas?",
+    "english": "Have you ever parachuted?",
+    "blanked": "¿Alguna vez has ____ en paracaídas?",
+    "subject": "tú"
+  },
+  {
+    "full": "El perro ya había saltado la reja cuando salí al patio.",
+    "english": "The dog had already jumped over the gate by the time I went out into the yard.",
+    "blanked": "El perro ya había ____ la reja cuando salí al patio.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya hemos saltado la cuerda diez minutos seguidos.",
+    "english": "We've already jumped rope for ten minutes straight.",
+    "blanked": "Ya hemos ____ la cuerda diez minutos seguidos.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Las gimnastas ya habían saltado todos los obstáculos antes del descanso.",
+    "english": "The gymnasts had already jumped all the obstacles before the break.",
+    "blanked": "Las gimnastas ya habían ____ todos los obstáculos antes del descanso.",
+    "subject": "ellas"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Escribiría más seguido si tuviera tiempo.",
+    "blanked": "____ más seguido si tuviera tiempo.",
+    "subject": "yo",
+    "english": "I'd write more often if I had time."
+  },
+  {
+    "full": "¿Escribirías una recomendación para mi solicitud?",
+    "blanked": "¿____ una recomendación para mi solicitud?",
+    "subject": "tú",
+    "english": "Would you write a recommendation for my application?"
+  },
+  {
+    "full": "Mi tía escribiría un libro sobre su vida.",
+    "blanked": "Mi tía ____ un libro sobre su vida.",
+    "subject": "ella",
+    "english": "My aunt would write a book about her life."
+  },
+  {
+    "full": "Escribiríamos nuestros nombres en la pared si nos dejaran.",
+    "blanked": "____ nuestros nombres en la pared si nos dejaran.",
+    "subject": "nosotros",
+    "english": "We'd write our names on the wall if they let us."
+  },
+  {
+    "full": "Ustedes escribirían una carta si supieran la dirección.",
+    "blanked": "Ustedes ____ una carta si supieran la dirección.",
+    "subject": "Uds.",
+    "english": "You all would write a letter if you knew the address."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que estudiara más para el examen",
+    "blanked": "Mi papá quería que ____ más para el examen",
+    "subject": "yo",
+    "english": "My dad wanted me to study more for the exam."
+  },
+  {
+    "full": "Si estudiaras con tiempo, no te desvelarías",
+    "blanked": "Si ____ con tiempo, no te desvelarías",
+    "subject": "tú",
+    "english": "If you studied ahead of time, you wouldn't have to stay up late."
+  },
+  {
+    "full": "La maestra pidió que estudiara en la biblioteca",
+    "blanked": "La maestra pidió que ____ en la biblioteca",
+    "subject": "él",
+    "english": "The teacher asked him to study at the library."
+  },
+  {
+    "full": "Nos aconsejaron que estudiáramos para la entrevista",
+    "blanked": "Nos aconsejaron que ____ para la entrevista",
+    "subject": "nosotros",
+    "english": "They advised us to study for the interview."
+  },
+  {
+    "full": "El director quería que estudiaran antes de presentar el examen",
+    "blanked": "El director quería que ____ antes de presentar el examen",
+    "subject": "Uds.",
+    "english": "The principal wanted you all to study before taking the test."
+  }
+]

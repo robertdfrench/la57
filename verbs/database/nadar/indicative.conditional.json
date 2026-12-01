@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo nadaría más seguido si la alberca me quedara cerca.",
+    "english": "I'd swim more often if the pool were closer.",
+    "blanked": "Yo ____ más seguido si la alberca me quedara cerca.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Tú nadarías en el mar con el agua tan fría?",
+    "english": "Would you swim in the ocean with the water that cold?",
+    "blanked": "¿Tú ____ en el mar con el agua tan fría?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi papá nadaría con nosotros si saliera temprano del trabajo.",
+    "english": "My dad would swim with us if he left work early.",
+    "blanked": "Mi papá ____ con nosotros si saliera temprano del trabajo.",
+    "subject": "él"
+  },
+  {
+    "full": "Con un carril libre, nadaríamos más a gusto.",
+    "english": "We'd be more comfortable swimming if there were an open lane.",
+    "blanked": "Con un carril libre, ____ más a gusto.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis hermanas nadarían todo el día si las dejaran.",
+    "english": "My sisters would swim all day if they were allowed to.",
+    "blanked": "Mis hermanas ____ todo el día si las dejaran.",
+    "subject": "ellas"
+  }
+]

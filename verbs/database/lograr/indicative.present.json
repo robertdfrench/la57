@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Logro levantarme temprano entre semana",
+    "blanked": "____ levantarme temprano entre semana",
+    "subject": "yo",
+    "english": "I manage to get up early on weekdays."
+  },
+  {
+    "full": "¿Logras acabar la tarea antes de cenar?",
+    "blanked": "¿____ acabar la tarea antes de cenar?",
+    "subject": "tú",
+    "english": "Do you manage to finish your homework before dinner?"
+  },
+  {
+    "full": "Mi papá logra reparar casi cualquier cosa",
+    "blanked": "Mi papá ____ reparar casi cualquier cosa",
+    "subject": "él",
+    "english": "My dad can fix almost anything."
+  },
+  {
+    "full": "Logramos llegar a tiempo aunque había tráfico",
+    "blanked": "____ llegar a tiempo aunque había tráfico",
+    "subject": "nosotros",
+    "english": "We manage to arrive on time even though there was traffic."
+  },
+  {
+    "full": "¿Ustedes logran ponerse de acuerdo en las reuniones?",
+    "blanked": "¿Ustedes ____ ponerse de acuerdo en las reuniones?",
+    "subject": "Uds.",
+    "english": "Do you all manage to reach an agreement in meetings?"
+  }
+]

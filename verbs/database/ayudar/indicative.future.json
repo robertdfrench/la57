@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana ayudaré a mi papá con la mudanza",
+    "blanked": "Mañana ____ a mi papá con la mudanza",
+    "subject": "yo",
+    "english": "I'll help my dad with the move tomorrow."
+  },
+  {
+    "full": "¿Ayudarás a poner las mesas para la fiesta?",
+    "blanked": "¿____ a poner las mesas para la fiesta?",
+    "subject": "tú",
+    "english": "Will you help set up the tables for the party?"
+  },
+  {
+    "full": "Mi hermano ayudará a cuidar a los niños por la tarde",
+    "blanked": "Mi hermano ____ a cuidar a los niños por la tarde",
+    "subject": "él",
+    "english": "My brother will help look after the kids in the afternoon."
+  },
+  {
+    "full": "Ayudaremos a organizar la colecta de juguetes",
+    "blanked": "____ a organizar la colecta de juguetes",
+    "subject": "nosotros",
+    "english": "We'll help organize the toy drive."
+  },
+  {
+    "full": "Ustedes ayudarán a los recién llegados a conocer la ciudad",
+    "blanked": "Ustedes ____ a los recién llegados a conocer la ciudad",
+    "subject": "Uds.",
+    "english": "You'll help the newcomers get to know the city."
+  }
+]

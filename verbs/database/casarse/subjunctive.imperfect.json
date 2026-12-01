@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me casara en la iglesia del pueblo",
+    "blanked": "Mi abuela quería que ____ en la iglesia del pueblo",
+    "subject": "yo",
+    "english": "My grandmother wanted me to get married in the town church."
+  },
+  {
+    "full": "Si te casaras con ella, vivirían cerca de su familia",
+    "blanked": "Si ____ con ella, vivirían cerca de su familia",
+    "subject": "tú",
+    "english": "If you married her, you'd live near her family."
+  },
+  {
+    "full": "Mi papá prefería que mi hermana se casara después de terminar la carrera",
+    "blanked": "Mi papá prefería que mi hermana ____ después de terminar la carrera",
+    "subject": "ella",
+    "english": "My dad preferred that my sister get married after finishing her degree."
+  },
+  {
+    "full": "Nos aconsejaron que nos casáramos por el civil primero",
+    "blanked": "Nos aconsejaron que ____ por el civil primero",
+    "subject": "nosotros",
+    "english": "They advised us to have a civil wedding first."
+  },
+  {
+    "full": "La familia quería que ustedes se casaran en Morelia",
+    "blanked": "La familia quería que ustedes ____ en Morelia",
+    "subject": "Uds.",
+    "english": "The family wanted you all to get married in Morelia."
+  }
+]

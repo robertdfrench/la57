@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me alcanzara con ella en el centro",
+    "blanked": "Mi mamá quería que ____ con ella en el centro",
+    "subject": "yo",
+    "english": "My mom wanted me to catch up with her downtown."
+  },
+  {
+    "full": "Te pedí que te alcanzaras con nosotros en la plaza",
+    "blanked": "Te pedí que ____ con nosotros en la plaza",
+    "subject": "tú",
+    "english": "I asked you to catch up with us in the plaza."
+  },
+  {
+    "full": "Era necesario que él se alcanzara con los demás antes de salir",
+    "blanked": "Era necesario que él ____ con los demás antes de salir",
+    "subject": "él",
+    "english": "It was necessary for him to catch up with the others before leaving."
+  },
+  {
+    "full": "El guía sugirió que nos alcanzáramos con el resto del grupo",
+    "blanked": "El guía sugirió que ____ con el resto del grupo",
+    "subject": "nosotros",
+    "english": "The guide suggested that we catch up with the rest of the group."
+  },
+  {
+    "full": "Les dije que se alcanzaran con nosotros en la estación",
+    "blanked": "Les dije que ____ con nosotros en la estación",
+    "subject": "Uds.",
+    "english": "I told you all to catch up with us at the station."
+  }
+]

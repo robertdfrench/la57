@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me ayudaré con una agenda para organizar la semana",
+    "blanked": "Mañana ____ con una agenda para organizar la semana",
+    "subject": "yo",
+    "english": "Tomorrow I'll help myself with a planner to organize the week."
+  },
+  {
+    "full": "Te ayudarás con los apuntes para repasar antes del examen",
+    "blanked": "____ con los apuntes para repasar antes del examen",
+    "subject": "tú",
+    "english": "You'll help yourself with your notes to review before the exam."
+  },
+  {
+    "full": "Mi mamá se ayudará con una aplicación para encontrar la dirección",
+    "blanked": "Mi mamá ____ con una aplicación para encontrar la dirección",
+    "subject": "ella",
+    "english": "My mom will help herself with an app to find the address."
+  },
+  {
+    "full": "Nos ayudaremos a terminar el trabajo antes del viernes",
+    "blanked": "____ a terminar el trabajo antes del viernes",
+    "subject": "nosotros",
+    "english": "We'll help each other finish the work before Friday."
+  },
+  {
+    "full": "Ustedes se ayudarán durante el viaje por carretera",
+    "blanked": "Ustedes ____ durante el viaje por carretera",
+    "subject": "Uds.",
+    "english": "You all will help each other during the road trip."
+  }
+]

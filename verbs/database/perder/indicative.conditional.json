@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo perdería menos tiempo si organizara mi día",
+    "blanked": "Yo ____ menos tiempo si organizara mi día",
+    "subject": "yo",
+    "english": "I'd waste less time if I organized my day."
+  },
+  {
+    "full": "¿Perderías tu lugar en la fila por salir?",
+    "blanked": "¿____ tu lugar en la fila por salir?",
+    "subject": "tú",
+    "english": "Would you lose your place in line if you stepped out?"
+  },
+  {
+    "full": "Mi hermana perdería la beca si dejara de estudiar",
+    "blanked": "Mi hermana ____ la beca si dejara de estudiar",
+    "subject": "ella",
+    "english": "My sister would lose her scholarship if she stopped studying."
+  },
+  {
+    "full": "Perderíamos el depósito si canceláramos hoy",
+    "blanked": "____ el depósito si canceláramos hoy",
+    "subject": "nosotros",
+    "english": "We would lose the deposit if we canceled today."
+  },
+  {
+    "full": "Ellos perderían el partido sin su capitán",
+    "blanked": "Ellos ____ el partido sin su capitán",
+    "subject": "ellos",
+    "english": "They would lose the game without their captain."
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "infinitive": "saltar",
+  "english": [
+    "to jump",
+    "to leap",
+    "to skip or jump over"
+  ],
+  "conjugations": {
+    "gerund": "saltando",
+    "participle": "saltado",
+    "indicative": {
+      "present": {
+        "yo": "salto",
+        "tú": "saltas",
+        "él": "salta",
+        "nosotros": "saltamos",
+        "Uds.": "saltan"
+      },
+      "preterite": {
+        "yo": "salté",
+        "tú": "saltaste",
+        "él": "saltó",
+        "nosotros": "saltamos",
+        "Uds.": "saltaron"
+      },
+      "imperfect": {
+        "yo": "saltaba",
+        "tú": "saltabas",
+        "él": "saltaba",
+        "nosotros": "saltábamos",
+        "Uds.": "saltaban"
+      },
+      "future": {
+        "yo": "saltaré",
+        "tú": "saltarás",
+        "él": "saltará",
+        "nosotros": "saltaremos",
+        "Uds.": "saltarán"
+      },
+      "conditional": {
+        "yo": "saltaría",
+        "tú": "saltarías",
+        "él": "saltaría",
+        "nosotros": "saltaríamos",
+        "Uds.": "saltarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "salte",
+        "tú": "saltes",
+        "él": "salte",
+        "nosotros": "saltemos",
+        "Uds.": "salten"
+      },
+      "imperfect": {
+        "yo": "saltara",
+        "tú": "saltaras",
+        "él": "saltara",
+        "nosotros": "saltáramos",
+        "Uds.": "saltaran"
+      }
+    }
+  }
+}

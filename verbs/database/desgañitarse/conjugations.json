@@ -1,0 +1,72 @@
+{
+  "infinitive": "desgañitarse",
+  "english": [
+    "to strain one's voice",
+    "to shout oneself hoarse"
+  ],
+  "conjugations": {
+    "gerund": "desgañitando",
+    "participle": "desgañitado",
+    "indicative": {
+      "present": {
+        "yo": "me desgañito",
+        "tú": "te desgañitas",
+        "él": "se desgañita",
+        "nosotros": "nos desgañitamos",
+        "Uds.": "se desgañitan"
+      },
+      "preterite": {
+        "yo": "me desgañité",
+        "tú": "te desgañitaste",
+        "él": "se desgañitó",
+        "nosotros": "nos desgañitamos",
+        "Uds.": "se desgañitaron"
+      },
+      "imperfect": {
+        "yo": "me desgañitaba",
+        "tú": "te desgañitabas",
+        "él": "se desgañitaba",
+        "nosotros": "nos desgañitábamos",
+        "Uds.": "se desgañitaban"
+      },
+      "future": {
+        "yo": "me desgañitaré",
+        "tú": "te desgañitarás",
+        "él": "se desgañitará",
+        "nosotros": "nos desgañitaremos",
+        "Uds.": "se desgañitarán"
+      },
+      "conditional": {
+        "yo": "me desgañitaría",
+        "tú": "te desgañitarías",
+        "él": "se desgañitaría",
+        "nosotros": "nos desgañitaríamos",
+        "Uds.": "se desgañitarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me desgañite",
+        "tú": "te desgañites",
+        "él": "se desgañite",
+        "nosotros": "nos desgañitemos",
+        "Uds.": "se desgañiten"
+      },
+      "imperfect": {
+        "yo": "me desgañitara",
+        "tú": "te desgañitaras",
+        "él": "se desgañitara",
+        "nosotros": "nos desgañitáramos",
+        "Uds.": "se desgañitaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "desgañitándome",
+    "tú": "desgañitándote",
+    "él": "desgañitándose",
+    "nosotros": "desgañitándonos",
+    "Uds.": "desgañitándose"
+  }
+}

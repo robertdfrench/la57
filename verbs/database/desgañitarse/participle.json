@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he desgañitado tratando de llamar al plomero",
+    "blanked": "Me he ____ tratando de llamar al plomero",
+    "subject": "yo",
+    "english": "I've strained my voice trying to call the plumber."
+  },
+  {
+    "full": "¿Te has desgañitado en los partidos de tu hijo?",
+    "blanked": "¿Te has ____ en los partidos de tu hijo?",
+    "subject": "tú",
+    "english": "Have you shouted yourself hoarse at your son's games?"
+  },
+  {
+    "full": "Mi papá se ha desgañitado discutiendo con el vecino",
+    "blanked": "Mi papá se ha ____ discutiendo con el vecino",
+    "subject": "él",
+    "english": "My dad has strained his voice arguing with the neighbor."
+  },
+  {
+    "full": "Nos hemos desgañitado para que nos hagan caso",
+    "blanked": "Nos hemos ____ para que nos hagan caso",
+    "subject": "nosotros",
+    "english": "We've shouted ourselves hoarse to get them to listen to us."
+  },
+  {
+    "full": "Los locutores se han desgañitado durante la transmisión",
+    "blanked": "Los locutores se han ____ durante la transmisión",
+    "subject": "ellos",
+    "english": "The announcers have strained their voices during the broadcast."
+  }
+]

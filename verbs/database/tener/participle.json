@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He tenido mucha chamba esta semana",
+    "blanked": "He ____ mucha chamba esta semana",
+    "subject": "yo",
+    "english": "I've had a lot of work this week."
+  },
+  {
+    "full": "¿Has tenido tiempo de hablar con tu mamá?",
+    "blanked": "¿Has ____ tiempo de hablar con tu mamá?",
+    "subject": "tú",
+    "english": "Have you had time to talk to your mom?"
+  },
+  {
+    "full": "Mi papá ha tenido varios carros usados",
+    "blanked": "Mi papá ha ____ varios carros usados",
+    "subject": "él",
+    "english": "My dad has owned several used cars."
+  },
+  {
+    "full": "Hemos tenido suerte con el clima",
+    "blanked": "Hemos ____ suerte con el clima",
+    "subject": "nosotros",
+    "english": "We've been lucky with the weather."
+  },
+  {
+    "full": "Ustedes han tenido que esperar mucho",
+    "blanked": "Ustedes han ____ que esperar mucho",
+    "subject": "Uds.",
+    "english": "You all have had to wait a long time."
+  }
+]

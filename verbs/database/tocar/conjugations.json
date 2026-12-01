@@ -1,0 +1,66 @@
+{
+  "infinitive": "tocar",
+  "english": [
+    "to touch",
+    "to play (an instrument)",
+    "to ring (a bell)",
+    "to be someone's turn"
+  ],
+  "conjugations": {
+    "gerund": "tocando",
+    "participle": "tocado",
+    "indicative": {
+      "present": {
+        "yo": "toco",
+        "tú": "tocas",
+        "él": "toca",
+        "nosotros": "tocamos",
+        "Uds.": "tocan"
+      },
+      "preterite": {
+        "yo": "toqué",
+        "tú": "tocaste",
+        "él": "tocó",
+        "nosotros": "tocamos",
+        "Uds.": "tocaron"
+      },
+      "imperfect": {
+        "yo": "tocaba",
+        "tú": "tocabas",
+        "él": "tocaba",
+        "nosotros": "tocábamos",
+        "Uds.": "tocaban"
+      },
+      "future": {
+        "yo": "tocaré",
+        "tú": "tocarás",
+        "él": "tocará",
+        "nosotros": "tocaremos",
+        "Uds.": "tocarán"
+      },
+      "conditional": {
+        "yo": "tocaría",
+        "tú": "tocarías",
+        "él": "tocaría",
+        "nosotros": "tocaríamos",
+        "Uds.": "tocarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "toque",
+        "tú": "toques",
+        "él": "toque",
+        "nosotros": "toquemos",
+        "Uds.": "toquen"
+      },
+      "imperfect": {
+        "yo": "tocara",
+        "tú": "tocaras",
+        "él": "tocara",
+        "nosotros": "tocáramos",
+        "Uds.": "tocaran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me atrevo a hablar con la directora",
+    "blanked": "Yo ____ a hablar con la directora",
+    "subject": "yo",
+    "english": "I dare to talk to the principal."
+  },
+  {
+    "full": "¿Te atreves a probar los chapulines?",
+    "blanked": "¿____ a probar los chapulines?",
+    "subject": "tú",
+    "english": "Do you dare to try the grasshoppers?"
+  },
+  {
+    "full": "Mi primo se atreve a cantar en el karaoke",
+    "blanked": "Mi primo ____ a cantar en el karaoke",
+    "subject": "él",
+    "english": "My cousin dares to sing karaoke."
+  },
+  {
+    "full": "Nos atrevemos a pedirle ayuda al vecino",
+    "blanked": "____ a pedirle ayuda al vecino",
+    "subject": "nosotros",
+    "english": "We dare to ask the neighbor for help."
+  },
+  {
+    "full": "¿Ustedes se atreven a entrar al agua fría?",
+    "blanked": "¿Ustedes ____ a entrar al agua fría?",
+    "subject": "Uds.",
+    "english": "Do you all dare to get into the cold water?"
+  }
+]

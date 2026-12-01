@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me servía leche con chocolate en el desayuno",
+    "blanked": "De niño, ____ leche con chocolate en el desayuno",
+    "subject": "yo",
+    "english": "When I was a kid, I used to pour myself chocolate milk for breakfast."
+  },
+  {
+    "full": "Antes te servías dos tazas de café cada mañana",
+    "blanked": "Antes ____ dos tazas de café cada mañana",
+    "subject": "tú",
+    "english": "You used to pour yourself two cups of coffee every morning."
+  },
+  {
+    "full": "Mi tío siempre se servía salsa de la casera",
+    "blanked": "Mi tío siempre ____ salsa de la casera",
+    "subject": "él",
+    "english": "My uncle always served himself some of the homemade salsa."
+  },
+  {
+    "full": "Nos servíamos agua fresca en vasos grandes",
+    "blanked": "____ agua fresca en vasos grandes",
+    "subject": "nosotros",
+    "english": "We used to pour ourselves agua fresca into large glasses."
+  },
+  {
+    "full": "Mis primas se servían fruta después de comer",
+    "blanked": "Mis primas ____ fruta después de comer",
+    "subject": "ellas",
+    "english": "My cousins used to serve themselves fruit after eating."
+  }
+]

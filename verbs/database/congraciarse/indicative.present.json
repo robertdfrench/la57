@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me congracio con la encargada saludándola cada mañana.",
+    "blanked": "____ con la encargada saludándola cada mañana.",
+    "subject": "yo",
+    "english": "I get on the manager's good side by greeting her every morning."
+  },
+  {
+    "full": "¿Te congracias con tus vecinos cuando les llevas pan?",
+    "blanked": "¿____ con tus vecinos cuando les llevas pan?",
+    "subject": "tú",
+    "english": "Do you win your neighbors over when you bring them bread?"
+  },
+  {
+    "full": "Mi tío se congracia con los clientes escuchando sus opiniones.",
+    "blanked": "Mi tío ____ con los clientes escuchando sus opiniones.",
+    "subject": "él",
+    "english": "My uncle ingratiates himself with the customers by listening to their opinions."
+  },
+  {
+    "full": "Nos congraciamos con el equipo colaborando en cada proyecto.",
+    "blanked": "____ con el equipo colaborando en cada proyecto.",
+    "subject": "nosotros",
+    "english": "We build goodwill with the team by collaborating on every project."
+  },
+  {
+    "full": "Ustedes se congracian con la comunidad participando en las actividades del barrio.",
+    "blanked": "Ustedes ____ con la comunidad participando en las actividades del barrio.",
+    "subject": "Uds.",
+    "english": "You all win the community's favor by taking part in neighborhood activities."
+  }
+]

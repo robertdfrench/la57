@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He hablado con el dueño del departamento",
+    "blanked": "He ____ con el dueño del departamento",
+    "subject": "yo",
+    "english": "I've spoken with the landlord."
+  },
+  {
+    "full": "¿Ya has hablado con tu jefe?",
+    "blanked": "¿Ya has ____ con tu jefe?",
+    "subject": "tú",
+    "english": "Have you talked to your boss yet?"
+  },
+  {
+    "full": "Hemos hablado de eso varias veces",
+    "blanked": "Hemos ____ de eso varias veces",
+    "subject": "nosotros",
+    "english": "We've talked about that several times."
+  },
+  {
+    "full": "Mi hermana ha hablado con la doctora",
+    "blanked": "Mi hermana ha ____ con la doctora",
+    "subject": "ella",
+    "english": "My sister has spoken with the doctor."
+  },
+  {
+    "full": "Ustedes habían hablado con los vecinos antes de la reunión",
+    "blanked": "Ustedes habían ____ con los vecinos antes de la reunión",
+    "subject": "Uds.",
+    "english": "You all had spoken with the neighbors before the meeting."
+  }
+]

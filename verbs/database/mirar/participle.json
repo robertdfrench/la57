@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he mirado el recibo y sí está bien",
+    "blanked": "Ya he ____ el recibo y sí está bien",
+    "subject": "yo",
+    "english": "I've checked the receipt, and it's fine."
+  },
+  {
+    "full": "Espero que hayas mirado bien antes de cruzar",
+    "blanked": "Espero que hayas ____ bien antes de cruzar",
+    "subject": "tú",
+    "english": "I hope you looked carefully before crossing."
+  },
+  {
+    "full": "Hemos mirado varias opciones para el viaje",
+    "blanked": "Hemos ____ varias opciones para el viaje",
+    "subject": "nosotros",
+    "english": "We've looked at several options for the trip."
+  },
+  {
+    "full": "Mi tía ya había mirado el menú cuando llegamos",
+    "blanked": "Mi tía ya había ____ el menú cuando llegamos",
+    "subject": "ella",
+    "english": "My aunt had already looked at the menu when we arrived."
+  },
+  {
+    "full": "¿Ya han mirado el mapa para llegar al centro?",
+    "blanked": "¿Ya han ____ el mapa para llegar al centro?",
+    "subject": "Uds.",
+    "english": "Have you all looked at the map to get downtown?"
+  }
+]

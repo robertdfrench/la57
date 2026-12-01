@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que no me ensañara con mis primos",
+    "blanked": "Mi papá quería que no ____ con mis primos",
+    "subject": "yo",
+    "english": "My dad didn't want me to take my anger out on my cousins."
+  },
+  {
+    "full": "Si te ensañaras menos con tus compañeros, trabajarían mejor contigo",
+    "blanked": "Si ____ menos con tus compañeros, trabajarían mejor contigo",
+    "subject": "tú",
+    "english": "If you were less hard on your teammates, they'd work better with you."
+  },
+  {
+    "full": "La directora prefería que no se ensañara con los alumnos",
+    "blanked": "La directora prefería que no ____ con los alumnos",
+    "subject": "ella",
+    "english": "The principal preferred that she not be merciless toward the students."
+  },
+  {
+    "full": "Nos aconsejaron que no nos ensañáramos con el equipo",
+    "blanked": "Nos aconsejaron que no ____ con el equipo",
+    "subject": "nosotros",
+    "english": "They advised us not to be too hard on the team."
+  },
+  {
+    "full": "El abogado pidió que no se ensañaran con los testigos",
+    "blanked": "El abogado pidió que no ____ con los testigos",
+    "subject": "ellos",
+    "english": "The lawyer asked them not to be relentless toward the witnesses."
+  }
+]

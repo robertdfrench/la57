@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te eches un rato antes del viaje",
+    "blanked": "Espero que ____ un rato antes del viaje",
+    "subject": "tú",
+    "english": "I hope you lie down for a while before the trip."
+  },
+  {
+    "full": "Es mejor que nos echemos bloqueador antes de salir",
+    "blanked": "Es mejor que ____ bloqueador antes de salir",
+    "subject": "nosotros",
+    "english": "It's better for us to put on sunscreen before heading out."
+  },
+  {
+    "full": "Mi mamá quiere que me eche temprano esta noche",
+    "blanked": "Mi mamá quiere que ____ temprano esta noche",
+    "subject": "yo",
+    "english": "My mom wants me to go to bed early tonight."
+  },
+  {
+    "full": "El doctor recomienda que él se eche en la cama y descanse",
+    "blanked": "El doctor recomienda que él ____ en la cama y descanse",
+    "subject": "él",
+    "english": "The doctor recommends that he lie down in bed and rest."
+  },
+  {
+    "full": "Les sugiero que se echen crema antes de ir a la playa",
+    "blanked": "Les sugiero que ____ crema antes de ir a la playa",
+    "subject": "Uds.",
+    "english": "I suggest that you all put on cream before going to the beach."
+  }
+]

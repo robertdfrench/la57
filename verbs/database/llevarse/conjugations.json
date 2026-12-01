@@ -1,0 +1,73 @@
+{
+  "infinitive": "llevarse",
+  "english": [
+    "to take (something) with oneself",
+    "to take away",
+    "to get along"
+  ],
+  "conjugations": {
+    "gerund": "llevando",
+    "participle": "llevado",
+    "indicative": {
+      "present": {
+        "yo": "me llevo",
+        "tú": "te llevas",
+        "él": "se lleva",
+        "nosotros": "nos llevamos",
+        "Uds.": "se llevan"
+      },
+      "preterite": {
+        "yo": "me llevé",
+        "tú": "te llevaste",
+        "él": "se llevó",
+        "nosotros": "nos llevamos",
+        "Uds.": "se llevaron"
+      },
+      "imperfect": {
+        "yo": "me llevaba",
+        "tú": "te llevabas",
+        "él": "se llevaba",
+        "nosotros": "nos llevábamos",
+        "Uds.": "se llevaban"
+      },
+      "future": {
+        "yo": "me llevaré",
+        "tú": "te llevarás",
+        "él": "se llevará",
+        "nosotros": "nos llevaremos",
+        "Uds.": "se llevarán"
+      },
+      "conditional": {
+        "yo": "me llevaría",
+        "tú": "te llevarías",
+        "él": "se llevaría",
+        "nosotros": "nos llevaríamos",
+        "Uds.": "se llevarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me lleve",
+        "tú": "te lleves",
+        "él": "se lleve",
+        "nosotros": "nos llevemos",
+        "Uds.": "se lleven"
+      },
+      "imperfect": {
+        "yo": "me llevara",
+        "tú": "te llevaras",
+        "él": "se llevara",
+        "nosotros": "nos lleváramos",
+        "Uds.": "se llevaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "llevándome",
+    "tú": "llevándote",
+    "él": "llevándose",
+    "nosotros": "llevándonos",
+    "Uds.": "llevándose"
+  }
+}

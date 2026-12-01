@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo producía suficiente comida para toda la familia.",
+    "subject": "yo",
+    "english": "I used to produce enough food for the whole family.",
+    "blanked": "Yo ____ suficiente comida para toda la familia."
+  },
+  {
+    "full": "Tú producías música en tu estudio de la colonia.",
+    "subject": "tú",
+    "english": "You used to produce music in your neighborhood studio.",
+    "blanked": "Tú ____ música en tu estudio de la colonia."
+  },
+  {
+    "full": "Él producía contenido para una estación de radio local.",
+    "subject": "él",
+    "english": "He used to produce content for a local radio station.",
+    "blanked": "Él ____ contenido para una estación de radio local."
+  },
+  {
+    "full": "Nosotros producíamos más de lo que necesitábamos.",
+    "subject": "nosotros",
+    "english": "We used to produce more than we needed.",
+    "blanked": "Nosotros ____ más de lo que necesitábamos."
+  },
+  {
+    "full": "Uds. producían piezas para una fábrica en Querétaro.",
+    "subject": "Uds.",
+    "english": "You all used to produce parts for a factory in Querétaro.",
+    "blanked": "Uds. ____ piezas para una fábrica en Querétaro."
+  }
+]

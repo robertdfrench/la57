@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me mostraría más tranquilo si tuviera tiempo para prepararme.",
+    "subject": "yo",
+    "english": "I would seem calmer if I had time to prepare.",
+    "blanked": "Yo ____ más tranquilo si tuviera tiempo para prepararme."
+  },
+  {
+    "full": "Tú te mostrarías más seguro con un poco de práctica.",
+    "subject": "tú",
+    "english": "You would seem more confident with a little practice.",
+    "blanked": "Tú ____ más seguro con un poco de práctica."
+  },
+  {
+    "full": "Ella se mostraría dispuesta a ayudar si se lo pidieran.",
+    "subject": "ella",
+    "english": "She would seem willing to help if they asked her.",
+    "blanked": "Ella ____ dispuesta a ayudar si se lo pidieran."
+  },
+  {
+    "full": "Nosotros nos mostraríamos más abiertos a la propuesta después de hablar con el equipo.",
+    "subject": "nosotros",
+    "english": "We would seem more open to the proposal after talking with the team.",
+    "blanked": "Nosotros ____ más abiertos a la propuesta después de hablar con el equipo."
+  },
+  {
+    "full": "Uds. se mostrarían sorprendidos al enterarse de la noticia.",
+    "subject": "Uds.",
+    "english": "You all would seem surprised to hear the news.",
+    "blanked": "Uds. ____ sorprendidos al enterarse de la noticia."
+  }
+]

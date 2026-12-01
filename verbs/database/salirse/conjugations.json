@@ -1,0 +1,73 @@
+{
+  "infinitive": "salirse",
+  "english": [
+    "to leave",
+    "to get out",
+    "to storm off"
+  ],
+  "conjugations": {
+    "gerund": "saliendo",
+    "participle": "salido",
+    "indicative": {
+      "present": {
+        "yo": "me salgo",
+        "tú": "te sales",
+        "él": "se sale",
+        "nosotros": "nos salimos",
+        "Uds.": "se salen"
+      },
+      "preterite": {
+        "yo": "me salí",
+        "tú": "te saliste",
+        "él": "se salió",
+        "nosotros": "nos salimos",
+        "Uds.": "se salieron"
+      },
+      "imperfect": {
+        "yo": "me salía",
+        "tú": "te salías",
+        "él": "se salía",
+        "nosotros": "nos salíamos",
+        "Uds.": "se salían"
+      },
+      "future": {
+        "yo": "me saldré",
+        "tú": "te saldrás",
+        "él": "se saldrá",
+        "nosotros": "nos saldremos",
+        "Uds.": "se saldrán"
+      },
+      "conditional": {
+        "yo": "me saldría",
+        "tú": "te saldrías",
+        "él": "se saldría",
+        "nosotros": "nos saldríamos",
+        "Uds.": "se saldrían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me salga",
+        "tú": "te salgas",
+        "él": "se salga",
+        "nosotros": "nos salgamos",
+        "Uds.": "se salgan"
+      },
+      "imperfect": {
+        "yo": "me saliera",
+        "tú": "te salieras",
+        "él": "se saliera",
+        "nosotros": "nos saliéramos",
+        "Uds.": "se salieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "saliéndome",
+    "tú": "saliéndote",
+    "él": "saliéndose",
+    "nosotros": "saliéndonos",
+    "Uds.": "saliéndose"
+  }
+}

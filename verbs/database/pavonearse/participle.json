@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he pavoneado demasiado desde que me dieron el ascenso",
+    "blanked": "Me he ____ demasiado desde que me dieron el ascenso",
+    "subject": "yo",
+    "english": "I've shown off too much since I got the promotion."
+  },
+  {
+    "full": "Espero que no te hayas pavoneado en la reunión",
+    "blanked": "Espero que no te hayas ____ en la reunión",
+    "subject": "tú",
+    "english": "I hope you didn't show off at the meeting."
+  },
+  {
+    "full": "Se ha pavoneado con su coche nuevo por toda la colonia",
+    "blanked": "Se ha ____ con su coche nuevo por toda la colonia",
+    "subject": "él",
+    "english": "He's shown off his new car all around the neighborhood."
+  },
+  {
+    "full": "Nos hemos pavoneado un poco con nuestras calificaciones",
+    "blanked": "Nos hemos ____ un poco con nuestras calificaciones",
+    "subject": "nosotros",
+    "english": "We've shown off our grades a little."
+  },
+  {
+    "full": "Ustedes se han pavoneado desde que ganaron el torneo",
+    "blanked": "Ustedes se han ____ desde que ganaron el torneo",
+    "subject": "Uds.",
+    "english": "You all have been showing off since you won the tournament."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me doy cuenta cuando alguien está preocupado",
+    "blanked": "Yo ____ cuenta cuando alguien está preocupado",
+    "subject": "yo",
+    "english": "I realize when someone is worried."
+  },
+  {
+    "full": "¿Te das cuenta de lo rápido que pasó el año?",
+    "blanked": "¿____ cuenta de lo rápido que pasó el año?",
+    "subject": "tú",
+    "english": "Do you realize how quickly the year went by?"
+  },
+  {
+    "full": "Mi amiga se da tiempo para leer cada noche",
+    "blanked": "Mi amiga ____ tiempo para leer cada noche",
+    "subject": "ella",
+    "english": "My friend makes time to read every night."
+  },
+  {
+    "full": "Nos damos apoyo cuando las cosas se ponen difíciles",
+    "blanked": "____ apoyo cuando las cosas se ponen difíciles",
+    "subject": "nosotros",
+    "english": "We support each other when things get difficult."
+  },
+  {
+    "full": "¿Ustedes se dan cuenta de cuánto cuesta?",
+    "blanked": "¿Ustedes ____ cuenta de cuánto cuesta?",
+    "subject": "Uds.",
+    "english": "Do you all realize how much it costs?"
+  }
+]

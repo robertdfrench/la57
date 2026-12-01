@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me arrepentía de hacer travesuras cuando me regañaban",
+    "blanked": "De niño, ____ de hacer travesuras cuando me regañaban",
+    "subject": "yo",
+    "english": "When I was a kid, I used to regret getting into mischief when I got scolded."
+  },
+  {
+    "full": "Antes te arrepentías cada vez que le contestabas mal a tu mamá",
+    "blanked": "Antes ____ cada vez que le contestabas mal a tu mamá",
+    "subject": "tú",
+    "english": "You used to regret it every time you answered your mom rudely."
+  },
+  {
+    "full": "Mi abuelo se arrepentía de no haber aprendido a manejar",
+    "blanked": "Mi abuelo ____ de no haber aprendido a manejar",
+    "subject": "él",
+    "english": "My grandfather regretted not having learned to drive."
+  },
+  {
+    "full": "Nos arrepentíamos de comprar comida de más para las reuniones",
+    "blanked": "____ de comprar comida de más para las reuniones",
+    "subject": "nosotros",
+    "english": "We used to regret buying too much food for get-togethers."
+  },
+  {
+    "full": "Ustedes se arrepentían de dejar todo para el último día",
+    "blanked": "Ustedes ____ de dejar todo para el último día",
+    "subject": "Uds.",
+    "english": "You all used to regret leaving everything until the last day."
+  }
+]

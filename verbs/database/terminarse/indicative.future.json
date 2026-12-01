@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La obra se terminará antes de las seis.",
+    "blanked": "La obra ____ antes de las seis.",
+    "subject": "ella",
+    "english": "The construction will be finished before six."
+  },
+  {
+    "full": "Me terminaré el reporte en la tarde.",
+    "blanked": "____ el reporte en la tarde.",
+    "subject": "yo",
+    "english": "I'll finish the report in the afternoon."
+  },
+  {
+    "full": "¿Te terminarás los tacos antes de que nos vayamos?",
+    "blanked": "¿____ los tacos antes de que nos vayamos?",
+    "subject": "tú",
+    "english": "Will you finish the tacos before we leave?"
+  },
+  {
+    "full": "Nos terminaremos la serie durante las vacaciones.",
+    "blanked": "____ la serie durante las vacaciones.",
+    "subject": "nosotros",
+    "english": "We'll finish the series during vacation."
+  },
+  {
+    "full": "Los invitados se terminarán el postre después del brindis.",
+    "blanked": "Los invitados ____ el postre después del brindis.",
+    "subject": "ellos",
+    "english": "The guests will finish dessert after the toast."
+  }
+]

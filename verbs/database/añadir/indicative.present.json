@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo añado limón al agua cuando hace calor.",
+    "blanked": "Yo ____ limón al agua cuando hace calor.",
+    "subject": "yo",
+    "english": "I add lime to my water when it's hot."
+  },
+  {
+    "full": "¿Añades aguacate a tus tortas?",
+    "blanked": "¿____ aguacate a tus tortas?",
+    "subject": "tú",
+    "english": "Do you add avocado to your sandwiches?"
+  },
+  {
+    "full": "Mi hermana añade salsa macha a sus quesadillas.",
+    "blanked": "Mi hermana ____ salsa macha a sus quesadillas.",
+    "subject": "ella",
+    "english": "My sister adds macha salsa to her quesadillas."
+  },
+  {
+    "full": "Añadimos una cucharada de azúcar al café.",
+    "blanked": "____ una cucharada de azúcar al café.",
+    "subject": "nosotros",
+    "english": "We add a spoonful of sugar to the coffee."
+  },
+  {
+    "full": "¿Ustedes añaden chile a la salsa?",
+    "blanked": "¿Ustedes ____ chile a la salsa?",
+    "subject": "Uds.",
+    "english": "Do you all add chile to the salsa?"
+  }
+]

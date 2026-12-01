@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he empecinado en resolverlo por mi cuenta",
+    "blanked": "Me he ____ en resolverlo por mi cuenta",
+    "subject": "yo",
+    "english": "I've dug my heels in about solving it on my own."
+  },
+  {
+    "full": "Te has empecinado en que todo salga a tu manera",
+    "blanked": "Te has ____ en que todo salga a tu manera",
+    "subject": "tú",
+    "english": "You've stubbornly insisted that everything go your way."
+  },
+  {
+    "full": "Se ha empecinado en seguir con el mismo plan",
+    "blanked": "Se ha ____ en seguir con el mismo plan",
+    "subject": "ella",
+    "english": "She's dug her heels in about sticking with the same plan."
+  },
+  {
+    "full": "Nos hemos empecinado en terminar antes del viernes",
+    "blanked": "Nos hemos ____ en terminar antes del viernes",
+    "subject": "nosotros",
+    "english": "We've stubbornly insisted on finishing before Friday."
+  },
+  {
+    "full": "Se han empecinado en no escuchar las recomendaciones",
+    "blanked": "Se han ____ en no escuchar las recomendaciones",
+    "subject": "Uds.",
+    "english": "You've all dug your heels in about not listening to the recommendations."
+  }
+]

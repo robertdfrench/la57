@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me ensimismé durante la junta y perdí el hilo",
+    "blanked": "Ayer ____ durante la junta y perdí el hilo",
+    "subject": "yo",
+    "english": "Yesterday I got lost in thought during the meeting and lost track."
+  },
+  {
+    "full": "¿Te ensimismaste viendo las fotos del viaje?",
+    "blanked": "¿____ viendo las fotos del viaje?",
+    "subject": "tú",
+    "english": "Did you get absorbed looking at the trip photos?"
+  },
+  {
+    "full": "El niño se ensimismó con sus juguetes nuevos",
+    "blanked": "El niño ____ con sus juguetes nuevos",
+    "subject": "él",
+    "english": "The boy got absorbed in his new toys."
+  },
+  {
+    "full": "Nos ensimismamos platicando de nuestros recuerdos de la escuela",
+    "blanked": "____ platicando de nuestros recuerdos de la escuela",
+    "subject": "nosotros",
+    "english": "We got caught up talking about our memories from school."
+  },
+  {
+    "full": "Mis primas se ensimismaron viendo la lluvia desde el balcón",
+    "blanked": "Mis primas ____ viendo la lluvia desde el balcón",
+    "subject": "ellas",
+    "english": "My cousins got absorbed watching the rain from the balcony."
+  }
+]

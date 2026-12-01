@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te percates del riesgo",
+    "blanked": "Espero que ____ del riesgo",
+    "subject": "tú",
+    "english": "I hope you realize the risk."
+  },
+  {
+    "full": "Es importante que nos percatemos de los cambios",
+    "blanked": "Es importante que ____ de los cambios",
+    "subject": "nosotros",
+    "english": "It's important that we notice the changes."
+  },
+  {
+    "full": "Mi mamá quiere que me percate de mis errores",
+    "blanked": "Mi mamá quiere que ____ de mis errores",
+    "subject": "yo",
+    "english": "My mom wants me to become aware of my mistakes."
+  },
+  {
+    "full": "El jefe pide que ella se percate de los detalles",
+    "blanked": "El jefe pide que ella ____ de los detalles",
+    "subject": "ella",
+    "english": "The boss asks her to notice the details."
+  },
+  {
+    "full": "Ojalá que ustedes se percaten antes de salir",
+    "blanked": "Ojalá que ustedes ____ antes de salir",
+    "subject": "Uds.",
+    "english": "I hope you all notice before leaving."
+  }
+]

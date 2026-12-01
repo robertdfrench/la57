@@ -1,0 +1,65 @@
+{
+  "infinitive": "mandar",
+  "english": [
+    "to send",
+    "to order",
+    "to tell someone to do something"
+  ],
+  "conjugations": {
+    "gerund": "mandando",
+    "participle": "mandado",
+    "indicative": {
+      "present": {
+        "yo": "mando",
+        "tú": "mandas",
+        "él": "manda",
+        "nosotros": "mandamos",
+        "Uds.": "mandan"
+      },
+      "preterite": {
+        "yo": "mandé",
+        "tú": "mandaste",
+        "él": "mandó",
+        "nosotros": "mandamos",
+        "Uds.": "mandaron"
+      },
+      "imperfect": {
+        "yo": "mandaba",
+        "tú": "mandabas",
+        "él": "mandaba",
+        "nosotros": "mandábamos",
+        "Uds.": "mandaban"
+      },
+      "future": {
+        "yo": "mandaré",
+        "tú": "mandarás",
+        "él": "mandará",
+        "nosotros": "mandaremos",
+        "Uds.": "mandarán"
+      },
+      "conditional": {
+        "yo": "mandaría",
+        "tú": "mandarías",
+        "él": "mandaría",
+        "nosotros": "mandaríamos",
+        "Uds.": "mandarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "mande",
+        "tú": "mandes",
+        "él": "mande",
+        "nosotros": "mandemos",
+        "Uds.": "manden"
+      },
+      "imperfect": {
+        "yo": "mandara",
+        "tú": "mandaras",
+        "él": "mandara",
+        "nosotros": "mandáramos",
+        "Uds.": "mandaran"
+      }
+    }
+  }
+}

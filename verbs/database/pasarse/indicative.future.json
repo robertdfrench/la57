@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me pasaré por tu casa para dejarte las llaves",
+    "blanked": "Mañana ____ por tu casa para dejarte las llaves",
+    "subject": "yo",
+    "english": "I'll stop by your place tomorrow to drop off the keys."
+  },
+  {
+    "full": "Te pasarás toda la mañana haciendo fila para el trámite",
+    "blanked": "____ toda la mañana haciendo fila para el trámite",
+    "subject": "tú",
+    "english": "You'll spend the whole morning waiting in line for the paperwork."
+  },
+  {
+    "full": "Mi mamá se pasará el día preparando comida para la fiesta",
+    "blanked": "Mi mamá ____ el día preparando comida para la fiesta",
+    "subject": "ella",
+    "english": "My mom will spend the day making food for the party."
+  },
+  {
+    "full": "Nos pasaremos por la tienda antes de llegar a casa",
+    "blanked": "____ por la tienda antes de llegar a casa",
+    "subject": "nosotros",
+    "english": "We'll stop by the store before we get home."
+  },
+  {
+    "full": "Ustedes se pasarán un buen rato en la playa",
+    "blanked": "Ustedes ____ un buen rato en la playa",
+    "subject": "Uds.",
+    "english": "You all will have a good time at the beach."
+  }
+]

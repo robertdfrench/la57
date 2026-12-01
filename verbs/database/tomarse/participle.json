@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he tomado dos vasos de agua",
+    "blanked": "Me he ____ dos vasos de agua",
+    "subject": "yo",
+    "english": "I've had two glasses of water."
+  },
+  {
+    "full": "¿Ya te has tomado la pastilla?",
+    "blanked": "¿Ya te has ____ la pastilla?",
+    "subject": "tú",
+    "english": "Have you taken the pill yet?"
+  },
+  {
+    "full": "Se ha tomado todo el café",
+    "blanked": "Se ha ____ todo el café",
+    "subject": "él",
+    "english": "He's drunk all the coffee."
+  },
+  {
+    "full": "Nos hemos tomado una tarde libre",
+    "blanked": "Nos hemos ____ una tarde libre",
+    "subject": "nosotros",
+    "english": "We've taken an afternoon off."
+  },
+  {
+    "full": "¿Se han tomado una foto juntos?",
+    "blanked": "¿Se han ____ una foto juntos?",
+    "subject": "Uds.",
+    "english": "Have you all taken a picture together?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La película se trata de dos hermanos que regresan a Oaxaca",
+    "blanked": "La película ____ de dos hermanos que regresan a Oaxaca",
+    "subject": "ella",
+    "english": "The movie is about two brothers who return to Oaxaca."
+  },
+  {
+    "full": "¿De qué se trata la junta de mañana?",
+    "blanked": "¿De qué ____ la junta de mañana?",
+    "subject": "ella",
+    "english": "What is tomorrow's meeting about?"
+  },
+  {
+    "full": "Yo me trato con respeto, aunque esté bajo presión",
+    "blanked": "Yo ____ con respeto, aunque esté bajo presión",
+    "subject": "yo",
+    "english": "I treat myself with respect, even when I'm under pressure."
+  },
+  {
+    "full": "Nos tratamos de tú en la oficina",
+    "blanked": "____ de tú en la oficina",
+    "subject": "nosotros",
+    "english": "We address each other informally at the office."
+  },
+  {
+    "full": "Ustedes se tratan como familia desde hace años",
+    "blanked": "Ustedes ____ como familia desde hace años",
+    "subject": "Uds.",
+    "english": "You all have treated each other like family for years."
+  }
+]

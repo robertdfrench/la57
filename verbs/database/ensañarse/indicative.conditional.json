@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ensañaría con él si no supiera controlar mi enojo",
+    "blanked": "____ con él si no supiera controlar mi enojo",
+    "subject": "yo",
+    "english": "I'd take my anger out on him if I didn't know how to control it."
+  },
+  {
+    "full": "¿Te ensañarías con alguien por un simple error?",
+    "blanked": "¿____ con alguien por un simple error?",
+    "subject": "tú",
+    "english": "Would you be merciless toward someone over one simple mistake?"
+  },
+  {
+    "full": "Se ensañaría con sus rivales si tuviera la oportunidad",
+    "blanked": "____ con sus rivales si tuviera la oportunidad",
+    "subject": "él",
+    "english": "He'd be relentless toward his rivals if he had the chance."
+  },
+  {
+    "full": "Nos ensañaríamos con ellos si nos provocaran",
+    "blanked": "____ con ellos si nos provocaran",
+    "subject": "nosotros",
+    "english": "We'd go after them relentlessly if they provoked us."
+  },
+  {
+    "full": "Los usuarios se ensañarían con la empresa si subiera los precios",
+    "blanked": "Los usuarios ____ con la empresa si subiera los precios",
+    "subject": "ellos",
+    "english": "Users would pile on the company if it raised prices."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he tomado café, gracias.",
+    "blanked": "Ya he ____ café, gracias.",
+    "subject": "yo",
+    "english": "I've already had coffee, thanks."
+  },
+  {
+    "full": "¿Has tomado tus medicinas hoy?",
+    "blanked": "¿Has ____ tus medicinas hoy?",
+    "subject": "tú",
+    "english": "Have you taken your medicine today?"
+  },
+  {
+    "full": "Mi papá ha tomado fotos de toda la familia.",
+    "blanked": "Mi papá ha ____ fotos de toda la familia.",
+    "subject": "él",
+    "english": "My dad has taken pictures of the whole family."
+  },
+  {
+    "full": "Hemos tomado el camión equivocado.",
+    "blanked": "Hemos ____ el camión equivocado.",
+    "subject": "nosotros",
+    "english": "We've taken the wrong bus."
+  },
+  {
+    "full": "¿Ustedes ya habían tomado algo antes de la comida?",
+    "blanked": "¿Ustedes ya habían ____ algo antes de la comida?",
+    "subject": "Uds.",
+    "english": "Had you all already had something to drink before the meal?"
+  }
+]

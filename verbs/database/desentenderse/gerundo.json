@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy desentendiéndome del problema y ya no quiero intervenir",
+    "blanked": "Estoy ____ del problema y ya no quiero intervenir",
+    "subject": "yo",
+    "english": "I'm washing my hands of the problem, and I don't want to get involved anymore."
+  },
+  {
+    "full": "Estás desentendiéndote de tus responsabilidades en la casa",
+    "blanked": "Estás ____ de tus responsabilidades en la casa",
+    "subject": "tú",
+    "english": "You're shirking your responsibilities at home."
+  },
+  {
+    "full": "Mi hermano sigue desentendiéndose de los gastos de sus hijos",
+    "blanked": "Mi hermano sigue ____ de los gastos de sus hijos",
+    "subject": "él",
+    "english": "My brother keeps washing his hands of his children's expenses."
+  },
+  {
+    "full": "Estamos desentendiéndonos del asunto para evitar más problemas",
+    "blanked": "Estamos ____ del asunto para evitar más problemas",
+    "subject": "nosotros",
+    "english": "We're distancing ourselves from the matter to avoid more problems."
+  },
+  {
+    "full": "Ustedes están desentendiéndose de lo que prometieron",
+    "blanked": "Ustedes están ____ de lo que prometieron",
+    "subject": "Uds.",
+    "english": "You all are backing away from what you promised."
+  }
+]

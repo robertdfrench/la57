@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy jactándome de mis logros",
+    "blanked": "Estoy ____ de mis logros",
+    "subject": "yo",
+    "english": "I'm bragging about my accomplishments."
+  },
+  {
+    "full": "Sigues jactándote de conocer a todos",
+    "blanked": "Sigues ____ de conocer a todos",
+    "subject": "tú",
+    "english": "You keep bragging about knowing everyone."
+  },
+  {
+    "full": "Está jactándose de su nuevo puesto",
+    "blanked": "Está ____ de su nuevo puesto",
+    "subject": "él",
+    "english": "He's bragging about his new position."
+  },
+  {
+    "full": "Estamos jactándonos de haber terminado el proyecto",
+    "blanked": "Estamos ____ de haber terminado el proyecto",
+    "subject": "nosotros",
+    "english": "We're boasting about having finished the project."
+  },
+  {
+    "full": "Siguen jactándose de sus contactos",
+    "blanked": "Siguen ____ de sus contactos",
+    "subject": "Uds.",
+    "english": "You all keep bragging about your connections."
+  }
+]

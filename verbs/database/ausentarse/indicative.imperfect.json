@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me ausentaba mucho de la escuela",
+    "blanked": "De niño, ____ mucho de la escuela",
+    "subject": "yo",
+    "english": "When I was a kid, I used to miss school a lot."
+  },
+  {
+    "full": "Antes te ausentabas del trabajo cada que tenías una cita",
+    "blanked": "Antes ____ del trabajo cada que tenías una cita",
+    "subject": "tú",
+    "english": "You used to miss work whenever you had an appointment."
+  },
+  {
+    "full": "Mi papá se ausentaba de casa por trabajo",
+    "blanked": "Mi papá ____ de casa por trabajo",
+    "subject": "él",
+    "english": "My dad used to be away from home for work."
+  },
+  {
+    "full": "Nos ausentábamos del pueblo durante las vacaciones",
+    "blanked": "____ del pueblo durante las vacaciones",
+    "subject": "nosotros",
+    "english": "We used to leave town during the holidays."
+  },
+  {
+    "full": "Ustedes se ausentaban de las juntas con frecuencia",
+    "blanked": "Ustedes ____ de las juntas con frecuencia",
+    "subject": "Uds.",
+    "english": "You all used to miss meetings often."
+  }
+]

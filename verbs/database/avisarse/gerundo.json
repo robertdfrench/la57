@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy avisándome de los cambios en el grupo",
+    "blanked": "Estoy ____ de los cambios en el grupo",
+    "subject": "yo",
+    "english": "I'm finding out about the changes in the group chat."
+  },
+  {
+    "full": "Estás avisándote de la nueva fecha por correo",
+    "blanked": "Estás ____ de la nueva fecha por correo",
+    "subject": "tú",
+    "english": "You're getting informed of the new date by email."
+  },
+  {
+    "full": "Está avisándose de que la calle está cerrada",
+    "blanked": "Está ____ de que la calle está cerrada",
+    "subject": "él",
+    "english": "He's finding out that the street is closed."
+  },
+  {
+    "full": "Estamos avisándonos de cualquier cambio en el horario",
+    "blanked": "Estamos ____ de cualquier cambio en el horario",
+    "subject": "nosotros",
+    "english": "We're letting each other know about any schedule changes."
+  },
+  {
+    "full": "Están avisándose por WhatsApp cuando llegan",
+    "blanked": "Están ____ por WhatsApp cuando llegan",
+    "subject": "Uds.",
+    "english": "You're all letting each other know on WhatsApp when you arrive."
+  }
+]

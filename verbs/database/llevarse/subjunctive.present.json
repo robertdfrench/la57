@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me lleve una chamarra por si refresca",
+    "blanked": "Espero que ____ una chamarra por si refresca",
+    "subject": "yo",
+    "english": "I hope I take a jacket with me in case it gets chilly."
+  },
+  {
+    "full": "Te recomiendo que te lleves una botella de agua",
+    "blanked": "Te recomiendo que ____ una botella de agua",
+    "subject": "tú",
+    "english": "I recommend that you take a water bottle with you."
+  },
+  {
+    "full": "Quieren que él se lleve bien con todos",
+    "blanked": "Quieren que él ____ bien con todos",
+    "subject": "él",
+    "english": "They want him to get along with everyone."
+  },
+  {
+    "full": "Es mejor que nos llevemos algo para cenar",
+    "blanked": "Es mejor que ____ algo para cenar",
+    "subject": "nosotros",
+    "english": "It's better that we take something for dinner."
+  },
+  {
+    "full": "Les sugiero que se lleven sus identificaciones",
+    "blanked": "Les sugiero que ____ sus identificaciones",
+    "subject": "Uds.",
+    "english": "I suggest that you all take your IDs with you."
+  }
+]

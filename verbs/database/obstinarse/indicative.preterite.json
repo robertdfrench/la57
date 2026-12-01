@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me obstiné en manejar hasta Guadalajara esa noche",
+    "blanked": "____ en manejar hasta Guadalajara esa noche",
+    "subject": "yo",
+    "english": "I stubbornly insisted on driving to Guadalajara that night."
+  },
+  {
+    "full": "Te obstinaste en no pedir ayuda",
+    "blanked": "____ en no pedir ayuda",
+    "subject": "tú",
+    "english": "You stubbornly refused to ask for help."
+  },
+  {
+    "full": "Se obstinó en quedarse aunque ya era tarde",
+    "blanked": "____ en quedarse aunque ya era tarde",
+    "subject": "ella",
+    "english": "She stubbornly insisted on staying even though it was already late."
+  },
+  {
+    "full": "Nos obstinamos en terminar el trabajo antes del viernes",
+    "blanked": "____ en terminar el trabajo antes del viernes",
+    "subject": "nosotros",
+    "english": "We stubbornly insisted on finishing the work before Friday."
+  },
+  {
+    "full": "Se obstinaron en seguir con una idea que no funcionaba",
+    "blanked": "____ en seguir con una idea que no funcionaba",
+    "subject": "ellos",
+    "english": "They stubbornly insisted on sticking with an idea that wasn't working."
+  }
+]

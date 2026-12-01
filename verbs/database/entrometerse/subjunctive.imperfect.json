@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que no me entrometiera en sus asuntos",
+    "blanked": "Mi abuela quería que no ____ en sus asuntos",
+    "subject": "yo",
+    "english": "My grandmother wanted me not to meddle in her affairs."
+  },
+  {
+    "full": "Si te entrometieras menos, habría menos problemas",
+    "blanked": "Si ____ menos, habría menos problemas",
+    "subject": "tú",
+    "english": "If you meddled less, there would be fewer problems."
+  },
+  {
+    "full": "Su jefe esperaba que se entrometiera solo cuando fuera necesario",
+    "blanked": "Su jefe esperaba que ____ solo cuando fuera necesario",
+    "subject": "él",
+    "english": "His boss expected him to get involved only when necessary."
+  },
+  {
+    "full": "Era mejor que no nos entrometiéramos en el conflicto",
+    "blanked": "Era mejor que no ____ en el conflicto",
+    "subject": "nosotros",
+    "english": "It was better for us not to get involved in the conflict."
+  },
+  {
+    "full": "Les pidieron que no se entrometieran en la negociación",
+    "blanked": "Les pidieron que no ____ en la negociación",
+    "subject": "Uds.",
+    "english": "They asked you all not to interfere in the negotiation."
+  }
+]

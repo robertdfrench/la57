@@ -1,0 +1,65 @@
+{
+  "infinitive": "ganar",
+  "english": [
+    "to win",
+    "to earn",
+    "to gain"
+  ],
+  "conjugations": {
+    "gerund": "ganando",
+    "participle": "ganado",
+    "indicative": {
+      "present": {
+        "yo": "gano",
+        "tú": "ganas",
+        "él": "gana",
+        "nosotros": "ganamos",
+        "Uds.": "ganan"
+      },
+      "preterite": {
+        "yo": "gané",
+        "tú": "ganaste",
+        "él": "ganó",
+        "nosotros": "ganamos",
+        "Uds.": "ganaron"
+      },
+      "imperfect": {
+        "yo": "ganaba",
+        "tú": "ganabas",
+        "él": "ganaba",
+        "nosotros": "ganábamos",
+        "Uds.": "ganaban"
+      },
+      "future": {
+        "yo": "ganaré",
+        "tú": "ganarás",
+        "él": "ganará",
+        "nosotros": "ganaremos",
+        "Uds.": "ganarán"
+      },
+      "conditional": {
+        "yo": "ganaría",
+        "tú": "ganarías",
+        "él": "ganaría",
+        "nosotros": "ganaríamos",
+        "Uds.": "ganarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "gane",
+        "tú": "ganes",
+        "él": "gane",
+        "nosotros": "ganemos",
+        "Uds.": "ganen"
+      },
+      "imperfect": {
+        "yo": "ganara",
+        "tú": "ganaras",
+        "él": "ganara",
+        "nosotros": "ganáramos",
+        "Uds.": "ganaran"
+      }
+    }
+  }
+}

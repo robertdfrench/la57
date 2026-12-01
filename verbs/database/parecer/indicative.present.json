@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me parece que va a llover en la tarde",
+    "blanked": "Me ____ que va a llover en la tarde",
+    "subject": "él",
+    "english": "It seems to me that it's going to rain this afternoon."
+  },
+  {
+    "full": "¿Te parece bien si nos vemos a las ocho?",
+    "blanked": "¿Te ____ bien si nos vemos a las ocho?",
+    "subject": "tú",
+    "english": "Does it work for you if we meet at eight?"
+  },
+  {
+    "full": "Mi hermana parece más alta con esos zapatos",
+    "blanked": "Mi hermana ____ más alta con esos zapatos",
+    "subject": "ella",
+    "english": "My sister looks taller in those shoes."
+  },
+  {
+    "full": "Nos parece buena idea pedir tacos para todos",
+    "blanked": "Nos ____ buena idea pedir tacos para todos",
+    "subject": "nosotros",
+    "english": "It seems like a good idea to us to order tacos for everyone."
+  },
+  {
+    "full": "¿A ustedes les parece justo el precio?",
+    "blanked": "¿A ustedes les ____ justo el precio?",
+    "subject": "Uds.",
+    "english": "Does the price seem fair to you all?"
+  }
+]

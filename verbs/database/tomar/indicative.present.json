@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Tomo café de olla todas las mañanas.",
+    "blanked": "____ café de olla todas las mañanas.",
+    "subject": "yo",
+    "english": "I have café de olla every morning."
+  },
+  {
+    "full": "¿Tomas el metro para ir a la escuela?",
+    "blanked": "¿____ el metro para ir a la escuela?",
+    "subject": "tú",
+    "english": "Do you take the subway to school?"
+  },
+  {
+    "full": "Mi mamá toma una pastilla después de cenar.",
+    "blanked": "Mi mamá ____ una pastilla después de cenar.",
+    "subject": "ella",
+    "english": "My mom takes a pill after dinner."
+  },
+  {
+    "full": "Tomamos el camión en la esquina de la avenida.",
+    "blanked": "____ el camión en la esquina de la avenida.",
+    "subject": "nosotros",
+    "english": "We take the bus at the corner of the avenue."
+  },
+  {
+    "full": "¿Ustedes toman agua fresca con la comida?",
+    "blanked": "¿Ustedes ____ agua fresca con la comida?",
+    "subject": "Uds.",
+    "english": "Do you all drink agua fresca with your meal?"
+  }
+]

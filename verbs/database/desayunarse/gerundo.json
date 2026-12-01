@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy desayunándome unos chilaquiles antes de salir",
+    "blanked": "Estoy ____ unos chilaquiles antes de salir",
+    "subject": "yo",
+    "english": "I'm having some chilaquiles for breakfast before heading out."
+  },
+  {
+    "full": "¿Estás desayunándote una torta en el camino?",
+    "blanked": "¿Estás ____ una torta en el camino?",
+    "subject": "tú",
+    "english": "Are you having a sandwich for breakfast on the way?"
+  },
+  {
+    "full": "Mi hermana sigue desayunándose un licuado después de correr",
+    "blanked": "Mi hermana sigue ____ un licuado después de correr",
+    "subject": "ella",
+    "english": "My sister is still having a smoothie for breakfast after running."
+  },
+  {
+    "full": "Estamos desayunándonos unos tacos en el mercado",
+    "blanked": "Estamos ____ unos tacos en el mercado",
+    "subject": "nosotros",
+    "english": "We're having some tacos for breakfast at the market."
+  },
+  {
+    "full": "Los niños están desayunándose cereal antes de ir a la escuela",
+    "blanked": "Los niños están ____ cereal antes de ir a la escuela",
+    "subject": "ellos",
+    "english": "The kids are having cereal for breakfast before going to school."
+  }
+]

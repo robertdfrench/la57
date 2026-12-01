@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La clase se realizaba en el centro comunitario",
+    "blanked": "La clase ____ en el centro comunitario",
+    "subject": "ella",
+    "english": "The class used to take place at the community center."
+  },
+  {
+    "full": "De joven, me realizaba trabajando con niños",
+    "blanked": "De joven, ____ trabajando con niños",
+    "subject": "yo",
+    "english": "When I was young, I found fulfillment in working with children."
+  },
+  {
+    "full": "¿Te realizabas más cuando vivías en Guadalajara?",
+    "blanked": "¿____ más cuando vivías en Guadalajara?",
+    "subject": "tú",
+    "english": "Did you feel more fulfilled when you lived in Guadalajara?"
+  },
+  {
+    "full": "Nos realizábamos organizando actividades para la colonia",
+    "blanked": "____ organizando actividades para la colonia",
+    "subject": "nosotros",
+    "english": "We used to find fulfillment in organizing activities for the neighborhood."
+  },
+  {
+    "full": "Los talleres se realizaban en la biblioteca cada verano",
+    "blanked": "Los talleres ____ en la biblioteca cada verano",
+    "subject": "ellos",
+    "english": "The workshops used to be held at the library every summer."
+  }
+]

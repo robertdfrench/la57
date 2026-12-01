@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me empecinaré en terminar el curso este semestre",
+    "blanked": "____ en terminar el curso este semestre",
+    "subject": "yo",
+    "english": "I'll insist on finishing the course this semester."
+  },
+  {
+    "full": "Te empecinarás en convencerlos, aunque no quieran escuchar",
+    "blanked": "____ en convencerlos, aunque no quieran escuchar",
+    "subject": "tú",
+    "english": "You'll stubbornly try to convince them, even though they don't want to listen."
+  },
+  {
+    "full": "Se empecinará en presentar la propuesta mañana",
+    "blanked": "____ en presentar la propuesta mañana",
+    "subject": "él",
+    "english": "He'll insist on presenting the proposal tomorrow."
+  },
+  {
+    "full": "Nos empecinaremos en buscar una opción más barata",
+    "blanked": "____ en buscar una opción más barata",
+    "subject": "nosotros",
+    "english": "We'll dig our heels in and look for a cheaper option."
+  },
+  {
+    "full": "Ustedes se empecinarán en seguir con la obra durante las lluvias",
+    "blanked": "Ustedes ____ en seguir con la obra durante las lluvias",
+    "subject": "Uds.",
+    "english": "You'll all insist on continuing the construction during the rainy season."
+  }
+]

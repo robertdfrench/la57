@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefe quería que vendiera más productos esa semana.",
+    "blanked": "Mi jefe quería que ____ más productos esa semana.",
+    "subject": "yo",
+    "english": "My boss wanted me to sell more products that week."
+  },
+  {
+    "full": "Si vendiéramos la casa, podríamos pagar la deuda.",
+    "blanked": "Si ____ la casa, podríamos pagar la deuda.",
+    "subject": "nosotros",
+    "english": "If we sold the house, we could pay off the debt."
+  },
+  {
+    "full": "Te pedí que vendieras los muebles antes de la mudanza.",
+    "blanked": "Te pedí que ____ los muebles antes de la mudanza.",
+    "subject": "tú",
+    "english": "I asked you to sell the furniture before the move."
+  },
+  {
+    "full": "Mi tía prefería que su hijo vendiera el coche en persona.",
+    "blanked": "Mi tía prefería que su hijo ____ el coche en persona.",
+    "subject": "él",
+    "english": "My aunt preferred that her son sell the car in person."
+  },
+  {
+    "full": "El gerente pidió que ustedes vendieran los boletos primero.",
+    "blanked": "El gerente pidió que ustedes ____ los boletos primero.",
+    "subject": "Uds.",
+    "english": "The manager asked you all to sell the tickets first."
+  }
+]

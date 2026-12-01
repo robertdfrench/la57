@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo empezaría el libro hoy si tuviera tiempo",
+    "blanked": "Yo ____ el libro hoy si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd start the book today if I had time."
+  },
+  {
+    "full": "¿Empezarías a hacer ejercicio conmigo?",
+    "blanked": "¿____ a hacer ejercicio conmigo?",
+    "subject": "tú",
+    "english": "Would you start exercising with me?"
+  },
+  {
+    "full": "Mi papá empezaría el trabajo temprano si pudiera",
+    "blanked": "Mi papá ____ el trabajo temprano si pudiera",
+    "subject": "él",
+    "english": "My dad would start work early if he could."
+  },
+  {
+    "full": "Empezaríamos la fiesta más temprano si todos llegaran",
+    "blanked": "____ la fiesta más temprano si todos llegaran",
+    "subject": "nosotros",
+    "english": "We'd start the party earlier if everyone arrived."
+  },
+  {
+    "full": "Ustedes empezarían el curso en enero si hubiera cupo",
+    "blanked": "Ustedes ____ el curso en enero si hubiera cupo",
+    "subject": "Uds.",
+    "english": "You all would start the course in January if there were space."
+  }
+]

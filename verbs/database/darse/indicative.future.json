@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me daré cuenta de si funciona el internet",
+    "blanked": "Mañana ____ cuenta de si funciona el internet",
+    "subject": "yo",
+    "english": "Tomorrow I'll find out whether the internet works."
+  },
+  {
+    "full": "¿Te darás tiempo para pasar por la farmacia?",
+    "blanked": "¿____ tiempo para pasar por la farmacia?",
+    "subject": "tú",
+    "english": "Will you make time to stop by the pharmacy?"
+  },
+  {
+    "full": "Mi hermana se dará un descanso después del examen",
+    "blanked": "Mi hermana ____ un descanso después del examen",
+    "subject": "ella",
+    "english": "My sister will give herself a break after the exam."
+  },
+  {
+    "full": "Nos daremos la mano al terminar la reunión",
+    "blanked": "____ la mano al terminar la reunión",
+    "subject": "nosotros",
+    "english": "We'll shake hands when the meeting ends."
+  },
+  {
+    "full": "Ustedes se darán cuenta del resultado mañana",
+    "blanked": "Ustedes ____ cuenta del resultado mañana",
+    "subject": "Uds.",
+    "english": "You all will find out the result tomorrow."
+  }
+]

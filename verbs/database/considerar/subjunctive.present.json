@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que consideres todas las opciones antes de decidir",
+    "blanked": "Espero que ____ todas las opciones antes de decidir",
+    "subject": "tú",
+    "english": "I hope you consider all the options before deciding."
+  },
+  {
+    "full": "Es importante que consideremos el impacto en las familias",
+    "blanked": "Es importante que ____ el impacto en las familias",
+    "subject": "nosotros",
+    "english": "It's important that we consider the impact on families."
+  },
+  {
+    "full": "Mi jefe quiere que considere la propuesta hoy",
+    "blanked": "Mi jefe quiere que ____ la propuesta hoy",
+    "subject": "yo",
+    "english": "My boss wants me to consider the proposal today."
+  },
+  {
+    "full": "La directora pide que su equipo considere otras alternativas",
+    "blanked": "La directora pide que su equipo ____ otras alternativas",
+    "subject": "él",
+    "english": "The principal asks that her team consider other alternatives."
+  },
+  {
+    "full": "Les recomiendo que consideren reservar con anticipación",
+    "blanked": "Les recomiendo que ____ reservar con anticipación",
+    "subject": "Uds.",
+    "english": "I recommend that you all consider booking in advance."
+  }
+]

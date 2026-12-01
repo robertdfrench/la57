@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ofreceré para llevar los documentos a la oficina",
+    "blanked": "____ para llevar los documentos a la oficina",
+    "subject": "yo",
+    "english": "I'll offer to take the documents to the office."
+  },
+  {
+    "full": "¿Te ofrecerás para hablar con el director?",
+    "blanked": "¿____ para hablar con el director?",
+    "subject": "tú",
+    "english": "Will you offer to talk to the principal?"
+  },
+  {
+    "full": "Mi hermano se ofrecerá para manejar de regreso",
+    "blanked": "Mi hermano ____ para manejar de regreso",
+    "subject": "él",
+    "english": "My brother will offer to drive back."
+  },
+  {
+    "full": "Nos ofreceremos para ayudar con la comida del convivio",
+    "blanked": "____ para ayudar con la comida del convivio",
+    "subject": "nosotros",
+    "english": "We'll volunteer to help with the food for the get-together."
+  },
+  {
+    "full": "Ustedes se ofrecerán para recibir a los nuevos alumnos",
+    "blanked": "Ustedes ____ para recibir a los nuevos alumnos",
+    "subject": "Uds.",
+    "english": "You all will volunteer to welcome the new students."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me hago un café antes de empezar a trabajar",
+    "blanked": "Yo ____ un café antes de empezar a trabajar",
+    "subject": "yo",
+    "english": "I make myself a coffee before I start work."
+  },
+  {
+    "full": "¿Te haces un taco de frijoles para el camino?",
+    "blanked": "¿____ un taco de frijoles para el camino?",
+    "subject": "tú",
+    "english": "Are you making yourself a bean taco for the road?"
+  },
+  {
+    "full": "Mi sobrino se hace el fuerte, pero sí le da miedo",
+    "blanked": "Mi sobrino ____ el fuerte, pero sí le da miedo",
+    "subject": "él",
+    "english": "My nephew acts tough, but he really is scared."
+  },
+  {
+    "full": "Nos hacemos bolas con las cuentas si no las apuntamos",
+    "blanked": "____ bolas con las cuentas si no las apuntamos",
+    "subject": "nosotros",
+    "english": "We get confused about the bills if we don't write them down."
+  },
+  {
+    "full": "¿Ustedes se hacen cargo de recoger a los niños?",
+    "blanked": "¿Ustedes ____ cargo de recoger a los niños?",
+    "subject": "Uds.",
+    "english": "Are you all taking responsibility for picking up the kids?"
+  }
+]

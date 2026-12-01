@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que yo lograra ahorrar un poco cada mes",
+    "blanked": "Mi mamá quería que yo ____ ahorrar un poco cada mes",
+    "subject": "yo",
+    "english": "My mom wanted me to manage to save a little each month."
+  },
+  {
+    "full": "Si lograras dormir más, tendrías más energía",
+    "blanked": "Si ____ dormir más, tendrías más energía",
+    "subject": "tú",
+    "english": "If you managed to sleep more, you'd have more energy."
+  },
+  {
+    "full": "El doctor esperaba que él lograra bajar la presión",
+    "blanked": "El doctor esperaba que él ____ bajar la presión",
+    "subject": "él",
+    "english": "The doctor hoped he would manage to lower his blood pressure."
+  },
+  {
+    "full": "Nos pidieron que lográramos terminar el trabajo esa semana",
+    "blanked": "Nos pidieron que ____ terminar el trabajo esa semana",
+    "subject": "nosotros",
+    "english": "They asked us to manage to finish the work that week."
+  },
+  {
+    "full": "La maestra quería que ustedes lograran leer el capítulo completo",
+    "blanked": "La maestra quería que ustedes ____ leer el capítulo completo",
+    "subject": "Uds.",
+    "english": "The teacher wanted you all to manage to read the entire chapter."
+  }
+]

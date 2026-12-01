@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Entro a trabajar a las ocho todos los días.",
+    "blanked": "____ a trabajar a las ocho todos los días.",
+    "subject": "yo",
+    "english": "I start work at eight every day."
+  },
+  {
+    "full": "¿Entras por la puerta de atrás cuando llegas tarde?",
+    "blanked": "¿____ por la puerta de atrás cuando llegas tarde?",
+    "subject": "tú",
+    "english": "Do you come in through the back door when you're late?"
+  },
+  {
+    "full": "Mi hermano entra a la universidad este semestre.",
+    "blanked": "Mi hermano ____ a la universidad este semestre.",
+    "subject": "él",
+    "english": "My brother is starting college this semester."
+  },
+  {
+    "full": "Nosotros entramos al cine cuando abren las puertas.",
+    "blanked": "Nosotros ____ al cine cuando abren las puertas.",
+    "subject": "nosotros",
+    "english": "We go into the movie theater when the doors open."
+  },
+  {
+    "full": "¿Ustedes entran gratis al museo los domingos?",
+    "blanked": "¿Ustedes ____ gratis al museo los domingos?",
+    "subject": "Uds.",
+    "english": "Do you all get into the museum for free on Sundays?"
+  }
+]

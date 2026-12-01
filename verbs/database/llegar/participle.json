@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he llegado a la oficina",
+    "blanked": "Ya he ____ a la oficina",
+    "subject": "yo",
+    "english": "I've already arrived at the office."
+  },
+  {
+    "full": "¿Has llegado a un acuerdo con el casero?",
+    "blanked": "¿Has ____ a un acuerdo con el casero?",
+    "subject": "tú",
+    "english": "Have you reached an agreement with the landlord?"
+  },
+  {
+    "full": "Hemos llegado temprano para apartar lugar",
+    "blanked": "Hemos ____ temprano para apartar lugar",
+    "subject": "nosotros",
+    "english": "We've arrived early to save a spot."
+  },
+  {
+    "full": "Cuando empezó la película, los niños ya habían llegado",
+    "blanked": "Cuando empezó la película, los niños ya habían ____",
+    "subject": "ellos",
+    "english": "By the time the movie started, the kids had already arrived."
+  },
+  {
+    "full": "La noticia ha llegado hasta mi barrio",
+    "blanked": "La noticia ha ____ hasta mi barrio",
+    "subject": "ella",
+    "english": "The news has reached my neighborhood."
+  }
+]

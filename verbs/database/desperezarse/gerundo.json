@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy desperezándome junto a la ventana",
+    "blanked": "Estoy ____ junto a la ventana",
+    "subject": "yo",
+    "english": "I'm stretching and yawning by the window."
+  },
+  {
+    "full": "¿Estás desperezándote o ya te levantaste?",
+    "blanked": "¿Estás ____ o ya te levantaste?",
+    "subject": "tú",
+    "english": "Are you stretching and yawning, or have you gotten up already?"
+  },
+  {
+    "full": "Mi hermano está desperezándose en el sillón",
+    "blanked": "Mi hermano está ____ en el sillón",
+    "subject": "él",
+    "english": "My brother is stretching and yawning in the armchair."
+  },
+  {
+    "full": "Estamos desperezándonos después de la siesta",
+    "blanked": "Estamos ____ después de la siesta",
+    "subject": "nosotros",
+    "english": "We're stretching and yawning after our nap."
+  },
+  {
+    "full": "Los niños siguen desperezándose en sus camas",
+    "blanked": "Los niños siguen ____ en sus camas",
+    "subject": "ellos",
+    "english": "The kids are still stretching and yawning in their beds."
+  }
+]

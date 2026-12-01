@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, desayunaba con mi abuelo antes de ir a la escuela.",
+    "english": "As a kid, I used to eat breakfast with my grandpa before school.",
+    "blanked": "De niño, ____ con mi abuelo antes de ir a la escuela.",
+    "subject": "yo"
+  },
+  {
+    "full": "Cuando vivías en Puebla, ¿dónde desayunabas los domingos?",
+    "english": "When you lived in Puebla, where did you have breakfast on Sundays?",
+    "blanked": "Cuando vivías en Puebla, ¿dónde ____ los domingos?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela desayunaba café de olla con pan dulce.",
+    "english": "My grandma used to have spiced Mexican coffee and sweet bread for breakfast.",
+    "blanked": "Mi abuela ____ café de olla con pan dulce.",
+    "subject": "ella"
+  },
+  {
+    "full": "Antes desayunábamos juntos en el patio los sábados.",
+    "english": "We used to have breakfast together in the yard on Saturdays.",
+    "blanked": "Antes ____ juntos en el patio los sábados.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primas desayunaban molletes cuando se quedaban en mi casa.",
+    "english": "My cousins used to eat molletes for breakfast when they stayed at my place.",
+    "blanked": "Mis primas ____ molletes cuando se quedaban en mi casa.",
+    "subject": "ellas"
+  }
+]

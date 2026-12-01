@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me desayunaba un vaso de leche con pan",
+    "blanked": "De niño, ____ un vaso de leche con pan",
+    "subject": "yo",
+    "english": "As a kid, I used to have a glass of milk with bread for breakfast."
+  },
+  {
+    "full": "Antes te desayunabas muy temprano para alcanzar el camión",
+    "blanked": "Antes ____ muy temprano para alcanzar el camión",
+    "subject": "tú",
+    "english": "You used to eat breakfast very early to catch the bus."
+  },
+  {
+    "full": "Mi abuelo se desayunaba huevos con salsa cada mañana",
+    "blanked": "Mi abuelo ____ huevos con salsa cada mañana",
+    "subject": "él",
+    "english": "My grandfather used to have eggs with salsa for breakfast every morning."
+  },
+  {
+    "full": "Nos desayunábamos en la cocina antes de ir a la escuela",
+    "blanked": "____ en la cocina antes de ir a la escuela",
+    "subject": "nosotros",
+    "english": "We used to eat breakfast in the kitchen before going to school."
+  },
+  {
+    "full": "Mis primos se desayunaban un atole cuando visitaban a la abuela",
+    "blanked": "Mis primos ____ un atole cuando visitaban a la abuela",
+    "subject": "ellos",
+    "english": "My cousins used to have atole for breakfast when they visited Grandma."
+  }
+]

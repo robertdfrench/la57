@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que yo quisiera estudiar ingeniería",
+    "blanked": "Mi papá quería que yo ____ estudiar ingeniería",
+    "subject": "yo",
+    "english": "My dad wanted me to want to study engineering."
+  },
+  {
+    "full": "Si quisieras, podríamos ir al concierto",
+    "blanked": "Si ____, podríamos ir al concierto",
+    "subject": "tú",
+    "english": "If you wanted to, we could go to the concert."
+  },
+  {
+    "full": "La maestra esperaba que él quisiera participar",
+    "blanked": "La maestra esperaba que él ____ participar",
+    "subject": "él",
+    "english": "The teacher hoped he would want to participate."
+  },
+  {
+    "full": "Queríamos que quisiéramos pasar más tiempo juntos",
+    "blanked": "Queríamos que ____ pasar más tiempo juntos",
+    "subject": "nosotros",
+    "english": "We wanted us to want to spend more time together."
+  },
+  {
+    "full": "Les pedí a mis primos que quisieran acompañarnos",
+    "blanked": "Les pedí a mis primos que ____ acompañarnos",
+    "subject": "ellos",
+    "english": "I asked my cousins to want to come along with us."
+  }
+]

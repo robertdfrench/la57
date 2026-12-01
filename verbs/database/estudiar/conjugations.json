@@ -1,0 +1,63 @@
+{
+  "infinitive": "estudiar",
+  "english": [
+    "to study"
+  ],
+  "conjugations": {
+    "gerund": "estudiando",
+    "participle": "estudiado",
+    "indicative": {
+      "present": {
+        "yo": "estudio",
+        "tú": "estudias",
+        "él": "estudia",
+        "nosotros": "estudiamos",
+        "Uds.": "estudian"
+      },
+      "preterite": {
+        "yo": "estudié",
+        "tú": "estuviste",
+        "él": "estudió",
+        "nosotros": "estudiamos",
+        "Uds.": "estudiaron"
+      },
+      "imperfect": {
+        "yo": "estudiaba",
+        "tú": "estudiabas",
+        "él": "estudiaba",
+        "nosotros": "estudiábamos",
+        "Uds.": "estudiaban"
+      },
+      "future": {
+        "yo": "estudiaré",
+        "tú": "estudiarás",
+        "él": "estudiará",
+        "nosotros": "estudiaremos",
+        "Uds.": "estudiarán"
+      },
+      "conditional": {
+        "yo": "estudiaría",
+        "tú": "estudiarías",
+        "él": "estudiaría",
+        "nosotros": "estudiaríamos",
+        "Uds.": "estudiarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "estudie",
+        "tú": "estudies",
+        "él": "estudie",
+        "nosotros": "estudiemos",
+        "Uds.": "estudien"
+      },
+      "imperfect": {
+        "yo": "estudiara",
+        "tú": "estudiaras",
+        "él": "estudiara",
+        "nosotros": "estudiáramos",
+        "Uds.": "estudiaran"
+      }
+    }
+  }
+}

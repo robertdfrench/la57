@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy sirviendo café de olla en la reunión",
+    "blanked": "Estoy ____ café de olla en la reunión",
+    "subject": "yo",
+    "english": "I'm serving café de olla at the gathering."
+  },
+  {
+    "full": "¿Estás sirviendo los tacos con salsa aparte?",
+    "blanked": "¿Estás ____ los tacos con salsa aparte?",
+    "subject": "tú",
+    "english": "Are you serving the tacos with salsa on the side?"
+  },
+  {
+    "full": "Mi hermana está sirviendo la comida en el comedor",
+    "blanked": "Mi hermana está ____ la comida en el comedor",
+    "subject": "ella",
+    "english": "My sister is serving the food in the dining room."
+  },
+  {
+    "full": "Estamos sirviendo agua fresca para todos",
+    "blanked": "Estamos ____ agua fresca para todos",
+    "subject": "nosotros",
+    "english": "We're serving aguas frescas to everyone."
+  },
+  {
+    "full": "Los meseros siguen sirviendo las mesas de afuera",
+    "blanked": "Los meseros siguen ____ las mesas de afuera",
+    "subject": "ellos",
+    "english": "The servers are still waiting on the outdoor tables."
+  }
+]

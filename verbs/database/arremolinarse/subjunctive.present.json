@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te arremolines con tus compañeros después de la función",
+    "blanked": "Espero que ____ con tus compañeros después de la función",
+    "subject": "tú",
+    "english": "I hope you gather with your classmates after the show."
+  },
+  {
+    "full": "Es importante que nos arremolinemos cerca de la salida",
+    "blanked": "Es importante que ____ cerca de la salida",
+    "subject": "nosotros",
+    "english": "It's important that we gather near the exit."
+  },
+  {
+    "full": "Mi mamá quiere que me arremoline con mis primos en la foto",
+    "blanked": "Mi mamá quiere que ____ con mis primos en la foto",
+    "subject": "yo",
+    "english": "My mom wants me to stand close together with my cousins in the picture."
+  },
+  {
+    "full": "El entrenador prefiere que su equipo se arremoline cerca de la banca",
+    "blanked": "El entrenador prefiere que su equipo ____ cerca de la banca",
+    "subject": "él",
+    "english": "The coach prefers that his team gather near the bench."
+  },
+  {
+    "full": "Les pedí que se arremolinen alrededor de la mesa",
+    "blanked": "Les pedí que ____ alrededor de la mesa",
+    "subject": "Uds.",
+    "english": "I asked you all to gather around the table."
+  }
+]

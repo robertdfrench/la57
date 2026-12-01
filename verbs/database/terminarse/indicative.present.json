@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La clase se termina a las dos, así que paso por ti después.",
+    "blanked": "La clase ____ a las dos, así que paso por ti después.",
+    "subject": "ella",
+    "english": "Class ends at two, so I'll pick you up afterward."
+  },
+  {
+    "full": "Me termino el desayuno y nos vamos.",
+    "blanked": "____ el desayuno y nos vamos.",
+    "subject": "yo",
+    "english": "I'll finish breakfast and then we'll go."
+  },
+  {
+    "full": "¿Te terminas todo el pozole o te guardo un poco?",
+    "blanked": "¿____ todo el pozole o te guardo un poco?",
+    "subject": "tú",
+    "english": "Are you going to finish all the pozole, or should I save you some?"
+  },
+  {
+    "full": "Nos terminamos la serie este fin de semana.",
+    "blanked": "____ la serie este fin de semana.",
+    "subject": "nosotros",
+    "english": "We finish the series this weekend."
+  },
+  {
+    "full": "¿Ustedes se terminan el trabajo hoy?",
+    "blanked": "¿Ustedes ____ el trabajo hoy?",
+    "subject": "Uds.",
+    "english": "Are you all finishing the work today?"
+  }
+]

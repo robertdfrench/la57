@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer hice una llamada importante",
+    "blanked": "Ayer ____ una llamada importante",
+    "subject": "yo",
+    "english": "I made an important phone call yesterday."
+  },
+  {
+    "full": "¿Hiciste la salsa con chile serrano?",
+    "blanked": "¿____ la salsa con chile serrano?",
+    "subject": "tú",
+    "english": "Did you make the salsa with serrano pepper?"
+  },
+  {
+    "full": "Mi papá hizo carnitas para la fiesta",
+    "blanked": "Mi papá ____ carnitas para la fiesta",
+    "subject": "él",
+    "english": "My dad made carnitas for the party."
+  },
+  {
+    "full": "Hicimos una parada en Querétaro",
+    "blanked": "____ una parada en Querétaro",
+    "subject": "nosotros",
+    "english": "We made a stop in Querétaro."
+  },
+  {
+    "full": "Ustedes hicieron un buen trabajo con la presentación",
+    "blanked": "Ustedes ____ un buen trabajo con la presentación",
+    "subject": "Uds.",
+    "english": "You all did a good job on the presentation."
+  }
+]

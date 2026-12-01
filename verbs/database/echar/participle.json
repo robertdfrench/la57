@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He echado la ropa sucia a la lavadora.",
+    "blanked": "He ____ la ropa sucia a la lavadora.",
+    "subject": "yo",
+    "english": "I've put the dirty clothes in the washing machine."
+  },
+  {
+    "full": "¿Ya has echado las tortillas al comal?",
+    "blanked": "¿Ya has ____ las tortillas al comal?",
+    "subject": "tú",
+    "english": "Have you put the tortillas on the griddle yet?"
+  },
+  {
+    "full": "Hemos echado un vistazo al menú antes de pedir.",
+    "blanked": "Hemos ____ un vistazo al menú antes de pedir.",
+    "subject": "nosotros",
+    "english": "We've taken a look at the menu before ordering."
+  },
+  {
+    "full": "Mi mamá ha echado sal a los frijoles.",
+    "blanked": "Mi mamá ha ____ sal a los frijoles.",
+    "subject": "ella",
+    "english": "My mom has added salt to the beans."
+  },
+  {
+    "full": "Los vecinos habían echado la basura antes de que pasara el camión.",
+    "blanked": "Los vecinos habían ____ la basura antes de que pasara el camión.",
+    "subject": "ellos",
+    "english": "The neighbors had put out the trash before the garbage truck came by."
+  }
+]

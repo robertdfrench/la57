@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me desentendía de las noticias y casi no veía la tele",
+    "blanked": "De joven, ____ de las noticias y casi no veía la tele",
+    "subject": "yo",
+    "english": "When I was young, I used to tune out the news and hardly ever watched TV."
+  },
+  {
+    "full": "Tú te desentendías de las tareas cuando venían tus amigos",
+    "blanked": "Tú ____ de las tareas cuando venían tus amigos",
+    "subject": "tú",
+    "english": "You used to shirk your chores when your friends came over."
+  },
+  {
+    "full": "Mi tío se desentendía de los problemas del negocio",
+    "blanked": "Mi tío ____ de los problemas del negocio",
+    "subject": "él",
+    "english": "My uncle used to ignore the business's problems."
+  },
+  {
+    "full": "Nosotros nos desentendíamos de ese tema porque siempre acababa en pleito",
+    "blanked": "Nosotros ____ de ese tema porque siempre acababa en pleito",
+    "subject": "nosotros",
+    "english": "We used to avoid that topic because it always ended in an argument."
+  },
+  {
+    "full": "Mis compañeros se desentendían de las reglas cuando el maestro salía del salón",
+    "blanked": "Mis compañeros ____ de las reglas cuando el maestro salía del salón",
+    "subject": "ellos",
+    "english": "My classmates used to disregard the rules when the teacher left the classroom."
+  }
+]

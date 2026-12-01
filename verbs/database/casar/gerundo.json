@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi hermana está casando a una pareja en la iglesia del pueblo",
+    "blanked": "Mi hermana está ____ a una pareja en la iglesia del pueblo",
+    "subject": "ella",
+    "english": "My sister is marrying a couple at the town church."
+  },
+  {
+    "full": "El juez está casando a mis primos en el registro civil",
+    "blanked": "El juez está ____ a mis primos en el registro civil",
+    "subject": "él",
+    "english": "The judge is marrying my cousins at the civil registry."
+  },
+  {
+    "full": "Estamos casando a los personajes al final de la obra",
+    "blanked": "Estamos ____ a los personajes al final de la obra",
+    "subject": "nosotros",
+    "english": "We're marrying off the characters at the end of the play."
+  },
+  {
+    "full": "¿Estás casando las cortinas con los cojines de la sala?",
+    "blanked": "¿Estás ____ las cortinas con los cojines de la sala?",
+    "subject": "tú",
+    "english": "Are you matching the curtains with the living room cushions?"
+  },
+  {
+    "full": "Los organizadores siguen casando a los participantes para el concurso",
+    "blanked": "Los organizadores siguen ____ a los participantes para el concurso",
+    "subject": "ellos",
+    "english": "The organizers are still pairing the participants for the contest."
+  }
+]

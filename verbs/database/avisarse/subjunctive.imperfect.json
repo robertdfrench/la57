@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me avisara de la nueva dirección",
+    "blanked": "Mi mamá quería que ____ de la nueva dirección",
+    "subject": "yo",
+    "english": "My mom wanted me to find out about the new address."
+  },
+  {
+    "full": "Si te avisaras del cambio, no llegarías tarde",
+    "blanked": "Si ____ del cambio, no llegarías tarde",
+    "subject": "tú",
+    "english": "If you found out about the change, you wouldn't arrive late."
+  },
+  {
+    "full": "Le pedí que él se avisara de la junta",
+    "blanked": "Le pedí que él ____ de la junta",
+    "subject": "él",
+    "english": "I asked him to find out about the meeting."
+  },
+  {
+    "full": "Era importante que nos avisáramos de los retrasos",
+    "blanked": "Era importante que ____ de los retrasos",
+    "subject": "nosotros",
+    "english": "It was important for us to let each other know about delays."
+  },
+  {
+    "full": "La coordinadora pidió que ustedes se avisaran si cambiaba el horario",
+    "blanked": "La coordinadora pidió que ustedes ____ si cambiaba el horario",
+    "subject": "Uds.",
+    "english": "The coordinator asked you all to let each other know if the schedule changed."
+  }
+]

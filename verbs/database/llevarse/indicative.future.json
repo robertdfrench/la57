@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me llevaré una sombrilla por si llueve",
+    "blanked": "Mañana ____ una sombrilla por si llueve",
+    "subject": "yo",
+    "english": "I'll take an umbrella with me tomorrow in case it rains."
+  },
+  {
+    "full": "¿Te llevarás el carro al viaje?",
+    "blanked": "¿____ el carro al viaje?",
+    "subject": "tú",
+    "english": "Will you take the car on the trip?"
+  },
+  {
+    "full": "Él se llevará bien con el equipo nuevo",
+    "blanked": "Él ____ bien con el equipo nuevo",
+    "subject": "él",
+    "english": "He'll get along with the new team."
+  },
+  {
+    "full": "Nos llevaremos algo de comer para el camino",
+    "blanked": "____ algo de comer para el camino",
+    "subject": "nosotros",
+    "english": "We'll take something to eat with us for the road."
+  },
+  {
+    "full": "Ustedes se llevarán las maletas en el autobús",
+    "blanked": "Ustedes ____ las maletas en el autobús",
+    "subject": "Uds.",
+    "english": "You all will take the suitcases on the bus."
+  }
+]

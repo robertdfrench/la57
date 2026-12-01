@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he servido dos tortillas",
+    "blanked": "Me he ____ dos tortillas",
+    "subject": "yo",
+    "english": "I've served myself two tortillas."
+  },
+  {
+    "full": "Espero que ya te hayas servido café",
+    "blanked": "Espero que ya te hayas ____ café",
+    "subject": "tú",
+    "english": "I hope you've already poured yourself some coffee."
+  },
+  {
+    "full": "Mi hermana se ha servido un poco de arroz",
+    "blanked": "Mi hermana se ha ____ un poco de arroz",
+    "subject": "ella",
+    "english": "My sister has served herself a little rice."
+  },
+  {
+    "full": "Nos hemos servido primero la sopa",
+    "blanked": "Nos hemos ____ primero la sopa",
+    "subject": "nosotros",
+    "english": "We've served ourselves the soup first."
+  },
+  {
+    "full": "¿Ustedes ya se han servido postre?",
+    "blanked": "¿Ustedes ya se han ____ postre?",
+    "subject": "Uds.",
+    "english": "Have you all served yourselves dessert yet?"
+  }
+]

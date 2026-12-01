@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy explicándome con más calma para que todos entiendan",
+    "blanked": "Estoy ____ con más calma para que todos entiendan",
+    "subject": "yo",
+    "english": "I'm explaining myself more calmly so everyone understands."
+  },
+  {
+    "full": "¿Sigues explicándote con ejemplos en clase?",
+    "blanked": "¿Sigues ____ con ejemplos en clase?",
+    "subject": "tú",
+    "english": "Are you still explaining yourself with examples in class?"
+  },
+  {
+    "full": "El maestro está explicándose frente al grupo",
+    "blanked": "El maestro está ____ frente al grupo",
+    "subject": "él",
+    "english": "The teacher is explaining himself in front of the group."
+  },
+  {
+    "full": "Nos estamos explicándonos mejor desde que usamos dibujos",
+    "blanked": "Nos estamos ____ mejor desde que usamos dibujos",
+    "subject": "nosotros",
+    "english": "We're explaining ourselves better since we started using drawings."
+  },
+  {
+    "full": "Las voceras siguen explicándose ante la prensa",
+    "blanked": "Las voceras siguen ____ ante la prensa",
+    "subject": "ellas",
+    "english": "The spokeswomen are still explaining themselves to the press."
+  }
+]

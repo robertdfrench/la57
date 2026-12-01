@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, estudiaba en la mesa de la cocina",
+    "blanked": "De niña, ____ en la mesa de la cocina",
+    "subject": "yo",
+    "english": "When I was a girl, I used to study at the kitchen table."
+  },
+  {
+    "full": "¿Estudiabas con tus amigas después de clases?",
+    "blanked": "¿____ con tus amigas después de clases?",
+    "subject": "tú",
+    "english": "Did you used to study with your friends after class?"
+  },
+  {
+    "full": "Mi papá estudiaba de noche cuando era joven",
+    "blanked": "Mi papá ____ de noche cuando era joven",
+    "subject": "él",
+    "english": "My dad used to study at night when he was young."
+  },
+  {
+    "full": "Estudiábamos en la biblioteca del centro los sábados",
+    "blanked": "____ en la biblioteca del centro los sábados",
+    "subject": "nosotros",
+    "english": "We used to study at the downtown library on Saturdays."
+  },
+  {
+    "full": "Mis sobrinos estudiaban inglés en la escuela",
+    "blanked": "Mis sobrinos ____ inglés en la escuela",
+    "subject": "ellos",
+    "english": "My nephews used to study English at school."
+  }
+]

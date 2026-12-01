@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo diría que con tres kilos de masa alcanza.",
+    "english": "I'd say three kilos of dough is enough.",
+    "blanked": "Yo ____ que con tres kilos de masa alcanza.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Qué le dirías a tu hermano si te pidiera un consejo?",
+    "english": "What would you say to your brother if he asked you for advice?",
+    "blanked": "¿Qué le ____ a tu hermano si te pidiera un consejo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá te diría que lleves un suéter por si refresca.",
+    "english": "My mom would tell you to bring a sweater in case it gets chilly.",
+    "blanked": "Mi mamá te ____ que lleves un suéter por si refresca.",
+    "subject": "ella"
+  },
+  {
+    "full": "Les diríamos dónde queda el puesto si supiéramos la dirección.",
+    "english": "We'd tell you where the stand is if we knew the address.",
+    "blanked": "Les ____ dónde queda el puesto si supiéramos la dirección.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes qué dirían si hiciéramos la posada el sábado?",
+    "english": "What would you all say if we held the posada on Saturday?",
+    "blanked": "¿Ustedes qué ____ si hiciéramos la posada el sábado?",
+    "subject": "Uds."
+  }
+]

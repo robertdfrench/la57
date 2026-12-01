@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Siempre le aviso a mi mamá cuando salgo del trabajo.",
+    "english": "I always tell my mom when I get off work.",
+    "blanked": "Siempre le ____ a mi mamá cuando salgo del trabajo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Me avisas por WhatsApp cuando llegues al metro?",
+    "english": "Will you let me know on WhatsApp when you get to the subway?",
+    "blanked": "¿Me ____ por WhatsApp cuando llegues al metro?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi tía nos avisa cuando ya está listo el pozole.",
+    "english": "My aunt tells us when the pozole is ready.",
+    "blanked": "Mi tía nos ____ cuando ya está listo el pozole.",
+    "subject": "ella"
+  },
+  {
+    "full": "Cada viernes avisamos en el grupo cuántos lugares quedan.",
+    "english": "Every Friday we let the group know how many spots are left.",
+    "blanked": "Cada viernes ____ en el grupo cuántos lugares quedan.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes avisan por teléfono cuando el pedido está listo?",
+    "english": "Do you guys call when the order is ready?",
+    "blanked": "¿Ustedes ____ por teléfono cuando el pedido está listo?",
+    "subject": "Uds."
+  }
+]

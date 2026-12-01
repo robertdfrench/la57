@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me trajera los documentos",
+    "blanked": "Mi papá quería que ____ los documentos",
+    "subject": "yo",
+    "english": "My dad wanted me to bring the documents."
+  },
+  {
+    "full": "Si te trajeras una gorra, no te daría tanto el sol",
+    "blanked": "Si ____ una gorra, no te daría tanto el sol",
+    "subject": "tú",
+    "english": "If you brought a cap, the sun wouldn't beat down on you so much."
+  },
+  {
+    "full": "La maestra pidió que él se trajera su cuaderno",
+    "blanked": "La maestra pidió que él ____ su cuaderno",
+    "subject": "él",
+    "english": "The teacher asked him to bring his notebook."
+  },
+  {
+    "full": "Nos convenía que nos trajéramos comida de casa",
+    "blanked": "Nos convenía que ____ comida de casa",
+    "subject": "nosotros",
+    "english": "It worked better for us to bring food from home."
+  },
+  {
+    "full": "Les dijimos que se trajeran una cobija para el campamento",
+    "blanked": "Les dijimos que ____ una cobija para el campamento",
+    "subject": "Uds.",
+    "english": "We told you all to bring a blanket for the camping trip."
+  }
+]

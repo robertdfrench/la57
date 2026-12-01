@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me esmeré en preparar una sorpresa para mi hija",
+    "blanked": "____ en preparar una sorpresa para mi hija",
+    "subject": "yo",
+    "english": "I went out of my way to prepare a surprise for my daughter."
+  },
+  {
+    "full": "¿Te esmeraste en terminar el informe a tiempo?",
+    "blanked": "¿____ en terminar el informe a tiempo?",
+    "subject": "tú",
+    "english": "Did you make an effort to finish the report on time?"
+  },
+  {
+    "full": "La maestra se esmeró en explicar el tema",
+    "blanked": "La maestra ____ en explicar el tema",
+    "subject": "ella",
+    "english": "The teacher took great care to explain the topic."
+  },
+  {
+    "full": "Nos esmeramos en organizar la posada del barrio",
+    "blanked": "____ en organizar la posada del barrio",
+    "subject": "nosotros",
+    "english": "We made an effort to organize the neighborhood posada."
+  },
+  {
+    "full": "Los cocineros se esmeraron en servir una cena deliciosa",
+    "blanked": "Los cocineros ____ en servir una cena deliciosa",
+    "subject": "ellos",
+    "english": "The cooks went out of their way to serve a delicious dinner."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quería que te gustara la comida",
+    "blanked": "Quería que te ____ la comida",
+    "subject": "ella",
+    "english": "I wanted you to like the food."
+  },
+  {
+    "full": "Esperaba que les gustaran los regalos",
+    "blanked": "Esperaba que les ____ los regalos",
+    "subject": "ellos",
+    "english": "I hoped you all would like the gifts."
+  },
+  {
+    "full": "Mi mamá quería que me gustara la escuela",
+    "blanked": "Mi mamá quería que me ____ la escuela",
+    "subject": "ella",
+    "english": "My mom wanted me to like school."
+  },
+  {
+    "full": "Ojalá nos gustara más la nueva casa",
+    "blanked": "Ojalá nos ____ más la nueva casa",
+    "subject": "ella",
+    "english": "I wish we liked the new house more."
+  },
+  {
+    "full": "El maestro pidió que a los alumnos les gustara el libro",
+    "blanked": "El maestro pidió que a los alumnos les ____ el libro",
+    "subject": "él",
+    "english": "The teacher asked that the students like the book."
+  }
+]

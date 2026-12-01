@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te desentiendas de esos comentarios y sigas con tu día",
+    "blanked": "Espero que ____ de esos comentarios y sigas con tu día",
+    "subject": "tú",
+    "english": "I hope you brush off those comments and get on with your day."
+  },
+  {
+    "full": "Es mejor que nos desentendamos del chisme antes de que crezca",
+    "blanked": "Es mejor que ____ del chisme antes de que crezca",
+    "subject": "nosotros",
+    "english": "It's better for us to stay out of the gossip before it grows."
+  },
+  {
+    "full": "Mi mamá quiere que me desentienda de ese pleito",
+    "blanked": "Mi mamá quiere que ____ de ese pleito",
+    "subject": "yo",
+    "english": "My mom wants me to stay out of that fight."
+  },
+  {
+    "full": "El director pide que su asistente se desentienda de las quejas anónimas",
+    "blanked": "El director pide que su asistente ____ de las quejas anónimas",
+    "subject": "él",
+    "english": "The principal asks his assistant to disregard the anonymous complaints."
+  },
+  {
+    "full": "Les recomendamos que se desentiendan de ese asunto por ahora",
+    "blanked": "Les recomendamos que ____ de ese asunto por ahora",
+    "subject": "Uds.",
+    "english": "We recommend that you all stay out of that matter for now."
+  }
+]

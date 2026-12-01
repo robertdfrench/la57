@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he escrito la dirección en el sobre.",
+    "blanked": "Ya he ____ la dirección en el sobre.",
+    "subject": "yo",
+    "english": "I've already written the address on the envelope."
+  },
+  {
+    "full": "¿Has escrito la fecha en el formulario?",
+    "blanked": "¿Has ____ la fecha en el formulario?",
+    "subject": "tú",
+    "english": "Have you written the date on the form?"
+  },
+  {
+    "full": "Mi mamá ha escrito una carta para mi abuela.",
+    "blanked": "Mi mamá ha ____ una carta para mi abuela.",
+    "subject": "ella",
+    "english": "My mom has written a letter to my grandmother."
+  },
+  {
+    "full": "Hemos escrito todo lo que necesitamos para el viaje.",
+    "blanked": "Hemos ____ todo lo que necesitamos para el viaje.",
+    "subject": "nosotros",
+    "english": "We've written down everything we need for the trip."
+  },
+  {
+    "full": "Ustedes ya habían escrito sus preguntas antes de la clase.",
+    "blanked": "Ustedes ya habían ____ sus preguntas antes de la clase.",
+    "subject": "Uds.",
+    "english": "You all had already written your questions before class."
+  }
+]

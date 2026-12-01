@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he regodeado con cada detalle de la victoria",
+    "blanked": "Me he ____ con cada detalle de la victoria",
+    "subject": "yo",
+    "english": "I've savored every detail of the victory."
+  },
+  {
+    "full": "¿Te has regodeado con el chisme que te contaron?",
+    "blanked": "¿Te has ____ con el chisme que te contaron?",
+    "subject": "tú",
+    "english": "Have you relished the gossip they told you?"
+  },
+  {
+    "full": "Se ha regodeado con el éxito de su negocio",
+    "blanked": "Se ha ____ con el éxito de su negocio",
+    "subject": "él",
+    "english": "He's basked in his business's success."
+  },
+  {
+    "full": "Nos hemos regodeado con la sorpresa que les dimos",
+    "blanked": "Nos hemos ____ con la sorpresa que les dimos",
+    "subject": "nosotros",
+    "english": "We've enjoyed savoring the surprise we gave them."
+  },
+  {
+    "full": "Se han regodeado de que el equipo contrario quedó fuera",
+    "blanked": "Se han ____ de que el equipo contrario quedó fuera",
+    "subject": "Uds.",
+    "english": "You all have gloated over the opposing team being eliminated."
+  }
+]

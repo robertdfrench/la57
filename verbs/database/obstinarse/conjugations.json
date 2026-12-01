@@ -1,0 +1,72 @@
+{
+  "infinitive": "obstinarse",
+  "english": [
+    "to persist stubbornly",
+    "to be obstinate"
+  ],
+  "conjugations": {
+    "gerund": "obstinando",
+    "participle": "obstinado",
+    "indicative": {
+      "present": {
+        "yo": "me obstino",
+        "tú": "te obstinas",
+        "él": "se obstina",
+        "nosotros": "nos obstinamos",
+        "Uds.": "se obstinan"
+      },
+      "preterite": {
+        "yo": "me obstiné",
+        "tú": "te obstinaste",
+        "él": "se obstinó",
+        "nosotros": "nos obstinamos",
+        "Uds.": "se obstinaron"
+      },
+      "imperfect": {
+        "yo": "me obstinaba",
+        "tú": "te obstinabas",
+        "él": "se obstinaba",
+        "nosotros": "nos obstinábamos",
+        "Uds.": "se obstinaban"
+      },
+      "future": {
+        "yo": "me obstinaré",
+        "tú": "te obstinarás",
+        "él": "se obstinará",
+        "nosotros": "nos obstinaremos",
+        "Uds.": "se obstinarán"
+      },
+      "conditional": {
+        "yo": "me obstinaría",
+        "tú": "te obstinarías",
+        "él": "se obstinaría",
+        "nosotros": "nos obstinaríamos",
+        "Uds.": "se obstinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me obstine",
+        "tú": "te obstines",
+        "él": "se obstine",
+        "nosotros": "nos obstinemos",
+        "Uds.": "se obstinen"
+      },
+      "imperfect": {
+        "yo": "me obstinara",
+        "tú": "te obstinaras",
+        "él": "se obstinara",
+        "nosotros": "nos obstináramos",
+        "Uds.": "se obstinaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "obstinándome",
+    "tú": "obstinándote",
+    "él": "obstinándose",
+    "nosotros": "obstinándonos",
+    "Uds.": "obstinándose"
+  }
+}

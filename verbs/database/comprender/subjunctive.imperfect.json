@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que comprendiera sus motivos",
+    "blanked": "Mi papá quería que ____ sus motivos",
+    "subject": "yo",
+    "english": "My dad wanted me to understand his reasons."
+  },
+  {
+    "full": "Si comprendiéramos el problema, podríamos resolverlo juntos",
+    "blanked": "Si ____ el problema, podríamos resolverlo juntos",
+    "subject": "nosotros",
+    "english": "If we understood the problem, we could solve it together."
+  },
+  {
+    "full": "Te lo expliqué despacio para que comprendieras cada paso",
+    "blanked": "Te lo expliqué despacio para que ____ cada paso",
+    "subject": "tú",
+    "english": "I explained it slowly so you would understand each step."
+  },
+  {
+    "full": "Mi tía esperaba que su hijo comprendiera la importancia de estudiar",
+    "blanked": "Mi tía esperaba que su hijo ____ la importancia de estudiar",
+    "subject": "él",
+    "english": "My aunt hoped her son would understand the importance of studying."
+  },
+  {
+    "full": "La directora repitió las indicaciones para que ustedes comprendieran bien",
+    "blanked": "La directora repitió las indicaciones para que ustedes ____ bien",
+    "subject": "Uds.",
+    "english": "The principal repeated the directions so you all would understand them well."
+  }
+]

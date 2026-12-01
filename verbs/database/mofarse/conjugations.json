@@ -1,0 +1,73 @@
+{
+  "infinitive": "mofarse",
+  "english": [
+    "to make fun of",
+    "to mock",
+    "to ridicule"
+  ],
+  "conjugations": {
+    "gerund": "mofando",
+    "participle": "mofado",
+    "indicative": {
+      "present": {
+        "yo": "me mofo",
+        "tú": "te mofas",
+        "él": "se mofa",
+        "nosotros": "nos mofamos",
+        "Uds.": "se mofan"
+      },
+      "preterite": {
+        "yo": "me mofé",
+        "tú": "te mofaste",
+        "él": "se mofó",
+        "nosotros": "nos mofamos",
+        "Uds.": "se mofaron"
+      },
+      "imperfect": {
+        "yo": "me mofaba",
+        "tú": "te mofabas",
+        "él": "se mofaba",
+        "nosotros": "nos mofábamos",
+        "Uds.": "se mofaban"
+      },
+      "future": {
+        "yo": "me mofaré",
+        "tú": "te mofarás",
+        "él": "se mofará",
+        "nosotros": "nos mofaremos",
+        "Uds.": "se mofarán"
+      },
+      "conditional": {
+        "yo": "me mofaría",
+        "tú": "te mofarías",
+        "él": "se mofaría",
+        "nosotros": "nos mofaríamos",
+        "Uds.": "se mofarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me mofe",
+        "tú": "te mofes",
+        "él": "se mofe",
+        "nosotros": "nos mofemos",
+        "Uds.": "se mofen"
+      },
+      "imperfect": {
+        "yo": "me mofara",
+        "tú": "te mofaras",
+        "él": "se mofara",
+        "nosotros": "nos mofáramos",
+        "Uds.": "se mofaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "mofándome",
+    "tú": "mofándote",
+    "él": "mofándose",
+    "nosotros": "mofándonos",
+    "Uds.": "mofándose"
+  }
+}

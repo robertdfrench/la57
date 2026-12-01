@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te pidas algo rico en la fonda",
+    "blanked": "Espero que ____ algo rico en la fonda",
+    "subject": "tú",
+    "english": "I hope you order yourself something tasty at the little restaurant."
+  },
+  {
+    "full": "Mi mamá quiere que me pida una chamarra para el frío",
+    "blanked": "Mi mamá quiere que ____ una chamarra para el frío",
+    "subject": "yo",
+    "english": "My mom wants me to get myself a jacket for the cold."
+  },
+  {
+    "full": "Es mejor que él se pida un taxi para regresar",
+    "blanked": "Es mejor que él ____ un taxi para regresar",
+    "subject": "él",
+    "english": "It's better for him to get himself a taxi to go back."
+  },
+  {
+    "full": "Ojalá nos pidamos algo de cenar temprano",
+    "blanked": "Ojalá ____ algo de cenar temprano",
+    "subject": "nosotros",
+    "english": "Hopefully we'll order ourselves something for dinner early."
+  },
+  {
+    "full": "Les recomiendo que ustedes se pidan el mole poblano",
+    "blanked": "Les recomiendo que ustedes ____ el mole poblano",
+    "subject": "Uds.",
+    "english": "I recommend that you all order yourselves the mole poblano."
+  }
+]

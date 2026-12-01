@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me dejara ayudarlo",
+    "blanked": "Mi papá quería que ____ ayudarlo",
+    "subject": "yo",
+    "english": "My dad wanted me to let him help me."
+  },
+  {
+    "full": "Te pidió que te dejaras llevar por la música",
+    "blanked": "Te pidió que ____ llevar por la música",
+    "subject": "tú",
+    "english": "He asked you to let yourself get carried away by the music."
+  },
+  {
+    "full": "La doctora esperaba que él se dejara cuidar en casa",
+    "blanked": "La doctora esperaba que él ____ cuidar en casa",
+    "subject": "él",
+    "english": "The doctor hoped he would let people take care of him at home."
+  },
+  {
+    "full": "Querían que nos dejáramos sorprender por el recorrido",
+    "blanked": "Querían que ____ sorprender por el recorrido",
+    "subject": "nosotros",
+    "english": "They wanted us to let ourselves be surprised by the tour."
+  },
+  {
+    "full": "El guía pidió que ustedes se dejaran guiar por las señales",
+    "blanked": "El guía pidió que ustedes ____ guiar por las señales",
+    "subject": "Uds.",
+    "english": "The guide asked you all to let yourselves be guided by the signs."
+  }
+]

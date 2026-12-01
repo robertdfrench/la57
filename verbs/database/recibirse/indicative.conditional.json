@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me recibiría de psicóloga este año si pudiera terminar el servicio social",
+    "blanked": "____ de psicóloga este año si pudiera terminar el servicio social",
+    "subject": "yo",
+    "english": "I'd graduate with a psychology degree this year if I could finish my social service requirement."
+  },
+  {
+    "full": "¿Te recibirías de médico en esa universidad?",
+    "blanked": "¿____ de médico en esa universidad?",
+    "subject": "tú",
+    "english": "Would you graduate with a medical degree from that university?"
+  },
+  {
+    "full": "Mi hermano se recibiría de piloto si completara las horas de vuelo",
+    "blanked": "Mi hermano ____ de piloto si completara las horas de vuelo",
+    "subject": "él",
+    "english": "My brother would graduate as a pilot if he completed his flight hours."
+  },
+  {
+    "full": "Nos recibiríamos de abogados si termináramos la carrera este semestre",
+    "blanked": "____ de abogados si termináramos la carrera este semestre",
+    "subject": "nosotros",
+    "english": "We'd graduate with law degrees if we finished our program this semester."
+  },
+  {
+    "full": "Ellos se recibirían de chefs en una escuela de Guadalajara",
+    "blanked": "Ellos ____ de chefs en una escuela de Guadalajara",
+    "subject": "ellos",
+    "english": "They would graduate as chefs from a school in Guadalajara."
+  }
+]

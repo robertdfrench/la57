@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo tomaría un café si tuviera tiempo.",
+    "blanked": "Yo ____ un café si tuviera tiempo.",
+    "subject": "yo",
+    "english": "I'd have a coffee if I had time."
+  },
+  {
+    "full": "¿Tomarías el metro si no hubiera tráfico?",
+    "blanked": "¿____ el metro si no hubiera tráfico?",
+    "subject": "tú",
+    "english": "Would you take the subway if there weren't any traffic?"
+  },
+  {
+    "full": "Mi hermana tomaría clases de baile si fueran más cerca.",
+    "blanked": "Mi hermana ____ clases de baile si fueran más cerca.",
+    "subject": "ella",
+    "english": "My sister would take dance classes if they were closer."
+  },
+  {
+    "full": "Tomaríamos otra ruta si la avenida estuviera cerrada.",
+    "blanked": "____ otra ruta si la avenida estuviera cerrada.",
+    "subject": "nosotros",
+    "english": "We'd take another route if the avenue were closed."
+  },
+  {
+    "full": "Los invitados tomarían tequila después de la cena.",
+    "blanked": "Los invitados ____ tequila después de la cena.",
+    "subject": "ellos",
+    "english": "The guests would have tequila after dinner."
+  }
+]

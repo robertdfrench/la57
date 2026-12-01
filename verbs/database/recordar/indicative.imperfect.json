@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, recordaba los cuentos que me leía mi abuela",
+    "blanked": "De niña, ____ los cuentos que me leía mi abuela",
+    "subject": "yo",
+    "english": "As a girl, I used to remember the stories my grandmother read to me."
+  },
+  {
+    "full": "¿Recordabas las fiestas del barrio?",
+    "blanked": "¿____ las fiestas del barrio?",
+    "subject": "tú",
+    "english": "Did you remember the neighborhood parties?"
+  },
+  {
+    "full": "Mi abuela siempre recordaba a sus amigas de la infancia",
+    "blanked": "Mi abuela siempre ____ a sus amigas de la infancia",
+    "subject": "ella",
+    "english": "My grandmother always remembered her childhood friends."
+  },
+  {
+    "full": "Antes recordábamos cada detalle de ese viaje",
+    "blanked": "Antes ____ cada detalle de ese viaje",
+    "subject": "nosotros",
+    "english": "We used to remember every detail of that trip."
+  },
+  {
+    "full": "Ustedes recordaban las reglas del juego",
+    "blanked": "Ustedes ____ las reglas del juego",
+    "subject": "Uds.",
+    "english": "You all remembered the rules of the game."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me preocupa que me caiga otra vez en la escalera",
+    "blanked": "Me preocupa que ____ otra vez en la escalera",
+    "subject": "yo",
+    "english": "I'm worried that I'll fall on the stairs again."
+  },
+  {
+    "full": "Espero que no te caigas en el camino",
+    "blanked": "Espero que no ____ en el camino",
+    "subject": "tú",
+    "english": "I hope you don't fall along the way."
+  },
+  {
+    "full": "El doctor insiste en que se caiga con cuidado para probar la pierna",
+    "blanked": "El doctor insiste en que ____ con cuidado para probar la pierna",
+    "subject": "él",
+    "english": "The doctor insists that he fall carefully to test his leg."
+  },
+  {
+    "full": "Es mejor que nos caigamos sobre el pasto y no en el cemento",
+    "blanked": "Es mejor que ____ sobre el pasto y no en el cemento",
+    "subject": "nosotros",
+    "english": "It's better for us to fall on the grass and not on the concrete."
+  },
+  {
+    "full": "Les pido que no se caigan al bajar del camión",
+    "blanked": "Les pido que no ____ al bajar del camión",
+    "subject": "Uds.",
+    "english": "I'm asking you all not to fall while getting off the bus."
+  }
+]

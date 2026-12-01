@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy pasándome con la salsa porque está buenísima",
+    "blanked": "Estoy ____ con la salsa porque está buenísima",
+    "subject": "yo",
+    "english": "I'm going overboard with the salsa because it's so good."
+  },
+  {
+    "full": "Estás pasándote de sal con la sopa",
+    "blanked": "Estás ____ de sal con la sopa",
+    "subject": "tú",
+    "english": "You're putting way too much salt in the soup."
+  },
+  {
+    "full": "Mi hermano está pasándose con las bromas",
+    "blanked": "Mi hermano está ____ con las bromas",
+    "subject": "él",
+    "english": "My brother is taking the jokes too far."
+  },
+  {
+    "full": "Estamos pasándonos de copas en la fiesta",
+    "blanked": "Estamos ____ de copas en la fiesta",
+    "subject": "nosotros",
+    "english": "We're overdoing it with the drinks at the party."
+  },
+  {
+    "full": "Ustedes están pasándose con el ruido",
+    "blanked": "Ustedes están ____ con el ruido",
+    "subject": "Uds.",
+    "english": "You all are making way too much noise."
+  }
+]

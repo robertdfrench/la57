@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana podré acompañarte al aeropuerto.",
+    "blanked": "Mañana ____ acompañarte al aeropuerto.",
+    "subject": "yo",
+    "english": "I'll be able to go with you to the airport tomorrow."
+  },
+  {
+    "full": "¿Podrás cuidar a mi perro el sábado?",
+    "blanked": "¿____ cuidar a mi perro el sábado?",
+    "subject": "tú",
+    "english": "Will you be able to watch my dog on Saturday?"
+  },
+  {
+    "full": "Mi jefa podrá revisar el contrato por la tarde.",
+    "blanked": "Mi jefa ____ revisar el contrato por la tarde.",
+    "subject": "ella",
+    "english": "My boss will be able to review the contract this afternoon."
+  },
+  {
+    "full": "Podremos pagar la cuenta cuando llegue la tarjeta.",
+    "blanked": "____ pagar la cuenta cuando llegue la tarjeta.",
+    "subject": "nosotros",
+    "english": "We'll be able to pay the bill when the card arrives."
+  },
+  {
+    "full": "Ustedes podrán recoger los resultados mañana.",
+    "blanked": "Ustedes ____ recoger los resultados mañana.",
+    "subject": "Uds.",
+    "english": "You'll all be able to pick up the results tomorrow."
+  }
+]

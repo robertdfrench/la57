@@ -1,0 +1,73 @@
+{
+  "infinitive": "arremolinarse",
+  "english": [
+    "to swirl around",
+    "to crowd together",
+    "to gather in a jostling cluster"
+  ],
+  "conjugations": {
+    "gerund": "arremolinando",
+    "participle": "arremolinado",
+    "indicative": {
+      "present": {
+        "yo": "me arremolino",
+        "tú": "te arremolinas",
+        "él": "se arremolina",
+        "nosotros": "nos arremolinamos",
+        "Uds.": "se arremolinan"
+      },
+      "preterite": {
+        "yo": "me arremoliné",
+        "tú": "te arremolinaste",
+        "él": "se arremolinó",
+        "nosotros": "nos arremolinamos",
+        "Uds.": "se arremolinaron"
+      },
+      "imperfect": {
+        "yo": "me arremolinaba",
+        "tú": "te arremolinabas",
+        "él": "se arremolinaba",
+        "nosotros": "nos arremolinábamos",
+        "Uds.": "se arremolinaban"
+      },
+      "future": {
+        "yo": "me arremolinaré",
+        "tú": "te arremolinarás",
+        "él": "se arremolinará",
+        "nosotros": "nos arremolinaremos",
+        "Uds.": "se arremolinarán"
+      },
+      "conditional": {
+        "yo": "me arremolinaría",
+        "tú": "te arremolinarías",
+        "él": "se arremolinaría",
+        "nosotros": "nos arremolinaríamos",
+        "Uds.": "se arremolinarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me arremoline",
+        "tú": "te arremolines",
+        "él": "se arremoline",
+        "nosotros": "nos arremolinemos",
+        "Uds.": "se arremolinen"
+      },
+      "imperfect": {
+        "yo": "me arremolinara",
+        "tú": "te arremolinaras",
+        "él": "se arremolinara",
+        "nosotros": "nos arremolináramos",
+        "Uds.": "se arremolinaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "arremolinándome",
+    "tú": "arremolinándote",
+    "él": "arremolinándose",
+    "nosotros": "arremolinándonos",
+    "Uds.": "arremolinándose"
+  }
+}

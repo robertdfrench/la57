@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he salido de la junta; ¿puedo pasar por ti?",
+    "blanked": "Ya he ____ de la junta; ¿puedo pasar por ti?",
+    "subject": "yo",
+    "english": "I've already left the meeting; can I come pick you up?"
+  },
+  {
+    "full": "¿Has salido de vacaciones este año?",
+    "blanked": "¿Has ____ de vacaciones este año?",
+    "subject": "tú",
+    "english": "Have you gone on vacation this year?"
+  },
+  {
+    "full": "Mi papá ya ha salido del hospital.",
+    "blanked": "Mi papá ya ha ____ del hospital.",
+    "subject": "él",
+    "english": "My dad has already been discharged from the hospital."
+  },
+  {
+    "full": "Hemos salido adelante con mucho esfuerzo.",
+    "blanked": "Hemos ____ adelante con mucho esfuerzo.",
+    "subject": "nosotros",
+    "english": "We've pulled through with a lot of hard work."
+  },
+  {
+    "full": "Ustedes han salido bien en las fotos.",
+    "blanked": "Ustedes han ____ bien en las fotos.",
+    "subject": "Uds.",
+    "english": "You all came out well in the photos."
+  }
+]

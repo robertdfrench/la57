@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Cuando trabajaba de noche, siempre avisaba en casa antes de salir.",
+    "english": "When I was working at night, I always told them at home before I left.",
+    "blanked": "Cuando trabajaba de noche, siempre ____ en casa antes de salir.",
+    "subject": "yo"
+  },
+  {
+    "full": "Antes me avisabas cada vez que pasabas por la colonia.",
+    "english": "You used to let me know every time you were in the neighborhood.",
+    "blanked": "Antes me ____ cada vez que pasabas por la colonia.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo nos avisaba desde el patio cuando servían la cena.",
+    "english": "My grandfather would call to us from the yard when dinner was served.",
+    "blanked": "Mi abuelo nos ____ desde el patio cuando servían la cena.",
+    "subject": "él"
+  },
+  {
+    "full": "Cuando organizábamos la kermés, avisábamos a los vecinos con una semana de anticipación.",
+    "english": "When we put on the fair, we'd let the neighbors know a week ahead of time.",
+    "blanked": "Cuando organizábamos la kermés, ____ a los vecinos con una semana de anticipación.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Las maestras avisaban por escrito cuando había junta de padres.",
+    "english": "The teachers sent written notices about parent meetings.",
+    "blanked": "Las maestras ____ por escrito cuando había junta de padres.",
+    "subject": "ellas"
+  }
+]

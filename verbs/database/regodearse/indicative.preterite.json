@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me regodeé con la victoria de los Pumas ayer",
+    "blanked": "____ con la victoria de los Pumas ayer",
+    "subject": "yo",
+    "english": "I reveled in the Pumas' win yesterday."
+  },
+  {
+    "full": "Te regodeaste con el chisme durante toda la comida",
+    "blanked": "____ con el chisme durante toda la comida",
+    "subject": "tú",
+    "english": "You relished the gossip throughout the whole meal."
+  },
+  {
+    "full": "Mi primo se regodeó cuando su rival perdió",
+    "blanked": "Mi primo ____ cuando su rival perdió",
+    "subject": "él",
+    "english": "My cousin gloated when his rival lost."
+  },
+  {
+    "full": "Nos regodeamos con el triunfo después del partido",
+    "blanked": "____ con el triunfo después del partido",
+    "subject": "nosotros",
+    "english": "We reveled in the victory after the game."
+  },
+  {
+    "full": "Los vecinos se regodearon con la noticia de que cerraron el antro",
+    "blanked": "Los vecinos ____ con la noticia de que cerraron el antro",
+    "subject": "ellos",
+    "english": "The neighbors relished the news that the nightclub had closed."
+  }
+]

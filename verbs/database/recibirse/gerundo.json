@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy recibiéndome de ingeniera en la UNAM este semestre",
+    "blanked": "Estoy ____ de ingeniera en la UNAM este semestre",
+    "subject": "yo",
+    "english": "I'm graduating with an engineering degree from UNAM this semester."
+  },
+  {
+    "full": "Por fin estás recibiéndote de abogado después de tantos años",
+    "blanked": "Por fin estás ____ de abogado después de tantos años",
+    "subject": "tú",
+    "english": "You're finally graduating with a law degree after so many years."
+  },
+  {
+    "full": "Mi hermano está recibiéndose de médico en junio",
+    "blanked": "Mi hermano está ____ de médico en junio",
+    "subject": "él",
+    "english": "My brother is graduating with a medical degree in June."
+  },
+  {
+    "full": "Estamos recibiéndonos de arquitectos en la universidad",
+    "blanked": "Estamos ____ de arquitectos en la universidad",
+    "subject": "nosotros",
+    "english": "We're graduating with architecture degrees from the university."
+  },
+  {
+    "full": "Ustedes siguen recibiéndose de maestros en esa normal",
+    "blanked": "Ustedes siguen ____ de maestros en esa normal",
+    "subject": "Uds.",
+    "english": "You all are continuing to graduate as teachers from that teacher's college."
+  }
+]

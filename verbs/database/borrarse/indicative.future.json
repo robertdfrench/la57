@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me borraré de ese grupo",
+    "blanked": "Mañana ____ de ese grupo",
+    "subject": "yo",
+    "english": "I'll leave that group tomorrow."
+  },
+  {
+    "full": "¿Te borrarás del curso si cambian la fecha?",
+    "blanked": "¿____ del curso si cambian la fecha?",
+    "subject": "tú",
+    "english": "Will you withdraw from the course if they change the date?"
+  },
+  {
+    "full": "Mi hermana se borrará el tatuaje el próximo mes",
+    "blanked": "Mi hermana ____ el tatuaje el próximo mes",
+    "subject": "ella",
+    "english": "My sister will get her tattoo removed next month."
+  },
+  {
+    "full": "Nos borraremos de la lista cuando confirmemos el viaje",
+    "blanked": "____ de la lista cuando confirmemos el viaje",
+    "subject": "nosotros",
+    "english": "We'll take ourselves off the list once we confirm the trip."
+  },
+  {
+    "full": "Ustedes se borrarán de la foto al final",
+    "blanked": "Ustedes ____ de la foto al final",
+    "subject": "Uds.",
+    "english": "You'll all step out of the photo at the end."
+  }
+]

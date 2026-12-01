@@ -1,0 +1,72 @@
+{
+  "infinitive": "recordarse",
+  "english": [
+    "to remember",
+    "to recall"
+  ],
+  "conjugations": {
+    "gerund": "recordando",
+    "participle": "recordado",
+    "indicative": {
+      "present": {
+        "yo": "me recuerdo",
+        "tú": "te recuerdas",
+        "él": "se recuerda",
+        "nosotros": "nos recordamos",
+        "Uds.": "se recuerdan"
+      },
+      "preterite": {
+        "yo": "me recordé",
+        "tú": "te recordaste",
+        "él": "se recordó",
+        "nosotros": "nos recordamos",
+        "Uds.": "se recordaron"
+      },
+      "imperfect": {
+        "yo": "me recordaba",
+        "tú": "te recordabas",
+        "él": "se recordaba",
+        "nosotros": "nos recordábamos",
+        "Uds.": "se recordaban"
+      },
+      "future": {
+        "yo": "me recordaré",
+        "tú": "te recordarás",
+        "él": "se recordará",
+        "nosotros": "nos recordaremos",
+        "Uds.": "se recordarán"
+      },
+      "conditional": {
+        "yo": "me recordaría",
+        "tú": "te recordarías",
+        "él": "se recordaría",
+        "nosotros": "nos recordaríamos",
+        "Uds.": "se recordarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me recuerde",
+        "tú": "te recuerdes",
+        "él": "se recuerde",
+        "nosotros": "nos recordemos",
+        "Uds.": "se recuerden"
+      },
+      "imperfect": {
+        "yo": "me recordara",
+        "tú": "te recordaras",
+        "él": "se recordara",
+        "nosotros": "nos recordáramos",
+        "Uds.": "se recordaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "recordándome",
+    "tú": "recordándote",
+    "él": "recordándose",
+    "nosotros": "recordándonos",
+    "Uds.": "recordándose"
+  }
+}

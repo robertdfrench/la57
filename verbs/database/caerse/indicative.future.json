@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me caeré temprano porque entro a trabajar a las seis",
+    "blanked": "Mañana ____ temprano porque entro a trabajar a las seis",
+    "subject": "yo",
+    "english": "I'll go to bed early tomorrow because I start work at six."
+  },
+  {
+    "full": "¿Te caerás de la bici si vas tan rápido?",
+    "blanked": "¿____ de la bici si vas tan rápido?",
+    "subject": "tú",
+    "english": "Will you fall off the bike if you go that fast?"
+  },
+  {
+    "full": "El señor se caerá si no le ayudan a cruzar",
+    "blanked": "El señor ____ si no le ayudan a cruzar",
+    "subject": "él",
+    "english": "The man will fall if they don't help him cross."
+  },
+  {
+    "full": "Nos caeremos de sueño si no dormimos bien hoy",
+    "blanked": "____ de sueño si no dormimos bien hoy",
+    "subject": "nosotros",
+    "english": "We'll be exhausted if we don't sleep well tonight."
+  },
+  {
+    "full": "Ustedes se caerán bien cuando convivan más",
+    "blanked": "Ustedes ____ bien cuando convivan más",
+    "subject": "Uds.",
+    "english": "You all will get along once you spend more time together."
+  }
+]

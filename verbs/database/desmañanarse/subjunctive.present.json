@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te desmañanes para llegar a tiempo a la cita",
+    "blanked": "Espero que ____ para llegar a tiempo a la cita",
+    "subject": "tú",
+    "english": "I hope you get up early to make it to the appointment on time."
+  },
+  {
+    "full": "Mi mamá quiere que me desmañane para ayudarle con el desayuno",
+    "blanked": "Mi mamá quiere que ____ para ayudarle con el desayuno",
+    "subject": "yo",
+    "english": "My mom wants me to get up early to help her with breakfast."
+  },
+  {
+    "full": "Es mejor que se desmañane y salga antes del tráfico",
+    "blanked": "Es mejor que ____ y salga antes del tráfico",
+    "subject": "él",
+    "english": "It's better for him to get up early and leave before traffic."
+  },
+  {
+    "full": "El jefe pide que nos desmañanemos para llegar antes de que abran",
+    "blanked": "El jefe pide que ____ para llegar antes de que abran",
+    "subject": "nosotros",
+    "english": "The boss asks us to get up early so we arrive before they open."
+  },
+  {
+    "full": "Ojalá que ustedes se desmañanen para alcanzar lugar en la fila",
+    "blanked": "Ojalá que ustedes ____ para alcanzar lugar en la fila",
+    "subject": "Uds.",
+    "english": "I hope you all get up early to get a place in line."
+  }
+]

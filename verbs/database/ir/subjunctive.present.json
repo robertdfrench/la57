@@ -1,0 +1,32 @@
+[
+  {
+    "full": "¿Quieres que yo vaya por el pan?",
+    "english": "Do you want me to go get the bread?",
+    "blanked": "¿Quieres que yo ____ por el pan?",
+    "subject": "yo"
+  },
+  {
+    "full": "Ojalá vayas a la fiesta el sábado.",
+    "english": "I hope you go to the party on Saturday.",
+    "blanked": "Ojalá ____ a la fiesta el sábado.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá quiere que mi hermano vaya con ella al mercado.",
+    "english": "My mom wants my brother to go with her to the market.",
+    "blanked": "Mi mamá quiere que mi hermano ____ con ella al mercado.",
+    "subject": "él"
+  },
+  {
+    "full": "Puede que vayamos a Querétaro este fin de semana.",
+    "english": "We might go to Querétaro this weekend.",
+    "blanked": "Puede que ____ a Querétaro este fin de semana.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Les sugiero que ustedes vayan temprano para evitar la fila.",
+    "english": "I suggest you go early to avoid the line.",
+    "blanked": "Les sugiero que ustedes ____ temprano para evitar la fila.",
+    "subject": "Uds."
+  }
+]

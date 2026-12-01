@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me venga a visitar pronto",
+    "blanked": "Espero que ____ a visitar pronto",
+    "subject": "yo",
+    "english": "I hope they come visit me soon."
+  },
+  {
+    "full": "Ojalá que te vengas con nosotros al rancho",
+    "blanked": "Ojalá que ____ con nosotros al rancho",
+    "subject": "tú",
+    "english": "I hope you come with us to the ranch."
+  },
+  {
+    "full": "Mi mamá quiere que mi hermano se venga a casa temprano",
+    "blanked": "Mi mamá quiere que mi hermano ____ a casa temprano",
+    "subject": "él",
+    "english": "My mom wants my brother to come home early."
+  },
+  {
+    "full": "Es mejor que nos vengamos antes de que empiece el tráfico",
+    "blanked": "Es mejor que ____ antes de que empiece el tráfico",
+    "subject": "nosotros",
+    "english": "It's better for us to leave before the traffic starts."
+  },
+  {
+    "full": "Les recomiendo que ustedes se vengan en taxi",
+    "blanked": "Les recomiendo que ustedes ____ en taxi",
+    "subject": "Uds.",
+    "english": "I recommend that you all come by taxi."
+  }
+]

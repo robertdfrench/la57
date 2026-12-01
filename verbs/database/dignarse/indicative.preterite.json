@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me digné a llamar al cliente",
+    "blanked": "Ayer ____ a llamar al cliente",
+    "subject": "yo",
+    "english": "Yesterday I deigned to call the client."
+  },
+  {
+    "full": "¿Te dignaste a venir a la comida?",
+    "blanked": "¿____ a venir a la comida?",
+    "subject": "tú",
+    "english": "Did you deign to come to lunch?"
+  },
+  {
+    "full": "La directora se dignó a recibirnos",
+    "blanked": "La directora ____ a recibirnos",
+    "subject": "ella",
+    "english": "The director deigned to meet with us."
+  },
+  {
+    "full": "Nos dignamos a escuchar la propuesta completa",
+    "blanked": "____ a escuchar la propuesta completa",
+    "subject": "nosotros",
+    "english": "We deigned to hear the entire proposal."
+  },
+  {
+    "full": "Los funcionarios se dignaron a dar una respuesta",
+    "blanked": "Los funcionarios ____ a dar una respuesta",
+    "subject": "ellos",
+    "english": "The officials deigned to give an answer."
+  }
+]

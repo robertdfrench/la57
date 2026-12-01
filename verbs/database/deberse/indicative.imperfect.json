@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me debía más confianza",
+    "blanked": "De joven, ____ más confianza",
+    "subject": "yo",
+    "english": "When I was young, I owed myself more confidence."
+  },
+  {
+    "full": "Antes te debías más tiempo para descansar",
+    "blanked": "Antes ____ más tiempo para descansar",
+    "subject": "tú",
+    "english": "You used to owe yourself more time to rest."
+  },
+  {
+    "full": "Mi papá se debía una explicación sobre aquella decisión",
+    "blanked": "Mi papá ____ una explicación sobre aquella decisión",
+    "subject": "él",
+    "english": "My dad owed himself an explanation about that decision."
+  },
+  {
+    "full": "Nos debíamos una conversación desde hacía semanas",
+    "blanked": "____ una conversación desde hacía semanas",
+    "subject": "nosotros",
+    "english": "We had owed ourselves a conversation for weeks."
+  },
+  {
+    "full": "Mis compañeros se debían una celebración al terminar el curso",
+    "blanked": "Mis compañeros ____ una celebración al terminar el curso",
+    "subject": "ellos",
+    "english": "My classmates owed themselves a celebration when the course ended."
+  }
+]

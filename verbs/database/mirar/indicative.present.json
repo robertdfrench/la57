@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Miro las noticias mientras desayuno",
+    "blanked": "____ las noticias mientras desayuno",
+    "subject": "yo",
+    "english": "I watch the news while I eat breakfast."
+  },
+  {
+    "full": "¿Miras la hora en tu celular?",
+    "blanked": "¿____ la hora en tu celular?",
+    "subject": "tú",
+    "english": "Do you check the time on your phone?"
+  },
+  {
+    "full": "Mi abuelo mira los partidos de futbol los domingos",
+    "blanked": "Mi abuelo ____ los partidos de futbol los domingos",
+    "subject": "él",
+    "english": "My grandpa watches soccer games on Sundays."
+  },
+  {
+    "full": "Miramos los puestos del mercado antes de comprar",
+    "blanked": "____ los puestos del mercado antes de comprar",
+    "subject": "nosotros",
+    "english": "We look at the market stalls before buying anything."
+  },
+  {
+    "full": "¿Ustedes miran la cartelera antes de escoger una película?",
+    "blanked": "¿Ustedes ____ la cartelera antes de escoger una película?",
+    "subject": "Uds.",
+    "english": "Do you all check the movie listings before choosing a movie?"
+  }
+]

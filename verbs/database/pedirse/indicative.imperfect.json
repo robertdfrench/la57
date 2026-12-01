@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me pedía un agua de limón cada vez que íbamos al mercado",
+    "blanked": "De niño, ____ un agua de limón cada vez que íbamos al mercado",
+    "subject": "yo",
+    "english": "When I was a kid, I used to order myself a lime water whenever we went to the market."
+  },
+  {
+    "full": "Antes te pedías dos tacos después de la escuela",
+    "blanked": "Antes ____ dos tacos después de la escuela",
+    "subject": "tú",
+    "english": "You used to order yourself two tacos after school."
+  },
+  {
+    "full": "Mi abuelo se pedía un café negro todas las mañanas",
+    "blanked": "Mi abuelo ____ un café negro todas las mañanas",
+    "subject": "él",
+    "english": "My grandfather used to order himself a black coffee every morning."
+  },
+  {
+    "full": "Nos pedíamos una jarra de agua de jamaica para la mesa",
+    "blanked": "____ una jarra de agua de jamaica para la mesa",
+    "subject": "nosotros",
+    "english": "We used to order ourselves a pitcher of hibiscus water for the table."
+  },
+  {
+    "full": "Mis primos se pedían una torta después del partido",
+    "blanked": "Mis primos ____ una torta después del partido",
+    "subject": "ellos",
+    "english": "My cousins used to order themselves a sandwich after the game."
+  }
+]

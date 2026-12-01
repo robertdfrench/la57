@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me tomaba un vaso de leche antes de dormir",
+    "blanked": "De niño, ____ un vaso de leche antes de dormir",
+    "subject": "yo",
+    "english": "When I was a kid, I used to have a glass of milk before bed."
+  },
+  {
+    "full": "Antes te tomabas el café sin azúcar",
+    "blanked": "Antes ____ el café sin azúcar",
+    "subject": "tú",
+    "english": "You used to drink your coffee without sugar."
+  },
+  {
+    "full": "Mi abuelo se tomaba una siesta después de comer",
+    "blanked": "Mi abuelo ____ una siesta después de comer",
+    "subject": "él",
+    "english": "My grandfather used to take a nap after lunch."
+  },
+  {
+    "full": "Nos tomábamos el tiempo para platicar después de cenar",
+    "blanked": "____ el tiempo para platicar después de cenar",
+    "subject": "nosotros",
+    "english": "We used to take our time to chat after dinner."
+  },
+  {
+    "full": "Mis tíos se tomaban un tequila en las fiestas",
+    "blanked": "Mis tíos ____ un tequila en las fiestas",
+    "subject": "ellos",
+    "english": "My uncles used to have a tequila at parties."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana caminaré al trabajo para evitar el tráfico.",
+    "english": "Tomorrow I'll walk to work to avoid traffic.",
+    "blanked": "Mañana ____ al trabajo para evitar el tráfico.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Caminarás conmigo hasta la parada después de la fiesta?",
+    "english": "Will you walk with me to the stop after the party?",
+    "blanked": "¿____ conmigo hasta la parada después de la fiesta?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano caminará hasta la clínica si no pasa el camión.",
+    "english": "My brother will walk to the clinic if the bus doesn't come.",
+    "blanked": "Mi hermano ____ hasta la clínica si no pasa el camión.",
+    "subject": "él"
+  },
+  {
+    "full": "El sábado caminaremos hasta la cascada si no llueve.",
+    "english": "Saturday we'll walk to the waterfall if it doesn't rain.",
+    "blanked": "El sábado ____ hasta la cascada si no llueve.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mañana ustedes caminarán por el centro con la guía.",
+    "english": "You all will walk around downtown with the guide tomorrow.",
+    "blanked": "Mañana ustedes ____ por el centro con la guía.",
+    "subject": "Uds."
+  }
+]

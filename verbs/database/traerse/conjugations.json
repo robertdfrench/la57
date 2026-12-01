@@ -1,0 +1,73 @@
+{
+  "infinitive": "traerse",
+  "english": [
+    "to bring along",
+    "to take away",
+    "to get or buy for oneself"
+  ],
+  "conjugations": {
+    "gerund": "trayendo",
+    "participle": "traído",
+    "indicative": {
+      "present": {
+        "yo": "me traigo",
+        "tú": "te traes",
+        "él": "se trae",
+        "nosotros": "nos traemos",
+        "Uds.": "se traen"
+      },
+      "preterite": {
+        "yo": "me traje",
+        "tú": "te trajiste",
+        "él": "se trajo",
+        "nosotros": "nos trajimos",
+        "Uds.": "se trajeron"
+      },
+      "imperfect": {
+        "yo": "me traía",
+        "tú": "te traías",
+        "él": "se traía",
+        "nosotros": "nos traíamos",
+        "Uds.": "se traían"
+      },
+      "future": {
+        "yo": "me traeré",
+        "tú": "te traerás",
+        "él": "se traerá",
+        "nosotros": "nos traeremos",
+        "Uds.": "se traerán"
+      },
+      "conditional": {
+        "yo": "me traería",
+        "tú": "te traerías",
+        "él": "se traería",
+        "nosotros": "nos traeríamos",
+        "Uds.": "se traerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me traiga",
+        "tú": "te traigas",
+        "él": "se traiga",
+        "nosotros": "nos traigamos",
+        "Uds.": "se traigan"
+      },
+      "imperfect": {
+        "yo": "me trajera",
+        "tú": "te trajeras",
+        "él": "se trajera",
+        "nosotros": "nos trajéramos",
+        "Uds.": "se trajeran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "trayéndome",
+    "tú": "trayéndote",
+    "él": "trayéndose",
+    "nosotros": "trayéndonos",
+    "Uds.": "trayéndose"
+  }
+}

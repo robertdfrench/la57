@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te cases pronto, si eso es lo que quieres",
+    "blanked": "Espero que te ____ pronto, si eso es lo que quieres",
+    "subject": "tú",
+    "english": "I hope you get married soon, if that's what you want."
+  },
+  {
+    "full": "Es importante que casemos a la pareja antes de que se vaya",
+    "blanked": "Es importante que ____ a la pareja antes de que se vaya",
+    "subject": "nosotros",
+    "english": "It's important that we marry the couple before they leave."
+  },
+  {
+    "full": "Mi mamá quiere que yo case a mis primos en la ceremonia",
+    "blanked": "Mi mamá quiere que yo ____ a mis primos en la ceremonia",
+    "subject": "yo",
+    "english": "My mom wants me to marry my cousins at the ceremony."
+  },
+  {
+    "full": "El director prefiere que su asistente case a los personajes al final",
+    "blanked": "El director prefiere que su asistente ____ a los personajes al final",
+    "subject": "él",
+    "english": "The director prefers that his assistant marry the characters at the end."
+  },
+  {
+    "full": "Les recomiendo que se casen por el civil primero",
+    "blanked": "Les recomiendo que se ____ por el civil primero",
+    "subject": "Uds.",
+    "english": "I recommend that you all get legally married first."
+  }
+]

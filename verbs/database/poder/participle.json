@@ -1,0 +1,32 @@
+[
+  {
+    "full": "No he podido contestarte antes.",
+    "blanked": "No he ____ contestarte antes.",
+    "subject": "yo",
+    "english": "I haven't been able to get back to you sooner."
+  },
+  {
+    "full": "¿Has podido hablar con la doctora?",
+    "blanked": "¿Has ____ hablar con la doctora?",
+    "subject": "tú",
+    "english": "Have you been able to talk to the doctor?"
+  },
+  {
+    "full": "Mi papá ha podido arreglar la llave del fregadero.",
+    "blanked": "Mi papá ha ____ arreglar la llave del fregadero.",
+    "subject": "él",
+    "english": "My dad has been able to fix the sink faucet."
+  },
+  {
+    "full": "Hemos podido conseguir boletos para el concierto.",
+    "blanked": "Hemos ____ conseguir boletos para el concierto.",
+    "subject": "nosotros",
+    "english": "We've been able to get tickets for the concert."
+  },
+  {
+    "full": "Ustedes han podido terminar el trámite en línea.",
+    "blanked": "Ustedes han ____ terminar el trámite en línea.",
+    "subject": "Uds.",
+    "english": "You've all been able to complete the application online."
+  }
+]

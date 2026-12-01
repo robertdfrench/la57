@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he mandado el comprobante por correo",
+    "blanked": "Ya he ____ el comprobante por correo",
+    "subject": "yo",
+    "english": "I've already sent the receipt by email."
+  },
+  {
+    "full": "¿Ya has mandado la tarea, Luis?",
+    "blanked": "¿Ya has ____ la tarea, Luis?",
+    "subject": "tú",
+    "english": "Have you sent the homework yet, Luis?"
+  },
+  {
+    "full": "Hemos mandado la solicitud esta mañana",
+    "blanked": "Hemos ____ la solicitud esta mañana",
+    "subject": "nosotros",
+    "english": "We sent the application this morning."
+  },
+  {
+    "full": "El paquete fue mandado a la dirección equivocada",
+    "blanked": "El paquete fue ____ a la dirección equivocada",
+    "subject": "él",
+    "english": "The package was sent to the wrong address."
+  },
+  {
+    "full": "Mis tías ya habían mandado las invitaciones cuando llamé",
+    "blanked": "Mis tías ya habían ____ las invitaciones cuando llamé",
+    "subject": "ellas",
+    "english": "My aunts had already sent the invitations when I called."
+  }
+]

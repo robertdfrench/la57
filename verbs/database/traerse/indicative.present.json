@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me traigo un suéter por si baja la temperatura",
+    "blanked": "____ un suéter por si baja la temperatura",
+    "subject": "yo",
+    "english": "I bring a sweater along in case the temperature drops."
+  },
+  {
+    "full": "¿Te traes algo para compartir en la comida?",
+    "blanked": "¿____ algo para compartir en la comida?",
+    "subject": "tú",
+    "english": "Are you bringing something to share at the meal?"
+  },
+  {
+    "full": "Mi papá se trae café de Chiapas cada vez que viaja",
+    "blanked": "Mi papá ____ café de Chiapas cada vez que viaja",
+    "subject": "él",
+    "english": "My dad brings coffee from Chiapas back every time he travels."
+  },
+  {
+    "full": "Nos traemos agua para el camino",
+    "blanked": "____ agua para el camino",
+    "subject": "nosotros",
+    "english": "We bring water along for the trip."
+  },
+  {
+    "full": "¿Ustedes se traen a los niños al partido?",
+    "blanked": "¿Ustedes ____ a los niños al partido?",
+    "subject": "Uds.",
+    "english": "Are you bringing the kids to the game?"
+  }
+]

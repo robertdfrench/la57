@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me conozco bastante bien después de tantos años",
+    "blanked": "____ bastante bien después de tantos años",
+    "subject": "yo",
+    "english": "I know myself pretty well after all these years."
+  },
+  {
+    "full": "¿Te conoces con tus nuevos compañeros de clase?",
+    "blanked": "¿____ con tus nuevos compañeros de clase?",
+    "subject": "tú",
+    "english": "Are you getting to know your new classmates?"
+  },
+  {
+    "full": "Mi prima se conoce muy bien y sabe poner límites",
+    "blanked": "Mi prima ____ muy bien y sabe poner límites",
+    "subject": "ella",
+    "english": "My cousin knows herself very well and knows how to set boundaries."
+  },
+  {
+    "full": "Nos conocemos desde la secundaria",
+    "blanked": "____ desde la secundaria",
+    "subject": "nosotros",
+    "english": "We've known each other since middle school."
+  },
+  {
+    "full": "¿Ustedes se conocen desde hace mucho?",
+    "blanked": "¿Ustedes ____ desde hace mucho?",
+    "subject": "Uds.",
+    "english": "Have you all known each other for a long time?"
+  }
+]

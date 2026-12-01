@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He creado una carpeta para guardar las fotos",
+    "blanked": "He ____ una carpeta para guardar las fotos",
+    "subject": "yo",
+    "english": "I've created a folder to save the photos."
+  },
+  {
+    "full": "¿Ya has creado tu perfil?",
+    "blanked": "¿Ya has ____ tu perfil?",
+    "subject": "tú",
+    "english": "Have you created your profile yet?"
+  },
+  {
+    "full": "Mi papá ha creado una receta para la salsa",
+    "blanked": "Mi papá ha ____ una receta para la salsa",
+    "subject": "él",
+    "english": "My dad has come up with a recipe for the salsa."
+  },
+  {
+    "full": "Hemos creado un grupo para organizar la posada",
+    "blanked": "Hemos ____ un grupo para organizar la posada",
+    "subject": "nosotros",
+    "english": "We've created a group to organize the posada."
+  },
+  {
+    "full": "Las vecinas habían creado un chat para ponerse de acuerdo",
+    "blanked": "Las vecinas habían ____ un chat para ponerse de acuerdo",
+    "subject": "ellas",
+    "english": "The neighbors had created a group chat to coordinate."
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "infinitive": "arrepentirse",
+  "english": [
+    "to regret",
+    "to repent"
+  ],
+  "conjugations": {
+    "gerund": "arrepintiendo",
+    "participle": "arrepentido",
+    "indicative": {
+      "present": {
+        "yo": "me arrepiento",
+        "tú": "te arrepientes",
+        "él": "se arrepiente",
+        "nosotros": "nos arrepentimos",
+        "Uds.": "se arrepienten"
+      },
+      "preterite": {
+        "yo": "me arrepentí",
+        "tú": "te arrepentiste",
+        "él": "se arrepintió",
+        "nosotros": "nos arrepentimos",
+        "Uds.": "se arrepintieron"
+      },
+      "imperfect": {
+        "yo": "me arrepentía",
+        "tú": "te arrepentías",
+        "él": "se arrepentía",
+        "nosotros": "nos arrepentíamos",
+        "Uds.": "se arrepentían"
+      },
+      "future": {
+        "yo": "me arrepentiré",
+        "tú": "te arrepentirás",
+        "él": "se arrepentirá",
+        "nosotros": "nos arrepentiremos",
+        "Uds.": "se arrepentirán"
+      },
+      "conditional": {
+        "yo": "me arrepentiría",
+        "tú": "te arrepentirías",
+        "él": "se arrepentiría",
+        "nosotros": "nos arrepentiríamos",
+        "Uds.": "se arrepentirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me arrepienta",
+        "tú": "te arrepientas",
+        "él": "se arrepienta",
+        "nosotros": "nos arrepintamos",
+        "Uds.": "se arrepientan"
+      },
+      "imperfect": {
+        "yo": "me arrepintiera",
+        "tú": "te arrepintieras",
+        "él": "se arrepintiera",
+        "nosotros": "nos arrepintiéramos",
+        "Uds.": "se arrepintieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "arrepintiéndome",
+    "tú": "arrepintiéndote",
+    "él": "arrepintiéndose",
+    "nosotros": "arrepintiéndonos",
+    "Uds.": "arrepintiéndose"
+  }
+}

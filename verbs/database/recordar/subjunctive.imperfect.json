@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que recordara el número de la casa",
+    "blanked": "Mi papá quería que ____ el número de la casa",
+    "subject": "yo",
+    "english": "My dad wanted me to remember the house number."
+  },
+  {
+    "full": "Si recordáramos la receta, podríamos preparar el mole",
+    "blanked": "Si ____ la receta, podríamos preparar el mole",
+    "subject": "nosotros",
+    "english": "If we remembered the recipe, we could make the mole."
+  },
+  {
+    "full": "Te pedí que recordaras comprar leche",
+    "blanked": "Te pedí que ____ comprar leche",
+    "subject": "tú",
+    "english": "I asked you to remember to buy milk."
+  },
+  {
+    "full": "La directora quería que su asistente recordara la cita",
+    "blanked": "La directora quería que su asistente ____ la cita",
+    "subject": "ella",
+    "english": "The principal wanted her assistant to remember the appointment."
+  },
+  {
+    "full": "Les sugerí que recordaran la hora de salida",
+    "blanked": "Les sugerí que ____ la hora de salida",
+    "subject": "Uds.",
+    "english": "I suggested that you all remember the departure time."
+  }
+]

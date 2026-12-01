@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Sigo las instrucciones para armar el mueble",
+    "blanked": "____ las instrucciones para armar el mueble",
+    "subject": "yo",
+    "english": "I follow the instructions to assemble the furniture."
+  },
+  {
+    "full": "¿Sigues a tu equipo en las redes sociales?",
+    "blanked": "¿____ a tu equipo en las redes sociales?",
+    "subject": "tú",
+    "english": "Do you follow your team on social media?"
+  },
+  {
+    "full": "Mi mamá sigue una receta de su abuela",
+    "blanked": "Mi mamá ____ una receta de su abuela",
+    "subject": "ella",
+    "english": "My mom follows a recipe from her grandmother."
+  },
+  {
+    "full": "Seguimos las noticias en la radio",
+    "blanked": "____ las noticias en la radio",
+    "subject": "nosotros",
+    "english": "We follow the news on the radio."
+  },
+  {
+    "full": "Ustedes siguen las indicaciones para llegar al centro",
+    "blanked": "Ustedes ____ las indicaciones para llegar al centro",
+    "subject": "Uds.",
+    "english": "You all follow the directions to get downtown."
+  }
+]

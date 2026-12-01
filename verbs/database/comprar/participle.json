@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he comprado todo lo que necesito para la semana",
+    "blanked": "Ya he ____ todo lo que necesito para la semana",
+    "subject": "yo",
+    "english": "I've already bought everything I need for the week."
+  },
+  {
+    "full": "¿Has comprado los ingredientes para el mole?",
+    "blanked": "¿Has ____ los ingredientes para el mole?",
+    "subject": "tú",
+    "english": "Have you bought the ingredients for the mole?"
+  },
+  {
+    "full": "Mi papá ha comprado una camioneta usada",
+    "blanked": "Mi papá ha ____ una camioneta usada",
+    "subject": "él",
+    "english": "My dad has bought a used pickup truck."
+  },
+  {
+    "full": "Hemos comprado boletos para el partido",
+    "blanked": "Hemos ____ boletos para el partido",
+    "subject": "nosotros",
+    "english": "We've bought tickets for the game."
+  },
+  {
+    "full": "Ustedes ya habían comprado las medicinas antes de que cerrara la farmacia",
+    "blanked": "Ustedes ya habían ____ las medicinas antes de que cerrara la farmacia",
+    "subject": "Uds.",
+    "english": "You all had already bought the medicines before the pharmacy closed."
+  }
+]

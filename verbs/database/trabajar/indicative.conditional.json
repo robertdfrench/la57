@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Trabajaría menos si pudiera",
+    "blanked": "____ menos si pudiera",
+    "subject": "yo",
+    "english": "I'd work less if I could."
+  },
+  {
+    "full": "¿Trabajarías en otra ciudad?",
+    "blanked": "¿____ en otra ciudad?",
+    "subject": "tú",
+    "english": "Would you work in another city?"
+  },
+  {
+    "full": "Mi hermano trabajaría desde casa si se lo permitieran",
+    "blanked": "Mi hermano ____ desde casa si se lo permitieran",
+    "subject": "él",
+    "english": "My brother would work from home if they let him."
+  },
+  {
+    "full": "Trabajaríamos juntos si viviéramos más cerca",
+    "blanked": "____ juntos si viviéramos más cerca",
+    "subject": "nosotros",
+    "english": "We'd work together if we lived closer."
+  },
+  {
+    "full": "Ellas trabajarían los domingos por una paga extra",
+    "blanked": "Ellas ____ los domingos por una paga extra",
+    "subject": "ellas",
+    "english": "They'd work on Sundays for extra pay."
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "infinitive": "ensimismarse",
+  "english": [
+    "to become absorbed in oneself",
+    "to become lost in thought"
+  ],
+  "conjugations": {
+    "gerund": "ensimismando",
+    "participle": "ensimismado",
+    "indicative": {
+      "present": {
+        "yo": "me ensimismo",
+        "tú": "te ensimismas",
+        "él": "se ensimisma",
+        "nosotros": "nos ensimismamos",
+        "Uds.": "se ensimisman"
+      },
+      "preterite": {
+        "yo": "me ensimismé",
+        "tú": "te ensimismaste",
+        "él": "se ensimismó",
+        "nosotros": "nos ensimismamos",
+        "Uds.": "se ensimismaron"
+      },
+      "imperfect": {
+        "yo": "me ensimismaba",
+        "tú": "te ensimismabas",
+        "él": "se ensimismaba",
+        "nosotros": "nos ensimismábamos",
+        "Uds.": "se ensimismaban"
+      },
+      "future": {
+        "yo": "me ensimismaré",
+        "tú": "te ensimismarás",
+        "él": "se ensimismará",
+        "nosotros": "nos ensimismaremos",
+        "Uds.": "se ensimismarán"
+      },
+      "conditional": {
+        "yo": "me ensimismaría",
+        "tú": "te ensimismarías",
+        "él": "se ensimismaría",
+        "nosotros": "nos ensimismaríamos",
+        "Uds.": "se ensimismarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ensimisme",
+        "tú": "te ensimismes",
+        "él": "se ensimisme",
+        "nosotros": "nos ensimismemos",
+        "Uds.": "se ensimismen"
+      },
+      "imperfect": {
+        "yo": "me ensimismara",
+        "tú": "te ensimismaras",
+        "él": "se ensimismara",
+        "nosotros": "nos ensimismáramos",
+        "Uds.": "se ensimismaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ensimismándome",
+    "tú": "ensimismándote",
+    "él": "ensimismándose",
+    "nosotros": "ensimismándonos",
+    "Uds.": "ensimismándose"
+  }
+}

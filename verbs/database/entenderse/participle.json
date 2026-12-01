@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he entendido bien con mis compañeros de trabajo",
+    "blanked": "Me he ____ bien con mis compañeros de trabajo",
+    "subject": "yo",
+    "english": "I've gotten along well with my coworkers."
+  },
+  {
+    "full": "Espero que ya te hayas entendido con tu hermana",
+    "blanked": "Espero que ya te hayas ____ con tu hermana",
+    "subject": "tú",
+    "english": "I hope you've already worked things out with your sister."
+  },
+  {
+    "full": "Mi primo se ha entendido muy bien con su nuevo equipo",
+    "blanked": "Mi primo se ha ____ muy bien con su nuevo equipo",
+    "subject": "él",
+    "english": "My cousin has gotten along very well with his new team."
+  },
+  {
+    "full": "Nos hemos entendido desde la primera vez que hablamos",
+    "blanked": "Nos hemos ____ desde la primera vez que hablamos",
+    "subject": "nosotros",
+    "english": "We've understood each other since the first time we talked."
+  },
+  {
+    "full": "Ustedes se habían entendido antes de que llegáramos",
+    "blanked": "Ustedes se habían ____ antes de que llegáramos",
+    "subject": "Uds.",
+    "english": "You all had understood each other before we arrived."
+  }
+]

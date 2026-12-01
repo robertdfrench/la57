@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he echado un rato en el sillón",
+    "blanked": "Me he ____ un rato en el sillón",
+    "subject": "yo",
+    "english": "I've lain down on the couch for a while."
+  },
+  {
+    "full": "¿Ya te has echado en la cama?",
+    "blanked": "¿Ya te has ____ en la cama?",
+    "subject": "tú",
+    "english": "Have you laid down in bed yet?"
+  },
+  {
+    "full": "Mi papá se ha echado una siesta después de comer",
+    "blanked": "Mi papá se ha ____ una siesta después de comer",
+    "subject": "él",
+    "english": "My dad has taken a nap after lunch."
+  },
+  {
+    "full": "Nos hemos echado crema para el sol antes de ir a la playa",
+    "blanked": "Nos hemos ____ crema para el sol antes de ir a la playa",
+    "subject": "nosotros",
+    "english": "We've put on sunscreen before going to the beach."
+  },
+  {
+    "full": "Ustedes se han echado para atrás a última hora",
+    "blanked": "Ustedes se han ____ para atrás a última hora",
+    "subject": "Uds.",
+    "english": "You all backed out at the last minute."
+  }
+]

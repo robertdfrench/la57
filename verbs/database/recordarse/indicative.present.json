@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me recuerdo de esa película cada vez que paso por el centro",
+    "blanked": "____ de esa película cada vez que paso por el centro",
+    "subject": "yo",
+    "english": "I remember that movie every time I pass through downtown."
+  },
+  {
+    "full": "¿Te recuerdas de la dirección del mercado?",
+    "blanked": "¿____ de la dirección del mercado?",
+    "subject": "tú",
+    "english": "Do you remember the market's address?"
+  },
+  {
+    "full": "Mi hermana se recuerda de todos los cumpleaños",
+    "blanked": "Mi hermana ____ de todos los cumpleaños",
+    "subject": "ella",
+    "english": "My sister remembers everyone's birthday."
+  },
+  {
+    "full": "Nos recordamos de las tardes en casa de mis abuelos",
+    "blanked": "____ de las tardes en casa de mis abuelos",
+    "subject": "nosotros",
+    "english": "We remember the afternoons at my grandparents' house."
+  },
+  {
+    "full": "¿Ustedes se recuerdan de cómo llegar al estadio?",
+    "blanked": "¿Ustedes ____ de cómo llegar al estadio?",
+    "subject": "Uds.",
+    "english": "Do you all remember how to get to the stadium?"
+  }
+]

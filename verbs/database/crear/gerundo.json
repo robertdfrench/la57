@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy creando una lista para el súper",
+    "blanked": "Estoy ____ una lista para el súper",
+    "subject": "yo",
+    "english": "I'm making a grocery list."
+  },
+  {
+    "full": "Estás creando una cuenta nueva para la aplicación",
+    "blanked": "Estás ____ una cuenta nueva para la aplicación",
+    "subject": "tú",
+    "english": "You're creating a new account for the app."
+  },
+  {
+    "full": "Mi hermana está creando un mural para la escuela",
+    "blanked": "Mi hermana está ____ un mural para la escuela",
+    "subject": "ella",
+    "english": "My sister is creating a mural for school."
+  },
+  {
+    "full": "Estamos creando un plan para el fin de semana",
+    "blanked": "Estamos ____ un plan para el fin de semana",
+    "subject": "nosotros",
+    "english": "We're making a plan for the weekend."
+  },
+  {
+    "full": "Los alumnos están creando una obra para el festival",
+    "blanked": "Los alumnos están ____ una obra para el festival",
+    "subject": "ellos",
+    "english": "The students are creating a play for the festival."
+  }
+]

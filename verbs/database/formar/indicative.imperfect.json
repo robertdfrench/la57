@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, formaba figuras con plastilina durante horas.",
+    "blanked": "De niño, ____ figuras con plastilina durante horas.",
+    "subject": "yo",
+    "english": "As a kid, I used to make shapes with modeling clay for hours."
+  },
+  {
+    "full": "¿Formabas parte del equipo de básquet de la prepa?",
+    "blanked": "¿____ parte del equipo de básquet de la prepa?",
+    "subject": "tú",
+    "english": "Were you part of the high school basketball team?"
+  },
+  {
+    "full": "Mi abuela formaba tortillas a mano.",
+    "blanked": "Mi abuela ____ tortillas a mano.",
+    "subject": "ella",
+    "english": "My grandmother used to shape tortillas by hand."
+  },
+  {
+    "full": "Antes formábamos una fila afuera de la panadería.",
+    "blanked": "Antes ____ una fila afuera de la panadería.",
+    "subject": "nosotros",
+    "english": "We used to line up outside the bakery."
+  },
+  {
+    "full": "Los estudiantes formaban equipos para los proyectos.",
+    "blanked": "Los estudiantes ____ equipos para los proyectos.",
+    "subject": "ellos",
+    "english": "The students used to form teams for the projects."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana sacaré una copia de mi pasaporte",
+    "blanked": "Mañana ____ una copia de mi pasaporte",
+    "subject": "yo",
+    "english": "I'll make a copy of my passport tomorrow."
+  },
+  {
+    "full": "¿Sacarás la ropa antes de que empiece a llover?",
+    "blanked": "¿____ la ropa antes de que empiece a llover?",
+    "subject": "tú",
+    "english": "Will you bring the clothes in before it starts raining?"
+  },
+  {
+    "full": "Mi hermana sacará su licencia de conducir este mes",
+    "blanked": "Mi hermana ____ su licencia de conducir este mes",
+    "subject": "ella",
+    "english": "My sister will get her driver's license this month."
+  },
+  {
+    "full": "Sacaremos la mesa al jardín para la comida",
+    "blanked": "____ la mesa al jardín para la comida",
+    "subject": "nosotros",
+    "english": "We'll take the table out to the garden for the meal."
+  },
+  {
+    "full": "Ustedes sacarán los permisos en la oficina municipal",
+    "blanked": "Ustedes ____ los permisos en la oficina municipal",
+    "subject": "Uds.",
+    "english": "You all will get the permits at the municipal office."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Si no cambian las condiciones, me amotinaré mañana",
+    "blanked": "Si no cambian las condiciones, ____ mañana",
+    "subject": "yo",
+    "english": "If conditions don't change, I'll revolt tomorrow."
+  },
+  {
+    "full": "Los marineros se amotinarán si el capitán los abandona",
+    "blanked": "Los marineros ____ si el capitán los abandona",
+    "subject": "ellos",
+    "english": "The sailors will mutiny if the captain abandons them."
+  },
+  {
+    "full": "¿Te amotinarás con nosotros si hace falta?",
+    "blanked": "¿____ con nosotros si hace falta?",
+    "subject": "tú",
+    "english": "Will you revolt with us if necessary?"
+  },
+  {
+    "full": "La tripulación se amotinará si siguen ignorando sus quejas",
+    "blanked": "La tripulación ____ si siguen ignorando sus quejas",
+    "subject": "ella",
+    "english": "The crew will mutiny if they keep ignoring its complaints."
+  },
+  {
+    "full": "Nos amotinaremos si vuelven a recortar nuestros derechos",
+    "blanked": "____ si vuelven a recortar nuestros derechos",
+    "subject": "nosotros",
+    "english": "We'll revolt if they cut our rights again."
+  }
+]

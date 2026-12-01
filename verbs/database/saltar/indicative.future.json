@@ -1,0 +1,32 @@
+[
+  {
+    "full": "En mi próximo intento saltaré desde el trampolín bajo.",
+    "english": "On my next try I'll jump from the low diving board.",
+    "blanked": "En mi próximo intento ____ desde el trampolín bajo.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Saltarás primero o esperarás a que salte Ana?",
+    "english": "Will you jump first or wait for Ana to jump?",
+    "blanked": "¿____ primero o esperarás a que salte Ana?",
+    "subject": "tú"
+  },
+  {
+    "full": "En la final, Mariana saltará después de su compañera.",
+    "english": "In the final, Mariana will jump after her teammate.",
+    "blanked": "En la final, Mariana ____ después de su compañera.",
+    "subject": "ella"
+  },
+  {
+    "full": "Para la foto, saltaremos cuando el fotógrafo cuente hasta tres.",
+    "english": "For the picture, we'll jump when the photographer counts to three.",
+    "blanked": "Para la foto, ____ cuando el fotógrafo cuente hasta tres.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes saltarán por turnos cuando el entrenador les dé la señal.",
+    "english": "You all will take turns jumping when the coach gives you the signal.",
+    "blanked": "Ustedes ____ por turnos cuando el entrenador les dé la señal.",
+    "subject": "Uds."
+  }
+]

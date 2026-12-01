@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero que me explique con calma lo que pasó",
+    "blanked": "Quiero que ____ con calma lo que pasó",
+    "subject": "yo",
+    "english": "I want him to explain himself calmly about what happened."
+  },
+  {
+    "full": "Es importante que te expliques con la maestra",
+    "blanked": "Es importante que ____ con la maestra",
+    "subject": "tú",
+    "english": "It's important that you explain yourself to the teacher."
+  },
+  {
+    "full": "Mi mamá espera que mi hermano se explique antes de irse",
+    "blanked": "Mi mamá espera que mi hermano ____ antes de irse",
+    "subject": "él",
+    "english": "My mom hopes my brother explains himself before leaving."
+  },
+  {
+    "full": "Necesitamos que nos expliquemos sin enojarnos",
+    "blanked": "Necesitamos que ____ sin enojarnos",
+    "subject": "nosotros",
+    "english": "We need to explain ourselves without getting angry."
+  },
+  {
+    "full": "La directora pide que ustedes se expliquen frente al grupo",
+    "blanked": "La directora pide que ustedes ____ frente al grupo",
+    "subject": "Uds.",
+    "english": "The principal asks you all to explain yourselves in front of the group."
+  }
+]

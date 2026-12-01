@@ -1,0 +1,65 @@
+{
+  "infinitive": "permitir",
+  "english": [
+    "to allow; to permit",
+    "to let; to give permission",
+    "to enable; to make possible"
+  ],
+  "conjugations": {
+    "gerund": "permitiendo",
+    "participle": "permitido",
+    "indicative": {
+      "present": {
+        "yo": "permito",
+        "tú": "permites",
+        "él": "permite",
+        "nosotros": "permitimos",
+        "Uds.": "permiten"
+      },
+      "preterite": {
+        "yo": "permití",
+        "tú": "permitiste",
+        "él": "permitió",
+        "nosotros": "permitimos",
+        "Uds.": "permitieron"
+      },
+      "imperfect": {
+        "yo": "permitía",
+        "tú": "permitías",
+        "él": "permitía",
+        "nosotros": "permitíamos",
+        "Uds.": "permitían"
+      },
+      "future": {
+        "yo": "permitiré",
+        "tú": "permitirás",
+        "él": "permitirá",
+        "nosotros": "permitiremos",
+        "Uds.": "permitirán"
+      },
+      "conditional": {
+        "yo": "permitiría",
+        "tú": "permitirías",
+        "él": "permitiría",
+        "nosotros": "permitiríamos",
+        "Uds.": "permitirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "permita",
+        "tú": "permitas",
+        "él": "permita",
+        "nosotros": "permitamos",
+        "Uds.": "permitan"
+      },
+      "imperfect": {
+        "yo": "permitiera",
+        "tú": "permitieras",
+        "él": "permitiera",
+        "nosotros": "permitiéramos",
+        "Uds.": "permitieran"
+      }
+    }
+  }
+}

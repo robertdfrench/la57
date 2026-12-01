@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy tomando café antes de ir al trabajo.",
+    "blanked": "Estoy ____ café antes de ir al trabajo.",
+    "subject": "yo",
+    "english": "I'm having coffee before going to work."
+  },
+  {
+    "full": "¿Estás tomando agua suficiente con este calor?",
+    "blanked": "¿Estás ____ agua suficiente con este calor?",
+    "subject": "tú",
+    "english": "Are you drinking enough water in this heat?"
+  },
+  {
+    "full": "Mi hermana está tomando fotos en el centro.",
+    "blanked": "Mi hermana está ____ fotos en el centro.",
+    "subject": "ella",
+    "english": "My sister is taking pictures downtown."
+  },
+  {
+    "full": "Estamos tomando el camión para llegar al centro.",
+    "blanked": "Estamos ____ el camión para llegar al centro.",
+    "subject": "nosotros",
+    "english": "We're taking the bus to get downtown."
+  },
+  {
+    "full": "Los niños siguen tomando clases de natación en la unidad deportiva.",
+    "blanked": "Los niños siguen ____ clases de natación en la unidad deportiva.",
+    "subject": "ellos",
+    "english": "The kids are still taking swimming lessons at the sports complex."
+  }
+]

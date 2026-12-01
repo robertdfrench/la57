@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De chico, me metía a la alberca todos los veranos",
+    "blanked": "De chico, ____ a la alberca todos los veranos",
+    "subject": "yo",
+    "english": "When I was a kid, I used to get into the pool every summer."
+  },
+  {
+    "full": "Antes te metías en las pláticas de los adultos",
+    "blanked": "Antes ____ en las pláticas de los adultos",
+    "subject": "tú",
+    "english": "You used to butt into the grown-ups' conversations."
+  },
+  {
+    "full": "Mi papá se metía al taller desde temprano",
+    "blanked": "Mi papá ____ al taller desde temprano",
+    "subject": "él",
+    "english": "My dad used to go into the workshop early."
+  },
+  {
+    "full": "Nos metíamos al mercado para comprar fruta fresca",
+    "blanked": "____ al mercado para comprar fruta fresca",
+    "subject": "nosotros",
+    "english": "We used to go into the market to buy fresh fruit."
+  },
+  {
+    "full": "Mis primos se metían en problemas por andar de traviesos",
+    "blanked": "Mis primos ____ en problemas por andar de traviesos",
+    "subject": "ellos",
+    "english": "My cousins used to get into trouble for acting up."
+  }
+]

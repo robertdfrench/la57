@@ -1,0 +1,72 @@
+{
+  "infinitive": "pedirse",
+  "english": [
+    "to order for oneself",
+    "to ask for oneself; to request"
+  ],
+  "conjugations": {
+    "gerund": "pidiendo",
+    "participle": "pedido",
+    "indicative": {
+      "present": {
+        "yo": "me pido",
+        "tú": "te pides",
+        "él": "se pide",
+        "nosotros": "nos pedimos",
+        "Uds.": "se piden"
+      },
+      "preterite": {
+        "yo": "me pedí",
+        "tú": "te pediste",
+        "él": "se pidió",
+        "nosotros": "nos pedimos",
+        "Uds.": "se pidieron"
+      },
+      "imperfect": {
+        "yo": "me pedía",
+        "tú": "te pedías",
+        "él": "se pedía",
+        "nosotros": "nos pedíamos",
+        "Uds.": "se pedían"
+      },
+      "future": {
+        "yo": "me pediré",
+        "tú": "te pedirás",
+        "él": "se pedirá",
+        "nosotros": "nos pediremos",
+        "Uds.": "se pedirán"
+      },
+      "conditional": {
+        "yo": "me pediría",
+        "tú": "te pedirías",
+        "él": "se pediría",
+        "nosotros": "nos pediríamos",
+        "Uds.": "se pedirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pida",
+        "tú": "te pidas",
+        "él": "se pida",
+        "nosotros": "nos pidamos",
+        "Uds.": "se pidan"
+      },
+      "imperfect": {
+        "yo": "me pidiera",
+        "tú": "te pidieras",
+        "él": "se pidiera",
+        "nosotros": "nos pidiéramos",
+        "Uds.": "se pidieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "pidiéndome",
+    "tú": "pidiéndote",
+    "él": "pidiéndose",
+    "nosotros": "pidiéndonos",
+    "Uds.": "pidiéndose"
+  }
+}

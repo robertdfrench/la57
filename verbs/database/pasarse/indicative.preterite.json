@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me pasé con el tequila y me dolió la cabeza",
+    "blanked": "Ayer ____ con el tequila y me dolió la cabeza",
+    "subject": "yo",
+    "english": "I overdid it with the tequila yesterday, and my head hurt."
+  },
+  {
+    "full": "Te pasaste toda la tarde en el tráfico",
+    "blanked": "____ toda la tarde en el tráfico",
+    "subject": "tú",
+    "english": "You spent the whole afternoon in traffic."
+  },
+  {
+    "full": "Mi hermana se pasó de sal con los frijoles",
+    "blanked": "Mi hermana ____ de sal con los frijoles",
+    "subject": "ella",
+    "english": "My sister put too much salt in the beans."
+  },
+  {
+    "full": "Nos pasamos la parada del camión por ir platicando",
+    "blanked": "____ la parada del camión por ir platicando",
+    "subject": "nosotros",
+    "english": "We missed the bus stop because we were chatting."
+  },
+  {
+    "full": "Ustedes se pasaron un rato muy a gusto en la feria",
+    "blanked": "Ustedes ____ un rato muy a gusto en la feria",
+    "subject": "Uds.",
+    "english": "You all had a really good time at the fair."
+  }
+]

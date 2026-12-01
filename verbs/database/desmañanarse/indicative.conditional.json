@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me desmañanaría para acompañarte al aeropuerto",
+    "blanked": "____ para acompañarte al aeropuerto",
+    "subject": "yo",
+    "english": "I'd get up early to go with you to the airport."
+  },
+  {
+    "full": "¿Te desmañanarías para ir a la central conmigo?",
+    "blanked": "¿____ para ir a la central conmigo?",
+    "subject": "tú",
+    "english": "Would you get up early to go to the bus station with me?"
+  },
+  {
+    "full": "Mi hermano se desmañanaría si el vuelo saliera al amanecer",
+    "blanked": "Mi hermano ____ si el vuelo saliera al amanecer",
+    "subject": "él",
+    "english": "My brother would get up early if the flight left at dawn."
+  },
+  {
+    "full": "Nos desmañanaríamos para alcanzar boletos de primera fila",
+    "blanked": "____ para alcanzar boletos de primera fila",
+    "subject": "nosotros",
+    "english": "We'd get up early to get front-row tickets."
+  },
+  {
+    "full": "Mis papás se desmañanarían para visitarnos el domingo",
+    "blanked": "Mis papás ____ para visitarnos el domingo",
+    "subject": "ellos",
+    "english": "My parents would get up early to visit us on Sunday."
+  }
+]

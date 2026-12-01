@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, utilizaba una cobija para hacer una casa de campaña",
+    "blanked": "De niño, ____ una cobija para hacer una casa de campaña",
+    "subject": "yo",
+    "english": "When I was a kid, I used to use a blanket to make a tent."
+  },
+  {
+    "full": "Antes utilizabas una libreta para apuntar todo",
+    "blanked": "Antes ____ una libreta para apuntar todo",
+    "subject": "tú",
+    "english": "You used to use a notebook to write everything down."
+  },
+  {
+    "full": "Mi papá utilizaba esta herramienta para arreglar la casa",
+    "blanked": "Mi papá ____ esta herramienta para arreglar la casa",
+    "subject": "él",
+    "english": "My dad used this tool to fix things around the house."
+  },
+  {
+    "full": "Utilizábamos el patio para las reuniones familiares",
+    "blanked": "____ el patio para las reuniones familiares",
+    "subject": "nosotros",
+    "english": "We used to use the patio for family gatherings."
+  },
+  {
+    "full": "Los estudiantes utilizaban el laboratorio después de clases",
+    "blanked": "Los estudiantes ____ el laboratorio después de clases",
+    "subject": "ellos",
+    "english": "The students used the lab after class."
+  }
+]

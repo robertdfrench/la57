@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te guste la sorpresa",
+    "blanked": "Espero que te ____ la sorpresa",
+    "subject": "ella",
+    "english": "I hope you like the surprise."
+  },
+  {
+    "full": "Quiero que les gusten estas canciones",
+    "blanked": "Quiero que les ____ estas canciones",
+    "subject": "ellas",
+    "english": "I want you all to like these songs."
+  },
+  {
+    "full": "Mi papá quiere que me guste su regalo",
+    "blanked": "Mi papá quiere que me ____ su regalo",
+    "subject": "él",
+    "english": "My dad wants me to like his gift."
+  },
+  {
+    "full": "Es importante que nos guste el lugar",
+    "blanked": "Es importante que nos ____ el lugar",
+    "subject": "él",
+    "english": "It's important that we like the place."
+  },
+  {
+    "full": "Ojalá a tu hermana le guste su nuevo trabajo",
+    "blanked": "Ojalá a tu hermana le ____ su nuevo trabajo",
+    "subject": "él",
+    "english": "I hope your sister likes her new job."
+  }
+]

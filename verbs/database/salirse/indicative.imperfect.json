@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me salía al patio a jugar después de la escuela",
+    "blanked": "De niño, ____ al patio a jugar después de la escuela",
+    "subject": "yo",
+    "english": "As a kid, I used to go out to the patio to play after school."
+  },
+  {
+    "full": "Antes te salías de la oficina hasta que ya no había tráfico",
+    "blanked": "Antes ____ de la oficina hasta que ya no había tráfico",
+    "subject": "tú",
+    "english": "You used to leave the office once traffic had died down."
+  },
+  {
+    "full": "Mi abuelo se salía a caminar todas las mañanas",
+    "blanked": "Mi abuelo ____ a caminar todas las mañanas",
+    "subject": "él",
+    "english": "My grandfather used to go out for a walk every morning."
+  },
+  {
+    "full": "Nos salíamos de la escuela juntos todos los días",
+    "blanked": "____ de la escuela juntos todos los días",
+    "subject": "nosotros",
+    "english": "We used to leave school together every day."
+  },
+  {
+    "full": "Los vecinos se salían al balcón cuando hacía calor",
+    "blanked": "Los vecinos ____ al balcón cuando hacía calor",
+    "subject": "ellos",
+    "english": "The neighbors used to go out onto the balcony when it was hot."
+  }
+]

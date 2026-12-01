@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que tomes suficiente agua durante el partido.",
+    "blanked": "Espero que ____ suficiente agua durante el partido.",
+    "subject": "tú",
+    "english": "I hope you drink enough water during the game."
+  },
+  {
+    "full": "Es importante que tomemos el camión temprano.",
+    "blanked": "Es importante que ____ el camión temprano.",
+    "subject": "nosotros",
+    "english": "It's important that we take the bus early."
+  },
+  {
+    "full": "Mi mamá quiere que tome la medicina con comida.",
+    "blanked": "Mi mamá quiere que ____ la medicina con comida.",
+    "subject": "yo",
+    "english": "My mom wants me to take the medicine with food."
+  },
+  {
+    "full": "El doctor recomienda que ella tome más agua.",
+    "blanked": "El doctor recomienda que ella ____ más agua.",
+    "subject": "ella",
+    "english": "The doctor recommends that she drink more water."
+  },
+  {
+    "full": "Les sugiero que tomen un taxi al aeropuerto.",
+    "blanked": "Les sugiero que ____ un taxi al aeropuerto.",
+    "subject": "Uds.",
+    "english": "I suggest you all take a taxi to the airport."
+  }
+]

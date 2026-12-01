@@ -1,0 +1,66 @@
+{
+  "infinitive": "dar",
+  "english": [
+    "to give",
+    "to hand over",
+    "to provide",
+    "to cause or bring on"
+  ],
+  "conjugations": {
+    "gerund": "dando",
+    "participle": "dado",
+    "indicative": {
+      "present": {
+        "yo": "doy",
+        "tú": "das",
+        "él": "da",
+        "nosotros": "damos",
+        "Uds.": "dan"
+      },
+      "preterite": {
+        "yo": "di",
+        "tú": "diste",
+        "él": "dio",
+        "nosotros": "dimos",
+        "Uds.": "dieron"
+      },
+      "imperfect": {
+        "yo": "daba",
+        "tú": "dabas",
+        "él": "daba",
+        "nosotros": "dábamos",
+        "Uds.": "daban"
+      },
+      "future": {
+        "yo": "daré",
+        "tú": "darás",
+        "él": "dará",
+        "nosotros": "daremos",
+        "Uds.": "darán"
+      },
+      "conditional": {
+        "yo": "daría",
+        "tú": "darías",
+        "él": "daría",
+        "nosotros": "daríamos",
+        "Uds.": "darían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "dé",
+        "tú": "des",
+        "él": "dé",
+        "nosotros": "demos",
+        "Uds.": "den"
+      },
+      "imperfect": {
+        "yo": "diera",
+        "tú": "dieras",
+        "él": "diera",
+        "nosotros": "diéramos",
+        "Uds.": "dieran"
+      }
+    }
+  }
+}

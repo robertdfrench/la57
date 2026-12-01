@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, tocaba el piano todos los días",
+    "blanked": "De niña, ____ el piano todos los días",
+    "subject": "yo",
+    "english": "When I was a girl, I used to play the piano every day."
+  },
+  {
+    "full": "¿Tocabas la guitarra en la secundaria?",
+    "blanked": "¿____ la guitarra en la secundaria?",
+    "subject": "tú",
+    "english": "Did you used to play guitar in middle school?"
+  },
+  {
+    "full": "Mi abuelo tocaba boleros en las reuniones familiares",
+    "blanked": "Mi abuelo ____ boleros en las reuniones familiares",
+    "subject": "él",
+    "english": "My grandfather used to play boleros at family gatherings."
+  },
+  {
+    "full": "Nosotros tocábamos en el coro de la iglesia",
+    "blanked": "Nosotros ____ en el coro de la iglesia",
+    "subject": "nosotros",
+    "english": "We used to sing in the church choir."
+  },
+  {
+    "full": "Los niños tocaban la puerta para pedir dulces",
+    "blanked": "Los niños ____ la puerta para pedir dulces",
+    "subject": "ellos",
+    "english": "The kids used to knock on the door to ask for candy."
+  }
+]

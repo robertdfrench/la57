@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy arrellanándome en el sillón después de comer",
+    "blanked": "Estoy ____ en el sillón después de comer",
+    "subject": "yo",
+    "english": "I'm settling into the armchair after eating."
+  },
+  {
+    "full": "Estás arrellanándote en la hamaca con una limonada",
+    "blanked": "Estás ____ en la hamaca con una limonada",
+    "subject": "tú",
+    "english": "You're lounging in the hammock with a lemonade."
+  },
+  {
+    "full": "Está arrellanándose en el sofá para ver la película",
+    "blanked": "Está ____ en el sofá para ver la película",
+    "subject": "él",
+    "english": "He's settling comfortably into the couch to watch the movie."
+  },
+  {
+    "full": "Estamos arrellanándonos en la sala mientras esperamos la cena",
+    "blanked": "Estamos ____ en la sala mientras esperamos la cena",
+    "subject": "nosotros",
+    "english": "We're making ourselves comfortable in the living room while we wait for dinner."
+  },
+  {
+    "full": "Ustedes siguen arrellanándose en las sillas del patio",
+    "blanked": "Ustedes siguen ____ en las sillas del patio",
+    "subject": "Uds.",
+    "english": "You all keep lounging in the patio chairs."
+  }
+]

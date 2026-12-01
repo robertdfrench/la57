@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy corriéndome tantito para que pases",
+    "blanked": "Estoy ____ tantito para que pases",
+    "subject": "yo",
+    "english": "I'm moving over a little so you can get by."
+  },
+  {
+    "full": "¿Estás corriéndote para dejarme sentar?",
+    "blanked": "¿Estás ____ para dejarme sentar?",
+    "subject": "tú",
+    "english": "Are you moving over so I can sit down?"
+  },
+  {
+    "full": "Mi hermano está corriéndose del sol",
+    "blanked": "Mi hermano está ____ del sol",
+    "subject": "él",
+    "english": "My brother is moving out of the sun."
+  },
+  {
+    "full": "Estamos corriéndonos porque ya va a empezar el partido",
+    "blanked": "Estamos ____ porque ya va a empezar el partido",
+    "subject": "nosotros",
+    "english": "We're moving over because the game is about to start."
+  },
+  {
+    "full": "Ustedes están corriéndose para que quepa toda la familia",
+    "blanked": "Ustedes están ____ para que quepa toda la familia",
+    "subject": "Uds.",
+    "english": "You all are moving over so the whole family can fit."
+  }
+]

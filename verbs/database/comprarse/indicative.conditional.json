@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me compraría una laptop nueva si tuviera dinero",
+    "blanked": "Yo ____ una laptop nueva si tuviera dinero",
+    "subject": "yo",
+    "english": "I'd buy myself a new laptop if I had the money."
+  },
+  {
+    "full": "¿Te comprarías una casa en ese barrio?",
+    "blanked": "¿____ una casa en ese barrio?",
+    "subject": "tú",
+    "english": "Would you buy yourself a house in that neighborhood?"
+  },
+  {
+    "full": "Mi mamá se compraría un coche más pequeño si encontrara uno bueno",
+    "blanked": "Mi mamá ____ un coche más pequeño si encontrara uno bueno",
+    "subject": "ella",
+    "english": "My mom would buy herself a smaller car if she found a good one."
+  },
+  {
+    "full": "Nos compraríamos unos boletos para el partido si no estuvieran tan caros",
+    "blanked": "____ unos boletos para el partido si no estuvieran tan caros",
+    "subject": "nosotros",
+    "english": "We'd buy ourselves tickets to the game if they weren't so expensive."
+  },
+  {
+    "full": "Mis amigos se comprarían una casa juntos si pudieran",
+    "blanked": "Mis amigos ____ una casa juntos si pudieran",
+    "subject": "ellos",
+    "english": "My friends would buy themselves a house together if they could."
+  }
+]

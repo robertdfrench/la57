@@ -1,0 +1,64 @@
+{
+  "infinitive": "recordar",
+  "english": [
+    "to remember",
+    "to remind"
+  ],
+  "conjugations": {
+    "gerund": "recordando",
+    "participle": "recordado",
+    "indicative": {
+      "present": {
+        "yo": "recuerdo",
+        "tú": "recuerdas",
+        "él": "recuerda",
+        "nosotros": "recordamos",
+        "Uds.": "recuerdan"
+      },
+      "preterite": {
+        "yo": "recordé",
+        "tú": "recordaste",
+        "él": "recordó",
+        "nosotros": "recordamos",
+        "Uds.": "recordaron"
+      },
+      "imperfect": {
+        "yo": "recordaba",
+        "tú": "recordabas",
+        "él": "recordaba",
+        "nosotros": "recordábamos",
+        "Uds.": "recordaban"
+      },
+      "future": {
+        "yo": "recordaré",
+        "tú": "recordarás",
+        "él": "recordará",
+        "nosotros": "recordaremos",
+        "Uds.": "recordarán"
+      },
+      "conditional": {
+        "yo": "recordaría",
+        "tú": "recordarías",
+        "él": "recordaría",
+        "nosotros": "recordaríamos",
+        "Uds.": "recordarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "recuerde",
+        "tú": "recuerdes",
+        "él": "recuerde",
+        "nosotros": "recordemos",
+        "Uds.": "recuerden"
+      },
+      "imperfect": {
+        "yo": "recordara",
+        "tú": "recordaras",
+        "él": "recordara",
+        "nosotros": "recordáramos",
+        "Uds.": "recordaran"
+      }
+    }
+  }
+}

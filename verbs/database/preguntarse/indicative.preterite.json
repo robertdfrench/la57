@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me pregunté si había dejado la estufa prendida",
+    "blanked": "____ si había dejado la estufa prendida",
+    "subject": "yo",
+    "english": "I wondered whether I had left the stove on."
+  },
+  {
+    "full": "¿Te preguntaste cuánto tardaría el camión?",
+    "blanked": "¿____ cuánto tardaría el camión?",
+    "subject": "tú",
+    "english": "Did you wonder how long the bus would take?"
+  },
+  {
+    "full": "Mi primo se preguntó por qué estaba tan lleno el restaurante",
+    "blanked": "Mi primo ____ por qué estaba tan lleno el restaurante",
+    "subject": "él",
+    "english": "My cousin wondered why the restaurant was so crowded."
+  },
+  {
+    "full": "Nos preguntamos si debíamos llevar algo para la comida",
+    "blanked": "____ si debíamos llevar algo para la comida",
+    "subject": "nosotros",
+    "english": "We wondered whether we should bring something for the meal."
+  },
+  {
+    "full": "Los vecinos se preguntaron quién dejó la puerta abierta",
+    "blanked": "Los vecinos ____ quién dejó la puerta abierta",
+    "subject": "ellos",
+    "english": "The neighbors wondered who left the door open."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo alcanzaría el camión si saliera ahora.",
+    "subject": "yo",
+    "english": "I would catch the bus if I left now.",
+    "blanked": "Yo ____ el camión si saliera ahora."
+  },
+  {
+    "full": "Tú alcanzarías a llegar antes de que cierre la tienda.",
+    "subject": "tú",
+    "english": "You would make it before the store closes.",
+    "blanked": "Tú ____ a llegar antes de que cierre la tienda."
+  },
+  {
+    "full": "Él alcanzaría el nivel necesario con un poco más de práctica.",
+    "subject": "él",
+    "english": "He would reach the required level with a little more practice.",
+    "blanked": "Él ____ el nivel necesario con un poco más de práctica."
+  },
+  {
+    "full": "Nosotros alcanzaríamos a ver el partido si terminamos temprano.",
+    "subject": "nosotros",
+    "english": "We would be able to catch the game if we finish early.",
+    "blanked": "Nosotros ____ a ver el partido si terminamos temprano."
+  },
+  {
+    "full": "Uds. alcanzarían a comprar los boletos hoy.",
+    "subject": "Uds.",
+    "english": "You all would be able to buy the tickets today.",
+    "blanked": "Uds. ____ a comprar los boletos hoy."
+  }
+]

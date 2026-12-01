@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me pido un café antes de entrar a la oficina",
+    "blanked": "Yo ____ un café antes de entrar a la oficina",
+    "subject": "yo",
+    "english": "I order myself a coffee before going into the office."
+  },
+  {
+    "full": "¿Te pides una quesadilla para el camino?",
+    "blanked": "¿____ una quesadilla para el camino?",
+    "subject": "tú",
+    "english": "Do you order yourself a quesadilla for the road?"
+  },
+  {
+    "full": "Mi papá se pide siempre los tacos de lengua",
+    "blanked": "Mi papá ____ siempre los tacos de lengua",
+    "subject": "él",
+    "english": "My dad always orders himself the tongue tacos."
+  },
+  {
+    "full": "Nosotros nos pedimos algo ligero cuando hace calor",
+    "blanked": "Nosotros ____ algo ligero cuando hace calor",
+    "subject": "nosotros",
+    "english": "We order ourselves something light when it's hot."
+  },
+  {
+    "full": "¿Ustedes se piden postre en esa fonda?",
+    "blanked": "¿Ustedes ____ postre en esa fonda?",
+    "subject": "Uds.",
+    "english": "Do you all order dessert at that little restaurant?"
+  }
+]

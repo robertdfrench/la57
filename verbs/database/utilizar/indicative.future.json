@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Utilizaré efectivo para comprar los boletos",
+    "blanked": "____ efectivo para comprar los boletos",
+    "subject": "yo",
+    "english": "I'll use cash to buy the tickets."
+  },
+  {
+    "full": "¿Utilizarás el mapa para llegar al pueblo?",
+    "blanked": "¿____ el mapa para llegar al pueblo?",
+    "subject": "tú",
+    "english": "Will you use the map to get to the town?"
+  },
+  {
+    "full": "La empresa utilizará energía solar en sus nuevas oficinas",
+    "blanked": "La empresa ____ energía solar en sus nuevas oficinas",
+    "subject": "ella",
+    "english": "The company will use solar energy in its new offices."
+  },
+  {
+    "full": "Utilizaremos el salón de la escuela para la posada",
+    "blanked": "____ el salón de la escuela para la posada",
+    "subject": "nosotros",
+    "english": "We'll use the school hall for the posada."
+  },
+  {
+    "full": "Ustedes utilizarán una plataforma nueva para el curso",
+    "blanked": "Ustedes ____ una plataforma nueva para el curso",
+    "subject": "Uds.",
+    "english": "You all will use a new platform for the course."
+  }
+]

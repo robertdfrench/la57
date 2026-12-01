@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Corto jitomates para la salsa cada domingo",
+    "blanked": "____ jitomates para la salsa cada domingo",
+    "subject": "yo",
+    "english": "I chop tomatoes for the salsa every Sunday."
+  },
+  {
+    "full": "¿Cortas el papel con tijeras?",
+    "blanked": "¿____ el papel con tijeras?",
+    "subject": "tú",
+    "english": "Do you cut the paper with scissors?"
+  },
+  {
+    "full": "Mi hermano corta el pasto los sábados",
+    "blanked": "Mi hermano ____ el pasto los sábados",
+    "subject": "él",
+    "english": "My brother mows the lawn on Saturdays."
+  },
+  {
+    "full": "Cortamos el pastel después de la comida",
+    "blanked": "____ el pastel después de la comida",
+    "subject": "nosotros",
+    "english": "We cut the cake after the meal."
+  },
+  {
+    "full": "¿Ustedes cortan camino por esa calle?",
+    "blanked": "¿Ustedes ____ camino por esa calle?",
+    "subject": "Uds.",
+    "english": "Do you all take a shortcut down that street?"
+  }
+]

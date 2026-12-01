@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te cortes el pelo antes de la boda",
+    "blanked": "Espero que ____ el pelo antes de la boda",
+    "subject": "tú",
+    "english": "I hope you get your hair cut before the wedding."
+  },
+  {
+    "full": "Es mejor que nos cortemos las uñas antes de cocinar",
+    "blanked": "Es mejor que ____ las uñas antes de cocinar",
+    "subject": "nosotros",
+    "english": "It's better for us to trim our nails before cooking."
+  },
+  {
+    "full": "Mi mamá quiere que me corte el cabello más corto",
+    "blanked": "Mi mamá quiere que ____ el cabello más corto",
+    "subject": "yo",
+    "english": "My mom wants me to cut my hair shorter."
+  },
+  {
+    "full": "El doctor recomienda que él se corte la barba por la irritación",
+    "blanked": "El doctor recomienda que él ____ la barba por la irritación",
+    "subject": "él",
+    "english": "The doctor recommends that he shave his beard because of the irritation."
+  },
+  {
+    "full": "Les sugiero que se corten el pelo en la barbería nueva",
+    "blanked": "Les sugiero que ____ el pelo en la barbería nueva",
+    "subject": "Uds.",
+    "english": "I suggest that you all get your hair cut at the new barbershop."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy entendiéndome mejor con mi jefe",
+    "blanked": "Estoy ____ mejor con mi jefe",
+    "subject": "yo",
+    "english": "I'm getting along better with my boss."
+  },
+  {
+    "full": "Estás entendiéndote mejor con tus compañeros",
+    "blanked": "Estás ____ mejor con tus compañeros",
+    "subject": "tú",
+    "english": "You're getting along better with your coworkers."
+  },
+  {
+    "full": "Mi hermano está entendiéndose con su vecino",
+    "blanked": "Mi hermano está ____ con su vecino",
+    "subject": "él",
+    "english": "My brother is getting along with his neighbor."
+  },
+  {
+    "full": "Estamos entendiéndonos mejor desde que hablamos con calma",
+    "blanked": "Estamos ____ mejor desde que hablamos con calma",
+    "subject": "nosotros",
+    "english": "We're understanding each other better since we started talking calmly."
+  },
+  {
+    "full": "Ustedes están entendiéndose muy bien",
+    "blanked": "Ustedes están ____ muy bien",
+    "subject": "Uds.",
+    "english": "You all are getting along very well."
+  }
+]

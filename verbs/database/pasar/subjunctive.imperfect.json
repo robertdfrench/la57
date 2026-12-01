@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que pasara más tiempo con ella",
+    "blanked": "Mi abuela quería que ____ más tiempo con ella",
+    "subject": "yo",
+    "english": "My grandmother wanted me to spend more time with her."
+  },
+  {
+    "full": "Si pasáramos por el centro, podríamos comprar unas cosas",
+    "blanked": "Si ____ por el centro, podríamos comprar unas cosas",
+    "subject": "nosotros",
+    "english": "If we went through downtown, we could buy a few things."
+  },
+  {
+    "full": "Te llamé para que pasaras por mí después de clase",
+    "blanked": "Te llamé para que ____ por mí después de clase",
+    "subject": "tú",
+    "english": "I called you so you could pick me up after class."
+  },
+  {
+    "full": "Mi jefe quería que él pasara por la oficina temprano",
+    "blanked": "Mi jefe quería que él ____ por la oficina temprano",
+    "subject": "él",
+    "english": "My boss wanted him to stop by the office early."
+  },
+  {
+    "full": "Les pedimos que pasaran a la sala antes de la reunión",
+    "blanked": "Les pedimos que ____ a la sala antes de la reunión",
+    "subject": "Uds.",
+    "english": "We asked you all to go into the living room before the meeting."
+  }
+]

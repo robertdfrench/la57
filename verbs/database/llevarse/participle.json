@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he llevado tu paraguas por accidente",
+    "blanked": "Me he ____ tu paraguas por accidente",
+    "subject": "yo",
+    "english": "I've taken your umbrella by mistake."
+  },
+  {
+    "full": "Ojalá que te hayas llevado suficiente ropa",
+    "blanked": "Ojalá que te hayas ____ suficiente ropa",
+    "subject": "tú",
+    "english": "I hope you brought enough clothes with you."
+  },
+  {
+    "full": "Se ha llevado muy bien con la nueva jefa",
+    "blanked": "Se ha ____ muy bien con la nueva jefa",
+    "subject": "él",
+    "english": "He's gotten along very well with the new boss."
+  },
+  {
+    "full": "Nos hemos llevado una buena sorpresa al llegar",
+    "blanked": "Nos hemos ____ una buena sorpresa al llegar",
+    "subject": "nosotros",
+    "english": "We got quite a surprise when we arrived."
+  },
+  {
+    "full": "¿Se han llevado sus recibos?",
+    "blanked": "¿Se han ____ sus recibos?",
+    "subject": "Uds.",
+    "english": "Did you all take your receipts with you?"
+  }
+]

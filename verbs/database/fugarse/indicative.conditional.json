@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me fugaría de aquí si tuviera un plan",
+    "blanked": "____ de aquí si tuviera un plan",
+    "subject": "yo",
+    "english": "I'd get out of here if I had a plan."
+  },
+  {
+    "full": "¿Te fugarías de la ciudad conmigo?",
+    "blanked": "¿____ de la ciudad conmigo?",
+    "subject": "tú",
+    "english": "Would you flee the city with me?"
+  },
+  {
+    "full": "Se fugaría de sus problemas si pudiera",
+    "blanked": "____ de sus problemas si pudiera",
+    "subject": "él",
+    "english": "He would run away from his problems if he could."
+  },
+  {
+    "full": "Nos fugaríamos a la playa por unos días",
+    "blanked": "____ a la playa por unos días",
+    "subject": "nosotros",
+    "english": "We'd escape to the beach for a few days."
+  },
+  {
+    "full": "Se fugarían del país si la situación se pusiera peligrosa",
+    "blanked": "____ del país si la situación se pusiera peligrosa",
+    "subject": "Uds.",
+    "english": "You all would flee the country if the situation became dangerous."
+  }
+]

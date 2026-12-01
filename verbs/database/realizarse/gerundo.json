@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La ceremonia está realizándose en el patio de la escuela",
+    "blanked": "La ceremonia está ____ en el patio de la escuela",
+    "subject": "ella",
+    "english": "The ceremony is taking place in the school courtyard."
+  },
+  {
+    "full": "El proyecto sigue realizándose con apoyo de los vecinos",
+    "blanked": "El proyecto sigue ____ con apoyo de los vecinos",
+    "subject": "él",
+    "english": "The project is still being carried out with support from the neighbors."
+  },
+  {
+    "full": "Estamos realizándonos en nuestros trabajos y aprendiendo mucho",
+    "blanked": "Estamos ____ en nuestros trabajos y aprendiendo mucho",
+    "subject": "nosotros",
+    "english": "We're finding fulfillment in our jobs and learning a lot."
+  },
+  {
+    "full": "La fiesta está realizándose en el salón de la colonia",
+    "blanked": "La fiesta está ____ en el salón de la colonia",
+    "subject": "ella",
+    "english": "The party is taking place in the neighborhood community hall."
+  },
+  {
+    "full": "Ustedes están realizándose como artistas con cada presentación",
+    "blanked": "Ustedes están ____ como artistas con cada presentación",
+    "subject": "Uds.",
+    "english": "You all are growing as artists with every performance."
+  }
+]

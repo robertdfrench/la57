@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana borraré las fotos repetidas del celular.",
+    "english": "Tomorrow I'll delete the duplicate photos from my phone.",
+    "blanked": "Mañana ____ las fotos repetidas del celular.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Borrarás tu cuenta cuando termine la prueba gratis?",
+    "english": "Will you delete your account when the free trial ends?",
+    "blanked": "¿____ tu cuenta cuando termine la prueba gratis?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana borrará el anuncio en cuanto venda la bici.",
+    "english": "My sister will erase the ad as soon as she sells the bike.",
+    "blanked": "Mi hermana ____ el anuncio en cuanto venda la bici.",
+    "subject": "ella"
+  },
+  {
+    "full": "Borraremos los archivos viejos después de hacer una copia de seguridad.",
+    "english": "We'll delete the old files after we make a backup.",
+    "blanked": "____ los archivos viejos después de hacer una copia de seguridad.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los administradores borrarán los comentarios ofensivos.",
+    "english": "Administrators will erase offensive comments.",
+    "blanked": "Los administradores ____ los comentarios ofensivos.",
+    "subject": "ellos"
+  }
+]

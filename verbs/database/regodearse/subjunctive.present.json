@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te regodees con el éxito que te ganaste",
+    "blanked": "Espero que ____ con el éxito que te ganaste",
+    "subject": "tú",
+    "english": "I hope you bask in the success you earned."
+  },
+  {
+    "full": "Mi mamá quiere que me regodee un rato con la buena noticia",
+    "blanked": "Mi mamá quiere que ____ un rato con la buena noticia",
+    "subject": "yo",
+    "english": "My mom wants me to savor the good news for a while."
+  },
+  {
+    "full": "Es bueno que mi hermano se regodee con sus logros",
+    "blanked": "Es bueno que mi hermano ____ con sus logros",
+    "subject": "él",
+    "english": "It's good that my brother takes pleasure in his accomplishments."
+  },
+  {
+    "full": "Ojalá nos regodeemos con el triunfo después del partido",
+    "blanked": "Ojalá ____ con el triunfo después del partido",
+    "subject": "nosotros",
+    "english": "I hope we get to revel in the victory after the game."
+  },
+  {
+    "full": "La porra quiere que ustedes se regodeen con la victoria",
+    "blanked": "La porra quiere que ustedes ____ con la victoria",
+    "subject": "Uds.",
+    "english": "The fan club wants you all to revel in the victory."
+  }
+]

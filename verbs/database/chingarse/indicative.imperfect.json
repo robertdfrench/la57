@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me chingaba el sueldo en fiestas",
+    "blanked": "De joven, ____ el sueldo en fiestas",
+    "subject": "yo",
+    "english": "When I was young, I used to blow my paycheck on parties."
+  },
+  {
+    "full": "Antes te chingabas todos los chocolates de la caja",
+    "blanked": "Antes ____ todos los chocolates de la caja",
+    "subject": "tú",
+    "english": "You used to eat all the chocolates in the box."
+  },
+  {
+    "full": "Mi primo se chingaba la comida de todos",
+    "blanked": "Mi primo ____ la comida de todos",
+    "subject": "él",
+    "english": "My cousin used to eat everyone's food."
+  },
+  {
+    "full": "Nos chingábamos horas extra cada cierre de mes",
+    "blanked": "____ horas extra cada cierre de mes",
+    "subject": "nosotros",
+    "english": "We used to put in extra hours at every month-end."
+  },
+  {
+    "full": "Se chingaban el aguinaldo en regalos caros",
+    "blanked": "____ el aguinaldo en regalos caros",
+    "subject": "ellos",
+    "english": "They used to blow their Christmas bonus on expensive gifts."
+  }
+]

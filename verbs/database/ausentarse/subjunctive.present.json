@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefa quiere que me ausente de la oficina mañana",
+    "blanked": "Mi jefa quiere que ____ de la oficina mañana",
+    "subject": "yo",
+    "english": "My boss wants me to be away from the office tomorrow."
+  },
+  {
+    "full": "Espero que te ausentes de la reunión para descansar",
+    "blanked": "Espero que ____ de la reunión para descansar",
+    "subject": "tú",
+    "english": "I hope you step away from the meeting to rest."
+  },
+  {
+    "full": "Es importante que se ausente del trabajo para recuperarse",
+    "blanked": "Es importante que ____ del trabajo para recuperarse",
+    "subject": "él",
+    "english": "It's important that he take time away from work to recover."
+  },
+  {
+    "full": "La familia prefiere que nos ausentemos de la ciudad durante la obra",
+    "blanked": "La familia prefiere que ____ de la ciudad durante la obra",
+    "subject": "nosotros",
+    "english": "The family would prefer that we be away from town while the construction is happening."
+  },
+  {
+    "full": "Les recomiendo que se ausenten del salón mientras fumigan",
+    "blanked": "Les recomiendo que ____ del salón mientras fumigan",
+    "subject": "Uds.",
+    "english": "I recommend that you all leave the room while they fumigate."
+  }
+]

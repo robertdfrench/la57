@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo podría llevarte al centro si salgo temprano.",
+    "blanked": "Yo ____ llevarte al centro si salgo temprano.",
+    "subject": "yo",
+    "english": "I could take you downtown if I leave early."
+  },
+  {
+    "full": "¿Podrías prestarme tu cargador un momento?",
+    "blanked": "¿____ prestarme tu cargador un momento?",
+    "subject": "tú",
+    "english": "Could you lend me your charger for a moment?"
+  },
+  {
+    "full": "Mi papá podría reparar la puerta este fin de semana.",
+    "blanked": "Mi papá ____ reparar la puerta este fin de semana.",
+    "subject": "él",
+    "english": "My dad could repair the door this weekend."
+  },
+  {
+    "full": "Podríamos pedir comida si no quieres cocinar.",
+    "blanked": "____ pedir comida si no quieres cocinar.",
+    "subject": "nosotros",
+    "english": "We could order food if you don't want to cook."
+  },
+  {
+    "full": "Los pasajeros podrían salir por la puerta de atrás.",
+    "blanked": "Los pasajeros ____ salir por la puerta de atrás.",
+    "subject": "ellos",
+    "english": "The passengers could leave through the back door."
+  }
+]

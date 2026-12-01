@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya estoy en la parada del camión.",
+    "english": "I'm already at the bus stop.",
+    "blanked": "Ya ____ en la parada del camión.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿A qué hora estás libre hoy?",
+    "english": "What time are you free today?",
+    "blanked": "¿A qué hora ____ libre hoy?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi mamá está en el tianguis comprando fruta.",
+    "english": "My mom is buying fruit at the street market.",
+    "blanked": "Mi mamá ____ en el tianguis comprando fruta.",
+    "subject": "ella"
+  },
+  {
+    "full": "Todavía estamos a tiempo de alcanzar la función.",
+    "english": "We still have time to catch the show.",
+    "blanked": "Todavía ____ a tiempo de alcanzar la función.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes están listos para pedir?",
+    "english": "Are you ready to order?",
+    "blanked": "¿Ustedes ____ listos para pedir?",
+    "subject": "Uds."
+  }
+]

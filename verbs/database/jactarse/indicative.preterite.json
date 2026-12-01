@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me jacté de haber resuelto el problema",
+    "blanked": "____ de haber resuelto el problema",
+    "subject": "yo",
+    "english": "I bragged about having solved the problem."
+  },
+  {
+    "full": "Te jactaste de ganar el torneo",
+    "blanked": "____ de ganar el torneo",
+    "subject": "tú",
+    "english": "You bragged about winning the tournament."
+  },
+  {
+    "full": "Se jactó de su nuevo carro",
+    "blanked": "____ de su nuevo carro",
+    "subject": "él",
+    "english": "He bragged about his new car."
+  },
+  {
+    "full": "Nos jactamos de terminar la mudanza en un día",
+    "blanked": "____ de terminar la mudanza en un día",
+    "subject": "nosotros",
+    "english": "We boasted about finishing the move in a day."
+  },
+  {
+    "full": "Ellas se jactaron de organizar una fiesta excelente",
+    "blanked": "Ellas ____ de organizar una fiesta excelente",
+    "subject": "ellas",
+    "english": "They bragged about organizing an excellent party."
+  }
+]

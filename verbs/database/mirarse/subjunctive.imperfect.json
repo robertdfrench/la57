@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me mirara en el espejo antes de salir",
+    "blanked": "Mi mamá quería que ____ en el espejo antes de salir",
+    "subject": "yo",
+    "english": "My mom wanted me to look at myself in the mirror before going out."
+  },
+  {
+    "full": "Si te miraras en el espejo, notarías la mancha",
+    "blanked": "Si ____ en el espejo, notarías la mancha",
+    "subject": "tú",
+    "english": "If you looked at yourself in the mirror, you'd notice the stain."
+  },
+  {
+    "full": "El entrenador quería que él se mirara la rodilla",
+    "blanked": "El entrenador quería que él ____ la rodilla",
+    "subject": "él",
+    "english": "The coach wanted him to check his knee."
+  },
+  {
+    "full": "Nos pidieron que nos miráramos en la cámara antes de empezar",
+    "blanked": "Nos pidieron que ____ en la cámara antes de empezar",
+    "subject": "nosotros",
+    "english": "They asked us to look at ourselves on camera before starting."
+  },
+  {
+    "full": "La directora pidió que ustedes se miraran en el espejo del vestidor",
+    "blanked": "La directora pidió que ustedes ____ en el espejo del vestidor",
+    "subject": "Uds.",
+    "english": "The principal asked you all to look at yourselves in the dressing room mirror."
+  }
+]

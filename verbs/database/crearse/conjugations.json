@@ -1,0 +1,73 @@
+{
+  "infinitive": "crearse",
+  "english": [
+    "to create oneself",
+    "to form",
+    "to come into being"
+  ],
+  "conjugations": {
+    "gerund": "creando",
+    "participle": "creado",
+    "indicative": {
+      "present": {
+        "yo": "me creo",
+        "tú": "te creas",
+        "él": "se crea",
+        "nosotros": "nos creamos",
+        "Uds.": "se crean"
+      },
+      "preterite": {
+        "yo": "me creé",
+        "tú": "te creaste",
+        "él": "se creó",
+        "nosotros": "nos creamos",
+        "Uds.": "se crearon"
+      },
+      "imperfect": {
+        "yo": "me creaba",
+        "tú": "te creabas",
+        "él": "se creaba",
+        "nosotros": "nos creábamos",
+        "Uds.": "se creaban"
+      },
+      "future": {
+        "yo": "me crearé",
+        "tú": "te crearás",
+        "él": "se creará",
+        "nosotros": "nos crearemos",
+        "Uds.": "se crearán"
+      },
+      "conditional": {
+        "yo": "me crearía",
+        "tú": "te crearías",
+        "él": "se crearía",
+        "nosotros": "nos crearíamos",
+        "Uds.": "se crearían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me cree",
+        "tú": "te crees",
+        "él": "se cree",
+        "nosotros": "nos creemos",
+        "Uds.": "se creen"
+      },
+      "imperfect": {
+        "yo": "me creara",
+        "tú": "te crearas",
+        "él": "se creara",
+        "nosotros": "nos creáramos",
+        "Uds.": "se crearan"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "creándome",
+    "tú": "creándote",
+    "él": "creándose",
+    "nosotros": "creándonos",
+    "Uds.": "creándose"
+  }
+}

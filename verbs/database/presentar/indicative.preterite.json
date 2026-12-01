@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer presenté mi examen de manejo",
+    "blanked": "Ayer ____ mi examen de manejo",
+    "subject": "yo",
+    "english": "I took my driving test yesterday."
+  },
+  {
+    "full": "¿Presentaste a tu novio con tu familia?",
+    "blanked": "¿____ a tu novio con tu familia?",
+    "subject": "tú",
+    "english": "Did you introduce your boyfriend to your family?"
+  },
+  {
+    "full": "La doctora presentó los resultados en la conferencia",
+    "blanked": "La doctora ____ los resultados en la conferencia",
+    "subject": "ella",
+    "english": "The doctor presented the results at the conference."
+  },
+  {
+    "full": "Presentamos una queja en la oficina de atención ciudadana",
+    "blanked": "____ una queja en la oficina de atención ciudadana",
+    "subject": "nosotros",
+    "english": "We filed a complaint at the citizen services office."
+  },
+  {
+    "full": "Los alumnos presentaron sus proyectos al final del curso",
+    "blanked": "Los alumnos ____ sus proyectos al final del curso",
+    "subject": "ellos",
+    "english": "The students presented their projects at the end of the course."
+  }
+]

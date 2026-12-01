@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que contara lo que había pasado",
+    "blanked": "Mi papá quería que ____ lo que había pasado",
+    "subject": "yo",
+    "english": "My dad wanted me to tell what had happened."
+  },
+  {
+    "full": "Si contáramos con más dinero, arreglaríamos el techo",
+    "blanked": "Si ____ con más dinero, arreglaríamos el techo",
+    "subject": "nosotros",
+    "english": "If we had more money, we'd fix the roof."
+  },
+  {
+    "full": "¿Te gustaría que contara la anécdota en la cena?",
+    "blanked": "¿Te gustaría que ____ la anécdota en la cena?",
+    "subject": "yo",
+    "english": "Would you like me to tell the story at dinner?"
+  },
+  {
+    "full": "La maestra pidió que su alumno contara los lápices",
+    "blanked": "La maestra pidió que su alumno ____ los lápices",
+    "subject": "él",
+    "english": "The teacher asked her student to count the pencils."
+  },
+  {
+    "full": "Les pedimos que contaran sus versiones de los hechos",
+    "blanked": "Les pedimos que ____ sus versiones de los hechos",
+    "subject": "Uds.",
+    "english": "We asked you all to tell your versions of what happened."
+  }
+]

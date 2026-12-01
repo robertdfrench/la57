@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De adolescente, me creaba historias para entretener a mis primos",
+    "blanked": "De adolescente, ____ historias para entretener a mis primos",
+    "subject": "yo",
+    "english": "As a teenager, I used to make up stories to entertain my cousins."
+  },
+  {
+    "full": "Te creabas muchas expectativas antes de cada partido",
+    "blanked": "____ muchas expectativas antes de cada partido",
+    "subject": "tú",
+    "english": "You used to build up a lot of expectations before every game."
+  },
+  {
+    "full": "Mi abuelo se creaba un espacio tranquilo para leer",
+    "blanked": "Mi abuelo ____ un espacio tranquilo para leer",
+    "subject": "él",
+    "english": "My grandfather used to make himself a quiet space to read."
+  },
+  {
+    "full": "Nos creábamos pretextos para no lavar los trastes",
+    "blanked": "____ pretextos para no lavar los trastes",
+    "subject": "nosotros",
+    "english": "We used to make up excuses to avoid washing the dishes."
+  },
+  {
+    "full": "Ustedes se creaban problemas por cualquier malentendido",
+    "blanked": "Ustedes ____ problemas por cualquier malentendido",
+    "subject": "Uds.",
+    "english": "You all used to create problems for yourselves over every misunderstanding."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Abro la tienda a las nueve todos los días",
+    "blanked": "____ la tienda a las nueve todos los días",
+    "subject": "yo",
+    "english": "I open the store at nine every day."
+  },
+  {
+    "full": "¿Abres la ventana cuando cocinas?",
+    "blanked": "¿____ la ventana cuando cocinas?",
+    "subject": "tú",
+    "english": "Do you open the window when you cook?"
+  },
+  {
+    "full": "Mi papá abre el taller muy temprano",
+    "blanked": "Mi papá ____ el taller muy temprano",
+    "subject": "él",
+    "english": "My dad opens the workshop very early."
+  },
+  {
+    "full": "Abrimos los regalos después de la cena",
+    "blanked": "____ los regalos después de la cena",
+    "subject": "nosotros",
+    "english": "We open the gifts after dinner."
+  },
+  {
+    "full": "¿Ustedes abren los sábados?",
+    "blanked": "¿Ustedes ____ los sábados?",
+    "subject": "Uds.",
+    "english": "Are you all open on Saturdays?"
+  }
+]

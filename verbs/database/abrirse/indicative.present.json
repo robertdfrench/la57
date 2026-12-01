@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me abro a escuchar otras opiniones",
+    "blanked": "____ a escuchar otras opiniones",
+    "subject": "yo",
+    "english": "I open myself up to hearing other opinions."
+  },
+  {
+    "full": "¿Te abres con tus compañeros de trabajo?",
+    "blanked": "¿____ con tus compañeros de trabajo?",
+    "subject": "tú",
+    "english": "Do you open up to your coworkers?"
+  },
+  {
+    "full": "La puerta se abre hacia el patio",
+    "blanked": "La puerta ____ hacia el patio",
+    "subject": "ella",
+    "english": "The door opens toward the patio."
+  },
+  {
+    "full": "Nos abrimos paso entre los puestos del tianguis",
+    "blanked": "____ paso entre los puestos del tianguis",
+    "subject": "nosotros",
+    "english": "We make our way through the street market stalls."
+  },
+  {
+    "full": "¿A qué hora se abren las oficinas?",
+    "blanked": "¿A qué hora ____ las oficinas?",
+    "subject": "Uds.",
+    "english": "What time do the offices open?"
+  }
+]

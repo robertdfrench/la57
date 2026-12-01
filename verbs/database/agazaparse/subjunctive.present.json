@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero que te agazapes detrás de la barda",
+    "blanked": "Quiero que ____ detrás de la barda",
+    "subject": "tú",
+    "english": "I want you to crouch behind the wall."
+  },
+  {
+    "full": "Es mejor que nos agazapemos para pasar por la puerta baja",
+    "blanked": "Es mejor que ____ para pasar por la puerta baja",
+    "subject": "nosotros",
+    "english": "It's better for us to crouch down to get through the low doorway."
+  },
+  {
+    "full": "Mi mamá pide que me agazape cuando pase la camioneta",
+    "blanked": "Mi mamá pide que ____ cuando pase la camioneta",
+    "subject": "yo",
+    "english": "My mom asks me to crouch down when the pickup truck passes."
+  },
+  {
+    "full": "El entrenador quiere que su equipo se agazape antes del saque",
+    "blanked": "El entrenador quiere que su equipo ____ antes del saque",
+    "subject": "él",
+    "english": "The coach wants his team to crouch down before the serve."
+  },
+  {
+    "full": "Les digo que se agazapen para que no les pegue la pelota",
+    "blanked": "Les digo que ____ para que no les pegue la pelota",
+    "subject": "Uds.",
+    "english": "I tell you all to crouch down so the ball doesn't hit you."
+  }
+]

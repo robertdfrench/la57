@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me retractaré públicamente si me equivoqué",
+    "blanked": "____ públicamente si me equivoqué",
+    "subject": "yo",
+    "english": "I'll publicly take it back if I was wrong."
+  },
+  {
+    "full": "¿Te retractarás de lo que dijiste en redes?",
+    "blanked": "¿____ de lo que dijiste en redes?",
+    "subject": "tú",
+    "english": "Will you take back what you said on social media?"
+  },
+  {
+    "full": "La directora se retractará de la medida si no funciona",
+    "blanked": "La directora ____ de la medida si no funciona",
+    "subject": "ella",
+    "english": "The director will backtrack on the measure if it doesn't work."
+  },
+  {
+    "full": "Nos retractaremos de la propuesta si el equipo no está de acuerdo",
+    "blanked": "____ de la propuesta si el equipo no está de acuerdo",
+    "subject": "nosotros",
+    "english": "We'll withdraw the proposal if the team doesn't agree."
+  },
+  {
+    "full": "Los candidatos se retractarán de sus promesas después de la elección",
+    "blanked": "Los candidatos ____ de sus promesas después de la elección",
+    "subject": "ellos",
+    "english": "The candidates will take back their promises after the election."
+  }
+]

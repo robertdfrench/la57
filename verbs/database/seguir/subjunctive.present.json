@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que sigas las indicaciones del entrenador",
+    "blanked": "Espero que ____ las indicaciones del entrenador",
+    "subject": "tú",
+    "english": "I hope you follow the coach's instructions."
+  },
+  {
+    "full": "Es importante que sigamos el plan de seguridad",
+    "blanked": "Es importante que ____ el plan de seguridad",
+    "subject": "nosotros",
+    "english": "It's important that we follow the safety plan."
+  },
+  {
+    "full": "Mi mamá quiere que siga estudiando para el examen",
+    "blanked": "Mi mamá quiere que ____ estudiando para el examen",
+    "subject": "yo",
+    "english": "My mom wants me to keep studying for the exam."
+  },
+  {
+    "full": "Ojalá que mi hermano siga en el equipo",
+    "blanked": "Ojalá que mi hermano ____ en el equipo",
+    "subject": "él",
+    "english": "I hope my brother stays on the team."
+  },
+  {
+    "full": "Les pido que sigan por este pasillo",
+    "blanked": "Les pido que ____ por este pasillo",
+    "subject": "Uds.",
+    "english": "I'm asking you all to continue down this hallway."
+  }
+]

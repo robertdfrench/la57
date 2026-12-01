@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me crearía un horario más flexible si trabajara desde casa",
+    "blanked": "____ un horario más flexible si trabajara desde casa",
+    "subject": "yo",
+    "english": "I'd create a more flexible schedule for myself if I worked from home."
+  },
+  {
+    "full": "Te crearías menos problemas si preguntaras antes de firmar",
+    "blanked": "____ menos problemas si preguntaras antes de firmar",
+    "subject": "tú",
+    "english": "You'd create fewer problems for yourself if you asked before signing."
+  },
+  {
+    "full": "Mi primo se crearía una cuenta nueva si no pudiera recuperar la anterior",
+    "blanked": "Mi primo ____ una cuenta nueva si no pudiera recuperar la anterior",
+    "subject": "él",
+    "english": "My cousin would create a new account if he couldn't recover the old one."
+  },
+  {
+    "full": "Nos crearíamos más oportunidades si conociéramos a la gente del barrio",
+    "blanked": "____ más oportunidades si conociéramos a la gente del barrio",
+    "subject": "nosotros",
+    "english": "We'd create more opportunities for ourselves if we got to know the people in the neighborhood."
+  },
+  {
+    "full": "Ustedes se crearían una buena imagen si llegaran puntuales",
+    "blanked": "Ustedes ____ una buena imagen si llegaran puntuales",
+    "subject": "Uds.",
+    "english": "You all would build a good image for yourselves if you arrived on time."
+  }
+]

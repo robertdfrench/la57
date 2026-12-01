@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te preguntes todo lo que necesites antes de firmar",
+    "blanked": "Espero que ____ todo lo que necesites antes de firmar",
+    "subject": "tú",
+    "english": "I hope you ask yourself everything you need to before signing."
+  },
+  {
+    "full": "Es importante que nos preguntemos qué podemos mejorar",
+    "blanked": "Es importante que ____ qué podemos mejorar",
+    "subject": "nosotros",
+    "english": "It's important that we ask ourselves what we can improve."
+  },
+  {
+    "full": "Mi papá quiere que me pregunte si de verdad necesito otro celular",
+    "blanked": "Mi papá quiere que ____ si de verdad necesito otro celular",
+    "subject": "yo",
+    "english": "My dad wants me to ask myself if I really need another phone."
+  },
+  {
+    "full": "La maestra pide que su alumno se pregunte qué aprendió hoy",
+    "blanked": "La maestra pide que su alumno ____ qué aprendió hoy",
+    "subject": "él",
+    "english": "The teacher asks her student to ask himself what he learned today."
+  },
+  {
+    "full": "Ojalá que ustedes se pregunten cómo pueden ayudar a la comunidad",
+    "blanked": "Ojalá que ustedes ____ cómo pueden ayudar a la comunidad",
+    "subject": "Uds.",
+    "english": "I hope you all ask yourselves how you can help the community."
+  }
+]

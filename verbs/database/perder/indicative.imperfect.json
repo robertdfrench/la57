@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, perdía mis juguetes a cada rato",
+    "blanked": "De niño, ____ mis juguetes a cada rato",
+    "subject": "yo",
+    "english": "As a kid, I used to lose my toys all the time."
+  },
+  {
+    "full": "¿Perdías el camión cuando vivías lejos?",
+    "blanked": "¿____ el camión cuando vivías lejos?",
+    "subject": "tú",
+    "english": "Did you used to miss the bus when you lived far away?"
+  },
+  {
+    "full": "Mi abuelo perdía la paciencia con el ruido",
+    "blanked": "Mi abuelo ____ la paciencia con el ruido",
+    "subject": "él",
+    "english": "My grandfather would lose his patience with the noise."
+  },
+  {
+    "full": "Perdíamos la señal cada vez que pasábamos por el túnel",
+    "blanked": "____ la señal cada vez que pasábamos por el túnel",
+    "subject": "nosotros",
+    "english": "We used to lose the signal every time we went through the tunnel."
+  },
+  {
+    "full": "Mis primos perdían sus cosas en la escuela",
+    "blanked": "Mis primos ____ sus cosas en la escuela",
+    "subject": "ellos",
+    "english": "My cousins used to lose their things at school."
+  }
+]

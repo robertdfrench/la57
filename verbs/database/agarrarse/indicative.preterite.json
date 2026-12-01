@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me agarré de la baranda para no caerme",
+    "blanked": "Ayer ____ de la baranda para no caerme",
+    "subject": "yo",
+    "english": "Yesterday I grabbed onto the railing so I wouldn't fall."
+  },
+  {
+    "full": "Ellos se agarraron de la rama cuando se resbaló el suelo",
+    "blanked": "Ellos ____ de la rama cuando se resbaló el suelo",
+    "subject": "ellos",
+    "english": "They grabbed onto the branch when the ground got slippery."
+  },
+  {
+    "full": "¿Te agarraste de mi brazo al bajar del camión?",
+    "blanked": "¿____ de mi brazo al bajar del camión?",
+    "subject": "tú",
+    "english": "Did you hold onto my arm when you got off the bus?"
+  },
+  {
+    "full": "Mi hermana se agarró de la puerta para no caerse",
+    "blanked": "Mi hermana ____ de la puerta para no caerse",
+    "subject": "ella",
+    "english": "My sister grabbed onto the door so she wouldn't fall."
+  },
+  {
+    "full": "Nos agarramos de la cuerda y cruzamos el arroyo",
+    "blanked": "____ de la cuerda y cruzamos el arroyo",
+    "subject": "nosotros",
+    "english": "We grabbed onto the rope and crossed the stream."
+  }
+]

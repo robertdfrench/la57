@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana cambiaré la contraseña del banco",
+    "blanked": "Mañana ____ la contraseña del banco",
+    "subject": "yo",
+    "english": "I'll change my bank password tomorrow."
+  },
+  {
+    "full": "¿Cambiarás el foco del patio esta tarde?",
+    "blanked": "¿____ el foco del patio esta tarde?",
+    "subject": "tú",
+    "english": "Will you change the patio light bulb this afternoon?"
+  },
+  {
+    "full": "Mi hermana cambiará de departamento en enero",
+    "blanked": "Mi hermana ____ de departamento en enero",
+    "subject": "ella",
+    "english": "My sister will switch departments in January."
+  },
+  {
+    "full": "Cambiaremos de ruta para evitar el tráfico",
+    "blanked": "____ de ruta para evitar el tráfico",
+    "subject": "nosotros",
+    "english": "We'll change routes to avoid traffic."
+  },
+  {
+    "full": "Ustedes cambiarán el horario a partir del lunes",
+    "blanked": "Ustedes ____ el horario a partir del lunes",
+    "subject": "Uds.",
+    "english": "You all will change the schedule starting Monday."
+  }
+]

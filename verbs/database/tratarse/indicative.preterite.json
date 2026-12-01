@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La charla se trató de cómo ahorrar agua en la colonia",
+    "blanked": "La charla ____ de cómo ahorrar agua en la colonia",
+    "subject": "ella",
+    "english": "The talk was about how to save water in the neighborhood."
+  },
+  {
+    "full": "Ayer me traté con más paciencia después del error",
+    "blanked": "Ayer ____ con más paciencia después del error",
+    "subject": "yo",
+    "english": "Yesterday I treated myself with more patience after the mistake."
+  },
+  {
+    "full": "¿Te trataste con un doctor por la tos?",
+    "blanked": "¿____ con un doctor por la tos?",
+    "subject": "tú",
+    "english": "Did you see a doctor about the cough?"
+  },
+  {
+    "full": "Nos tratamos de usted al principio, pero luego agarramos confianza",
+    "blanked": "____ de usted al principio, pero luego agarramos confianza",
+    "subject": "nosotros",
+    "english": "We addressed each other formally at first, but then we got comfortable."
+  },
+  {
+    "full": "Ellos se trataron con respeto durante la discusión",
+    "blanked": "Ellos ____ con respeto durante la discusión",
+    "subject": "ellos",
+    "english": "They treated each other with respect during the discussion."
+  }
+]

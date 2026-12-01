@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me observaría en el video si alguien me lo mandara",
+    "blanked": "____ en el video si alguien me lo mandara",
+    "subject": "yo",
+    "english": "I'd watch myself in the video if someone sent it to me."
+  },
+  {
+    "full": "¿Te observarías en el espejo antes de cambiarte de corte?",
+    "blanked": "¿____ en el espejo antes de cambiarte de corte?",
+    "subject": "tú",
+    "english": "Would you look at yourself in the mirror before changing your hairstyle?"
+  },
+  {
+    "full": "Mi hermana se observaría en las fotos si tuviera tiempo",
+    "blanked": "Mi hermana ____ en las fotos si tuviera tiempo",
+    "subject": "ella",
+    "english": "My sister would look at herself in the photos if she had time."
+  },
+  {
+    "full": "Nos observaríamos en la grabación para identificar los errores",
+    "blanked": "____ en la grabación para identificar los errores",
+    "subject": "nosotros",
+    "english": "We would watch ourselves in the recording to identify the mistakes."
+  },
+  {
+    "full": "Ustedes se observarían en el espejo si hubiera uno en el camerino",
+    "blanked": "Ustedes ____ en el espejo si hubiera uno en el camerino",
+    "subject": "Uds.",
+    "english": "You all would look at yourselves in the mirror if there were one in the dressing room."
+  }
+]

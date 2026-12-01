@@ -1,0 +1,32 @@
+[
+  {
+    "full": "El apagón se produjo durante la tormenta",
+    "blanked": "El apagón ____ durante la tormenta",
+    "subject": "él",
+    "english": "The blackout happened during the storm."
+  },
+  {
+    "full": "Nos produjimos raspones al caernos de la bicicleta",
+    "blanked": "____ raspones al caernos de la bicicleta",
+    "subject": "nosotros",
+    "english": "We got scrapes when we fell off the bike."
+  },
+  {
+    "full": "¿Te produjiste esa lesión en el partido?",
+    "blanked": "¿____ esa lesión en el partido?",
+    "subject": "tú",
+    "english": "Did you get that injury during the game?"
+  },
+  {
+    "full": "La empresa se produjo su propio contenido para redes",
+    "blanked": "La empresa ____ su propio contenido para redes",
+    "subject": "ella",
+    "english": "The company produced its own social media content."
+  },
+  {
+    "full": "Los cambios se produjeron después de la reunión",
+    "blanked": "Los cambios ____ después de la reunión",
+    "subject": "ellos",
+    "english": "The changes occurred after the meeting."
+  }
+]

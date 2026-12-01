@@ -1,0 +1,32 @@
+[
+  {
+    "full": "No quiero que te entrometas en mis asuntos",
+    "blanked": "No quiero que ____ en mis asuntos",
+    "subject": "tú",
+    "english": "I don't want you meddling in my affairs."
+  },
+  {
+    "full": "Es mejor que no nos entrometamos en su relación",
+    "blanked": "Es mejor que no ____ en su relación",
+    "subject": "nosotros",
+    "english": "It's better if we don't get involved in their relationship."
+  },
+  {
+    "full": "Mi papá prefiere que me entrometa solo cuando me lo piden",
+    "blanked": "Mi papá prefiere que ____ solo cuando me lo piden",
+    "subject": "yo",
+    "english": "My dad prefers that I get involved only when I'm asked."
+  },
+  {
+    "full": "La directora pidió que él no se entrometa en el trabajo de sus compañeros",
+    "blanked": "La directora pidió que él no ____ en el trabajo de sus compañeros",
+    "subject": "él",
+    "english": "The principal asked him not to interfere with his coworkers' work."
+  },
+  {
+    "full": "Les pedimos que no se entrometan en la decisión",
+    "blanked": "Les pedimos que no ____ en la decisión",
+    "subject": "Uds.",
+    "english": "We asked you all not to interfere in the decision."
+  }
+]

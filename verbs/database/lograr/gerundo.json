@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy logrando terminar el reporte a tiempo",
+    "blanked": "Estoy ____ terminar el reporte a tiempo",
+    "subject": "yo",
+    "english": "I'm managing to finish the report on time."
+  },
+  {
+    "full": "Mi hermana está logrando ahorrar para su viaje",
+    "blanked": "Mi hermana está ____ ahorrar para su viaje",
+    "subject": "ella",
+    "english": "My sister is managing to save for her trip."
+  },
+  {
+    "full": "Estamos logrando mejores resultados con este método",
+    "blanked": "Estamos ____ mejores resultados con este método",
+    "subject": "nosotros",
+    "english": "We're achieving better results with this method."
+  },
+  {
+    "full": "¿Estás logrando entender las instrucciones?",
+    "blanked": "¿Estás ____ entender las instrucciones?",
+    "subject": "tú",
+    "english": "Are you managing to understand the instructions?"
+  },
+  {
+    "full": "Los vecinos están logrando organizarse para arreglar el parque",
+    "blanked": "Los vecinos están ____ organizarse para arreglar el parque",
+    "subject": "ellos",
+    "english": "The neighbors are managing to organize themselves to fix up the park."
+  }
+]

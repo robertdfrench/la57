@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me creas esta vez",
+    "blanked": "Espero que me ____ esta vez",
+    "subject": "tú",
+    "english": "I hope you believe me this time."
+  },
+  {
+    "full": "Es importante que creamos en nuestras posibilidades",
+    "blanked": "Es importante que ____ en nuestras posibilidades",
+    "subject": "nosotros",
+    "english": "It's important that we believe in our potential."
+  },
+  {
+    "full": "Mi mamá quiere que crea en mí mismo",
+    "blanked": "Mi mamá quiere que ____ en mí mismo",
+    "subject": "yo",
+    "english": "My mom wants me to believe in myself."
+  },
+  {
+    "full": "No creo que él crea en las supersticiones",
+    "blanked": "No creo que él ____ en las supersticiones",
+    "subject": "él",
+    "english": "I don't think he believes in superstitions."
+  },
+  {
+    "full": "Ojalá ustedes crean que sí podemos lograrlo",
+    "blanked": "Ojalá ustedes ____ que sí podemos lograrlo",
+    "subject": "Uds.",
+    "english": "I hope you all believe that we really can do it."
+  }
+]

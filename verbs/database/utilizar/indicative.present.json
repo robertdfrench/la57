@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Utilizo el transporte público para ir al trabajo",
+    "blanked": "____ el transporte público para ir al trabajo",
+    "subject": "yo",
+    "english": "I use public transportation to get to work."
+  },
+  {
+    "full": "¿Utilizas una tarjeta para entrar al edificio?",
+    "blanked": "¿____ una tarjeta para entrar al edificio?",
+    "subject": "tú",
+    "english": "Do you use a card to enter the building?"
+  },
+  {
+    "full": "Mi hermano utiliza una bicicleta para moverse por la ciudad",
+    "blanked": "Mi hermano ____ una bicicleta para moverse por la ciudad",
+    "subject": "él",
+    "english": "My brother uses a bicycle to get around the city."
+  },
+  {
+    "full": "Utilizamos este salón para las juntas",
+    "blanked": "____ este salón para las juntas",
+    "subject": "nosotros",
+    "english": "We use this room for meetings."
+  },
+  {
+    "full": "¿Ustedes utilizan la aplicación para pedir comida?",
+    "blanked": "¿Ustedes ____ la aplicación para pedir comida?",
+    "subject": "Uds.",
+    "english": "Do you all use the app to order food?"
+  }
+]

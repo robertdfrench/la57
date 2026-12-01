@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy tocando la guitarra en la sala",
+    "blanked": "Estoy ____ la guitarra en la sala",
+    "subject": "yo",
+    "english": "I'm playing the guitar in the living room."
+  },
+  {
+    "full": "Mi prima está tocando el piano para sus amigos",
+    "blanked": "Mi prima está ____ el piano para sus amigos",
+    "subject": "ella",
+    "english": "My cousin is playing the piano for her friends."
+  },
+  {
+    "full": "Estamos tocando música en la fiesta",
+    "blanked": "Estamos ____ música en la fiesta",
+    "subject": "nosotros",
+    "english": "We're playing music at the party."
+  },
+  {
+    "full": "¿Estás tocando la puerta o ya traes la llave?",
+    "blanked": "¿Estás ____ la puerta o ya traes la llave?",
+    "subject": "tú",
+    "english": "Are you knocking on the door, or do you already have the key?"
+  },
+  {
+    "full": "Los músicos siguen tocando en el quiosco de la plaza",
+    "blanked": "Los músicos siguen ____ en el quiosco de la plaza",
+    "subject": "ellos",
+    "english": "The musicians are still playing at the plaza's bandstand."
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "infinitive": "ausentarse",
+  "english": [
+    "to be absent",
+    "to excuse oneself",
+    "to step away"
+  ],
+  "conjugations": {
+    "gerund": "ausentando",
+    "participle": "ausentado",
+    "indicative": {
+      "present": {
+        "yo": "me ausento",
+        "tú": "te ausentas",
+        "él": "se ausenta",
+        "nosotros": "nos ausentamos",
+        "Uds.": "se ausentan"
+      },
+      "preterite": {
+        "yo": "me ausenté",
+        "tú": "te ausentaste",
+        "él": "se ausentó",
+        "nosotros": "nos ausentamos",
+        "Uds.": "se ausentaron"
+      },
+      "imperfect": {
+        "yo": "me ausentaba",
+        "tú": "te ausentabas",
+        "él": "se ausentaba",
+        "nosotros": "nos ausentábamos",
+        "Uds.": "se ausentaban"
+      },
+      "future": {
+        "yo": "me ausentaré",
+        "tú": "te ausentarás",
+        "él": "se ausentará",
+        "nosotros": "nos ausentaremos",
+        "Uds.": "se ausentarán"
+      },
+      "conditional": {
+        "yo": "me ausentaría",
+        "tú": "te ausentarías",
+        "él": "se ausentaría",
+        "nosotros": "nos ausentaríamos",
+        "Uds.": "se ausentarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me ausente",
+        "tú": "te ausentes",
+        "él": "se ausente",
+        "nosotros": "nos ausentemos",
+        "Uds.": "se ausenten"
+      },
+      "imperfect": {
+        "yo": "me ausentara",
+        "tú": "te ausentaras",
+        "él": "se ausentara",
+        "nosotros": "nos ausentáramos",
+        "Uds.": "se ausentaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "ausentándome",
+    "tú": "ausentándote",
+    "él": "ausentándose",
+    "nosotros": "ausentándonos",
+    "Uds.": "ausentándose"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo toco la guitarra después del trabajo",
+    "blanked": "Yo ____ la guitarra después del trabajo",
+    "subject": "yo",
+    "english": "I play the guitar after work."
+  },
+  {
+    "full": "¿Tocas la puerta antes de entrar?",
+    "blanked": "¿____ la puerta antes de entrar?",
+    "subject": "tú",
+    "english": "Do you knock before coming in?"
+  },
+  {
+    "full": "Mi hija toca el violín en la orquesta de la escuela",
+    "blanked": "Mi hija ____ el violín en la orquesta de la escuela",
+    "subject": "ella",
+    "english": "My daughter plays the violin in the school orchestra."
+  },
+  {
+    "full": "Nosotros tocamos en una banda los sábados",
+    "blanked": "Nosotros ____ en una banda los sábados",
+    "subject": "nosotros",
+    "english": "We play in a band on Saturdays."
+  },
+  {
+    "full": "¿Ustedes tocan algún instrumento?",
+    "blanked": "¿Ustedes ____ algún instrumento?",
+    "subject": "Uds.",
+    "english": "Do you all play an instrument?"
+  }
+]

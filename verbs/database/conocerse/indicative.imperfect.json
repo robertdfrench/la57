@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me conocía poco y me costaba decir que no",
+    "blanked": "De niña, ____ poco y me costaba decir que no",
+    "subject": "yo",
+    "english": "As a girl, I didn't know myself very well and had a hard time saying no."
+  },
+  {
+    "full": "Antes te conocías mejor y confiabas más en tus decisiones",
+    "blanked": "Antes ____ mejor y confiabas más en tus decisiones",
+    "subject": "tú",
+    "english": "You used to know yourself better and trust your decisions more."
+  },
+  {
+    "full": "Mi papá se conocía muy bien desde joven",
+    "blanked": "Mi papá ____ muy bien desde joven",
+    "subject": "él",
+    "english": "My dad knew himself very well from a young age."
+  },
+  {
+    "full": "Nos conocíamos de vista antes de trabajar juntos",
+    "blanked": "____ de vista antes de trabajar juntos",
+    "subject": "nosotros",
+    "english": "We knew each other by sight before working together."
+  },
+  {
+    "full": "Ustedes se conocían desde la primaria",
+    "blanked": "Ustedes ____ desde la primaria",
+    "subject": "Uds.",
+    "english": "You all had known each other since elementary school."
+  }
+]

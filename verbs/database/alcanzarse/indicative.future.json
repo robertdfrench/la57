@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me alcanzaré con mi hermana en el centro",
+    "blanked": "Mañana ____ con mi hermana en el centro",
+    "subject": "yo",
+    "english": "I'll catch up with my sister downtown tomorrow."
+  },
+  {
+    "full": "Tú te alcanzarás con tus amigos en la feria",
+    "blanked": "Tú ____ con tus amigos en la feria",
+    "subject": "tú",
+    "english": "You'll catch up with your friends at the fair."
+  },
+  {
+    "full": "Él se alcanzará con su equipo en la salida",
+    "blanked": "Él ____ con su equipo en la salida",
+    "subject": "él",
+    "english": "He'll catch up with his team at the start."
+  },
+  {
+    "full": "Nosotros nos alcanzaremos con la familia en el aeropuerto",
+    "blanked": "Nosotros ____ con la familia en el aeropuerto",
+    "subject": "nosotros",
+    "english": "We'll catch up with the family at the airport."
+  },
+  {
+    "full": "Ustedes se alcanzarán con los demás en el camino",
+    "blanked": "Ustedes ____ con los demás en el camino",
+    "subject": "Uds.",
+    "english": "You all will catch up with the others along the way."
+  }
+]

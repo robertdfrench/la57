@@ -1,0 +1,32 @@
+[
+  {
+    "full": "En la posada, yo fui el encargado de romper la piñata.",
+    "english": "At the posada, I was the one who got to break the piñata.",
+    "blanked": "En la posada, yo ____ el encargado de romper la piñata.",
+    "subject": "yo"
+  },
+  {
+    "full": "Tú fuiste el primero en probar la salsa de habanero.",
+    "english": "You were the first to try the habanero sauce.",
+    "blanked": "Tú ____ el primero en probar la salsa de habanero.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela fue la primera de su familia en terminar la primaria.",
+    "english": "My grandmother was the first of her family to finish elementary school.",
+    "blanked": "Mi abuela ____ la primera de su familia en terminar la primaria.",
+    "subject": "ella"
+  },
+  {
+    "full": "El año pasado, fuimos los campeones de la liga del barrio.",
+    "english": "Last year, we were the champions of the neighborhood league.",
+    "blanked": "El año pasado, ____ los campeones de la liga del barrio.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes fueron los únicos que trajeron cobijas para el campamento.",
+    "english": "You were the only ones who brought blankets for the camp.",
+    "blanked": "Ustedes ____ los únicos que trajeron cobijas para el campamento.",
+    "subject": "Uds."
+  }
+]

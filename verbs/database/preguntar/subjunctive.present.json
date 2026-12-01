@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que preguntes antes de firmar",
+    "blanked": "Espero que ____ antes de firmar",
+    "subject": "tú",
+    "english": "I hope you ask before signing."
+  },
+  {
+    "full": "Es importante que preguntemos por las restricciones alimentarias",
+    "blanked": "Es importante que ____ por las restricciones alimentarias",
+    "subject": "nosotros",
+    "english": "It's important that we ask about dietary restrictions."
+  },
+  {
+    "full": "Mi papá quiere que pregunte por el presupuesto",
+    "blanked": "Mi papá quiere que ____ por el presupuesto",
+    "subject": "yo",
+    "english": "My dad wants me to ask about the budget."
+  },
+  {
+    "full": "La jefa prefiere que él pregunte directamente",
+    "blanked": "La jefa prefiere que él ____ directamente",
+    "subject": "él",
+    "english": "The boss prefers that he ask directly."
+  },
+  {
+    "full": "Les recomiendo que pregunten por la garantía",
+    "blanked": "Les recomiendo que ____ por la garantía",
+    "subject": "Uds.",
+    "english": "I recommend that you all ask about the warranty."
+  }
+]

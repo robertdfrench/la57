@@ -1,0 +1,72 @@
+{
+  "infinitive": "dignarse",
+  "english": [
+    "to deign to",
+    "to condescend to (formal or literary)"
+  ],
+  "conjugations": {
+    "gerund": "dignando",
+    "participle": "dignado",
+    "indicative": {
+      "present": {
+        "yo": "me digno",
+        "tú": "te dignas",
+        "él": "se digna",
+        "nosotros": "nos dignamos",
+        "Uds.": "se dignan"
+      },
+      "preterite": {
+        "yo": "me digné",
+        "tú": "te dignaste",
+        "él": "se dignó",
+        "nosotros": "nos dignamos",
+        "Uds.": "se dignaron"
+      },
+      "imperfect": {
+        "yo": "me dignaba",
+        "tú": "te dignabas",
+        "él": "se dignaba",
+        "nosotros": "nos dignábamos",
+        "Uds.": "se dignaban"
+      },
+      "future": {
+        "yo": "me dignaré",
+        "tú": "te dignarás",
+        "él": "se dignará",
+        "nosotros": "nos dignaremos",
+        "Uds.": "se dignarán"
+      },
+      "conditional": {
+        "yo": "me dignaría",
+        "tú": "te dignarías",
+        "él": "se dignaría",
+        "nosotros": "nos dignaríamos",
+        "Uds.": "se dignarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me digne",
+        "tú": "te dignes",
+        "él": "se digne",
+        "nosotros": "nos dignemos",
+        "Uds.": "se dignen"
+      },
+      "imperfect": {
+        "yo": "me dignara",
+        "tú": "te dignaras",
+        "él": "se dignara",
+        "nosotros": "nos dignáramos",
+        "Uds.": "se dignaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "dignándome",
+    "tú": "dignándote",
+    "él": "dignándose",
+    "nosotros": "dignándonos",
+    "Uds.": "dignándose"
+  }
+}

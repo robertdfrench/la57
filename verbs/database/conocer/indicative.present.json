@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Conozco bien el mercado de Coyoacán",
+    "blanked": "____ bien el mercado de Coyoacán",
+    "subject": "yo",
+    "english": "I know the Coyoacán market well."
+  },
+  {
+    "full": "¿Conoces a la nueva directora de la escuela?",
+    "blanked": "¿____ a la nueva directora de la escuela?",
+    "subject": "tú",
+    "english": "Do you know the school's new principal?"
+  },
+  {
+    "full": "Mi papá conoce todos los puestos de barbacoa del rumbo",
+    "blanked": "Mi papá ____ todos los puestos de barbacoa del rumbo",
+    "subject": "él",
+    "english": "My dad knows all the barbacoa stands in the area."
+  },
+  {
+    "full": "Conocemos a varios artesanos de Oaxaca",
+    "blanked": "____ a varios artesanos de Oaxaca",
+    "subject": "nosotros",
+    "english": "We know several artisans from Oaxaca."
+  },
+  {
+    "full": "¿Ustedes conocen algún buen lugar para desayunar por aquí?",
+    "blanked": "¿Ustedes ____ algún buen lugar para desayunar por aquí?",
+    "subject": "Uds.",
+    "english": "Do you all know a good place to have breakfast around here?"
+  }
+]

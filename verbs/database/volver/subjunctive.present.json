@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que vuelvas pronto de tu viaje",
+    "blanked": "Espero que ____ pronto de tu viaje",
+    "subject": "tú",
+    "english": "I hope you get back from your trip soon."
+  },
+  {
+    "full": "Es importante que volvamos antes de las nueve",
+    "blanked": "Es importante que ____ antes de las nueve",
+    "subject": "nosotros",
+    "english": "It's important that we get back before nine."
+  },
+  {
+    "full": "Mi mamá quiere que vuelva a casa temprano",
+    "blanked": "Mi mamá quiere que ____ a casa temprano",
+    "subject": "yo",
+    "english": "My mom wants me to come home early."
+  },
+  {
+    "full": "La directora pide que el alumno vuelva a entregar el formulario",
+    "blanked": "La directora pide que el alumno ____ a entregar el formulario",
+    "subject": "él",
+    "english": "The principal asks that the student turn in the form again."
+  },
+  {
+    "full": "Ojalá que ustedes vuelvan pronto",
+    "blanked": "Ojalá que ustedes ____ pronto",
+    "subject": "Uds.",
+    "english": "I hope you all come back soon."
+  }
+]

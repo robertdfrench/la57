@@ -1,0 +1,73 @@
+{
+  "infinitive": "querellarse",
+  "english": [
+    "to file a legal complaint",
+    "to sue",
+    "to lodge a complaint (formal/legal)"
+  ],
+  "conjugations": {
+    "gerund": "querellando",
+    "participle": "querellado",
+    "indicative": {
+      "present": {
+        "yo": "me querello",
+        "tú": "te querellas",
+        "él": "se querella",
+        "nosotros": "nos querellamos",
+        "Uds.": "se querellan"
+      },
+      "preterite": {
+        "yo": "me querellé",
+        "tú": "te querellaste",
+        "él": "se querelló",
+        "nosotros": "nos querellamos",
+        "Uds.": "se querellaron"
+      },
+      "imperfect": {
+        "yo": "me querellaba",
+        "tú": "te querellabas",
+        "él": "se querellaba",
+        "nosotros": "nos querellábamos",
+        "Uds.": "se querellaban"
+      },
+      "future": {
+        "yo": "me querellaré",
+        "tú": "te querellarás",
+        "él": "se querellará",
+        "nosotros": "nos querellaremos",
+        "Uds.": "se querellarán"
+      },
+      "conditional": {
+        "yo": "me querellaría",
+        "tú": "te querellarías",
+        "él": "se querellaría",
+        "nosotros": "nos querellaríamos",
+        "Uds.": "se querellarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me querelle",
+        "tú": "te querelles",
+        "él": "se querelle",
+        "nosotros": "nos querellemos",
+        "Uds.": "se querellen"
+      },
+      "imperfect": {
+        "yo": "me querellara",
+        "tú": "te querellaras",
+        "él": "se querellara",
+        "nosotros": "nos querelláramos",
+        "Uds.": "se querellaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "querellándome",
+    "tú": "querellándote",
+    "él": "querellándose",
+    "nosotros": "querellándonos",
+    "Uds.": "querellándose"
+  }
+}

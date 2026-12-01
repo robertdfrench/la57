@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me serviría otra taza si todavía hubiera café",
+    "blanked": "Yo ____ otra taza si todavía hubiera café",
+    "subject": "yo",
+    "english": "I'd pour myself another cup if there were still coffee."
+  },
+  {
+    "full": "¿Te servirías un poco de guacamole?",
+    "blanked": "¿____ un poco de guacamole?",
+    "subject": "tú",
+    "english": "Would you serve yourself some guacamole?"
+  },
+  {
+    "full": "Mi papá se serviría más pozole si tuviera hambre",
+    "blanked": "Mi papá ____ más pozole si tuviera hambre",
+    "subject": "él",
+    "english": "My dad would serve himself more pozole if he were hungry."
+  },
+  {
+    "full": "Nos serviríamos algo de tomar si hiciera calor",
+    "blanked": "____ algo de tomar si hiciera calor",
+    "subject": "nosotros",
+    "english": "We'd pour ourselves something to drink if it were hot."
+  },
+  {
+    "full": "Los niños se servirían más gelatina si los dejaran",
+    "blanked": "Los niños ____ más gelatina si los dejaran",
+    "subject": "ellos",
+    "english": "The kids would serve themselves more gelatin if they were allowed."
+  }
+]

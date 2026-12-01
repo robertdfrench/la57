@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Sacaría más copias si tuviera papel",
+    "blanked": "____ más copias si tuviera papel",
+    "subject": "yo",
+    "english": "I'd make more copies if I had paper."
+  },
+  {
+    "full": "¿Sacarías la basura si te lo pidiera?",
+    "blanked": "¿____ la basura si te lo pidiera?",
+    "subject": "tú",
+    "english": "Would you take out the trash if I asked you?"
+  },
+  {
+    "full": "Mi papá sacaría el coche, pero está lloviendo",
+    "blanked": "Mi papá ____ el coche, pero está lloviendo",
+    "subject": "él",
+    "english": "My dad would take the car out, but it's raining."
+  },
+  {
+    "full": "Sacaríamos las mesas al patio si no hiciera tanto frío",
+    "blanked": "____ las mesas al patio si no hiciera tanto frío",
+    "subject": "nosotros",
+    "english": "We'd bring the tables out to the patio if it weren't so cold."
+  },
+  {
+    "full": "Mis vecinos sacarían sus sillas para ver el desfile",
+    "blanked": "Mis vecinos ____ sus sillas para ver el desfile",
+    "subject": "ellos",
+    "english": "My neighbors would bring out their chairs to watch the parade."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, entraba a la casa por el patio.",
+    "blanked": "De niño, ____ a la casa por el patio.",
+    "subject": "yo",
+    "english": "As a kid, I used to go into the house through the patio."
+  },
+  {
+    "full": "¿Entrabas a clases por esa puerta?",
+    "blanked": "¿____ a clases por esa puerta?",
+    "subject": "tú",
+    "english": "Did you used to go into class through that door?"
+  },
+  {
+    "full": "Mi abuela entraba al mercado temprano para comprar fruta fresca.",
+    "blanked": "Mi abuela ____ al mercado temprano para comprar fruta fresca.",
+    "subject": "ella",
+    "english": "My grandmother used to go into the market early to buy fresh fruit."
+  },
+  {
+    "full": "Antes entrábamos al edificio con una llave.",
+    "blanked": "Antes ____ al edificio con una llave.",
+    "subject": "nosotros",
+    "english": "We used to enter the building with a key."
+  },
+  {
+    "full": "Los vecinos entraban por la cochera cuando llovía.",
+    "blanked": "Los vecinos ____ por la cochera cuando llovía.",
+    "subject": "ellos",
+    "english": "The neighbors used to come in through the garage when it rained."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que la película se trate de algo que nos importe",
+    "blanked": "Espero que la película ____ de algo que nos importe",
+    "subject": "ella",
+    "english": "I hope the movie is about something that matters to us."
+  },
+  {
+    "full": "Mi doctora recomienda que me trate con más cuidado la espalda",
+    "blanked": "Mi doctora recomienda que ____ con más cuidado la espalda",
+    "subject": "yo",
+    "english": "My doctor recommends that I treat my back more carefully."
+  },
+  {
+    "full": "Quiero que te trates con más cariño",
+    "blanked": "Quiero que ____ con más cariño",
+    "subject": "tú",
+    "english": "I want you to treat yourself more kindly."
+  },
+  {
+    "full": "Es mejor que nos tratemos de tú desde el inicio",
+    "blanked": "Es mejor que ____ de tú desde el inicio",
+    "subject": "nosotros",
+    "english": "It's better for us to address each other informally from the start."
+  },
+  {
+    "full": "La maestra pide que los alumnos se traten con respeto",
+    "blanked": "La maestra pide que los alumnos ____ con respeto",
+    "subject": "ellos",
+    "english": "The teacher asks the students to treat each other with respect."
+  }
+]

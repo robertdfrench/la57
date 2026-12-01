@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me borro el mensaje antes de enviarlo",
+    "blanked": "Yo ____ el mensaje antes de enviarlo",
+    "subject": "yo",
+    "english": "I erase the message before sending it."
+  },
+  {
+    "full": "¿Te borras de la lista si ya no vas a venir?",
+    "blanked": "¿____ de la lista si ya no vas a venir?",
+    "subject": "tú",
+    "english": "Are you taking yourself off the list if you aren't coming anymore?"
+  },
+  {
+    "full": "Mi hermano se borra de los grupos que ya no usa",
+    "blanked": "Mi hermano ____ de los grupos que ya no usa",
+    "subject": "él",
+    "english": "My brother leaves the groups he no longer uses."
+  },
+  {
+    "full": "Nosotros nos borramos del curso antes de que empiece",
+    "blanked": "Nosotros ____ del curso antes de que empiece",
+    "subject": "nosotros",
+    "english": "We withdraw from the course before it starts."
+  },
+  {
+    "full": "¿Ustedes se borran de la foto o se quedan?",
+    "blanked": "¿Ustedes ____ de la foto o se quedan?",
+    "subject": "Uds.",
+    "english": "Are you all stepping out of the photo or staying?"
+  }
+]

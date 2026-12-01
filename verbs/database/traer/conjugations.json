@@ -1,0 +1,65 @@
+{
+  "infinitive": "traer",
+  "english": [
+    "to bring",
+    "to carry",
+    "to fetch"
+  ],
+  "conjugations": {
+    "gerund": "trayendo",
+    "participle": "traído",
+    "indicative": {
+      "present": {
+        "yo": "traigo",
+        "tú": "traes",
+        "él": "trae",
+        "nosotros": "traemos",
+        "Uds.": "traen"
+      },
+      "preterite": {
+        "yo": "traje",
+        "tú": "trajiste",
+        "él": "trajo",
+        "nosotros": "trajimos",
+        "Uds.": "trajeron"
+      },
+      "imperfect": {
+        "yo": "traía",
+        "tú": "traías",
+        "él": "traía",
+        "nosotros": "traíamos",
+        "Uds.": "traían"
+      },
+      "future": {
+        "yo": "traeré",
+        "tú": "traerás",
+        "él": "traerá",
+        "nosotros": "traeremos",
+        "Uds.": "traerán"
+      },
+      "conditional": {
+        "yo": "traería",
+        "tú": "traerías",
+        "él": "traería",
+        "nosotros": "traeríamos",
+        "Uds.": "traerían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "traiga",
+        "tú": "traigas",
+        "él": "traiga",
+        "nosotros": "traigamos",
+        "Uds.": "traigan"
+      },
+      "imperfect": {
+        "yo": "trajera",
+        "tú": "trajeras",
+        "él": "trajera",
+        "nosotros": "trajéramos",
+        "Uds.": "trajeran"
+      }
+    }
+  }
+}

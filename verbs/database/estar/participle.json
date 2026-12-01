@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ultimamente he estado muy ocupado con la mudanza.",
+    "english": "I've been very busy with the move lately.",
+    "blanked": "Ultimamente he ____ muy ocupado con la mudanza.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Has estado alguna vez en la Feria de San Marcos?",
+    "english": "Have you ever been to the San Marcos Fair?",
+    "blanked": "¿Has ____ alguna vez en la Feria de San Marcos?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo ha estado de buen humor toda la semana.",
+    "english": "My grandfather's been in a good mood all week.",
+    "blanked": "Mi abuelo ha ____ de buen humor toda la semana.",
+    "subject": "él"
+  },
+  {
+    "full": "Ya habíamos estado en ese balneario cuando éramos niños.",
+    "english": "We'd been to that swimming resort when we were kids.",
+    "blanked": "Ya habíamos ____ en ese balneario cuando éramos niños.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Cuánto tiempo han estado ustedes aquí?",
+    "english": "How long have you been here?",
+    "blanked": "¿Cuánto tiempo han ____ ustedes aquí?",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer borré sin querer el mensaje con la dirección.",
+    "english": "Yesterday I accidentally deleted the message with the address.",
+    "blanked": "Ayer ____ sin querer el mensaje con la dirección.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Borraste la foto que subiste anoche?",
+    "english": "Did you delete the photo you uploaded last night?",
+    "blanked": "¿____ la foto que subiste anoche?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermano borró el historial de la computadora.",
+    "english": "My brother cleared the computer's browsing history.",
+    "blanked": "Mi hermano ____ el historial de la computadora.",
+    "subject": "él"
+  },
+  {
+    "full": "Esta mañana borramos los precios viejos del pizarrón.",
+    "english": "This morning we erased the old prices from the board.",
+    "blanked": "Esta mañana ____ los precios viejos del pizarrón.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis compañeras borraron el anuncio cuando se llenó el cupo.",
+    "english": "My coworkers took down the notice once all the spots were filled.",
+    "blanked": "Mis compañeras ____ el anuncio cuando se llenó el cupo.",
+    "subject": "ellas"
+  }
+]

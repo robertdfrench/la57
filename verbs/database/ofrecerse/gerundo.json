@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy ofreciéndome para ayudar con la kermés",
+    "blanked": "Estoy ____ para ayudar con la kermés",
+    "subject": "yo",
+    "english": "I'm volunteering to help with the school fair."
+  },
+  {
+    "full": "¿Estás ofreciéndote para llevar a los niños?",
+    "blanked": "¿Estás ____ para llevar a los niños?",
+    "subject": "tú",
+    "english": "Are you volunteering to take the kids?"
+  },
+  {
+    "full": "Mi hermana está ofreciéndose para organizar la posada",
+    "blanked": "Mi hermana está ____ para organizar la posada",
+    "subject": "ella",
+    "english": "My sister is volunteering to organize the posada."
+  },
+  {
+    "full": "Estamos ofreciéndonos para apoyar en la colecta",
+    "blanked": "Estamos ____ para apoyar en la colecta",
+    "subject": "nosotros",
+    "english": "We're volunteering to help with the fundraiser."
+  },
+  {
+    "full": "Ustedes están ofreciéndose para cubrir el turno del domingo",
+    "blanked": "Ustedes están ____ para cubrir el turno del domingo",
+    "subject": "Uds.",
+    "english": "You all are volunteering to cover Sunday's shift."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me abría a probar comidas nuevas",
+    "blanked": "De niño, ____ a probar comidas nuevas",
+    "subject": "yo",
+    "english": "As a kid, I used to be open to trying new foods."
+  },
+  {
+    "full": "Antes te abrías más con tu familia",
+    "blanked": "Antes ____ más con tu familia",
+    "subject": "tú",
+    "english": "You used to open up more to your family."
+  },
+  {
+    "full": "La ventana se abría con cualquier ráfaga de viento",
+    "blanked": "La ventana ____ con cualquier ráfaga de viento",
+    "subject": "ella",
+    "english": "The window would open with any gust of wind."
+  },
+  {
+    "full": "Nos abríamos paso entre los vendedores para llegar al metro",
+    "blanked": "____ paso entre los vendedores para llegar al metro",
+    "subject": "nosotros",
+    "english": "We would make our way through the vendors to get to the subway."
+  },
+  {
+    "full": "Las tiendas se abrían temprano en esa calle",
+    "blanked": "Las tiendas ____ temprano en esa calle",
+    "subject": "Uds.",
+    "english": "The stores used to open early on that street."
+  }
+]

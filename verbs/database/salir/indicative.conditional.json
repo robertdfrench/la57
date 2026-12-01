@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo saldría más temprano si no tuviera tanto trabajo.",
+    "blanked": "Yo ____ más temprano si no tuviera tanto trabajo.",
+    "subject": "yo",
+    "english": "I'd leave earlier if I didn't have so much work."
+  },
+  {
+    "full": "¿Saldrías conmigo a tomar un café?",
+    "blanked": "¿____ conmigo a tomar un café?",
+    "subject": "tú",
+    "english": "Would you go out with me for coffee?"
+  },
+  {
+    "full": "El paquete saldría hoy si no hubiera retrasos.",
+    "blanked": "El paquete ____ hoy si no hubiera retrasos.",
+    "subject": "él",
+    "english": "The package would go out today if there weren't any delays."
+  },
+  {
+    "full": "Saldríamos de viaje en diciembre si juntáramos suficiente dinero.",
+    "blanked": "____ de viaje en diciembre si juntáramos suficiente dinero.",
+    "subject": "nosotros",
+    "english": "We'd go on a trip in December if we saved enough money."
+  },
+  {
+    "full": "Mis primos saldrían en la foto si estuvieran aquí.",
+    "blanked": "Mis primos ____ en la foto si estuvieran aquí.",
+    "subject": "ellos",
+    "english": "My cousins would be in the photo if they were here."
+  }
+]

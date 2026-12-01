@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me desgañitaré apoyando a mi equipo",
+    "blanked": "Mañana ____ apoyando a mi equipo",
+    "subject": "yo",
+    "english": "I'll shout myself hoarse cheering on my team tomorrow."
+  },
+  {
+    "full": "¿Te desgañitarás en la marcha?",
+    "blanked": "¿____ en la marcha?",
+    "subject": "tú",
+    "english": "Will you shout yourself hoarse at the march?"
+  },
+  {
+    "full": "La porra se desgañitará en la final",
+    "blanked": "La porra ____ en la final",
+    "subject": "ella",
+    "english": "The supporters' group will shout itself hoarse in the final."
+  },
+  {
+    "full": "Nos desgañitaremos para que el árbitro nos escuche",
+    "blanked": "____ para que el árbitro nos escuche",
+    "subject": "nosotros",
+    "english": "We'll shout ourselves hoarse so the referee hears us."
+  },
+  {
+    "full": "Ustedes se desgañitarán si el equipo mete gol",
+    "blanked": "Ustedes ____ si el equipo mete gol",
+    "subject": "Uds.",
+    "english": "You all will shout yourselves hoarse if the team scores."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me abstengo de tomar café por las noches",
+    "blanked": "____ de tomar café por las noches",
+    "subject": "yo",
+    "english": "I refrain from drinking coffee at night."
+  },
+  {
+    "full": "¿Te abstienes de comer dulces entre semana?",
+    "blanked": "¿____ de comer dulces entre semana?",
+    "subject": "tú",
+    "english": "Do you refrain from eating sweets during the week?"
+  },
+  {
+    "full": "Mi hermana se abstiene de manejar cuando está cansada",
+    "blanked": "Mi hermana ____ de manejar cuando está cansada",
+    "subject": "ella",
+    "english": "My sister refrains from driving when she's tired."
+  },
+  {
+    "full": "Nos abstenemos de hacer ruido después de las diez",
+    "blanked": "____ de hacer ruido después de las diez",
+    "subject": "nosotros",
+    "english": "We refrain from making noise after ten."
+  },
+  {
+    "full": "¿Ustedes se abstienen de usar bolsas de plástico?",
+    "blanked": "¿Ustedes ____ de usar bolsas de plástico?",
+    "subject": "Uds.",
+    "english": "Do you all refrain from using plastic bags?"
+  }
+]

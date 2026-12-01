@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que quieras venir a la comida familiar",
+    "blanked": "Espero que ____ venir a la comida familiar",
+    "subject": "tú",
+    "english": "I hope you want to come to the family meal."
+  },
+  {
+    "full": "Es importante que queramos escuchar a todos",
+    "blanked": "Es importante que ____ escuchar a todos",
+    "subject": "nosotros",
+    "english": "It's important that we want to listen to everyone."
+  },
+  {
+    "full": "Mi mamá quiere que yo quiera a mis primos",
+    "blanked": "Mi mamá quiere que yo ____ a mis primos",
+    "subject": "yo",
+    "english": "My mom wants me to love my cousins."
+  },
+  {
+    "full": "Ojalá que él quiera quedarse a la fiesta",
+    "blanked": "Ojalá que él ____ quedarse a la fiesta",
+    "subject": "él",
+    "english": "I hope he wants to stay for the party."
+  },
+  {
+    "full": "Les recomiendo que quieran conocer el centro histórico",
+    "blanked": "Les recomiendo que ____ conocer el centro histórico",
+    "subject": "Uds.",
+    "english": "I recommend that you all want to see the historic center."
+  }
+]

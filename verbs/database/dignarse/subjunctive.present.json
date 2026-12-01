@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me digne a escuchar la propuesta",
+    "blanked": "Espero que ____ a escuchar la propuesta",
+    "subject": "yo",
+    "english": "I hope he deigns to hear the proposal."
+  },
+  {
+    "full": "Es raro que te dignes a pedir disculpas",
+    "blanked": "Es raro que ____ a pedir disculpas",
+    "subject": "tú",
+    "english": "It's unusual for you to deign to apologize."
+  },
+  {
+    "full": "La gente espera que el jefe se digne a contestar",
+    "blanked": "La gente espera que el jefe ____ a contestar",
+    "subject": "él",
+    "english": "People hope the boss deigns to answer."
+  },
+  {
+    "full": "Ojalá nos dignemos a hablar con ellos",
+    "blanked": "Ojalá ____ a hablar con ellos",
+    "subject": "nosotros",
+    "english": "Hopefully we'll deign to talk with them."
+  },
+  {
+    "full": "Es importante que ustedes se dignen a explicar el retraso",
+    "blanked": "Es importante que ustedes ____ a explicar el retraso",
+    "subject": "Uds.",
+    "english": "It's important that you all deign to explain the delay."
+  }
+]

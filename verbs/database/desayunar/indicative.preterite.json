@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Hoy desayuné un tamal verde y un atole.",
+    "english": "I had a green tamale and an atole today.",
+    "blanked": "Hoy ____ un tamal verde y un atole.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Con quién desayunaste ayer en el mercado?",
+    "english": "Who did you have breakfast with yesterday at the market?",
+    "blanked": "¿Con quién ____ ayer en el mercado?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana desayunó fruta antes de salir a correr.",
+    "english": "My sister had fruit for breakfast before going for a run.",
+    "blanked": "Mi hermana ____ fruta antes de salir a correr.",
+    "subject": "ella"
+  },
+  {
+    "full": "Ayer desayunamos barbacoa después de ir al tianguis.",
+    "english": "Yesterday we had barbacoa for breakfast after going to the street market.",
+    "blanked": "Ayer ____ barbacoa después de ir al tianguis.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis vecinos desayunaron en la fonda que acaban de abrir.",
+    "english": "My neighbors had breakfast at the little restaurant that just opened.",
+    "blanked": "Mis vecinos ____ en la fonda que acaban de abrir.",
+    "subject": "ellos"
+  }
+]

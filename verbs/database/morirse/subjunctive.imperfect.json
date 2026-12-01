@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá no quería que me muriera de miedo",
+    "blanked": "Mi mamá no quería que ____ de miedo",
+    "subject": "yo",
+    "english": "My mom didn't want me to be scared to death."
+  },
+  {
+    "full": "Si te murieras de frío, te prestaríamos una chamarra",
+    "blanked": "Si ____ de frío, te prestaríamos una chamarra",
+    "subject": "tú",
+    "english": "If you were freezing, we'd lend you a jacket."
+  },
+  {
+    "full": "El doctor temía que el paciente se muriera durante la noche",
+    "blanked": "El doctor temía que el paciente ____ durante la noche",
+    "subject": "él",
+    "english": "The doctor was afraid the patient would die during the night."
+  },
+  {
+    "full": "Mis amigos querían que no nos muriéramos de aburrimiento en la reunión",
+    "blanked": "Mis amigos querían que no ____ de aburrimiento en la reunión",
+    "subject": "nosotros",
+    "english": "My friends wanted us not to die of boredom at the get-together."
+  },
+  {
+    "full": "Les prepararon comida a los invitados para que no se murieran de hambre",
+    "blanked": "Les prepararon comida a los invitados para que no ____ de hambre",
+    "subject": "Uds.",
+    "english": "They made food for you all so you wouldn't starve."
+  }
+]

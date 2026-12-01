@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que siguiera sus consejos",
+    "blanked": "Mi papá quería que ____ sus consejos",
+    "subject": "yo",
+    "english": "My dad wanted me to follow his advice."
+  },
+  {
+    "full": "Si siguiéramos por esta calle, llegaríamos al mercado",
+    "blanked": "Si ____ por esta calle, llegaríamos al mercado",
+    "subject": "nosotros",
+    "english": "If we continued down this street, we'd get to the market."
+  },
+  {
+    "full": "Te recomendé que siguieras las instrucciones",
+    "blanked": "Te recomendé que ____ las instrucciones",
+    "subject": "tú",
+    "english": "I recommended that you follow the instructions."
+  },
+  {
+    "full": "La directora quería que su asistente siguiera el protocolo",
+    "blanked": "La directora quería que su asistente ____ el protocolo",
+    "subject": "él",
+    "english": "The principal wanted her assistant to follow the protocol."
+  },
+  {
+    "full": "Les pedí que siguieran las señales hasta la salida",
+    "blanked": "Les pedí que ____ las señales hasta la salida",
+    "subject": "Uds.",
+    "english": "I asked you all to follow the signs to the exit."
+  }
+]

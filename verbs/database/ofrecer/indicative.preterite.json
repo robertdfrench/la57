@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer ofrecí llevar a mi hermana a la central camionera.",
+    "blanked": "Ayer ____ llevar a mi hermana a la central camionera.",
+    "subject": "yo",
+    "english": "Yesterday I offered to take my sister to the bus station."
+  },
+  {
+    "full": "¿Le ofreciste un vaso de agua a la señora?",
+    "blanked": "¿Le ____ un vaso de agua a la señora?",
+    "subject": "tú",
+    "english": "Did you offer the woman a glass of water?"
+  },
+  {
+    "full": "La universidad ofreció becas a varios estudiantes.",
+    "blanked": "La universidad ____ becas a varios estudiantes.",
+    "subject": "ella",
+    "english": "The university offered scholarships to several students."
+  },
+  {
+    "full": "Ofrecimos tacos y aguas frescas en la fiesta.",
+    "blanked": "____ tacos y aguas frescas en la fiesta.",
+    "subject": "nosotros",
+    "english": "We served tacos and aguas frescas at the party."
+  },
+  {
+    "full": "Los vecinos ofrecieron su casa para la reunión.",
+    "blanked": "Los vecinos ____ su casa para la reunión.",
+    "subject": "ellos",
+    "english": "The neighbors offered their house for the gathering."
+  }
+]

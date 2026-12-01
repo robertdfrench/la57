@@ -1,0 +1,74 @@
+{
+  "infinitive": "producirse",
+  "english": [
+    "to occur",
+    "to happen",
+    "to be produced",
+    "to arise"
+  ],
+  "conjugations": {
+    "gerund": "produciendo",
+    "participle": "producido",
+    "indicative": {
+      "present": {
+        "yo": "me produzco",
+        "tú": "te produces",
+        "él": "se produce",
+        "nosotros": "nos producimos",
+        "Uds.": "se producen"
+      },
+      "preterite": {
+        "yo": "me produje",
+        "tú": "te produjiste",
+        "él": "se produjo",
+        "nosotros": "nos produjimos",
+        "Uds.": "se produjeron"
+      },
+      "imperfect": {
+        "yo": "me producía",
+        "tú": "te producías",
+        "él": "se producía",
+        "nosotros": "nos producíamos",
+        "Uds.": "se producían"
+      },
+      "future": {
+        "yo": "me produciré",
+        "tú": "te producirás",
+        "él": "se producirá",
+        "nosotros": "nos produciremos",
+        "Uds.": "se producirán"
+      },
+      "conditional": {
+        "yo": "me produciría",
+        "tú": "te producirías",
+        "él": "se produciría",
+        "nosotros": "nos produciríamos",
+        "Uds.": "se producirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me produzca",
+        "tú": "te produzcas",
+        "él": "se produzca",
+        "nosotros": "nos produzcamos",
+        "Uds.": "se produzcan"
+      },
+      "imperfect": {
+        "yo": "me produjera",
+        "tú": "te produjeras",
+        "él": "se produjera",
+        "nosotros": "nos produjéramos",
+        "Uds.": "se produjeran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "produciéndome",
+    "tú": "produciéndote",
+    "él": "produciéndose",
+    "nosotros": "produciéndonos",
+    "Uds.": "produciéndose"
+  }
+}

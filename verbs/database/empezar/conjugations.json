@@ -1,0 +1,64 @@
+{
+  "infinitive": "empezar",
+  "english": [
+    "to begin",
+    "to start"
+  ],
+  "conjugations": {
+    "gerund": "empezando",
+    "participle": "empezado",
+    "indicative": {
+      "present": {
+        "yo": "empiezo",
+        "tú": " empiezas",
+        "él": "empieza",
+        "nosotros": "empezamos",
+        "Uds.": "empiezan"
+      },
+      "preterite": {
+        "yo": "empecé",
+        "tú": "empezaste",
+        "él": "empezó",
+        "nosotros": "empezamos",
+        "Uds.": "empezaron"
+      },
+      "imperfect": {
+        "yo": "empezaba",
+        "tú": "empezabas",
+        "él": "empezaba",
+        "nosotros": "empezábamos",
+        "Uds.": "empezaban"
+      },
+      "future": {
+        "yo": "empezaré",
+        "tú": "empezarás",
+        "él": "empezará",
+        "nosotros": "empezaremos",
+        "Uds.": "empezarán"
+      },
+      "conditional": {
+        "yo": "empezaría",
+        "tú": "empezarías",
+        "él": "empezaría",
+        "nosotros": "empezaríamos",
+        "Uds.": "empezarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "empiece",
+        "tú": "empieces",
+        "él": "empiece",
+        "nosotros": "empecemos",
+        "Uds.": "empiecen"
+      },
+      "imperfect": {
+        "yo": "empezara",
+        "tú": "empezaras",
+        "él": "empezara",
+        "nosotros": "empezáramos",
+        "Uds.": "empezaran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer empecé a estudiar para el examen",
+    "blanked": "Ayer ____ a estudiar para el examen",
+    "subject": "yo",
+    "english": "I started studying for the exam yesterday."
+  },
+  {
+    "full": "¿Empezaste a ver la serie que te recomendé?",
+    "blanked": "¿____ a ver la serie que te recomendé?",
+    "subject": "tú",
+    "english": "Did you start watching the show I recommended?"
+  },
+  {
+    "full": "Mi hermano empezó a correr por las mañanas",
+    "blanked": "Mi hermano ____ a correr por las mañanas",
+    "subject": "él",
+    "english": "My brother started running in the mornings."
+  },
+  {
+    "full": "Empezamos la mudanza el sábado",
+    "blanked": "____ la mudanza el sábado",
+    "subject": "nosotros",
+    "english": "We started moving on Saturday."
+  },
+  {
+    "full": "Ustedes empezaron la junta sin mí",
+    "blanked": "Ustedes ____ la junta sin mí",
+    "subject": "Uds.",
+    "english": "You all started the meeting without me."
+  }
+]

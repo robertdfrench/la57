@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me fugaré de la ciudad si la situación empeora",
+    "blanked": "____ de la ciudad si la situación empeora",
+    "subject": "yo",
+    "english": "I'll flee the city if the situation gets worse."
+  },
+  {
+    "full": "¿Te fugarás conmigo si nos descubren?",
+    "blanked": "¿____ conmigo si nos descubren?",
+    "subject": "tú",
+    "english": "Will you run away with me if they find out?"
+  },
+  {
+    "full": "Se fugará del país para evitar el juicio",
+    "blanked": "____ del país para evitar el juicio",
+    "subject": "él",
+    "english": "He'll flee the country to avoid the trial."
+  },
+  {
+    "full": "Nos fugaremos de la rutina este fin de semana",
+    "blanked": "____ de la rutina este fin de semana",
+    "subject": "nosotros",
+    "english": "We'll escape our routine this weekend."
+  },
+  {
+    "full": "Se fugarán del reclusorio antes del amanecer",
+    "blanked": "____ del reclusorio antes del amanecer",
+    "subject": "Uds.",
+    "english": "You all will escape from the prison before dawn."
+  }
+]

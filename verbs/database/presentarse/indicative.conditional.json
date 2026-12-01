@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me presentaría con tus papás si me invitaras a cenar",
+    "blanked": "____ con tus papás si me invitaras a cenar",
+    "subject": "yo",
+    "english": "I'd introduce myself to your parents if you invited me to dinner."
+  },
+  {
+    "full": "¿Te presentarías con los vecinos si los vieras en el parque?",
+    "blanked": "¿____ con los vecinos si los vieras en el parque?",
+    "subject": "tú",
+    "english": "Would you introduce yourself to the neighbors if you saw them at the park?"
+  },
+  {
+    "full": "Mi hermana se presentaría en la oficina más temprano si pudiera",
+    "blanked": "Mi hermana ____ en la oficina más temprano si pudiera",
+    "subject": "ella",
+    "english": "My sister would show up at the office earlier if she could."
+  },
+  {
+    "full": "Nos presentaríamos con la directora después de la ceremonia",
+    "blanked": "____ con la directora después de la ceremonia",
+    "subject": "nosotros",
+    "english": "We would introduce ourselves to the principal after the ceremony."
+  },
+  {
+    "full": "Los voluntarios se presentarían con los coordinadores antes de empezar",
+    "blanked": "Los voluntarios ____ con los coordinadores antes de empezar",
+    "subject": "ellos",
+    "english": "The volunteers would introduce themselves to the coordinators before starting."
+  }
+]

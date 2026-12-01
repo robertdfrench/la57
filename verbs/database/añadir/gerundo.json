@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Le estoy añadiendo salsa a mis tacos.",
+    "blanked": "Le estoy ____ salsa a mis tacos.",
+    "subject": "yo",
+    "english": "I'm adding salsa to my tacos."
+  },
+  {
+    "full": "Mi mamá está añadiendo canela al café.",
+    "blanked": "Mi mamá está ____ canela al café.",
+    "subject": "ella",
+    "english": "My mom is adding cinnamon to the coffee."
+  },
+  {
+    "full": "Estamos añadiendo más verduras a la sopa.",
+    "blanked": "Estamos ____ más verduras a la sopa.",
+    "subject": "nosotros",
+    "english": "We're adding more vegetables to the soup."
+  },
+  {
+    "full": "¿Estás añadiendo tu correo al formulario?",
+    "blanked": "¿Estás ____ tu correo al formulario?",
+    "subject": "tú",
+    "english": "Are you adding your email address to the form?"
+  },
+  {
+    "full": "Los vecinos siguen añadiendo detalles a la decoración de la fiesta.",
+    "blanked": "Los vecinos siguen ____ detalles a la decoración de la fiesta.",
+    "subject": "ellos",
+    "english": "The neighbors keep adding details to the party decorations."
+  }
+]

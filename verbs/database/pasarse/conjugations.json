@@ -1,0 +1,74 @@
+{
+  "infinitive": "pasarse",
+  "english": [
+    "to go overboard",
+    "to overdo it",
+    "to have a good time",
+    "to pass by"
+  ],
+  "conjugations": {
+    "gerund": "pasando",
+    "participle": "pasado",
+    "indicative": {
+      "present": {
+        "yo": "me paso",
+        "tú": "te pasas",
+        "él": "se pasa",
+        "nosotros": "nos pasamos",
+        "Uds.": "se pasan"
+      },
+      "preterite": {
+        "yo": "me pasé",
+        "tú": "te pasaste",
+        "él": "se pasó",
+        "nosotros": "nos pasamos",
+        "Uds.": "se pasaron"
+      },
+      "imperfect": {
+        "yo": "me pasaba",
+        "tú": "te pasabas",
+        "él": "se pasaba",
+        "nosotros": "nos pasábamos",
+        "Uds.": "se pasaban"
+      },
+      "future": {
+        "yo": "me pasaré",
+        "tú": "te pasarás",
+        "él": "se pasará",
+        "nosotros": "nos pasaremos",
+        "Uds.": "se pasarán"
+      },
+      "conditional": {
+        "yo": "me pasaría",
+        "tú": "te pasarías",
+        "él": "se pasaría",
+        "nosotros": "nos pasaríamos",
+        "Uds.": "se pasarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me pase",
+        "tú": "te pases",
+        "él": "se pase",
+        "nosotros": "nos pasemos",
+        "Uds.": "se pasen"
+      },
+      "imperfect": {
+        "yo": "me pasara",
+        "tú": "te pasaras",
+        "él": "se pasara",
+        "nosotros": "nos pasáramos",
+        "Uds.": "se pasaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "pasándome",
+    "tú": "pasándote",
+    "él": "pasándose",
+    "nosotros": "pasándonos",
+    "Uds.": "pasándose"
+  }
+}

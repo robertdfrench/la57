@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo estaría más tranquilo si me avisaras al llegar.",
+    "english": "I'd be more relaxed if you'd let me know when you got there.",
+    "blanked": "Yo ____ más tranquilo si me avisaras al llegar.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Estarías dispuesto a cambiar tu turno conmigo?",
+    "english": "Would you be willing to swap shifts with me?",
+    "blanked": "¿____ dispuesto a cambiar tu turno conmigo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana estaría aquí si no le tocara trabajar.",
+    "english": "My sister would be here if she didn't have to work.",
+    "blanked": "Mi hermana ____ aquí si no le tocara trabajar.",
+    "subject": "ella"
+  },
+  {
+    "full": "Con menos tráfico, ya estaríamos en casa.",
+    "english": "With less traffic, we'd be home by now.",
+    "blanked": "Con menos tráfico, ya ____ en casa.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis papás estarían de acuerdo si les explicaras el plan.",
+    "english": "My parents would agree if you explained the plan.",
+    "blanked": "Mis papás ____ de acuerdo si les explicaras el plan.",
+    "subject": "ellos"
+  }
+]

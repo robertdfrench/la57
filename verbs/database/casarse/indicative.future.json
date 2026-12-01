@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me casaré el próximo año si todo sale bien",
+    "blanked": "____ el próximo año si todo sale bien",
+    "subject": "yo",
+    "english": "I'll get married next year if everything goes well."
+  },
+  {
+    "full": "¿Te casarás por el civil primero?",
+    "blanked": "¿____ por el civil primero?",
+    "subject": "tú",
+    "english": "Will you have a civil wedding first?"
+  },
+  {
+    "full": "Mi hija se casará en Guadalajara en junio",
+    "blanked": "Mi hija ____ en Guadalajara en junio",
+    "subject": "ella",
+    "english": "My daughter will get married in Guadalajara in June."
+  },
+  {
+    "full": "Nos casaremos cuando terminemos de pagar la casa",
+    "blanked": "____ cuando terminemos de pagar la casa",
+    "subject": "nosotros",
+    "english": "We'll get married when we finish paying off the house."
+  },
+  {
+    "full": "Ustedes se casarán en una ceremonia íntima",
+    "blanked": "Ustedes ____ en una ceremonia íntima",
+    "subject": "Uds.",
+    "english": "You all will get married in an intimate ceremony."
+  }
+]

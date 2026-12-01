@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me enseñé a usar el metro cuando llegué a la ciudad",
+    "blanked": "____ a usar el metro cuando llegué a la ciudad",
+    "subject": "yo",
+    "english": "I taught myself to use the subway when I arrived in the city."
+  },
+  {
+    "full": "Te enseñaste a hacer tamales con tu abuela",
+    "blanked": "____ a hacer tamales con tu abuela",
+    "subject": "tú",
+    "english": "You taught yourself to make tamales with your grandmother."
+  },
+  {
+    "full": "Mi hermana se enseñó a manejar el año pasado",
+    "blanked": "Mi hermana ____ a manejar el año pasado",
+    "subject": "ella",
+    "english": "My sister taught herself to drive last year."
+  },
+  {
+    "full": "Nos enseñamos a usar la máquina nueva",
+    "blanked": "____ a usar la máquina nueva",
+    "subject": "nosotros",
+    "english": "We taught ourselves to use the new machine."
+  },
+  {
+    "full": "Ustedes se enseñaron a bailar cumbia en la fiesta",
+    "blanked": "Ustedes ____ a bailar cumbia en la fiesta",
+    "subject": "Uds.",
+    "english": "You all taught yourselves to dance cumbia at the party."
+  }
+]

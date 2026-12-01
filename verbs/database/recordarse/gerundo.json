@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy recordándome de aquella tarde en Oaxaca",
+    "blanked": "Estoy ____ de aquella tarde en Oaxaca",
+    "subject": "yo",
+    "english": "I'm remembering that afternoon in Oaxaca."
+  },
+  {
+    "full": "Sigues recordándote de la receta de mi abuela",
+    "blanked": "Sigues ____ de la receta de mi abuela",
+    "subject": "tú",
+    "english": "You keep remembering my grandmother's recipe."
+  },
+  {
+    "full": "Mi papá está recordándose de su primer trabajo",
+    "blanked": "Mi papá está ____ de su primer trabajo",
+    "subject": "él",
+    "english": "My dad is remembering his first job."
+  },
+  {
+    "full": "Estamos recordándonos de los buenos momentos de la prepa",
+    "blanked": "Estamos ____ de los buenos momentos de la prepa",
+    "subject": "nosotros",
+    "english": "We're remembering the good times from high school."
+  },
+  {
+    "full": "Ustedes siguen recordándose de la fiesta del sábado",
+    "blanked": "Ustedes siguen ____ de la fiesta del sábado",
+    "subject": "Uds.",
+    "english": "You all keep remembering Saturday's party."
+  }
+]

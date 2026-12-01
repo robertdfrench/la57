@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy saliéndome de la junta porque ya terminó",
+    "blanked": "Estoy ____ de la junta porque ya terminó",
+    "subject": "yo",
+    "english": "I'm leaving the meeting because it's already over."
+  },
+  {
+    "full": "Estás saliéndote del grupo de WhatsApp",
+    "blanked": "Estás ____ del grupo de WhatsApp",
+    "subject": "tú",
+    "english": "You're leaving the WhatsApp group."
+  },
+  {
+    "full": "Está saliéndose de la casa sin hacer ruido",
+    "blanked": "Está ____ de la casa sin hacer ruido",
+    "subject": "él",
+    "english": "He's slipping out of the house quietly."
+  },
+  {
+    "full": "Estamos saliéndonos antes de que empiece el tráfico",
+    "blanked": "Estamos ____ antes de que empiece el tráfico",
+    "subject": "nosotros",
+    "english": "We're leaving before the traffic starts."
+  },
+  {
+    "full": "Están saliéndose del cine porque no les gustó la película",
+    "blanked": "Están ____ del cine porque no les gustó la película",
+    "subject": "Uds.",
+    "english": "You're all leaving the movie theater because you didn't like the movie."
+  }
+]

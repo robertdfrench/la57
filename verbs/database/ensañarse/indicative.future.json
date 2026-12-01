@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ensañaré con quien vuelva a maltratar a mi perro",
+    "blanked": "____ con quien vuelva a maltratar a mi perro",
+    "subject": "yo",
+    "english": "I'll be relentless toward anyone who mistreats my dog again."
+  },
+  {
+    "full": "¿Te ensañarás con él por haber llegado tarde?",
+    "blanked": "¿____ con él por haber llegado tarde?",
+    "subject": "tú",
+    "english": "Will you take your anger out on him for being late?"
+  },
+  {
+    "full": "Se ensañará con sus críticos durante la entrevista",
+    "blanked": "____ con sus críticos durante la entrevista",
+    "subject": "ella",
+    "english": "She'll be merciless toward her critics during the interview."
+  },
+  {
+    "full": "Nos ensañaremos con el problema hasta encontrar una salida",
+    "blanked": "____ con el problema hasta encontrar una salida",
+    "subject": "nosotros",
+    "english": "We'll tackle the problem relentlessly until we find a way out."
+  },
+  {
+    "full": "Los medios se ensañarán con el equipo si vuelve a perder",
+    "blanked": "Los medios ____ con el equipo si vuelve a perder",
+    "subject": "ellos",
+    "english": "The media will pile on the team if it loses again."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy ayudándome con la tarea de matemáticas",
+    "blanked": "Estoy ____ con la tarea de matemáticas",
+    "subject": "yo",
+    "english": "I'm helping myself with my math homework."
+  },
+  {
+    "full": "Estás ayudándote mucho al pedir consejo",
+    "blanked": "Estás ____ mucho al pedir consejo",
+    "subject": "tú",
+    "english": "You're helping yourself a lot by asking for advice."
+  },
+  {
+    "full": "Está ayudándose con una aplicación para organizar sus gastos",
+    "blanked": "Está ____ con una aplicación para organizar sus gastos",
+    "subject": "él",
+    "english": "He's helping himself with an app to organize his expenses."
+  },
+  {
+    "full": "Estamos ayudándonos para terminar de pintar la casa",
+    "blanked": "Estamos ____ para terminar de pintar la casa",
+    "subject": "nosotros",
+    "english": "We're helping each other finish painting the house."
+  },
+  {
+    "full": "Están ayudándose con la mudanza este fin de semana",
+    "blanked": "Están ____ con la mudanza este fin de semana",
+    "subject": "Uds.",
+    "english": "You're all helping each other with the move this weekend."
+  }
+]

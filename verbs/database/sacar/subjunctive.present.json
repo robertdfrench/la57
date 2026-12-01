@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que saques tu credencial antes de salir",
+    "blanked": "Espero que ____ tu credencial antes de salir",
+    "subject": "tú",
+    "english": "I hope you get your ID before leaving."
+  },
+  {
+    "full": "Es importante que saquemos la basura hoy",
+    "blanked": "Es importante que ____ la basura hoy",
+    "subject": "nosotros",
+    "english": "It's important that we take out the trash today."
+  },
+  {
+    "full": "Mi mamá quiere que saque una copia de la receta",
+    "blanked": "Mi mamá quiere que ____ una copia de la receta",
+    "subject": "yo",
+    "english": "My mom wants me to make a copy of the recipe."
+  },
+  {
+    "full": "El jefe pide que su asistente saque los documentos de la carpeta",
+    "blanked": "El jefe pide que su asistente ____ los documentos de la carpeta",
+    "subject": "ella",
+    "english": "The boss asks his assistant to take the documents out of the folder."
+  },
+  {
+    "full": "Les recomiendo que saquen sus boletos con anticipación",
+    "blanked": "Les recomiendo que ____ sus boletos con anticipación",
+    "subject": "Uds.",
+    "english": "I recommend that you all get your tickets in advance."
+  }
+]

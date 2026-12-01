@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo echaría más salsa si no estuviera tan picosa.",
+    "blanked": "Yo ____ más salsa si no estuviera tan picosa.",
+    "subject": "yo",
+    "english": "I'd add more salsa if it weren't so spicy."
+  },
+  {
+    "full": "¿Echarías la ropa a lavar hoy?",
+    "blanked": "¿____ la ropa a lavar hoy?",
+    "subject": "tú",
+    "english": "Would you put the clothes in the wash today?"
+  },
+  {
+    "full": "Mi papá echaría una mano si tuviera tiempo.",
+    "blanked": "Mi papá ____ una mano si tuviera tiempo.",
+    "subject": "él",
+    "english": "My dad would lend a hand if he had time."
+  },
+  {
+    "full": "Nosotros echaríamos gasolina antes de salir a carretera.",
+    "blanked": "Nosotros ____ gasolina antes de salir a carretera.",
+    "subject": "nosotros",
+    "english": "We'd get gas before hitting the road."
+  },
+  {
+    "full": "Los vecinos echarían a los perros del jardín si pudieran.",
+    "blanked": "Los vecinos ____ a los perros del jardín si pudieran.",
+    "subject": "ellos",
+    "english": "The neighbors would chase the dogs out of the garden if they could."
+  }
+]

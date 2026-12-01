@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me pasara por la tienda",
+    "blanked": "Mi papá quería que ____ por la tienda",
+    "subject": "yo",
+    "english": "My dad wanted me to stop by the store."
+  },
+  {
+    "full": "Si te pasaras menos con los gastos, ahorrarías más",
+    "blanked": "Si ____ menos con los gastos, ahorrarías más",
+    "subject": "tú",
+    "english": "If you spent less, you'd save more."
+  },
+  {
+    "full": "Nos convenía que nos pasáramos por la oficina temprano",
+    "blanked": "Nos convenía que ____ por la oficina temprano",
+    "subject": "nosotros",
+    "english": "It worked better for us to stop by the office early."
+  },
+  {
+    "full": "La maestra quería que él no se pasara de listo en clase",
+    "blanked": "La maestra quería que él no ____ de listo en clase",
+    "subject": "él",
+    "english": "The teacher wanted him not to get too clever in class."
+  },
+  {
+    "full": "Mi tía pidió que ustedes se pasaran por su casa el domingo",
+    "blanked": "Mi tía pidió que ustedes ____ por su casa el domingo",
+    "subject": "Uds.",
+    "english": "My aunt asked you all to stop by her house on Sunday."
+  }
+]

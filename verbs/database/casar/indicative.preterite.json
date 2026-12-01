@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer casé a mi mejor amiga en una ceremonia civil",
+    "blanked": "Ayer ____ a mi mejor amiga en una ceremonia civil",
+    "subject": "yo",
+    "english": "I married my best friend in a civil ceremony yesterday."
+  },
+  {
+    "full": "¿Te casaste en la iglesia de tu colonia?",
+    "blanked": "¿Te ____ en la iglesia de tu colonia?",
+    "subject": "tú",
+    "english": "Did you get married at the church in your neighborhood?"
+  },
+  {
+    "full": "El juez casó a mis primos el sábado",
+    "blanked": "El juez ____ a mis primos el sábado",
+    "subject": "él",
+    "english": "The judge married my cousins on Saturday."
+  },
+  {
+    "full": "Nos casamos en una hacienda cerca de Querétaro",
+    "blanked": "Nos ____ en una hacienda cerca de Querétaro",
+    "subject": "nosotros",
+    "english": "We got married at a hacienda near Querétaro."
+  },
+  {
+    "full": "Mis vecinos casaron a su hija en una ceremonia muy bonita",
+    "blanked": "Mis vecinos ____ a su hija en una ceremonia muy bonita",
+    "subject": "ellos",
+    "english": "My neighbors married off their daughter in a very lovely ceremony."
+  }
+]

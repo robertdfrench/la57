@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me pierdo cada vez que manejo por estas calles",
+    "blanked": "____ cada vez que manejo por estas calles",
+    "subject": "yo",
+    "english": "I get lost every time I drive on these streets."
+  },
+  {
+    "full": "¿Te pierdes con las indicaciones del GPS?",
+    "blanked": "¿____ con las indicaciones del GPS?",
+    "subject": "tú",
+    "english": "Do you get lost following the GPS directions?"
+  },
+  {
+    "full": "Mi papá se pierde cuando toma una calle distinta",
+    "blanked": "Mi papá ____ cuando toma una calle distinta",
+    "subject": "él",
+    "english": "My dad gets lost when he takes a different street."
+  },
+  {
+    "full": "Nos perdemos fácilmente en el centro histórico",
+    "blanked": "____ fácilmente en el centro histórico",
+    "subject": "nosotros",
+    "english": "We get lost easily in the historic center."
+  },
+  {
+    "full": "¿Ustedes se pierden seguido en esta zona?",
+    "blanked": "¿Ustedes ____ seguido en esta zona?",
+    "subject": "Uds.",
+    "english": "Do you all get lost often in this area?"
+  }
+]

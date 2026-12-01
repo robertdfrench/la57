@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me vería con ellos si tuviera tiempo",
+    "blanked": "Yo ____ con ellos si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd meet with them if I had time."
+  },
+  {
+    "full": "¿Te verías viviendo en Guadalajara?",
+    "blanked": "¿____ viviendo en Guadalajara?",
+    "subject": "tú",
+    "english": "Could you see yourself living in Guadalajara?"
+  },
+  {
+    "full": "Mi hermano se vería más seguro con un poco de práctica",
+    "blanked": "Mi hermano ____ más seguro con un poco de práctica",
+    "subject": "él",
+    "english": "My brother would look more confident with a little practice."
+  },
+  {
+    "full": "Nos veríamos en el parque si no estuviera lloviendo",
+    "blanked": "____ en el parque si no estuviera lloviendo",
+    "subject": "nosotros",
+    "english": "We'd meet at the park if it weren't raining."
+  },
+  {
+    "full": "Ellas se verían en la cafetería después del trabajo",
+    "blanked": "Ellas ____ en la cafetería después del trabajo",
+    "subject": "ellas",
+    "english": "They would meet at the café after work."
+  }
+]

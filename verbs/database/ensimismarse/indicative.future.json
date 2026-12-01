@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ensimismaré un rato para ordenar mis ideas",
+    "blanked": "____ un rato para ordenar mis ideas",
+    "subject": "yo",
+    "english": "I'll spend a while lost in thought to sort out my ideas."
+  },
+  {
+    "full": "¿Te ensimismarás con el paisaje durante el camino?",
+    "blanked": "¿____ con el paisaje durante el camino?",
+    "subject": "tú",
+    "english": "Will you get absorbed in the scenery along the way?"
+  },
+  {
+    "full": "Mi mamá se ensimismará leyendo su novela en el patio",
+    "blanked": "Mi mamá ____ leyendo su novela en el patio",
+    "subject": "ella",
+    "english": "My mom will get absorbed in her novel in the patio."
+  },
+  {
+    "full": "Nos ensimismaremos escuchando el concierto esta noche",
+    "blanked": "____ escuchando el concierto esta noche",
+    "subject": "nosotros",
+    "english": "We'll get absorbed listening to the concert tonight."
+  },
+  {
+    "full": "Los visitantes se ensimismarán con las pinturas del museo",
+    "blanked": "Los visitantes ____ con las pinturas del museo",
+    "subject": "ellos",
+    "english": "The visitors will get absorbed in the museum's paintings."
+  }
+]

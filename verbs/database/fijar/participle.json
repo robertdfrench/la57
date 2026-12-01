@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he fijado la fecha para la cita.",
+    "blanked": "Ya he ____ la fecha para la cita.",
+    "subject": "yo",
+    "english": "I've already set the date for the appointment."
+  },
+  {
+    "full": "¿Ya has fijado el soporte a la pared?",
+    "blanked": "¿Ya has ____ el soporte a la pared?",
+    "subject": "tú",
+    "english": "Have you already fastened the bracket to the wall?"
+  },
+  {
+    "full": "Hemos fijado un precio justo para todos.",
+    "blanked": "Hemos ____ un precio justo para todos.",
+    "subject": "nosotros",
+    "english": "We've set a fair price for everyone."
+  },
+  {
+    "full": "La maestra había fijado las reglas antes de empezar la actividad.",
+    "blanked": "La maestra había ____ las reglas antes de empezar la actividad.",
+    "subject": "ella",
+    "english": "The teacher had set the rules before starting the activity."
+  },
+  {
+    "full": "¿Ustedes ya han fijado su atención en el problema principal?",
+    "blanked": "¿Ustedes ya han ____ su atención en el problema principal?",
+    "subject": "Uds.",
+    "english": "Have you all focused your attention on the main problem yet?"
+  }
+]

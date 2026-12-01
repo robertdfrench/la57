@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo cortaría el pastel si trajeras un cuchillo",
+    "blanked": "Yo ____ el pastel si trajeras un cuchillo",
+    "subject": "yo",
+    "english": "I'd cut the cake if you brought a knife."
+  },
+  {
+    "full": "¿Cortarías tu cabello tan corto?",
+    "blanked": "¿____ tu cabello tan corto?",
+    "subject": "tú",
+    "english": "Would you cut your hair that short?"
+  },
+  {
+    "full": "Mi hermana cortaría las flores para el arreglo",
+    "blanked": "Mi hermana ____ las flores para el arreglo",
+    "subject": "ella",
+    "english": "My sister would cut the flowers for the arrangement."
+  },
+  {
+    "full": "Cortaríamos camino por el parque si estuviera abierto",
+    "blanked": "____ camino por el parque si estuviera abierto",
+    "subject": "nosotros",
+    "english": "We'd take a shortcut through the park if it were open."
+  },
+  {
+    "full": "Los trabajadores cortarían la luz para hacer la reparación",
+    "blanked": "Los trabajadores ____ la luz para hacer la reparación",
+    "subject": "ellos",
+    "english": "The workers would cut off the electricity to make the repair."
+  }
+]

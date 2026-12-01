@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Todos los días camino hasta la parada del camión.",
+    "english": "I walk to the bus stop every day.",
+    "blanked": "Todos los días ____ hasta la parada del camión.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Siempre caminas tan rápido?",
+    "english": "Do you always walk that fast?",
+    "blanked": "¿Siempre ____ tan rápido?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuelo camina por la plaza todas las mañanas.",
+    "english": "My grandfather walks through the square every morning.",
+    "blanked": "Mi abuelo ____ por la plaza todas las mañanas.",
+    "subject": "él"
+  },
+  {
+    "full": "Los domingos caminamos por el barrio después de desayunar.",
+    "english": "On Sundays we walk around the neighborhood after breakfast.",
+    "blanked": "Los domingos ____ por el barrio después de desayunar.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes caminan hasta la estación del metro?",
+    "english": "Do you all walk to the subway station?",
+    "blanked": "¿Ustedes ____ hasta la estación del metro?",
+    "subject": "Uds."
+  }
+]

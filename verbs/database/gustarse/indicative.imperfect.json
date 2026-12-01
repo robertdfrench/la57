@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De adolescente, me gustaba más con el cabello largo.",
+    "blanked": "De adolescente, ____ más con el cabello largo.",
+    "subject": "yo",
+    "english": "As a teenager, I liked myself better with long hair."
+  },
+  {
+    "full": "¿Te gustabas con lentes cuando ibas en la prepa?",
+    "blanked": "¿____ con lentes cuando ibas en la prepa?",
+    "subject": "tú",
+    "english": "Did you like yourself in glasses when you were in high school?"
+  },
+  {
+    "full": "Se gustaba más cuando estaba más joven.",
+    "blanked": "____ más cuando estaba más joven.",
+    "subject": "él",
+    "english": "He liked himself more when he was younger."
+  },
+  {
+    "full": "Nos gustábamos más antes de cambiar de estilo.",
+    "blanked": "____ más antes de cambiar de estilo.",
+    "subject": "nosotros",
+    "english": "We liked ourselves more before changing our style."
+  },
+  {
+    "full": "Se gustaban con sus uniformes de la escuela.",
+    "blanked": "____ con sus uniformes de la escuela.",
+    "subject": "Uds.",
+    "english": "You all liked yourselves in your school uniforms."
+  }
+]

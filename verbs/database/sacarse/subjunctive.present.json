@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me saque una foto con el equipo",
+    "blanked": "Espero que ____ una foto con el equipo",
+    "subject": "yo",
+    "english": "I hope you take a picture of me with the team."
+  },
+  {
+    "full": "Te recomiendo que te saques los zapatos antes de entrar",
+    "blanked": "Te recomiendo que ____ los zapatos antes de entrar",
+    "subject": "tú",
+    "english": "I recommend that you take off your shoes before coming in."
+  },
+  {
+    "full": "Mi mamá quiere que mi hermano se saque la gorra en la mesa",
+    "blanked": "Mi mamá quiere que mi hermano ____ la gorra en la mesa",
+    "subject": "él",
+    "english": "My mom wants my brother to take off his cap at the table."
+  },
+  {
+    "full": "Es mejor que nos saquemos una foto antes de que se vayan",
+    "blanked": "Es mejor que ____ una foto antes de que se vayan",
+    "subject": "nosotros",
+    "english": "It's better for us to take a picture before they leave."
+  },
+  {
+    "full": "El guardia pide que ustedes se saquen los lentes oscuros",
+    "blanked": "El guardia pide que ustedes ____ los lentes oscuros",
+    "subject": "Uds.",
+    "english": "The guard asks you all to take off your sunglasses."
+  }
+]

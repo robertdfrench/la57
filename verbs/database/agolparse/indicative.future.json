@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me agolparé con mis compañeros frente al escenario",
+    "blanked": "Mañana ____ con mis compañeros frente al escenario",
+    "subject": "yo",
+    "english": "Tomorrow I'll crowd together with my classmates in front of the stage."
+  },
+  {
+    "full": "La gente se agolpará afuera del estadio antes del partido",
+    "blanked": "La gente ____ afuera del estadio antes del partido",
+    "subject": "ella",
+    "english": "People will crowd together outside the stadium before the game."
+  },
+  {
+    "full": "Nos agolparemos cerca de la salida cuando termine el evento",
+    "blanked": "____ cerca de la salida cuando termine el evento",
+    "subject": "nosotros",
+    "english": "We'll crowd together near the exit when the event ends."
+  },
+  {
+    "full": "¿Te agolparás con los demás para alcanzar lugar?",
+    "blanked": "¿____ con los demás para alcanzar lugar?",
+    "subject": "tú",
+    "english": "Will you crowd together with everyone else to get a spot?"
+  },
+  {
+    "full": "Los pasajeros se agolparán junto a la puerta cuando llegue el camión",
+    "blanked": "Los pasajeros ____ junto a la puerta cuando llegue el camión",
+    "subject": "Uds.",
+    "english": "The passengers will crowd together by the door when the bus arrives."
+  }
+]

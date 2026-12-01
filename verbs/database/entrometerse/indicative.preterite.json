@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer me entrometí en una discusión familiar",
+    "blanked": "Ayer ____ en una discusión familiar",
+    "subject": "yo",
+    "english": "I got involved in a family argument yesterday."
+  },
+  {
+    "full": "¿Te entrometiste en el problema de tus compañeros?",
+    "blanked": "¿____ en el problema de tus compañeros?",
+    "subject": "tú",
+    "english": "Did you meddle in your classmates' problem?"
+  },
+  {
+    "full": "Mi tía se entrometió en la organización de la fiesta",
+    "blanked": "Mi tía ____ en la organización de la fiesta",
+    "subject": "ella",
+    "english": "My aunt interfered with the party planning."
+  },
+  {
+    "full": "Nos entrometimos en la plática sin querer",
+    "blanked": "____ en la plática sin querer",
+    "subject": "nosotros",
+    "english": "We butted into the conversation by accident."
+  },
+  {
+    "full": "Los vecinos se entrometieron en el pleito de la pareja",
+    "blanked": "Los vecinos ____ en el pleito de la pareja",
+    "subject": "ellos",
+    "english": "The neighbors got involved in the couple's fight."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi jefe quería que me retractara de lo que dije",
+    "blanked": "Mi jefe quería que ____ de lo que dije",
+    "subject": "yo",
+    "english": "My boss wanted me to take back what I said."
+  },
+  {
+    "full": "Si te retractaras ahora, evitarías un conflicto",
+    "blanked": "Si ____ ahora, evitarías un conflicto",
+    "subject": "tú",
+    "english": "If you backed down now, you'd avoid a conflict."
+  },
+  {
+    "full": "La jueza pidió que el testigo se retractara de su declaración",
+    "blanked": "La jueza pidió que el testigo ____ de su declaración",
+    "subject": "él",
+    "english": "The judge asked the witness to recant his statement."
+  },
+  {
+    "full": "Nos aconsejaron que nos retractáramos antes de publicar la aclaración",
+    "blanked": "Nos aconsejaron que ____ antes de publicar la aclaración",
+    "subject": "nosotros",
+    "english": "They advised us to backtrack before publishing the clarification."
+  },
+  {
+    "full": "El abogado insistió en que ustedes se retractaran de sus acusaciones",
+    "blanked": "El abogado insistió en que ustedes ____ de sus acusaciones",
+    "subject": "Uds.",
+    "english": "The lawyer insisted that you all retract your accusations."
+  }
+]

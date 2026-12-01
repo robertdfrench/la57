@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy echando salsa a mis tacos.",
+    "blanked": "Estoy ____ salsa a mis tacos.",
+    "subject": "yo",
+    "english": "I'm putting salsa on my tacos."
+  },
+  {
+    "full": "Mi hermano está echando agua en la cubeta.",
+    "blanked": "Mi hermano está ____ agua en la cubeta.",
+    "subject": "él",
+    "english": "My brother is pouring water into the bucket."
+  },
+  {
+    "full": "Estamos echando la basura en el bote.",
+    "blanked": "Estamos ____ la basura en el bote.",
+    "subject": "nosotros",
+    "english": "We're throwing the trash in the bin."
+  },
+  {
+    "full": "¿Estás echando mucho chile a la sopa?",
+    "blanked": "¿Estás ____ mucho chile a la sopa?",
+    "subject": "tú",
+    "english": "Are you adding a lot of chili to the soup?"
+  },
+  {
+    "full": "Los niños siguen echando carreras en el patio.",
+    "blanked": "Los niños siguen ____ carreras en el patio.",
+    "subject": "ellos",
+    "english": "The kids are still racing around in the yard."
+  }
+]

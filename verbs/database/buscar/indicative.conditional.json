@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo buscaría otro trabajo si tuviera más tiempo",
+    "blanked": "Yo ____ otro trabajo si tuviera más tiempo",
+    "subject": "yo",
+    "english": "I would look for another job if I had more time."
+  },
+  {
+    "full": "¿Buscarías una casa más cerca del metro?",
+    "blanked": "¿____ una casa más cerca del metro?",
+    "subject": "tú",
+    "english": "Would you look for a house closer to the subway?"
+  },
+  {
+    "full": "Mi mamá buscaría un doctor nuevo si pudiera",
+    "blanked": "Mi mamá ____ un doctor nuevo si pudiera",
+    "subject": "ella",
+    "english": "My mom would look for a new doctor if she could."
+  },
+  {
+    "full": "Buscaríamos un lugar con sombra para el picnic",
+    "blanked": "____ un lugar con sombra para el picnic",
+    "subject": "nosotros",
+    "english": "We would look for a shady spot for the picnic."
+  },
+  {
+    "full": "Ellos buscarían otra ruta para evitar el tráfico",
+    "blanked": "Ellos ____ otra ruta para evitar el tráfico",
+    "subject": "ellos",
+    "english": "They would look for another route to avoid traffic."
+  }
+]

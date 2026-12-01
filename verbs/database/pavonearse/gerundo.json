@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy pavoneándome con mi chamarra nueva",
+    "blanked": "Estoy ____ con mi chamarra nueva",
+    "subject": "yo",
+    "english": "I'm showing off my new jacket."
+  },
+  {
+    "full": "Estás pavoneándote frente a tus amigos",
+    "blanked": "Estás ____ frente a tus amigos",
+    "subject": "tú",
+    "english": "You're showing off in front of your friends."
+  },
+  {
+    "full": "Está pavoneándose con su trofeo",
+    "blanked": "Está ____ con su trofeo",
+    "subject": "él",
+    "english": "He's showing off his trophy."
+  },
+  {
+    "full": "Estamos pavoneándonos en la fiesta",
+    "blanked": "Estamos ____ en la fiesta",
+    "subject": "nosotros",
+    "english": "We're showing off at the party."
+  },
+  {
+    "full": "Los músicos están pavoneándose después del concierto",
+    "blanked": "Los músicos están ____ después del concierto",
+    "subject": "ellos",
+    "english": "The musicians are showing off after the concert."
+  }
+]

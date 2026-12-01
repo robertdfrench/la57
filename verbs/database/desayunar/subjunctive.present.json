@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quiere que yo desayune antes de salir.",
+    "english": "My mom wants me to eat breakfast before I go out.",
+    "blanked": "Mi mamá quiere que yo ____ antes de salir.",
+    "subject": "yo"
+  },
+  {
+    "full": "Te dejé unos molletes para que desayunes antes de irte.",
+    "english": "I left you some molletes for breakfast before you leave.",
+    "blanked": "Te dejé unos molletes para que ____ antes de irte.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi tía prefiere que su hijo desayune en casa.",
+    "english": "My aunt prefers that her son have breakfast at home.",
+    "blanked": "Mi tía prefiere que su hijo ____ en casa.",
+    "subject": "él"
+  },
+  {
+    "full": "Podemos salir en cuanto desayunemos.",
+    "english": "We can leave as soon as we have breakfast.",
+    "blanked": "Podemos salir en cuanto ____.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Si quieren llegar temprano, conviene que ustedes desayunen antes de salir.",
+    "english": "If you want to be early, you should have breakfast before you leave.",
+    "blanked": "Si quieren llegar temprano, conviene que ustedes ____ antes de salir.",
+    "subject": "Uds."
+  }
+]

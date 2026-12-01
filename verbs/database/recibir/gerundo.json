@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy recibiendo mensajes de mi hermano",
+    "blanked": "Estoy ____ mensajes de mi hermano",
+    "subject": "yo",
+    "english": "I'm getting messages from my brother."
+  },
+  {
+    "full": "¿Estás recibiendo bien la señal en tu celular?",
+    "blanked": "¿Estás ____ bien la señal en tu celular?",
+    "subject": "tú",
+    "english": "Are you getting a good signal on your phone?"
+  },
+  {
+    "full": "Mi mamá está recibiendo a las visitas en la sala",
+    "blanked": "Mi mamá está ____ a las visitas en la sala",
+    "subject": "ella",
+    "english": "My mom is welcoming the guests in the living room."
+  },
+  {
+    "full": "Estamos recibiendo apoyo de nuestros vecinos",
+    "blanked": "Estamos ____ apoyo de nuestros vecinos",
+    "subject": "nosotros",
+    "english": "We're receiving support from our neighbors."
+  },
+  {
+    "full": "Los alumnos siguen recibiendo clases en línea",
+    "blanked": "Los alumnos siguen ____ clases en línea",
+    "subject": "ellos",
+    "english": "The students are still taking classes online."
+  }
+]

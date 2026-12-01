@@ -1,0 +1,64 @@
+{
+  "infinitive": "comprar",
+  "english": [
+    "to buy",
+    "to purchase"
+  ],
+  "conjugations": {
+    "gerund": "comprando",
+    "participle": "comprado",
+    "indicative": {
+      "present": {
+        "yo": "compro",
+        "tú": "compras",
+        "él": "compra",
+        "nosotros": "compramos",
+        "Uds.": "compran"
+      },
+      "preterite": {
+        "yo": "compré",
+        "tú": "compraste",
+        "él": "compró",
+        "nosotros": "compramos",
+        "Uds.": "compraron"
+      },
+      "imperfect": {
+        "yo": "compraba",
+        "tú": "comprabas",
+        "él": "compraba",
+        "nosotros": "comprábamos",
+        "Uds.": "compraban"
+      },
+      "future": {
+        "yo": "compraré",
+        "tú": "comprarás",
+        "él": "comprará",
+        "nosotros": "compraremos",
+        "Uds.": "comprarán"
+      },
+      "conditional": {
+        "yo": "compraría",
+        "tú": "comprarías",
+        "él": "compraría",
+        "nosotros": "compraríamos",
+        "Uds.": "comprarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "compre",
+        "tú": "compres",
+        "él": "compre",
+        "nosotros": "compremos",
+        "Uds.": "compren"
+      },
+      "imperfect": {
+        "yo": "comprara",
+        "tú": "compraras",
+        "él": "comprara",
+        "nosotros": "compráramos",
+        "Uds.": "compraran"
+      }
+    }
+  }
+}

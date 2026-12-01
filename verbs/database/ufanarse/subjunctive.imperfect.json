@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me ufanara de mis raíces",
+    "blanked": "Mi papá quería que ____ de mis raíces",
+    "subject": "yo",
+    "english": "My dad wanted me to take pride in my roots."
+  },
+  {
+    "full": "Si te ufanaras menos, escucharías mejor a los demás",
+    "blanked": "Si ____ menos, escucharías mejor a los demás",
+    "subject": "tú",
+    "english": "If you bragged less, you'd listen to others better."
+  },
+  {
+    "full": "La maestra quería que su alumna se ufanara de su esfuerzo",
+    "blanked": "La maestra quería que su alumna ____ de su esfuerzo",
+    "subject": "ella",
+    "english": "The teacher wanted her student to take pride in her hard work."
+  },
+  {
+    "full": "Nos pidieron que nos ufanáramos de nuestra cultura",
+    "blanked": "Nos pidieron que ____ de nuestra cultura",
+    "subject": "nosotros",
+    "english": "They asked us to take pride in our culture."
+  },
+  {
+    "full": "El director esperaba que los alumnos se ufanaran de sus proyectos",
+    "blanked": "El director esperaba que los alumnos ____ de sus proyectos",
+    "subject": "ellos",
+    "english": "The principal hoped the students would take pride in their projects."
+  }
+]

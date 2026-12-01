@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me caigo seguido cuando corro con estos tenis",
+    "blanked": "Yo ____ seguido cuando corro con estos tenis",
+    "subject": "yo",
+    "english": "I fall a lot when I run in these sneakers."
+  },
+  {
+    "full": "¿Te caes de la risa con los memes de tu primo?",
+    "blanked": "¿____ de la risa con los memes de tu primo?",
+    "subject": "tú",
+    "english": "Do you crack up at your cousin's memes?"
+  },
+  {
+    "full": "Mi abuela se cae si camina sin su bastón",
+    "blanked": "Mi abuela ____ si camina sin su bastón",
+    "subject": "ella",
+    "english": "My grandmother falls if she walks without her cane."
+  },
+  {
+    "full": "Nos caemos de sueño después de comer",
+    "blanked": "____ de sueño después de comer",
+    "subject": "nosotros",
+    "english": "We get really sleepy after eating."
+  },
+  {
+    "full": "¿Ustedes se caen bien desde que se conocieron?",
+    "blanked": "¿Ustedes ____ bien desde que se conocieron?",
+    "subject": "Uds.",
+    "english": "Have you all liked each other since you met?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy conociéndome mejor desde que empecé terapia",
+    "blanked": "Estoy ____ mejor desde que empecé terapia",
+    "subject": "yo",
+    "english": "I've been getting to know myself better since I started therapy."
+  },
+  {
+    "full": "Estás conociéndote con calma en este viaje",
+    "blanked": "Estás ____ con calma en este viaje",
+    "subject": "tú",
+    "english": "You're getting to know yourself at your own pace on this trip."
+  },
+  {
+    "full": "Estamos conociéndonos desde hace unos meses",
+    "blanked": "Estamos ____ desde hace unos meses",
+    "subject": "nosotros",
+    "english": "We've been getting to know each other for a few months."
+  },
+  {
+    "full": "Mi hermana está conociéndose mejor después de mudarse sola",
+    "blanked": "Mi hermana está ____ mejor después de mudarse sola",
+    "subject": "ella",
+    "english": "My sister is getting to know herself better after moving out on her own."
+  },
+  {
+    "full": "Ustedes siguen conociéndose en las reuniones del equipo",
+    "blanked": "Ustedes siguen ____ en las reuniones del equipo",
+    "subject": "Uds.",
+    "english": "You all are still getting to know each other at the team meetings."
+  }
+]

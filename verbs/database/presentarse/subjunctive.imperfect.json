@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me presentara con sus amigas",
+    "blanked": "Mi mamá quería que ____ con sus amigas",
+    "subject": "yo",
+    "english": "My mom wanted me to introduce myself to her friends."
+  },
+  {
+    "full": "Te pedí que te presentaras con el nuevo vecino",
+    "blanked": "Te pedí que ____ con el nuevo vecino",
+    "subject": "tú",
+    "english": "I asked you to introduce yourself to the new neighbor."
+  },
+  {
+    "full": "El abogado insistió en que se presentara ante el juez",
+    "blanked": "El abogado insistió en que ____ ante el juez",
+    "subject": "él",
+    "english": "The lawyer insisted that he appear before the judge."
+  },
+  {
+    "full": "Era necesario que nos presentáramos con la directora",
+    "blanked": "Era necesario que ____ con la directora",
+    "subject": "nosotros",
+    "english": "It was necessary for us to introduce ourselves to the principal."
+  },
+  {
+    "full": "La coordinadora pidió que se presentaran con los invitados",
+    "blanked": "La coordinadora pidió que ____ con los invitados",
+    "subject": "Uds.",
+    "english": "The coordinator asked you all to introduce yourselves to the guests."
+  }
+]

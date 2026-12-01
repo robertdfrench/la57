@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quiero que te adueñes de tu espacio en la reunión",
+    "blanked": "Quiero que ____ de tu espacio en la reunión",
+    "subject": "tú",
+    "english": "I want you to claim your space in the meeting."
+  },
+  {
+    "full": "Es mejor que nos adueñemos de una mesa antes de que se llene el café",
+    "blanked": "Es mejor que ____ de una mesa antes de que se llene el café",
+    "subject": "nosotros",
+    "english": "We'd better grab a table before the café fills up."
+  },
+  {
+    "full": "Mi jefa espera que me adueñe de la presentación",
+    "blanked": "Mi jefa espera que ____ de la presentación",
+    "subject": "yo",
+    "english": "My boss expects me to take charge of the presentation."
+  },
+  {
+    "full": "La directora quiere que su asistente se adueñe del proyecto",
+    "blanked": "La directora quiere que su asistente ____ del proyecto",
+    "subject": "él",
+    "english": "The director wants her assistant to take over the project."
+  },
+  {
+    "full": "Les recomiendo que se adueñen de los lugares de adelante",
+    "blanked": "Les recomiendo que ____ de los lugares de adelante",
+    "subject": "Uds.",
+    "english": "I recommend that you all claim the seats in front."
+  }
+]

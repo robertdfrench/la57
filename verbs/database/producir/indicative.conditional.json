@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo produciría más energía con paneles solares.",
+    "subject": "yo",
+    "english": "I would produce more energy with solar panels.",
+    "blanked": "Yo ____ más energía con paneles solares."
+  },
+  {
+    "full": "Tú producirías mejores resultados con otro método.",
+    "subject": "tú",
+    "english": "You would produce better results with another method.",
+    "blanked": "Tú ____ mejores resultados con otro método."
+  },
+  {
+    "full": "Él produciría contenido para la radio local.",
+    "subject": "él",
+    "english": "He would produce content for the local radio station.",
+    "blanked": "Él ____ contenido para la radio local."
+  },
+  {
+    "full": "Nosotros produciríamos menos basura si recicláramos más.",
+    "subject": "nosotros",
+    "english": "We would produce less trash if we recycled more.",
+    "blanked": "Nosotros ____ menos basura si recicláramos más."
+  },
+  {
+    "full": "Uds. producirían suficiente comida para toda la comunidad.",
+    "subject": "Uds.",
+    "english": "You all would produce enough food for the whole community.",
+    "blanked": "Uds. ____ suficiente comida para toda la comunidad."
+  }
+]

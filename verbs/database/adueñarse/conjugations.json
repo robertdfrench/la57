@@ -1,0 +1,73 @@
+{
+  "infinitive": "adueñarse",
+  "english": [
+    "to take possession of",
+    "to seize",
+    "to take over"
+  ],
+  "conjugations": {
+    "gerund": "adueñando",
+    "participle": "adueñado",
+    "indicative": {
+      "present": {
+        "yo": "me adueño",
+        "tú": "te adueñas",
+        "él": "se adueña",
+        "nosotros": "nos adueñamos",
+        "Uds.": "se adueñan"
+      },
+      "preterite": {
+        "yo": "me adueñé",
+        "tú": "te adueñaste",
+        "él": "se adueñó",
+        "nosotros": "nos adueñamos",
+        "Uds.": "se adueñaron"
+      },
+      "imperfect": {
+        "yo": "me adueñaba",
+        "tú": "te adueñabas",
+        "él": "se adueñaba",
+        "nosotros": "nos adueñábamos",
+        "Uds.": "se adueñaban"
+      },
+      "future": {
+        "yo": "me adueñaré",
+        "tú": "te adueñarás",
+        "él": "se adueñará",
+        "nosotros": "nos adueñaremos",
+        "Uds.": "se adueñarán"
+      },
+      "conditional": {
+        "yo": "me adueñaría",
+        "tú": "te adueñarías",
+        "él": "se adueñaría",
+        "nosotros": "nos adueñaríamos",
+        "Uds.": "se adueñarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me adueñe",
+        "tú": "te adueñes",
+        "él": "se adueñe",
+        "nosotros": "nos adueñemos",
+        "Uds.": "se adueñen"
+      },
+      "imperfect": {
+        "yo": "me adueñara",
+        "tú": "te adueñaras",
+        "él": "se adueñara",
+        "nosotros": "nos adueñáramos",
+        "Uds.": "se adueñaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "adueñándome",
+    "tú": "adueñándote",
+    "él": "adueñándose",
+    "nosotros": "adueñándonos",
+    "Uds.": "adueñándose"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te retractes de lo que dijiste",
+    "blanked": "Espero que ____ de lo que dijiste",
+    "subject": "tú",
+    "english": "I hope you take back what you said."
+  },
+  {
+    "full": "Es importante que nos retractemos de la acusación si no hay pruebas",
+    "blanked": "Es importante que ____ de la acusación si no hay pruebas",
+    "subject": "nosotros",
+    "english": "It's important that we retract the accusation if there's no evidence."
+  },
+  {
+    "full": "La abogada recomienda que me retracte de esa declaración",
+    "blanked": "La abogada recomienda que ____ de esa declaración",
+    "subject": "yo",
+    "english": "The lawyer recommends that I retract that statement."
+  },
+  {
+    "full": "Quieren que el vocero se retracte de sus palabras",
+    "blanked": "Quieren que el vocero ____ de sus palabras",
+    "subject": "él",
+    "english": "They want the spokesperson to take back his words."
+  },
+  {
+    "full": "Les pedimos que se retracten de la publicación",
+    "blanked": "Les pedimos que ____ de la publicación",
+    "subject": "Uds.",
+    "english": "We asked you all to retract the post."
+  }
+]

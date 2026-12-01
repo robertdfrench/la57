@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me conocería mejor si tuviera más tiempo para estar a solas",
+    "blanked": "____ mejor si tuviera más tiempo para estar a solas",
+    "subject": "yo",
+    "english": "I'd get to know myself better if I had more time alone."
+  },
+  {
+    "full": "¿Te conocerías con mis amigos si los invitara?",
+    "blanked": "¿____ con mis amigos si los invitara?",
+    "subject": "tú",
+    "english": "Would you meet my friends if I invited them?"
+  },
+  {
+    "full": "Mi hermano se conocería mejor si hablara más de lo que siente",
+    "blanked": "Mi hermano ____ mejor si hablara más de lo que siente",
+    "subject": "él",
+    "english": "My brother would get to know himself better if he talked more about what he feels."
+  },
+  {
+    "full": "Nos conoceríamos mejor si hiciéramos más cosas juntos",
+    "blanked": "____ mejor si hiciéramos más cosas juntos",
+    "subject": "nosotros",
+    "english": "We'd get to know each other better if we did more things together."
+  },
+  {
+    "full": "Ustedes se conocerían rápido en un viaje así",
+    "blanked": "Ustedes ____ rápido en un viaje así",
+    "subject": "Uds.",
+    "english": "You all would get to know each other quickly on a trip like that."
+  }
+]

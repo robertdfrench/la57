@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, tomaba leche con chocolate antes de dormir.",
+    "blanked": "De niña, ____ leche con chocolate antes de dormir.",
+    "subject": "yo",
+    "english": "As a girl, I used to drink chocolate milk before bed."
+  },
+  {
+    "full": "¿Tomabas clases de guitarra en la secundaria?",
+    "blanked": "¿____ clases de guitarra en la secundaria?",
+    "subject": "tú",
+    "english": "Did you used to take guitar lessons in middle school?"
+  },
+  {
+    "full": "Mi abuelo tomaba café en el patio todas las tardes.",
+    "blanked": "Mi abuelo ____ café en el patio todas las tardes.",
+    "subject": "él",
+    "english": "My grandfather used to drink coffee on the patio every afternoon."
+  },
+  {
+    "full": "Tomábamos el camión a la escuela cuando llovía.",
+    "blanked": "____ el camión a la escuela cuando llovía.",
+    "subject": "nosotros",
+    "english": "We used to take the bus to school when it rained."
+  },
+  {
+    "full": "Mis primos tomaban fotos de los partidos de futbol.",
+    "blanked": "Mis primos ____ fotos de los partidos de futbol.",
+    "subject": "ellos",
+    "english": "My cousins used to take pictures of the soccer games."
+  }
+]

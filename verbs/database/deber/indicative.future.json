@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Deberé renovar mi licencia el próximo mes",
+    "blanked": "____ renovar mi licencia el próximo mes",
+    "subject": "yo",
+    "english": "I'll have to renew my license next month."
+  },
+  {
+    "full": "¿Deberás quedarte hasta que llegue el técnico?",
+    "blanked": "¿____ quedarte hasta que llegue el técnico?",
+    "subject": "tú",
+    "english": "Will you have to stay until the technician arrives?"
+  },
+  {
+    "full": "Mi prima deberá llevar su identificación",
+    "blanked": "Mi prima ____ llevar su identificación",
+    "subject": "ella",
+    "english": "My cousin will have to bring her ID."
+  },
+  {
+    "full": "Deberemos salir temprano para evitar el tráfico",
+    "blanked": "____ salir temprano para evitar el tráfico",
+    "subject": "nosotros",
+    "english": "We'll have to leave early to avoid traffic."
+  },
+  {
+    "full": "Ustedes deberán firmar al final del formulario",
+    "blanked": "Ustedes ____ firmar al final del formulario",
+    "subject": "Uds.",
+    "english": "You'll all have to sign at the bottom of the form."
+  }
+]

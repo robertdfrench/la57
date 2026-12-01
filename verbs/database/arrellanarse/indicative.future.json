@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me arrellanaré en la hamaca con un libro",
+    "blanked": "Mañana ____ en la hamaca con un libro",
+    "subject": "yo",
+    "english": "Tomorrow I'll settle into the hammock with a book."
+  },
+  {
+    "full": "Te arrellanarás en el sillón cuando lleguemos a casa",
+    "blanked": "____ en el sillón cuando lleguemos a casa",
+    "subject": "tú",
+    "english": "You'll settle into the armchair when we get home."
+  },
+  {
+    "full": "Mi hermana se arrellanará en el sofá para ver su serie",
+    "blanked": "Mi hermana ____ en el sofá para ver su serie",
+    "subject": "ella",
+    "english": "My sister will settle in on the couch to watch her show."
+  },
+  {
+    "full": "Nos arrellanaremos en la terraza después de comer",
+    "blanked": "____ en la terraza después de comer",
+    "subject": "nosotros",
+    "english": "We'll settle in on the terrace after eating."
+  },
+  {
+    "full": "Ustedes se arrellanarán en esas sillas cuando empiece la función",
+    "blanked": "Ustedes ____ en esas sillas cuando empiece la función",
+    "subject": "Uds.",
+    "english": "You all will settle into those chairs when the show begins."
+  }
+]

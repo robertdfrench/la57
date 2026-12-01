@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer supe que ya abrieron la nueva línea del metro",
+    "blanked": "Ayer ____ que ya abrieron la nueva línea del metro",
+    "subject": "yo",
+    "english": "I found out yesterday that they had opened the new subway line."
+  },
+  {
+    "full": "¿Supiste quién ganó el partido?",
+    "blanked": "¿____ quién ganó el partido?",
+    "subject": "tú",
+    "english": "Did you find out who won the game?"
+  },
+  {
+    "full": "Mi papá supo la noticia por la radio",
+    "blanked": "Mi papá ____ la noticia por la radio",
+    "subject": "él",
+    "english": "My dad learned the news on the radio."
+  },
+  {
+    "full": "Por fin supimos cómo resolver el trámite",
+    "blanked": "Por fin ____ cómo resolver el trámite",
+    "subject": "nosotros",
+    "english": "We finally figured out how to handle the paperwork."
+  },
+  {
+    "full": "Los vecinos supieron del corte de agua esa mañana",
+    "blanked": "Los vecinos ____ del corte de agua esa mañana",
+    "subject": "ellos",
+    "english": "The neighbors found out about the water shutoff that morning."
+  }
+]

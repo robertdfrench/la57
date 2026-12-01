@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi papá quería que me jactara menos",
+    "blanked": "Mi papá quería que ____ menos",
+    "subject": "yo",
+    "english": "My dad wanted me to brag less."
+  },
+  {
+    "full": "Te pidió que te jactaras de tus resultados",
+    "blanked": "Te pidió que ____ de tus resultados",
+    "subject": "tú",
+    "english": "He asked you to boast about your results."
+  },
+  {
+    "full": "La maestra quería que se jactara de su esfuerzo",
+    "blanked": "La maestra quería que ____ de su esfuerzo",
+    "subject": "él",
+    "english": "The teacher wanted him to boast about his effort."
+  },
+  {
+    "full": "Preferíamos que nos jactáramos solo cuando fuera necesario",
+    "blanked": "Preferíamos que ____ solo cuando fuera necesario",
+    "subject": "nosotros",
+    "english": "We preferred that we boast only when necessary."
+  },
+  {
+    "full": "Les sugirieron que se jactaran de sus logros en la presentación",
+    "blanked": "Les sugirieron que ____ de sus logros en la presentación",
+    "subject": "Uds.",
+    "english": "They suggested that you all boast about your accomplishments in the presentation."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Termino mi tarea antes de cenar.",
+    "subject": "yo",
+    "english": "I finish my homework before dinner.",
+    "blanked": "____ mi tarea antes de cenar."
+  },
+  {
+    "full": "¿Terminas el informe hoy?",
+    "subject": "tú",
+    "english": "Are you finishing the report today?",
+    "blanked": "¿____ el informe hoy?"
+  },
+  {
+    "full": "Él termina su turno a las seis.",
+    "subject": "él",
+    "english": "He finishes his shift at six.",
+    "blanked": "Él ____ su turno a las seis."
+  },
+  {
+    "full": "Terminamos la reunión con una pregunta.",
+    "subject": "nosotros",
+    "english": "We end the meeting with a question.",
+    "blanked": "____ la reunión con una pregunta."
+  },
+  {
+    "full": "Uds. terminan el proyecto esta semana.",
+    "subject": "Uds.",
+    "english": "You all finish the project this week.",
+    "blanked": "Uds. ____ el proyecto esta semana."
+  }
+]

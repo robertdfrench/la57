@@ -1,0 +1,73 @@
+{
+  "infinitive": "borrarse",
+  "english": [
+    "to erase oneself",
+    "to be erased",
+    "to get deleted"
+  ],
+  "conjugations": {
+    "gerund": "borrando",
+    "participle": "borrado",
+    "indicative": {
+      "present": {
+        "yo": "me borro",
+        "tú": "te borras",
+        "él": "se borra",
+        "nosotros": "nos borramos",
+        "Uds.": "se borran"
+      },
+      "preterite": {
+        "yo": "me borré",
+        "tú": "te borraste",
+        "él": "se borró",
+        "nosotros": "nos borramos",
+        "Uds.": "se borraron"
+      },
+      "imperfect": {
+        "yo": "me borraba",
+        "tú": "te borrabas",
+        "él": "se borraba",
+        "nosotros": "nos borrábamos",
+        "Uds.": "se borraban"
+      },
+      "future": {
+        "yo": "me borraré",
+        "tú": "te borrarás",
+        "él": "se borrará",
+        "nosotros": "nos borraremos",
+        "Uds.": "se borrarán"
+      },
+      "conditional": {
+        "yo": "me borraría",
+        "tú": "te borrarías",
+        "él": "se borraría",
+        "nosotros": "nos borraríamos",
+        "Uds.": "se borrarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me borre",
+        "tú": "te borres",
+        "él": "se borre",
+        "nosotros": "nos borremos",
+        "Uds.": "se borren"
+      },
+      "imperfect": {
+        "yo": "me borrara",
+        "tú": "te borraras",
+        "él": "se borrara",
+        "nosotros": "nos borráramos",
+        "Uds.": "se borraran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "borrándome",
+    "tú": "borrándote",
+    "él": "borrándose",
+    "nosotros": "borrándonos",
+    "Uds.": "borrándose"
+  }
+}

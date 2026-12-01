@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me llevara un suéter",
+    "blanked": "Mi mamá quería que ____ un suéter",
+    "subject": "yo",
+    "english": "My mom wanted me to take a sweater with me."
+  },
+  {
+    "full": "Si te llevaras bien con la vecina, te invitaría",
+    "blanked": "Si ____ bien con la vecina, te invitaría",
+    "subject": "tú",
+    "english": "If you got along with the neighbor, she'd invite you."
+  },
+  {
+    "full": "Mi jefe pidió que él se llevara los archivos",
+    "blanked": "Mi jefe pidió que él ____ los archivos",
+    "subject": "él",
+    "english": "My boss asked him to take the files with him."
+  },
+  {
+    "full": "Nos convenía que nos lleváramos comida de casa",
+    "blanked": "Nos convenía que ____ comida de casa",
+    "subject": "nosotros",
+    "english": "It worked better for us to take food from home."
+  },
+  {
+    "full": "La guía pidió que ustedes se llevaran sus boletos",
+    "blanked": "La guía pidió que ustedes ____ sus boletos",
+    "subject": "Uds.",
+    "english": "The guide asked you all to take your tickets with you."
+  }
+]

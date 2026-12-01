@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abogado quería que me querellara antes de que venciera el plazo.",
+    "blanked": "Mi abogado quería que ____ antes de que venciera el plazo.",
+    "subject": "yo",
+    "english": "My lawyer wanted me to file a complaint before the deadline expired."
+  },
+  {
+    "full": "Tu familia esperaba que te querellaras contra el responsable.",
+    "blanked": "Tu familia esperaba que ____ contra el responsable.",
+    "subject": "tú",
+    "english": "Your family hoped that you would file a complaint against the person responsible."
+  },
+  {
+    "full": "La jueza pidió que el testigo se querellara formalmente.",
+    "blanked": "La jueza pidió que el testigo ____ formalmente.",
+    "subject": "él",
+    "english": "The judge asked the witness to file a formal complaint."
+  },
+  {
+    "full": "Nos sugirieron que nos querelláramos contra la empresa por los daños.",
+    "blanked": "Nos sugirieron que ____ contra la empresa por los daños.",
+    "subject": "nosotros",
+    "english": "They suggested that we file a complaint against the company for the damage."
+  },
+  {
+    "full": "El abogado insistió en que ustedes se querellaran dentro del plazo legal.",
+    "blanked": "El abogado insistió en que ustedes ____ dentro del plazo legal.",
+    "subject": "Uds.",
+    "english": "The lawyer insisted that you all file a complaint within the legal deadline."
+  }
+]

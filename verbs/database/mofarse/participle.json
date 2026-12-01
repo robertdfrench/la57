@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me he mofado de su forma de hablar",
+    "blanked": "Yo me he ____ de su forma de hablar",
+    "subject": "yo",
+    "english": "I've made fun of the way he talks."
+  },
+  {
+    "full": "Tú te has mofado de tu compañero",
+    "blanked": "Tú te has ____ de tu compañero",
+    "subject": "tú",
+    "english": "You've made fun of your classmate."
+  },
+  {
+    "full": "Él se ha mofado de la propuesta",
+    "blanked": "Él se ha ____ de la propuesta",
+    "subject": "él",
+    "english": "He's mocked the proposal."
+  },
+  {
+    "full": "Nosotros nos hemos mofado de ese anuncio",
+    "blanked": "Nosotros nos hemos ____ de ese anuncio",
+    "subject": "nosotros",
+    "english": "We've made fun of that ad."
+  },
+  {
+    "full": "Ustedes se han mofado de la película",
+    "blanked": "Ustedes se han ____ de la película",
+    "subject": "Uds.",
+    "english": "You all have made fun of the movie."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy pensando en qué pedir para cenar.",
+    "blanked": "Estoy ____ en qué pedir para cenar.",
+    "subject": "yo",
+    "english": "I'm thinking about what to order for dinner."
+  },
+  {
+    "full": "¿Estás pensando en cambiar de trabajo?",
+    "blanked": "¿Estás ____ en cambiar de trabajo?",
+    "subject": "tú",
+    "english": "Are you thinking about changing jobs?"
+  },
+  {
+    "full": "Mi hermana está pensando en estudiar medicina.",
+    "blanked": "Mi hermana está ____ en estudiar medicina.",
+    "subject": "ella",
+    "english": "My sister is thinking about studying medicine."
+  },
+  {
+    "full": "Estamos pensando en ir a Oaxaca durante las vacaciones.",
+    "blanked": "Estamos ____ en ir a Oaxaca durante las vacaciones.",
+    "subject": "nosotros",
+    "english": "We're thinking about going to Oaxaca during vacation."
+  },
+  {
+    "full": "Ustedes siguen pensando en la propuesta del jefe.",
+    "blanked": "Ustedes siguen ____ en la propuesta del jefe.",
+    "subject": "Uds.",
+    "english": "You all are still thinking about the boss's proposal."
+  }
+]

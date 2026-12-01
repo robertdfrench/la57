@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo fijo la fecha de entrega en el calendario.",
+    "blanked": "Yo ____ la fecha de entrega en el calendario.",
+    "subject": "yo",
+    "english": "I set the due date on the calendar."
+  },
+  {
+    "full": "Fijas el cuadro con dos clavos y queda listo.",
+    "blanked": "____ el cuadro con dos clavos y queda listo.",
+    "subject": "tú",
+    "english": "You hang the picture with two nails and it's ready."
+  },
+  {
+    "full": "Mi papá fija el precio de las verduras cada mañana.",
+    "blanked": "Mi papá ____ el precio de las verduras cada mañana.",
+    "subject": "él",
+    "english": "My dad sets the price of the vegetables every morning."
+  },
+  {
+    "full": "Fijamos la hora de salida por el grupo de WhatsApp.",
+    "blanked": "____ la hora de salida por el grupo de WhatsApp.",
+    "subject": "nosotros",
+    "english": "We set the departure time in the WhatsApp group."
+  },
+  {
+    "full": "¿Ustedes fijan la cámara en el tripié antes de grabar?",
+    "blanked": "¿Ustedes ____ la cámara en el tripié antes de grabar?",
+    "subject": "Uds.",
+    "english": "Do you all secure the camera on the tripod before recording?"
+  }
+]

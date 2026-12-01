@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana hablaré con el doctor sobre mis resultados",
+    "blanked": "Mañana ____ con el doctor sobre mis resultados",
+    "subject": "yo",
+    "english": "I'll talk to the doctor about my results tomorrow."
+  },
+  {
+    "full": "¿Hablarás con tu mamá cuando llegues?",
+    "blanked": "¿____ con tu mamá cuando llegues?",
+    "subject": "tú",
+    "english": "Will you talk to your mom when you arrive?"
+  },
+  {
+    "full": "Mi papá hablará con el plomero esta tarde",
+    "blanked": "Mi papá ____ con el plomero esta tarde",
+    "subject": "él",
+    "english": "My dad will talk to the plumber this afternoon."
+  },
+  {
+    "full": "Nosotros hablaremos con la maestra en la junta",
+    "blanked": "Nosotros ____ con la maestra en la junta",
+    "subject": "nosotros",
+    "english": "We'll talk with the teacher at the meeting."
+  },
+  {
+    "full": "Ustedes hablarán con el agente de viajes el lunes",
+    "blanked": "Ustedes ____ con el agente de viajes el lunes",
+    "subject": "Uds.",
+    "english": "You all will talk with the travel agent on Monday."
+  }
+]

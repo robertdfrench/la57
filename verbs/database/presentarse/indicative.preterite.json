@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me presenté con la doctora antes de la consulta",
+    "blanked": "____ con la doctora antes de la consulta",
+    "subject": "yo",
+    "english": "I introduced myself to the doctor before the appointment."
+  },
+  {
+    "full": "¿Te presentaste con los organizadores del evento?",
+    "blanked": "¿____ con los organizadores del evento?",
+    "subject": "tú",
+    "english": "Did you introduce yourself to the event organizers?"
+  },
+  {
+    "full": "Mi primo se presentó en la recepción a las ocho",
+    "blanked": "Mi primo ____ en la recepción a las ocho",
+    "subject": "él",
+    "english": "My cousin showed up at the reception desk at eight."
+  },
+  {
+    "full": "Nos presentamos con la familia de Ana durante la comida",
+    "blanked": "____ con la familia de Ana durante la comida",
+    "subject": "nosotros",
+    "english": "We introduced ourselves to Ana's family during lunch."
+  },
+  {
+    "full": "Mis compañeras se presentaron con el nuevo director",
+    "blanked": "Mis compañeras ____ con el nuevo director",
+    "subject": "ellas",
+    "english": "My coworkers introduced themselves to the new director."
+  }
+]

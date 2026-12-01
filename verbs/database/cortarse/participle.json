@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he cortado el dedo mientras cocinaba",
+    "blanked": "Me he ____ el dedo mientras cocinaba",
+    "subject": "yo",
+    "english": "I cut my finger while I was cooking."
+  },
+  {
+    "full": "Espero que ya te hayas cortado el pelo",
+    "blanked": "Espero que ya te hayas ____ el pelo",
+    "subject": "tú",
+    "english": "I hope you've already gotten your hair cut."
+  },
+  {
+    "full": "Mi papá se ha cortado la barba por completo",
+    "blanked": "Mi papá se ha ____ la barba por completo",
+    "subject": "él",
+    "english": "My dad has shaved his beard completely."
+  },
+  {
+    "full": "Nos hemos cortado las uñas antes de la boda",
+    "blanked": "Nos hemos ____ las uñas antes de la boda",
+    "subject": "nosotros",
+    "english": "We've trimmed our nails before the wedding."
+  },
+  {
+    "full": "¿Ustedes se han cortado el pelo en esa barbería?",
+    "blanked": "¿Ustedes se han ____ el pelo en esa barbería?",
+    "subject": "Uds.",
+    "english": "Have you all gotten your hair cut at that barbershop?"
+  }
+]

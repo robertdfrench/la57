@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy formando un equipo para el torneo de la colonia.",
+    "blanked": "Estoy ____ un equipo para el torneo de la colonia.",
+    "subject": "yo",
+    "english": "I'm putting together a team for the neighborhood tournament."
+  },
+  {
+    "full": "Mi hermana está formando figuras con plastilina.",
+    "blanked": "Mi hermana está ____ figuras con plastilina.",
+    "subject": "ella",
+    "english": "My sister is making shapes with modeling clay."
+  },
+  {
+    "full": "Estamos formando una fila para entrar al concierto.",
+    "blanked": "Estamos ____ una fila para entrar al concierto.",
+    "subject": "nosotros",
+    "english": "We're lining up to get into the concert."
+  },
+  {
+    "full": "¿Estás formando parte del comité de la escuela?",
+    "blanked": "¿Estás ____ parte del comité de la escuela?",
+    "subject": "tú",
+    "english": "Are you part of the school committee?"
+  },
+  {
+    "full": "Los vecinos están formando un grupo para cuidar el parque.",
+    "blanked": "Los vecinos están ____ un grupo para cuidar el parque.",
+    "subject": "ellos",
+    "english": "The neighbors are forming a group to take care of the park."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te mueras de hambre en el viaje",
+    "blanked": "Espero que no ____ de hambre en el viaje",
+    "subject": "tú",
+    "english": "I hope you don't starve on the trip."
+  },
+  {
+    "full": "Ojalá que me muera de risa con la nueva película",
+    "blanked": "Ojalá que ____ de risa con la nueva película",
+    "subject": "yo",
+    "english": "I hope I crack up at the new movie."
+  },
+  {
+    "full": "Mi mamá teme que su perro se muera de frío afuera",
+    "blanked": "Mi mamá teme que su perro ____ de frío afuera",
+    "subject": "él",
+    "english": "My mom is afraid her dog will freeze outside."
+  },
+  {
+    "full": "Es mejor que no nos muramos de calor en el camino",
+    "blanked": "Es mejor que no ____ de calor en el camino",
+    "subject": "nosotros",
+    "english": "We'd better not die of heat along the way."
+  },
+  {
+    "full": "Les dimos agua a los perritos para que no se mueran de sed",
+    "blanked": "Les dimos agua a los perritos para que no ____ de sed",
+    "subject": "Uds.",
+    "english": "We gave the puppies water so you all wouldn't die of thirst."
+  }
+]

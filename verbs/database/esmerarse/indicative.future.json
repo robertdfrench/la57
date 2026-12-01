@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me esmeraré en aprender a manejar este año",
+    "blanked": "____ en aprender a manejar este año",
+    "subject": "yo",
+    "english": "I'll make an effort to learn how to drive this year."
+  },
+  {
+    "full": "Te esmerarás más con la práctica",
+    "blanked": "____ más con la práctica",
+    "subject": "tú",
+    "english": "You'll put in more effort with practice."
+  },
+  {
+    "full": "Mi hermana se esmerará en organizar la reunión",
+    "blanked": "Mi hermana ____ en organizar la reunión",
+    "subject": "ella",
+    "english": "My sister will go out of her way to organize the get-together."
+  },
+  {
+    "full": "Nos esmeraremos en entregar todo a tiempo",
+    "blanked": "____ en entregar todo a tiempo",
+    "subject": "nosotros",
+    "english": "We'll make an effort to turn everything in on time."
+  },
+  {
+    "full": "Ustedes se esmerarán en dar una buena impresión",
+    "blanked": "Ustedes ____ en dar una buena impresión",
+    "subject": "Uds.",
+    "english": "You all will make an effort to make a good impression."
+  }
+]

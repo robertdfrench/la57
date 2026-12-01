@@ -1,0 +1,72 @@
+{
+  "infinitive": "morirse",
+  "english": [
+    "to die",
+    "to pass away"
+  ],
+  "conjugations": {
+    "gerund": "muriendo",
+    "participle": "muerto",
+    "indicative": {
+      "present": {
+        "yo": "me muero",
+        "tú": "te mueres",
+        "él": "se muere",
+        "nosotros": "nos morimos",
+        "Uds.": "se mueren"
+      },
+      "preterite": {
+        "yo": "me morí",
+        "tú": "te moriste",
+        "él": "se murió",
+        "nosotros": "nos morimos",
+        "Uds.": "se murieron"
+      },
+      "imperfect": {
+        "yo": "me moría",
+        "tú": "te morías",
+        "él": "se moría",
+        "nosotros": "nos moríamos",
+        "Uds.": "se morían"
+      },
+      "future": {
+        "yo": "me moriré",
+        "tú": "te morirás",
+        "él": "se morirá",
+        "nosotros": "nos moriremos",
+        "Uds.": "se morirán"
+      },
+      "conditional": {
+        "yo": "me moriría",
+        "tú": "te morirías",
+        "él": "se moriría",
+        "nosotros": "nos moriríamos",
+        "Uds.": "se morirían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me muera",
+        "tú": "te mueras",
+        "él": "se muera",
+        "nosotros": "nos muramos",
+        "Uds.": "se mueran"
+      },
+      "imperfect": {
+        "yo": "me muriera",
+        "tú": "te murieras",
+        "él": "se muriera",
+        "nosotros": "nos muriéramos",
+        "Uds.": "se murieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "muriéndome",
+    "tú": "muriéndote",
+    "él": "muriéndose",
+    "nosotros": "muriéndonos",
+    "Uds.": "muriéndose"
+  }
+}

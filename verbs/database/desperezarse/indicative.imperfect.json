@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me desperezaba junto a la ventana cada mañana",
+    "blanked": "De niña, ____ junto a la ventana cada mañana",
+    "subject": "yo",
+    "english": "When I was a girl, I used to stretch and yawn by the window every morning."
+  },
+  {
+    "full": "Antes te desperezabas con la luz del sol",
+    "blanked": "Antes ____ con la luz del sol",
+    "subject": "tú",
+    "english": "You used to stretch and yawn with the sunlight."
+  },
+  {
+    "full": "Mi mamá se desperezaba lentamente antes de levantarse",
+    "blanked": "Mi mamá ____ lentamente antes de levantarse",
+    "subject": "ella",
+    "english": "My mom used to stretch and yawn slowly before getting up."
+  },
+  {
+    "full": "Nos desperezábamos en el patio mientras se calentaba el café",
+    "blanked": "____ en el patio mientras se calentaba el café",
+    "subject": "nosotros",
+    "english": "We used to stretch and yawn in the patio while the coffee heated up."
+  },
+  {
+    "full": "Mis primos se desperezaban tarde durante las vacaciones",
+    "blanked": "Mis primos ____ tarde durante las vacaciones",
+    "subject": "ellos",
+    "english": "My cousins used to stretch and yawn late during vacation."
+  }
+]

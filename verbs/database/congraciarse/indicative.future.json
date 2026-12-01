@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me congraciaré con el nuevo director cuando empiece el proyecto.",
+    "blanked": "____ con el nuevo director cuando empiece el proyecto.",
+    "subject": "yo",
+    "english": "I'll get on the new director's good side when the project begins."
+  },
+  {
+    "full": "¿Te congraciarás con el comité antes de la votación?",
+    "blanked": "¿____ con el comité antes de la votación?",
+    "subject": "tú",
+    "english": "Will you win the committee's favor before the vote?"
+  },
+  {
+    "full": "Mi hermana se congraciará con sus suegros invitándolos a cenar.",
+    "blanked": "Mi hermana ____ con sus suegros invitándolos a cenar.",
+    "subject": "ella",
+    "english": "My sister will ingratiate herself with her in-laws by inviting them to dinner."
+  },
+  {
+    "full": "Nos congraciaremos con la comunidad participando en la jornada de limpieza.",
+    "blanked": "____ con la comunidad participando en la jornada de limpieza.",
+    "subject": "nosotros",
+    "english": "We'll win the community's favor by taking part in the cleanup day."
+  },
+  {
+    "full": "Ustedes se congraciarán con los patrocinadores si presentan una propuesta clara.",
+    "blanked": "Ustedes ____ con los patrocinadores si presentan una propuesta clara.",
+    "subject": "Uds.",
+    "english": "You all will get on the sponsors' good side if you present a clear proposal."
+  }
+]

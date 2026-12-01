@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy comprando fruta en el mercado",
+    "blanked": "Estoy ____ fruta en el mercado",
+    "subject": "yo",
+    "english": "I'm buying fruit at the market."
+  },
+  {
+    "full": "¿Estás comprando los boletos para el concierto?",
+    "blanked": "¿Estás ____ los boletos para el concierto?",
+    "subject": "tú",
+    "english": "Are you buying the tickets for the concert?"
+  },
+  {
+    "full": "Mi hermana está comprando tortillas para la comida",
+    "blanked": "Mi hermana está ____ tortillas para la comida",
+    "subject": "ella",
+    "english": "My sister is buying tortillas for lunch."
+  },
+  {
+    "full": "Estamos comprando muebles para el depa",
+    "blanked": "Estamos ____ muebles para el depa",
+    "subject": "nosotros",
+    "english": "We're buying furniture for the apartment."
+  },
+  {
+    "full": "Ustedes siguen comprando regalos para la posada",
+    "blanked": "Ustedes siguen ____ regalos para la posada",
+    "subject": "Uds.",
+    "english": "You all are still buying gifts for the posada."
+  }
+]

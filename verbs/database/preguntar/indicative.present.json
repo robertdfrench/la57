@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Siempre pregunto el precio antes de comprar",
+    "blanked": "Siempre ____ el precio antes de comprar",
+    "subject": "yo",
+    "english": "I always ask the price before buying."
+  },
+  {
+    "full": "¿Preguntas por tu paquete en recepción?",
+    "blanked": "¿____ por tu paquete en recepción?",
+    "subject": "tú",
+    "english": "Do you ask about your package at the front desk?"
+  },
+  {
+    "full": "Mi papá pregunta la hora cuando llega",
+    "blanked": "Mi papá ____ la hora cuando llega",
+    "subject": "él",
+    "english": "My dad asks what time it is when he arrives."
+  },
+  {
+    "full": "Nosotros preguntamos si hay lugar para estacionarnos",
+    "blanked": "Nosotros ____ si hay lugar para estacionarnos",
+    "subject": "nosotros",
+    "english": "We ask whether there's a place to park."
+  },
+  {
+    "full": "¿Ustedes preguntan por el menú del día?",
+    "blanked": "¿Ustedes ____ por el menú del día?",
+    "subject": "Uds.",
+    "english": "Do you all ask about the daily special?"
+  }
+]

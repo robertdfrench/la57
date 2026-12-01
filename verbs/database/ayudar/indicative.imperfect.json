@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, ayudaba a mi mamá a hacer tortillas",
+    "blanked": "De niña, ____ a mi mamá a hacer tortillas",
+    "subject": "yo",
+    "english": "When I was a girl, I used to help my mom make tortillas."
+  },
+  {
+    "full": "Antes ayudabas a tus primos con sus tareas",
+    "blanked": "Antes ____ a tus primos con sus tareas",
+    "subject": "tú",
+    "english": "You used to help your cousins with their homework."
+  },
+  {
+    "full": "Mi abuelo ayudaba a todos en el barrio",
+    "blanked": "Mi abuelo ____ a todos en el barrio",
+    "subject": "él",
+    "english": "My grandfather used to help everyone in the neighborhood."
+  },
+  {
+    "full": "Ayudábamos a preparar la comida para las reuniones familiares",
+    "blanked": "____ a preparar la comida para las reuniones familiares",
+    "subject": "nosotros",
+    "english": "We used to help prepare the food for family gatherings."
+  },
+  {
+    "full": "Mis tías ayudaban en la iglesia cada domingo",
+    "blanked": "Mis tías ____ en la iglesia cada domingo",
+    "subject": "ellas",
+    "english": "My aunts used to help at the church every Sunday."
+  }
+]

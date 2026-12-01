@@ -1,0 +1,65 @@
+{
+  "infinitive": "terminar",
+  "english": [
+    "to finish; to complete",
+    "to end; to come to an end",
+    "to finish doing something (terminar de + infinitive)"
+  ],
+  "conjugations": {
+    "gerund": "terminando",
+    "participle": "terminado",
+    "indicative": {
+      "present": {
+        "yo": "termino",
+        "tú": "terminas",
+        "él": "termina",
+        "nosotros": "terminamos",
+        "Uds.": "terminan"
+      },
+      "preterite": {
+        "yo": "terminé",
+        "tú": "terminaste",
+        "él": "terminó",
+        "nosotros": "terminamos",
+        "Uds.": "terminaron"
+      },
+      "imperfect": {
+        "yo": "terminaba",
+        "tú": "terminabas",
+        "él": "terminaba",
+        "nosotros": "terminábamos",
+        "Uds.": "terminaban"
+      },
+      "future": {
+        "yo": "terminaré",
+        "tú": "terminarás",
+        "él": "terminará",
+        "nosotros": "terminaremos",
+        "Uds.": "terminarán"
+      },
+      "conditional": {
+        "yo": "terminaría",
+        "tú": "terminarías",
+        "él": "terminaría",
+        "nosotros": "terminaríamos",
+        "Uds.": "terminarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "termine",
+        "tú": "termines",
+        "él": "termine",
+        "nosotros": "terminemos",
+        "Uds.": "terminen"
+      },
+      "imperfect": {
+        "yo": "terminara",
+        "tú": "terminaras",
+        "él": "terminara",
+        "nosotros": "termináramos",
+        "Uds.": "terminaran"
+      }
+    }
+  }
+}

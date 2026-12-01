@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi maestra quería que empezara el ensayo en clase",
+    "blanked": "Mi maestra quería que ____ el ensayo en clase",
+    "subject": "yo",
+    "english": "My teacher wanted me to start the essay in class."
+  },
+  {
+    "full": "Si empezáramos temprano, alcanzaríamos el camión",
+    "blanked": "Si ____ temprano, alcanzaríamos el camión",
+    "subject": "nosotros",
+    "english": "If we started early, we'd catch the bus."
+  },
+  {
+    "full": "Te pedí que empezaras a guardar tus cosas",
+    "blanked": "Te pedí que ____ a guardar tus cosas",
+    "subject": "tú",
+    "english": "I asked you to start putting your things away."
+  },
+  {
+    "full": "Mi papá quería que mi hermano empezara a manejar",
+    "blanked": "Mi papá quería que mi hermano ____ a manejar",
+    "subject": "él",
+    "english": "My dad wanted my brother to start driving."
+  },
+  {
+    "full": "La directora pidió que empezaran la ceremonia a las nueve",
+    "blanked": "La directora pidió que ____ la ceremonia a las nueve",
+    "subject": "ellos",
+    "english": "The principal asked them to start the ceremony at nine."
+  }
+]

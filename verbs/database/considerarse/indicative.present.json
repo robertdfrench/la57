@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me considero una persona tranquila",
+    "blanked": "____ una persona tranquila",
+    "subject": "yo",
+    "english": "I consider myself a calm person."
+  },
+  {
+    "full": "¿Te consideras buen amigo?",
+    "blanked": "¿____ buen amigo?",
+    "subject": "tú",
+    "english": "Do you consider yourself a good friend?"
+  },
+  {
+    "full": "Mi hermana se considera muy organizada",
+    "blanked": "Mi hermana ____ muy organizada",
+    "subject": "ella",
+    "english": "My sister considers herself very organized."
+  },
+  {
+    "full": "Nos consideramos parte de esta comunidad",
+    "blanked": "____ parte de esta comunidad",
+    "subject": "nosotros",
+    "english": "We consider ourselves part of this community."
+  },
+  {
+    "full": "¿Ustedes se consideran listos para el examen?",
+    "blanked": "¿Ustedes ____ listos para el examen?",
+    "subject": "Uds.",
+    "english": "Do you all consider yourselves ready for the exam?"
+  }
+]

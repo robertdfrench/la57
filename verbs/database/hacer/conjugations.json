@@ -1,0 +1,64 @@
+{
+  "infinitive": "hacer",
+  "english": [
+    "to do",
+    "to make"
+  ],
+  "conjugations": {
+    "gerund": "haciendo",
+    "participle": "hecho",
+    "indicative": {
+      "present": {
+        "yo": "hago",
+        "tú": "haces",
+        "él": "hace",
+        "nosotros": "hacemos",
+        "Uds.": "hacen"
+      },
+      "preterite": {
+        "yo": "hice",
+        "tú": "hiciste",
+        "él": "hizo",
+        "nosotros": "hicimos",
+        "Uds.": "hicieron"
+      },
+      "imperfect": {
+        "yo": "hacía",
+        "tú": "hacías",
+        "él": "hacía",
+        "nosotros": "hacíamos",
+        "Uds.": "hacían"
+      },
+      "future": {
+        "yo": "haré",
+        "tú": "harás",
+        "él": "hará",
+        "nosotros": "haremos",
+        "Uds.": "harán"
+      },
+      "conditional": {
+        "yo": "haría",
+        "tú": "harías",
+        "él": "haría",
+        "nosotros": "haríamos",
+        "Uds.": "harían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "haga",
+        "tú": "hagas",
+        "él": "haga",
+        "nosotros": "hagamos",
+        "Uds.": "hagan"
+      },
+      "imperfect": {
+        "yo": "hiciera",
+        "tú": "hicieras",
+        "él": "hiciera",
+        "nosotros": "hiciéramos",
+        "Uds.": "hicieran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que te agarres bien del pasamanos",
+    "blanked": "Espero que ____ bien del pasamanos",
+    "subject": "tú",
+    "english": "I hope you hold tightly onto the handrail."
+  },
+  {
+    "full": "Es importante que nos agarremos de la cuerda",
+    "blanked": "Es importante que ____ de la cuerda",
+    "subject": "nosotros",
+    "english": "It's important that we hold onto the rope."
+  },
+  {
+    "full": "Mi mamá quiere que me agarre de su brazo",
+    "blanked": "Mi mamá quiere que ____ de su brazo",
+    "subject": "yo",
+    "english": "My mom wants me to hold onto her arm."
+  },
+  {
+    "full": "Mi tía prefiere que su hijo se agarre del barandal",
+    "blanked": "Mi tía prefiere que su hijo ____ del barandal",
+    "subject": "él",
+    "english": "My aunt prefers that her son hold onto the handrail."
+  },
+  {
+    "full": "Les recomiendo que se agarren de los tubos del camión",
+    "blanked": "Les recomiendo que ____ de los tubos del camión",
+    "subject": "Uds.",
+    "english": "I recommend that you all hold onto the bars on the bus."
+  }
+]

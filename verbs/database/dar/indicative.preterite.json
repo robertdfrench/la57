@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer le di un aventón a mi prima.",
+    "english": "I gave my cousin a ride yesterday.",
+    "blanked": "Ayer le ____ un aventón a mi prima.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Ya le diste las gracias a tu tía por el regalo?",
+    "english": "Did you thank your aunt for the present yet?",
+    "blanked": "¿Ya le ____ las gracias a tu tía por el regalo?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela me dio un abrazo al despedirse.",
+    "english": "My grandmother gave me a hug when she said goodbye.",
+    "blanked": "Mi abuela me ____ un abrazo al despedirse.",
+    "subject": "ella"
+  },
+  {
+    "full": "El domingo dimos una vuelta por el centro.",
+    "english": "We took a walk downtown on Sunday.",
+    "blanked": "El domingo ____ una vuelta por el centro.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "¿Ustedes dieron el aviso en el grupo de WhatsApp?",
+    "english": "Did you all post the announcement in the WhatsApp group?",
+    "blanked": "¿Ustedes ____ el aviso en el grupo de WhatsApp?",
+    "subject": "Uds."
+  }
+]

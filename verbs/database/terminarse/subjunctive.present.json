@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que la película se termine pronto.",
+    "blanked": "Espero que la película ____ pronto.",
+    "subject": "ella",
+    "english": "I hope the movie ends soon."
+  },
+  {
+    "full": "Mi mamá quiere que me termine la sopa antes de salir.",
+    "blanked": "Mi mamá quiere que ____ la sopa antes de salir.",
+    "subject": "yo",
+    "english": "My mom wants me to finish my soup before leaving."
+  },
+  {
+    "full": "Ojalá te termines el desayuno antes de que llegue el taxi.",
+    "blanked": "Ojalá ____ el desayuno antes de que llegue el taxi.",
+    "subject": "tú",
+    "english": "I hope you finish breakfast before the taxi arrives."
+  },
+  {
+    "full": "Es mejor que nos terminemos la comida antes de irnos.",
+    "blanked": "Es mejor que ____ la comida antes de irnos.",
+    "subject": "nosotros",
+    "english": "It's better for us to finish our food before we leave."
+  },
+  {
+    "full": "El maestro pide que ustedes se terminen el ejercicio en clase.",
+    "blanked": "El maestro pide que ustedes ____ el ejercicio en clase.",
+    "subject": "Uds.",
+    "english": "The teacher asks you all to finish the exercise in class."
+  }
+]

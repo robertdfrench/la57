@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me inicio en el tema con un libro sencillo",
+    "blanked": "Yo ____ en el tema con un libro sencillo",
+    "subject": "yo",
+    "english": "I get started on the subject with a simple book."
+  },
+  {
+    "full": "¿Te inicias en el gimnasio esta semana?",
+    "blanked": "¿____ en el gimnasio esta semana?",
+    "subject": "tú",
+    "english": "Are you starting at the gym this week?"
+  },
+  {
+    "full": "Mi hermana se inicia en el mundo laboral con una pasantía",
+    "blanked": "Mi hermana ____ en el mundo laboral con una pasantía",
+    "subject": "ella",
+    "english": "My sister is beginning her career with an internship."
+  },
+  {
+    "full": "Nos iniciamos en el senderismo por los cerros de aquí",
+    "blanked": "____ en el senderismo por los cerros de aquí",
+    "subject": "nosotros",
+    "english": "We get started hiking on the hills around here."
+  },
+  {
+    "full": "Ustedes se inician en el curso con una clase de prueba",
+    "blanked": "Ustedes ____ en el curso con una clase de prueba",
+    "subject": "Uds.",
+    "english": "You all start the course with a trial class."
+  }
+]

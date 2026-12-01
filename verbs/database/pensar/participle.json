@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He pensado mucho en lo que me dijiste.",
+    "blanked": "He ____ mucho en lo que me dijiste.",
+    "subject": "yo",
+    "english": "I've thought a lot about what you told me."
+  },
+  {
+    "full": "¿Has pensado en hablar con la maestra?",
+    "blanked": "¿Has ____ en hablar con la maestra?",
+    "subject": "tú",
+    "english": "Have you thought about talking to the teacher?"
+  },
+  {
+    "full": "Mi papá siempre ha pensado que la familia es lo primero.",
+    "blanked": "Mi papá siempre ha ____ que la familia es lo primero.",
+    "subject": "él",
+    "english": "My dad has always thought that family comes first."
+  },
+  {
+    "full": "Hemos pensado en varias opciones para la fiesta.",
+    "blanked": "Hemos ____ en varias opciones para la fiesta.",
+    "subject": "nosotros",
+    "english": "We've thought of several options for the party."
+  },
+  {
+    "full": "Ustedes habían pensado salir temprano, ¿verdad?",
+    "blanked": "Ustedes habían ____ salir temprano, ¿verdad?",
+    "subject": "Uds.",
+    "english": "You all had planned to leave early, right?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me ensaño con quien se aprovecha de los demás",
+    "blanked": "____ con quien se aprovecha de los demás",
+    "subject": "yo",
+    "english": "I take my anger out on anyone who takes advantage of others."
+  },
+  {
+    "full": "¿Te ensañas con tus compañeros cuando algo sale mal?",
+    "blanked": "¿____ con tus compañeros cuando algo sale mal?",
+    "subject": "tú",
+    "english": "Do you take your anger out on your teammates when something goes wrong?"
+  },
+  {
+    "full": "Se ensaña con sus empleados por cualquier detalle",
+    "blanked": "____ con sus empleados por cualquier detalle",
+    "subject": "él",
+    "english": "He is merciless toward his employees over every little detail."
+  },
+  {
+    "full": "Nos ensañamos con el rival durante todo el partido",
+    "blanked": "____ con el rival durante todo el partido",
+    "subject": "nosotros",
+    "english": "We go after our opponent relentlessly throughout the whole game."
+  },
+  {
+    "full": "¿Ustedes se ensañan con los nuevos cuando llegan?",
+    "blanked": "¿Ustedes ____ con los nuevos cuando llegan?",
+    "subject": "Uds.",
+    "english": "Are you all hard on the newcomers when they arrive?"
+  }
+]

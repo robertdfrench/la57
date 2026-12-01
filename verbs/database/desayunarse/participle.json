@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he desayunado unos huevos con frijoles",
+    "blanked": "Me he ____ unos huevos con frijoles",
+    "subject": "yo",
+    "english": "I've had eggs and beans for breakfast."
+  },
+  {
+    "full": "¿Ya te has desayunado algo?",
+    "blanked": "¿Ya te has ____ algo?",
+    "subject": "tú",
+    "english": "Have you had anything for breakfast yet?"
+  },
+  {
+    "full": "Mi papá se ha desayunado un tamal antes de salir",
+    "blanked": "Mi papá se ha ____ un tamal antes de salir",
+    "subject": "él",
+    "english": "My dad has had a tamale for breakfast before heading out."
+  },
+  {
+    "full": "Nos hemos desayunado en esa fonda varias veces",
+    "blanked": "Nos hemos ____ en esa fonda varias veces",
+    "subject": "nosotros",
+    "english": "We've had breakfast at that little restaurant several times."
+  },
+  {
+    "full": "Ustedes ya se habían desayunado cuando llegamos",
+    "blanked": "Ustedes ya se habían ____ cuando llegamos",
+    "subject": "Uds.",
+    "english": "You all had already eaten breakfast when we arrived."
+  }
+]

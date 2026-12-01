@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy queriendo aprender a cocinar mole",
+    "blanked": "Estoy ____ aprender a cocinar mole",
+    "subject": "yo",
+    "english": "I'm wanting to learn how to cook mole."
+  },
+  {
+    "full": "Mi hija está queriendo una bicicleta nueva",
+    "blanked": "Mi hija está ____ una bicicleta nueva",
+    "subject": "ella",
+    "english": "My daughter is wanting a new bike."
+  },
+  {
+    "full": "Estamos queriendo organizar una posada en la colonia",
+    "blanked": "Estamos ____ organizar una posada en la colonia",
+    "subject": "nosotros",
+    "english": "We're trying to organize a posada in the neighborhood."
+  },
+  {
+    "full": "¿Estás queriendo decir que no vas a venir?",
+    "blanked": "¿Estás ____ decir que no vas a venir?",
+    "subject": "tú",
+    "english": "Are you trying to say that you aren't coming?"
+  },
+  {
+    "full": "Los niños siguen queriendo jugar en el parque",
+    "blanked": "Los niños siguen ____ jugar en el parque",
+    "subject": "ellos",
+    "english": "The kids still want to play in the park."
+  }
+]

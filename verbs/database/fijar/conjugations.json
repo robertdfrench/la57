@@ -1,0 +1,66 @@
+{
+  "infinitive": "fijar",
+  "english": [
+    "to set",
+    "to fix",
+    "to fasten",
+    "to focus (one’s attention)"
+  ],
+  "conjugations": {
+    "gerund": "fijando",
+    "participle": "fijado",
+    "indicative": {
+      "present": {
+        "yo": "fijo",
+        "tú": "fijas",
+        "él": "fija",
+        "nosotros": "fijamos",
+        "Uds.": "fijan"
+      },
+      "preterite": {
+        "yo": "fijé",
+        "tú": "fijaste",
+        "él": "fijó",
+        "nosotros": "fijamos",
+        "Uds.": "fijaron"
+      },
+      "imperfect": {
+        "yo": "fijaba",
+        "tú": "fijabas",
+        "él": "fijaba",
+        "nosotros": "fijábamos",
+        "Uds.": "fijaban"
+      },
+      "future": {
+        "yo": "fijaré",
+        "tú": "fijarás",
+        "él": "fijará",
+        "nosotros": "fijaremos",
+        "Uds.": "fijarán"
+      },
+      "conditional": {
+        "yo": "fijaría",
+        "tú": "fijarías",
+        "él": "fijaría",
+        "nosotros": "fijaríamos",
+        "Uds.": "fijarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "fije",
+        "tú": "fijes",
+        "él": "fije",
+        "nosotros": "fijemos",
+        "Uds.": "fijen"
+      },
+      "imperfect": {
+        "yo": "fijara",
+        "tú": "fijaras",
+        "él": "fijara",
+        "nosotros": "fijáramos",
+        "Uds.": "fijaran"
+      }
+    }
+  }
+}

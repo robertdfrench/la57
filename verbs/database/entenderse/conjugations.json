@@ -1,0 +1,73 @@
+{
+  "infinitive": "entenderse",
+  "english": [
+    "to understand each other",
+    "to get along",
+    "to understand oneself"
+  ],
+  "conjugations": {
+    "gerund": "entendiendo",
+    "participle": "entendido",
+    "indicative": {
+      "present": {
+        "yo": "me entiendo",
+        "tú": "te entiendes",
+        "él": "se entiende",
+        "nosotros": "nos entendemos",
+        "Uds.": "se entienden"
+      },
+      "preterite": {
+        "yo": "me entendí",
+        "tú": "te entendiste",
+        "él": "se entendió",
+        "nosotros": "nos entendimos",
+        "Uds.": "se entendieron"
+      },
+      "imperfect": {
+        "yo": "me entendía",
+        "tú": "te entendías",
+        "él": "se entendía",
+        "nosotros": "nos entendíamos",
+        "Uds.": "se entendían"
+      },
+      "future": {
+        "yo": "me entenderé",
+        "tú": "te entenderás",
+        "él": "se entenderá",
+        "nosotros": "nos entenderemos",
+        "Uds.": "se entenderán"
+      },
+      "conditional": {
+        "yo": "me entendería",
+        "tú": "te entenderías",
+        "él": "se entendería",
+        "nosotros": "nos entenderíamos",
+        "Uds.": "se entenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me entienda",
+        "tú": "te entiendas",
+        "él": "se entienda",
+        "nosotros": "nos entendamos",
+        "Uds.": "se entiendan"
+      },
+      "imperfect": {
+        "yo": "me entendiera",
+        "tú": "te entendieras",
+        "él": "se entendiera",
+        "nosotros": "nos entendiéramos",
+        "Uds.": "se entendieran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "entendiéndome",
+    "tú": "entendiéndote",
+    "él": "entendiéndose",
+    "nosotros": "entendiéndonos",
+    "Uds.": "entendiéndose"
+  }
+}

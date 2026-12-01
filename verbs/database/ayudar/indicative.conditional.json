@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo ayudaría más si tuviera tiempo",
+    "blanked": "Yo ____ más si tuviera tiempo",
+    "subject": "yo",
+    "english": "I'd help more if I had time."
+  },
+  {
+    "full": "¿Ayudarías a tu vecino si te lo pidiera?",
+    "blanked": "¿____ a tu vecino si te lo pidiera?",
+    "subject": "tú",
+    "english": "Would you help your neighbor if they asked you?"
+  },
+  {
+    "full": "Mi hermana ayudaría en el refugio durante las vacaciones",
+    "blanked": "Mi hermana ____ en el refugio durante las vacaciones",
+    "subject": "ella",
+    "english": "My sister would help at the shelter during vacation."
+  },
+  {
+    "full": "Ayudaríamos a pintar la escuela si consiguiéramos brochas",
+    "blanked": "____ a pintar la escuela si consiguiéramos brochas",
+    "subject": "nosotros",
+    "english": "We would help paint the school if we could get paintbrushes."
+  },
+  {
+    "full": "Mis primos ayudarían con la mudanza si no trabajaran ese día",
+    "blanked": "Mis primos ____ con la mudanza si no trabajaran ese día",
+    "subject": "ellos",
+    "english": "My cousins would help with the move if they weren't working that day."
+  }
+]

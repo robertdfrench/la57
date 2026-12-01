@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me preguntara si ya había comido",
+    "blanked": "Mi mamá quería que ____ si ya había comido",
+    "subject": "yo",
+    "english": "My mom wanted me to ask myself if I had eaten yet."
+  },
+  {
+    "full": "Si te preguntaras antes de comprarlo, ahorrarías dinero",
+    "blanked": "Si ____ antes de comprarlo, ahorrarías dinero",
+    "subject": "tú",
+    "english": "If you asked yourself before buying it, you'd save money."
+  },
+  {
+    "full": "El doctor recomendó que mi hermano se preguntara si necesitaba descansar",
+    "blanked": "El doctor recomendó que mi hermano ____ si necesitaba descansar",
+    "subject": "él",
+    "english": "The doctor recommended that my brother ask himself whether he needed to rest."
+  },
+  {
+    "full": "Nos sugirieron que nos preguntáramos qué queríamos lograr",
+    "blanked": "Nos sugirieron que ____ qué queríamos lograr",
+    "subject": "nosotros",
+    "english": "They suggested that we ask ourselves what we wanted to accomplish."
+  },
+  {
+    "full": "La directora pidió que ustedes se preguntaran por qué era importante llegar a tiempo",
+    "blanked": "La directora pidió que ustedes ____ por qué era importante llegar a tiempo",
+    "subject": "Uds.",
+    "english": "The principal asked you all to wonder why it was important to arrive on time."
+  }
+]

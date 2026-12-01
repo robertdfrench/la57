@@ -1,0 +1,73 @@
+{
+  "infinitive": "presentarse",
+  "english": [
+    "to introduce oneself",
+    "to present oneself",
+    "to show up"
+  ],
+  "conjugations": {
+    "gerund": "presentando",
+    "participle": "presentado",
+    "indicative": {
+      "present": {
+        "yo": "me presento",
+        "tú": "te presentas",
+        "él": "se presenta",
+        "nosotros": "nos presentamos",
+        "Uds.": "se presentan"
+      },
+      "preterite": {
+        "yo": "me presenté",
+        "tú": "te presentaste",
+        "él": "se presentó",
+        "nosotros": "nos presentamos",
+        "Uds.": "se presentaron"
+      },
+      "imperfect": {
+        "yo": "me presentaba",
+        "tú": "te presentabas",
+        "él": "se presentaba",
+        "nosotros": "nos presentábamos",
+        "Uds.": "se presentaban"
+      },
+      "future": {
+        "yo": "me presentaré",
+        "tú": "te presentarás",
+        "él": "se presentará",
+        "nosotros": "nos presentaremos",
+        "Uds.": "se presentarán"
+      },
+      "conditional": {
+        "yo": "me presentaría",
+        "tú": "te presentarías",
+        "él": "se presentaría",
+        "nosotros": "nos presentaríamos",
+        "Uds.": "se presentarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me presente",
+        "tú": "te presentes",
+        "él": "se presente",
+        "nosotros": "nos presentemos",
+        "Uds.": "se presenten"
+      },
+      "imperfect": {
+        "yo": "me presentara",
+        "tú": "te presentaras",
+        "él": "se presentara",
+        "nosotros": "nos presentáramos",
+        "Uds.": "se presentaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "presentándome",
+    "tú": "presentándote",
+    "él": "presentándose",
+    "nosotros": "presentándonos",
+    "Uds.": "presentándose"
+  }
+}

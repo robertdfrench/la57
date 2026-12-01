@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Los soldados se han amotinado en la base",
+    "blanked": "Los soldados se han ____ en la base",
+    "subject": "ellos",
+    "english": "The soldiers have mutinied on the base."
+  },
+  {
+    "full": "Me he amotinado contra las órdenes injustas",
+    "blanked": "Me he ____ contra las órdenes injustas",
+    "subject": "yo",
+    "english": "I've rebelled against the unjust orders."
+  },
+  {
+    "full": "¿Te has amotinado alguna vez durante una protesta?",
+    "blanked": "¿Te has ____ alguna vez durante una protesta?",
+    "subject": "tú",
+    "english": "Have you ever rioted during a protest?"
+  },
+  {
+    "full": "La tripulación se había amotinado antes de que llegara ayuda",
+    "blanked": "La tripulación se había ____ antes de que llegara ayuda",
+    "subject": "ella",
+    "english": "The crew had mutinied before help arrived."
+  },
+  {
+    "full": "Nos hemos amotinado para exigir mejores condiciones",
+    "blanked": "Nos hemos ____ para exigir mejores condiciones",
+    "subject": "nosotros",
+    "english": "We've revolted to demand better conditions."
+  }
+]

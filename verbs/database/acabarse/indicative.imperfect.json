@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me acababa el cereal antes de que llegara mi papá",
+    "blanked": "De niño, ____ el cereal antes de que llegara mi papá",
+    "subject": "yo",
+    "english": "As a kid, I used to finish my cereal before my dad got home."
+  },
+  {
+    "full": "Antes te acababas la leche directo del envase",
+    "blanked": "Antes ____ la leche directo del envase",
+    "subject": "tú",
+    "english": "You used to drink up the milk straight from the carton."
+  },
+  {
+    "full": "La temporada se acababa en mayo todos los años",
+    "blanked": "La temporada ____ en mayo todos los años",
+    "subject": "ella",
+    "english": "The season used to end in May every year."
+  },
+  {
+    "full": "Nos acabábamos las botanas antes de que empezara la película",
+    "blanked": "____ las botanas antes de que empezara la película",
+    "subject": "nosotros",
+    "english": "We used to finish the snacks before the movie started."
+  },
+  {
+    "full": "Los garrafones se acababan rápido en la oficina",
+    "blanked": "Los garrafones ____ rápido en la oficina",
+    "subject": "ellos",
+    "english": "The water jugs used to run out quickly at the office."
+  }
+]

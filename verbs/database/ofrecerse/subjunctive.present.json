@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que me ofrezca para llevar los recibos",
+    "blanked": "Espero que ____ para llevar los recibos",
+    "subject": "yo",
+    "english": "I hope I offer to take the receipts."
+  },
+  {
+    "full": "Quiero que te ofrezcas para apoyar a tu equipo",
+    "blanked": "Quiero que ____ para apoyar a tu equipo",
+    "subject": "tú",
+    "english": "I want you to offer to support your team."
+  },
+  {
+    "full": "Mi mamá espera que mi hermano se ofrezca para recoger a mi abuela",
+    "blanked": "Mi mamá espera que mi hermano ____ para recoger a mi abuela",
+    "subject": "él",
+    "english": "My mom hopes my brother offers to pick up my grandmother."
+  },
+  {
+    "full": "Es mejor que nos ofrezcamos para limpiar después del evento",
+    "blanked": "Es mejor que ____ para limpiar después del evento",
+    "subject": "nosotros",
+    "english": "It's better for us to offer to clean up after the event."
+  },
+  {
+    "full": "La maestra quiere que ustedes se ofrezcan para repartir los libros",
+    "blanked": "La maestra quiere que ustedes ____ para repartir los libros",
+    "subject": "Uds.",
+    "english": "The teacher wants you all to offer to hand out the books."
+  }
+]

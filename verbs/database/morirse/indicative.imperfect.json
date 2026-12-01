@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me moría de miedo con las películas de terror",
+    "blanked": "De niña, ____ de miedo con las películas de terror",
+    "subject": "yo",
+    "english": "As a girl, I used to be scared to death by horror movies."
+  },
+  {
+    "full": "De chico, ¿te morías de pena cuando te tocaba exponer?",
+    "blanked": "De chico, ¿____ de pena cuando te tocaba exponer?",
+    "subject": "tú",
+    "english": "When you were a kid, did you used to be mortified when you had to give a presentation?"
+  },
+  {
+    "full": "Mi abuela se moría de ganas de conocer a su bisnieto",
+    "blanked": "Mi abuela ____ de ganas de conocer a su bisnieto",
+    "subject": "ella",
+    "english": "My grandmother was dying to meet her great-grandson."
+  },
+  {
+    "full": "Nos moríamos de risa con las historias de mi papá",
+    "blanked": "____ de risa con las historias de mi papá",
+    "subject": "nosotros",
+    "english": "We used to crack up at my dad's stories."
+  },
+  {
+    "full": "Los niños se morían de sueño después de la posada",
+    "blanked": "Los niños ____ de sueño después de la posada",
+    "subject": "ellos",
+    "english": "The kids were exhausted after the posada."
+  }
+]

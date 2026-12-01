@@ -1,0 +1,68 @@
+{
+  "infinitive": "echar",
+  "english": [
+    "to throw",
+    "to put or add",
+    "to pour",
+    "to give (echar una mirada)",
+    "to dismiss or fire (echar a alguien)",
+    "to kick out or throw out"
+  ],
+  "conjugations": {
+    "gerund": "echando",
+    "participle": "echado",
+    "indicative": {
+      "present": {
+        "yo": "echo",
+        "tú": "echas",
+        "él": "echa",
+        "nosotros": "echamos",
+        "Uds.": "echan"
+      },
+      "preterite": {
+        "yo": "eché",
+        "tú": "echaste",
+        "él": "echó",
+        "nosotros": "echamos",
+        "Uds.": "echaron"
+      },
+      "imperfect": {
+        "yo": "echaba",
+        "tú": "echabas",
+        "él": "echaba",
+        "nosotros": "echábamos",
+        "Uds.": "echaban"
+      },
+      "future": {
+        "yo": "echaré",
+        "tú": "echarás",
+        "él": "echará",
+        "nosotros": "echaremos",
+        "Uds.": "echarán"
+      },
+      "conditional": {
+        "yo": "echaría",
+        "tú": "echarías",
+        "él": "echaría",
+        "nosotros": "echaríamos",
+        "Uds.": "echarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "eche",
+        "tú": "eches",
+        "él": "eche",
+        "nosotros": "echemos",
+        "Uds.": "echen"
+      },
+      "imperfect": {
+        "yo": "echara",
+        "tú": " echaras",
+        "él": "echara",
+        "nosotros": "echáramos",
+        "Uds.": "echaran"
+      }
+    }
+  }
+}

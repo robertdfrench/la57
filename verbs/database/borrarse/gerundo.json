@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy borrándome la marca de la mano",
+    "blanked": "Estoy ____ la marca de la mano",
+    "subject": "yo",
+    "english": "I'm wiping the mark off my hand."
+  },
+  {
+    "full": "Estás borrándote de la lista del equipo",
+    "blanked": "Estás ____ de la lista del equipo",
+    "subject": "tú",
+    "english": "You're taking yourself off the team list."
+  },
+  {
+    "full": "Está borrándose el tatuaje con láser",
+    "blanked": "Está ____ el tatuaje con láser",
+    "subject": "él",
+    "english": "He's getting his tattoo removed with a laser."
+  },
+  {
+    "full": "Estamos borrándonos de ese grupo de mensajes",
+    "blanked": "Estamos ____ de ese grupo de mensajes",
+    "subject": "nosotros",
+    "english": "We're removing ourselves from that group chat."
+  },
+  {
+    "full": "Están borrándose de la foto para que quepan todos",
+    "blanked": "Están ____ de la foto para que quepan todos",
+    "subject": "Uds.",
+    "english": "You're all moving out of the photo so everyone fits."
+  }
+]

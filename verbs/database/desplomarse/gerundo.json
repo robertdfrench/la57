@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Después de correr bajo el sol, estoy desplomándome en el sillón",
+    "blanked": "Después de correr bajo el sol, estoy ____ en el sillón",
+    "subject": "yo",
+    "english": "After running in the sun, I'm collapsing onto the couch."
+  },
+  {
+    "full": "Después del partido, estás desplomándote en la cama",
+    "blanked": "Después del partido, estás ____ en la cama",
+    "subject": "tú",
+    "english": "After the game, you're collapsing onto the bed."
+  },
+  {
+    "full": "Con el calorón, está desplomándose en la sala",
+    "blanked": "Con el calorón, está ____ en la sala",
+    "subject": "él",
+    "english": "In this scorching heat, he's collapsing in the living room."
+  },
+  {
+    "full": "Después de la caminata, estamos desplomándonos en el pasto",
+    "blanked": "Después de la caminata, estamos ____ en el pasto",
+    "subject": "nosotros",
+    "english": "After the hike, we're collapsing onto the grass."
+  },
+  {
+    "full": "Los albañiles están desplomándose de cansancio después de la jornada",
+    "blanked": "Los albañiles están ____ de cansancio después de la jornada",
+    "subject": "ellos",
+    "english": "The construction workers are collapsing from exhaustion after the workday."
+  }
+]

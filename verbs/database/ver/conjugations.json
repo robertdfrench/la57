@@ -1,0 +1,65 @@
+{
+  "infinitive": "ver",
+  "english": [
+    "to see",
+    "to watch",
+    "to look at"
+  ],
+  "conjugations": {
+    "gerund": "viendo",
+    "participle": "visto",
+    "indicative": {
+      "present": {
+        "yo": "veo",
+        "tú": "ves",
+        "él": "ve",
+        "nosotros": "vemos",
+        "Uds.": "ven"
+      },
+      "preterite": {
+        "yo": "vi",
+        "tú": "viste",
+        "él": "vio",
+        "nosotros": "vimos",
+        "Uds.": "vieron"
+      },
+      "imperfect": {
+        "yo": "veía",
+        "tú": "veías",
+        "él": "veía",
+        "nosotros": "veíamos",
+        "Uds.": "veían"
+      },
+      "future": {
+        "yo": "veré",
+        "tú": "verás",
+        "él": "verá",
+        "nosotros": "veremos",
+        "Uds.": "verán"
+      },
+      "conditional": {
+        "yo": "vería",
+        "tú": "verías",
+        "él": "vería",
+        "nosotros": "veríamos",
+        "Uds.": "verían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "vea",
+        "tú": "veas",
+        "él": "vea",
+        "nosotros": "veamos",
+        "Uds.": "vean"
+      },
+      "imperfect": {
+        "yo": "viera",
+        "tú": "vieras",
+        "él": "viera",
+        "nosotros": "viéramos",
+        "Uds.": "vieran"
+      }
+    }
+  }
+}

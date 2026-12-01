@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me corté el dedo al abrir una lata",
+    "blanked": "____ el dedo al abrir una lata",
+    "subject": "yo",
+    "english": "I cut my finger while opening a can."
+  },
+  {
+    "full": "¿Te cortaste el pelo antes de la graduación?",
+    "blanked": "¿____ el pelo antes de la graduación?",
+    "subject": "tú",
+    "english": "Did you get your hair cut before graduation?"
+  },
+  {
+    "full": "Mi hermana se cortó el fleco ella sola",
+    "blanked": "Mi hermana ____ el fleco ella sola",
+    "subject": "ella",
+    "english": "My sister cut her bangs herself."
+  },
+  {
+    "full": "Nos cortamos el cabello en esa barbería del centro",
+    "blanked": "____ el cabello en esa barbería del centro",
+    "subject": "nosotros",
+    "english": "We got our hair cut at that barbershop downtown."
+  },
+  {
+    "full": "Ustedes se cortaron las uñas antes del viaje",
+    "blanked": "Ustedes ____ las uñas antes del viaje",
+    "subject": "Uds.",
+    "english": "You all cut your nails before the trip."
+  }
+]

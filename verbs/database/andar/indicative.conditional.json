@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo andaría en bici más seguido si hubiera una ciclovía cerca.",
+    "english": "I'd ride my bike more often if there were a bike lane nearby.",
+    "blanked": "Yo ____ en bici más seguido si hubiera una ciclovía cerca.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Andarías en moto por la ciudad si supieras manejarla?",
+    "english": "Would you ride a motorcycle around town if you knew how?",
+    "blanked": "¿____ en moto por la ciudad si supieras manejarla?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana andaría más tranquila si ya le hubieran pagado.",
+    "english": "My sister would feel more at ease if she'd already been paid.",
+    "blanked": "Mi hermana ____ más tranquila si ya le hubieran pagado.",
+    "subject": "ella"
+  },
+  {
+    "full": "Nosotros andaríamos a pie si el mercado quedara más cerca.",
+    "english": "We would walk if the market were closer.",
+    "blanked": "Nosotros ____ a pie si el mercado quedara más cerca.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis primos andarían por todo el país si tuvieran más vacaciones.",
+    "english": "My cousins would travel all over the country if they had more vacation time.",
+    "blanked": "Mis primos ____ por todo el país si tuvieran más vacaciones.",
+    "subject": "ellos"
+  }
+]

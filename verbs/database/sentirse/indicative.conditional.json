@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me sentiría mejor con un poco de descanso.",
+    "subject": "yo",
+    "english": "I would feel better with a little rest.",
+    "blanked": "Yo ____ mejor con un poco de descanso."
+  },
+  {
+    "full": "Tú te sentirías más tranquilo después de hablar con ella.",
+    "subject": "tú",
+    "english": "You would feel more at ease after talking with her.",
+    "blanked": "Tú ____ más tranquilo después de hablar con ella."
+  },
+  {
+    "full": "Él se sentiría orgulloso de su trabajo.",
+    "subject": "él",
+    "english": "He would feel proud of his work.",
+    "blanked": "Él ____ orgulloso de su trabajo."
+  },
+  {
+    "full": "Nosotros nos sentiríamos más seguros si conociéramos bien la zona.",
+    "subject": "nosotros",
+    "english": "We would feel safer if we knew the area well.",
+    "blanked": "Nosotros ____ más seguros si conociéramos bien la zona."
+  },
+  {
+    "full": "Uds. se sentirían cómodos en esta casa.",
+    "subject": "Uds.",
+    "english": "You would feel comfortable in this house.",
+    "blanked": "Uds. ____ cómodos en esta casa."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Cuando trabajaba en la fonda, acababa muerta de cansancio.",
+    "english": "When I worked at the little restaurant, I ended up exhausted.",
+    "blanked": "Cuando trabajaba en la fonda, ____ muerta de cansancio.",
+    "subject": "yo"
+  },
+  {
+    "full": "Antes acababas la tarea en cuanto llegabas de la escuela.",
+    "english": "You were done with the homework as soon as you got home from school.",
+    "blanked": "Antes ____ la tarea en cuanto llegabas de la escuela.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi abuela acababa de hacer las tortillas cuando llegábamos a comer.",
+    "english": "My grandmother had just made the tortillas when we arrived to eat.",
+    "blanked": "Mi abuela ____ de hacer las tortillas cuando llegábamos a comer.",
+    "subject": "ella"
+  },
+  {
+    "full": "En época de exámenes, acabábamos de estudiar a medianoche.",
+    "english": "During exams, we'd finish studying at midnight.",
+    "blanked": "En época de exámenes, ____ de estudiar a medianoche.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Mis tías siempre acababan platicando en la cocina.",
+    "english": "My aunts always ended up talking in the kitchen.",
+    "blanked": "Mis tías siempre ____ platicando en la cocina.",
+    "subject": "ellas"
+  }
+]

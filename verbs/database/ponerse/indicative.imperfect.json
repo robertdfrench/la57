@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, me ponía una falda para ir a la escuela",
+    "blanked": "De niña, ____ una falda para ir a la escuela",
+    "subject": "yo",
+    "english": "When I was a girl, I used to put on a skirt to go to school."
+  },
+  {
+    "full": "Antes te ponías muy nervioso al hablar en público",
+    "blanked": "Antes ____ muy nervioso al hablar en público",
+    "subject": "tú",
+    "english": "You used to get very nervous speaking in public."
+  },
+  {
+    "full": "Mi abuelo se ponía su sombrero para salir al patio",
+    "blanked": "Mi abuelo ____ su sombrero para salir al patio",
+    "subject": "él",
+    "english": "My grandfather used to put on his hat to go out to the patio."
+  },
+  {
+    "full": "Nos poníamos al corriente durante la comida",
+    "blanked": "____ al corriente durante la comida",
+    "subject": "nosotros",
+    "english": "We used to catch up during lunch."
+  },
+  {
+    "full": "Mis primas se ponían suéteres cuando bajaba la temperatura",
+    "blanked": "Mis primas ____ suéteres cuando bajaba la temperatura",
+    "subject": "ellas",
+    "english": "My cousins used to put on sweaters when the temperature dropped."
+  }
+]

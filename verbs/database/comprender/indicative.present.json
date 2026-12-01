@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Comprendo lo que quieres decir",
+    "blanked": "____ lo que quieres decir",
+    "subject": "yo",
+    "english": "I understand what you mean."
+  },
+  {
+    "full": "¿Comprendes por qué tenemos que salir temprano?",
+    "blanked": "¿____ por qué tenemos que salir temprano?",
+    "subject": "tú",
+    "english": "Do you understand why we have to leave early?"
+  },
+  {
+    "full": "Mi abuelo comprende muy bien las noticias",
+    "blanked": "Mi abuelo ____ muy bien las noticias",
+    "subject": "él",
+    "english": "My grandfather understands the news very well."
+  },
+  {
+    "full": "Comprendemos que no siempre hay tiempo para todo",
+    "blanked": "____ que no siempre hay tiempo para todo",
+    "subject": "nosotros",
+    "english": "We understand that there isn't always time for everything."
+  },
+  {
+    "full": "¿Ustedes comprenden las reglas del juego?",
+    "blanked": "¿Ustedes ____ las reglas del juego?",
+    "subject": "Uds.",
+    "english": "Do you all understand the rules of the game?"
+  }
+]

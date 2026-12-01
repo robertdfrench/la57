@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me observaré en el video para revisar mi exposición",
+    "blanked": "Mañana ____ en el video para revisar mi exposición",
+    "subject": "yo",
+    "english": "Tomorrow I'll watch myself in the video to review my presentation."
+  },
+  {
+    "full": "¿Te observarás en el espejo antes de la entrevista?",
+    "blanked": "¿____ en el espejo antes de la entrevista?",
+    "subject": "tú",
+    "english": "Will you look at yourself in the mirror before the interview?"
+  },
+  {
+    "full": "Mi mamá se observará en las fotos antes de escoger una para su perfil",
+    "blanked": "Mi mamá ____ en las fotos antes de escoger una para su perfil",
+    "subject": "ella",
+    "english": "My mom will look at herself in the photos before choosing one for her profile."
+  },
+  {
+    "full": "Nos observaremos en la grabación para ver qué podemos mejorar",
+    "blanked": "____ en la grabación para ver qué podemos mejorar",
+    "subject": "nosotros",
+    "english": "We'll watch ourselves in the recording to see what we can improve."
+  },
+  {
+    "full": "Ustedes se observarán en el monitor durante la prueba de sonido",
+    "blanked": "Ustedes ____ en el monitor durante la prueba de sonido",
+    "subject": "Uds.",
+    "english": "You all will watch yourselves on the monitor during the sound check."
+  }
+]

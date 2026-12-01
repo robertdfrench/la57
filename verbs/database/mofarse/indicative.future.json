@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me mofaré de ese chisme con mis amigos",
+    "blanked": "Mañana ____ de ese chisme con mis amigos",
+    "subject": "yo",
+    "english": "Tomorrow I'll make fun of that gossip with my friends."
+  },
+  {
+    "full": "Tú te mofarás de la película cuando la veas",
+    "blanked": "Tú ____ de la película cuando la veas",
+    "subject": "tú",
+    "english": "You'll make fun of the movie when you see it."
+  },
+  {
+    "full": "Él se mofará de la ocurrencia",
+    "blanked": "Él ____ de la ocurrencia",
+    "subject": "él",
+    "english": "He'll make fun of the idea."
+  },
+  {
+    "full": "Nosotros nos mofaremos de ese meme después",
+    "blanked": "Nosotros ____ de ese meme después",
+    "subject": "nosotros",
+    "english": "We'll make fun of that meme later."
+  },
+  {
+    "full": "Ustedes se mofarán del resultado si pierden",
+    "blanked": "Ustedes ____ del resultado si pierden",
+    "subject": "Uds.",
+    "english": "You all will make fun of the result if they lose."
+  }
+]

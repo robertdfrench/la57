@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que la ceremonia se realice a tiempo",
+    "blanked": "Espero que la ceremonia ____ a tiempo",
+    "subject": "ella",
+    "english": "I hope the ceremony takes place on time."
+  },
+  {
+    "full": "Mi mamá quiere que me realice en un trabajo que disfrute",
+    "blanked": "Mi mamá quiere que ____ en un trabajo que disfrute",
+    "subject": "yo",
+    "english": "My mom wants me to find fulfillment in a job I enjoy."
+  },
+  {
+    "full": "Ojalá te realices en esta nueva etapa",
+    "blanked": "Ojalá ____ en esta nueva etapa",
+    "subject": "tú",
+    "english": "I hope you find fulfillment in this new stage of life."
+  },
+  {
+    "full": "Es importante que nos realicemos como equipo",
+    "blanked": "Es importante que ____ como equipo",
+    "subject": "nosotros",
+    "english": "It's important that we grow as a team."
+  },
+  {
+    "full": "La directora pide que ustedes se realicen en sus proyectos",
+    "blanked": "La directora pide que ustedes ____ en sus proyectos",
+    "subject": "Uds.",
+    "english": "The director asks that you all find fulfillment in your projects."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La película se trataría de una mudanza a la Ciudad de México",
+    "blanked": "La película ____ de una mudanza a la Ciudad de México",
+    "subject": "ella",
+    "english": "The movie would be about a move to Mexico City."
+  },
+  {
+    "full": "Yo me trataría con más paciencia si no tuviera tanta prisa",
+    "blanked": "Yo ____ con más paciencia si no tuviera tanta prisa",
+    "subject": "yo",
+    "english": "I'd treat myself more patiently if I weren't in such a hurry."
+  },
+  {
+    "full": "¿Te tratarías con un terapeuta si sintieras que lo necesitas?",
+    "blanked": "¿____ con un terapeuta si sintieras que lo necesitas?",
+    "subject": "tú",
+    "english": "Would you see a therapist if you felt you needed to?"
+  },
+  {
+    "full": "Nos trataríamos de tú si fuéramos más cercanos",
+    "blanked": "____ de tú si fuéramos más cercanos",
+    "subject": "nosotros",
+    "english": "We'd address each other informally if we were closer."
+  },
+  {
+    "full": "Ellos se tratarían con más respeto si hablaran con calma",
+    "blanked": "Ellos ____ con más respeto si hablaran con calma",
+    "subject": "ellos",
+    "english": "They'd treat each other with more respect if they spoke calmly."
+  }
+]

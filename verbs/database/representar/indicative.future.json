@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana representaré a mi equipo en la conferencia",
+    "blanked": "Mañana ____ a mi equipo en la conferencia",
+    "subject": "yo",
+    "english": "Tomorrow I'll represent my team at the conference."
+  },
+  {
+    "full": "Tú representarás a tu escuela en el concurso estatal",
+    "blanked": "Tú ____ a tu escuela en el concurso estatal",
+    "subject": "tú",
+    "english": "You'll represent your school in the state competition."
+  },
+  {
+    "full": "La directora representará a la universidad en la ceremonia",
+    "blanked": "La directora ____ a la universidad en la ceremonia",
+    "subject": "ella",
+    "english": "The principal will represent the university at the ceremony."
+  },
+  {
+    "full": "Nosotros representaremos a México en el festival cultural",
+    "blanked": "Nosotros ____ a México en el festival cultural",
+    "subject": "nosotros",
+    "english": "We'll represent Mexico at the cultural festival."
+  },
+  {
+    "full": "Ustedes representarán a la comunidad ante el ayuntamiento",
+    "blanked": "Ustedes ____ a la comunidad ante el ayuntamiento",
+    "subject": "Uds.",
+    "english": "You all will represent the community before the city council."
+  }
+]

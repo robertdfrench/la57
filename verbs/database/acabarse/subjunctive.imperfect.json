@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que me acabara la sopa",
+    "blanked": "Mi mamá quería que ____ la sopa",
+    "subject": "yo",
+    "english": "My mom wanted me to finish the soup."
+  },
+  {
+    "full": "Te pedí que te acabaras el agua antes del viaje",
+    "blanked": "Te pedí que ____ el agua antes del viaje",
+    "subject": "tú",
+    "english": "I asked you to finish the water before the trip."
+  },
+  {
+    "full": "El jefe esperaba que se acabara el informe esa tarde",
+    "blanked": "El jefe esperaba que ____ el informe esa tarde",
+    "subject": "él",
+    "english": "The boss expected him to finish the report that afternoon."
+  },
+  {
+    "full": "Nos sugirieron que nos acabáramos los tacos antes de salir",
+    "blanked": "Nos sugirieron que ____ los tacos antes de salir",
+    "subject": "nosotros",
+    "english": "They suggested that we finish the tacos before leaving."
+  },
+  {
+    "full": "La anfitriona pidió que se acabaran el ponche antes de irse",
+    "blanked": "La anfitriona pidió que ____ el ponche antes de irse",
+    "subject": "Uds.",
+    "english": "The host asked you all to finish the punch before leaving."
+  }
+]

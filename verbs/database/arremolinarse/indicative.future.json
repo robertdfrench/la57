@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mañana me arremolinaré con los demás para ver el desfile",
+    "blanked": "Mañana ____ con los demás para ver el desfile",
+    "subject": "yo",
+    "english": "Tomorrow I'll gather with everyone else to watch the parade."
+  },
+  {
+    "full": "Nos arremolinaremos bajo el toldo si empieza a llover",
+    "blanked": "____ bajo el toldo si empieza a llover",
+    "subject": "nosotros",
+    "english": "We'll crowd together under the awning if it starts to rain."
+  },
+  {
+    "full": "¿Te arremolinarás con tus amigos cerca de la entrada?",
+    "blanked": "¿____ con tus amigos cerca de la entrada?",
+    "subject": "tú",
+    "english": "Will you gather with your friends near the entrance?"
+  },
+  {
+    "full": "Mi hermana se arremolinará con sus compañeras frente al escenario",
+    "blanked": "Mi hermana ____ con sus compañeras frente al escenario",
+    "subject": "ella",
+    "english": "My sister will gather with her classmates in front of the stage."
+  },
+  {
+    "full": "Los aficionados se arremolinarán alrededor del autobús del equipo",
+    "blanked": "Los aficionados ____ alrededor del autobús del equipo",
+    "subject": "ellos",
+    "english": "The fans will crowd around the team's bus."
+  }
+]

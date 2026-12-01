@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me dejaré ayudar con la mudanza",
+    "blanked": "____ ayudar con la mudanza",
+    "subject": "yo",
+    "english": "I'll let people help me with the move."
+  },
+  {
+    "full": "¿Te dejarás llevar por la presión?",
+    "blanked": "¿____ llevar por la presión?",
+    "subject": "tú",
+    "english": "Will you let yourself be pressured?"
+  },
+  {
+    "full": "Mi papá se dejará cuidar después de la operación",
+    "blanked": "Mi papá ____ cuidar después de la operación",
+    "subject": "él",
+    "english": "My dad will let people take care of him after the surgery."
+  },
+  {
+    "full": "Nos dejaremos sorprender por el menú del día",
+    "blanked": "____ sorprender por el menú del día",
+    "subject": "nosotros",
+    "english": "We'll let ourselves be surprised by the daily menu."
+  },
+  {
+    "full": "Ustedes se dejarán guiar por la gente del lugar",
+    "blanked": "Ustedes ____ guiar por la gente del lugar",
+    "subject": "Uds.",
+    "english": "You'll let the locals guide you."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que sacara la ropa de la secadora",
+    "blanked": "Mi mamá quería que ____ la ropa de la secadora",
+    "subject": "yo",
+    "english": "My mom wanted me to take the clothes out of the dryer."
+  },
+  {
+    "full": "Si sacáramos el coche temprano, evitaríamos el tráfico",
+    "blanked": "Si ____ el coche temprano, evitaríamos el tráfico",
+    "subject": "nosotros",
+    "english": "If we took the car out early, we'd avoid traffic."
+  },
+  {
+    "full": "Te pedí que sacaras las tortillas del comal",
+    "blanked": "Te pedí que ____ las tortillas del comal",
+    "subject": "tú",
+    "english": "I asked you to take the tortillas off the griddle."
+  },
+  {
+    "full": "La doctora quería que él sacara una cita de seguimiento",
+    "blanked": "La doctora quería que él ____ una cita de seguimiento",
+    "subject": "él",
+    "english": "The doctor wanted him to make a follow-up appointment."
+  },
+  {
+    "full": "Les sugerí que sacaran sus cosas del salón",
+    "blanked": "Les sugerí que ____ sus cosas del salón",
+    "subject": "Uds.",
+    "english": "I suggested that you all take your things out of the classroom."
+  }
+]

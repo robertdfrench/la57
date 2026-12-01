@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me llevaría otra chamarra si tuviera espacio",
+    "blanked": "Yo ____ otra chamarra si tuviera espacio",
+    "subject": "yo",
+    "english": "I'd take another jacket with me if I had room."
+  },
+  {
+    "full": "¿Te llevarías a tu perro al rancho?",
+    "blanked": "¿____ a tu perro al rancho?",
+    "subject": "tú",
+    "english": "Would you take your dog to the ranch?"
+  },
+  {
+    "full": "Él se llevaría mejor con ellos si hablara más",
+    "blanked": "Él ____ mejor con ellos si hablara más",
+    "subject": "él",
+    "english": "He would get along better with them if he talked more."
+  },
+  {
+    "full": "Nos llevaríamos unas sillas si el coche fuera más grande",
+    "blanked": "____ unas sillas si el coche fuera más grande",
+    "subject": "nosotros",
+    "english": "We'd take some chairs with us if the car were bigger."
+  },
+  {
+    "full": "Ustedes se llevarían los platos si se los prestaran",
+    "blanked": "Ustedes ____ los platos si se los prestaran",
+    "subject": "Uds.",
+    "english": "You all would take the dishes if they lent them to you."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy dando clases de guitarra los sábados.",
+    "english": "I'm teaching guitar on Saturdays.",
+    "blanked": "Estoy ____ clases de guitarra los sábados.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Todavía estás dando asesorías de mate?",
+    "english": "Are you still tutoring math?",
+    "blanked": "¿Todavía estás ____ asesorías de mate?",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi hermana está dando indicaciones para llegar al salón.",
+    "english": "My sister is giving directions to the classroom.",
+    "blanked": "Mi hermana está ____ indicaciones para llegar al salón.",
+    "subject": "ella"
+  },
+  {
+    "full": "Estamos dando una vuelta por el tianguis.",
+    "english": "We're walking around the street market.",
+    "blanked": "Estamos ____ una vuelta por el tianguis.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Los vecinos andan dando avisos sobre el corte de agua.",
+    "english": "The neighbors are letting people know about the water shutoff.",
+    "blanked": "Los vecinos andan ____ avisos sobre el corte de agua.",
+    "subject": "ellos"
+  }
+]

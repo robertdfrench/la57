@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niño, me avisaba de las noticias por mis primos",
+    "blanked": "De niño, ____ de las noticias por mis primos",
+    "subject": "yo",
+    "english": "As a kid, I used to hear the news from my cousins."
+  },
+  {
+    "full": "Antes te avisabas de todo por el periódico",
+    "blanked": "Antes ____ de todo por el periódico",
+    "subject": "tú",
+    "english": "You used to find out about everything through the newspaper."
+  },
+  {
+    "full": "Mi papá se avisaba de los resultados en la televisión",
+    "blanked": "Mi papá ____ de los resultados en la televisión",
+    "subject": "él",
+    "english": "My dad used to find out the results on TV."
+  },
+  {
+    "full": "Nos avisábamos cuando había tráfico en la avenida",
+    "blanked": "____ cuando había tráfico en la avenida",
+    "subject": "nosotros",
+    "english": "We used to let each other know when there was traffic on the avenue."
+  },
+  {
+    "full": "Mis tías se avisaban de las ofertas del mercado",
+    "blanked": "Mis tías ____ de las ofertas del mercado",
+    "subject": "ellas",
+    "english": "My aunts used to let one another know about the market specials."
+  }
+]

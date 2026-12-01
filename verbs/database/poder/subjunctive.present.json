@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que puedas venir a la comida del domingo.",
+    "blanked": "Espero que ____ venir a la comida del domingo.",
+    "subject": "tú",
+    "english": "I hope you can come to Sunday's lunch."
+  },
+  {
+    "full": "Es importante que podamos entrar con tiempo.",
+    "blanked": "Es importante que ____ entrar con tiempo.",
+    "subject": "nosotros",
+    "english": "It's important that we be able to get in early."
+  },
+  {
+    "full": "Mi mamá quiere que pueda descansar esta noche.",
+    "blanked": "Mi mamá quiere que ____ descansar esta noche.",
+    "subject": "yo",
+    "english": "My mom wants me to be able to rest tonight."
+  },
+  {
+    "full": "Ojalá mi hermano pueda conseguir trabajo pronto.",
+    "blanked": "Ojalá mi hermano ____ conseguir trabajo pronto.",
+    "subject": "él",
+    "english": "I hope my brother can find a job soon."
+  },
+  {
+    "full": "Les avisaré cuando ustedes puedan pasar por sus documentos.",
+    "blanked": "Les avisaré cuando ustedes ____ pasar por sus documentos.",
+    "subject": "Uds.",
+    "english": "I'll let you all know when you can pick up your documents."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me vendría contigo si no tuviera que trabajar",
+    "blanked": "____ contigo si no tuviera que trabajar",
+    "subject": "yo",
+    "english": "I'd come with you if I didn't have to work."
+  },
+  {
+    "full": "¿Te vendrías a vivir a Oaxaca si encontraras trabajo?",
+    "blanked": "¿____ a vivir a Oaxaca si encontraras trabajo?",
+    "subject": "tú",
+    "english": "Would you move to Oaxaca if you found a job?"
+  },
+  {
+    "full": "Mi hermano se vendría con nosotros si tuviera vacaciones",
+    "blanked": "Mi hermano ____ con nosotros si tuviera vacaciones",
+    "subject": "él",
+    "english": "My brother would come with us if he had vacation time."
+  },
+  {
+    "full": "Nos vendríamos en taxi si lloviera",
+    "blanked": "____ en taxi si lloviera",
+    "subject": "nosotros",
+    "english": "We'd take a taxi if it rained."
+  },
+  {
+    "full": "Ustedes se vendrían más seguido si vivieran cerca",
+    "blanked": "Ustedes ____ más seguido si vivieran cerca",
+    "subject": "Uds.",
+    "english": "You all would come more often if you lived nearby."
+  }
+]

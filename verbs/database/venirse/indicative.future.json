@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me vendré en cuanto termine de trabajar",
+    "blanked": "____ en cuanto termine de trabajar",
+    "subject": "yo",
+    "english": "I'll head out as soon as I finish work."
+  },
+  {
+    "full": "¿Te vendrás con nosotros a la boda?",
+    "blanked": "¿____ con nosotros a la boda?",
+    "subject": "tú",
+    "english": "Will you come with us to the wedding?"
+  },
+  {
+    "full": "Mi tía se vendrá a Querétaro el próximo mes",
+    "blanked": "Mi tía ____ a Querétaro el próximo mes",
+    "subject": "ella",
+    "english": "My aunt will move to Querétaro next month."
+  },
+  {
+    "full": "Nos vendremos temprano para evitar el tráfico",
+    "blanked": "____ temprano para evitar el tráfico",
+    "subject": "nosotros",
+    "english": "We'll leave early to avoid the traffic."
+  },
+  {
+    "full": "Ustedes se vendrán con nosotros después de la comida",
+    "blanked": "Ustedes ____ con nosotros después de la comida",
+    "subject": "Uds.",
+    "english": "You all will come with us after lunch."
+  }
+]

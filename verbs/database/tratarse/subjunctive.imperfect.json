@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quería que la charla se tratara de salud mental",
+    "blanked": "Quería que la charla ____ de salud mental",
+    "subject": "ella",
+    "english": "I wanted the talk to be about mental health."
+  },
+  {
+    "full": "Mi terapeuta sugirió que me tratara con más compasión",
+    "blanked": "Mi terapeuta sugirió que ____ con más compasión",
+    "subject": "yo",
+    "english": "My therapist suggested that I treat myself with more compassion."
+  },
+  {
+    "full": "Te pedí que te trataras con paciencia durante el duelo",
+    "blanked": "Te pedí que ____ con paciencia durante el duelo",
+    "subject": "tú",
+    "english": "I asked you to be patient with yourself during the grieving process."
+  },
+  {
+    "full": "La directora quería que nos tratáramos de usted en la ceremonia",
+    "blanked": "La directora quería que ____ de usted en la ceremonia",
+    "subject": "nosotros",
+    "english": "The principal wanted us to address each other formally at the ceremony."
+  },
+  {
+    "full": "Era importante que ustedes se trataran con respeto en línea",
+    "blanked": "Era importante que ustedes ____ con respeto en línea",
+    "subject": "Uds.",
+    "english": "It was important for you all to treat each other respectfully online."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me enseñaría a coser si tuviera una máquina",
+    "blanked": "____ a coser si tuviera una máquina",
+    "subject": "yo",
+    "english": "I'd teach myself to sew if I had a machine."
+  },
+  {
+    "full": "Te enseñarías más rápido con práctica diaria",
+    "blanked": "____ más rápido con práctica diaria",
+    "subject": "tú",
+    "english": "You'd teach yourself faster with daily practice."
+  },
+  {
+    "full": "Mi hermano se enseñaría a editar videos si tuviera tiempo",
+    "blanked": "Mi hermano ____ a editar videos si tuviera tiempo",
+    "subject": "él",
+    "english": "My brother would teach himself to edit videos if he had time."
+  },
+  {
+    "full": "Nos enseñaríamos otra receta si consiguiéramos los ingredientes",
+    "blanked": "____ otra receta si consiguiéramos los ingredientes",
+    "subject": "nosotros",
+    "english": "We'd teach ourselves another recipe if we could get the ingredients."
+  },
+  {
+    "full": "Ustedes se enseñarían a usar la cámara con ese curso",
+    "blanked": "Ustedes ____ a usar la cámara con ese curso",
+    "subject": "Uds.",
+    "english": "You all would teach yourselves to use the camera with that course."
+  }
+]

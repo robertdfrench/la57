@@ -1,0 +1,74 @@
+{
+  "infinitive": "echarse",
+  "english": [
+    "to lie down",
+    "to go to bed",
+    "to throw oneself",
+    "to start (doing something)"
+  ],
+  "conjugations": {
+    "gerund": "echando",
+    "participle": "echado",
+    "indicative": {
+      "present": {
+        "yo": "me echo",
+        "tú": "te echas",
+        "él": "se echa",
+        "nosotros": "nos echamos",
+        "Uds.": "se echan"
+      },
+      "preterite": {
+        "yo": "me eché",
+        "tú": "te echaste",
+        "él": "se echó",
+        "nosotros": "nos echamos",
+        "Uds.": "se echaron"
+      },
+      "imperfect": {
+        "yo": "me echaba",
+        "tú": "te echabas",
+        "él": "se echaba",
+        "nosotros": "nos echábamos",
+        "Uds.": "se echaban"
+      },
+      "future": {
+        "yo": "me echaré",
+        "tú": "te echarás",
+        "él": "se echará",
+        "nosotros": "nos echaremos",
+        "Uds.": "se echarán"
+      },
+      "conditional": {
+        "yo": "me echaría",
+        "tú": "te echarías",
+        "él": "se echaría",
+        "nosotros": "nos echaríamos",
+        "Uds.": "se echarían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me eche",
+        "tú": "te eches",
+        "él": "se eche",
+        "nosotros": "nos echemos",
+        "Uds.": "se echen"
+      },
+      "imperfect": {
+        "yo": "me echara",
+        "tú": "te echaras",
+        "él": "se echara",
+        "nosotros": "nos echáramos",
+        "Uds.": "se echaran"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "echándome",
+    "tú": "echándote",
+    "él": "echándose",
+    "nosotros": "echándonos",
+    "Uds.": "echándose"
+  }
+}

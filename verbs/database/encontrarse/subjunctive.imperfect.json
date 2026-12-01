@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi tía quería que me encontrara con ella en la estación",
+    "blanked": "Mi tía quería que ____ con ella en la estación",
+    "subject": "yo",
+    "english": "My aunt wanted me to meet her at the station."
+  },
+  {
+    "full": "Si te encontraras con él, ¿qué le dirías?",
+    "blanked": "Si ____ con él, ¿qué le dirías?",
+    "subject": "tú",
+    "english": "If you ran into him, what would you say to him?"
+  },
+  {
+    "full": "El doctor pidió que se encontrara con la especialista",
+    "blanked": "El doctor pidió que ____ con la especialista",
+    "subject": "ella",
+    "english": "The doctor asked her to meet with the specialist."
+  },
+  {
+    "full": "Era importante que nos encontráramos antes de la junta",
+    "blanked": "Era importante que ____ antes de la junta",
+    "subject": "nosotros",
+    "english": "It was important for us to meet before the meeting."
+  },
+  {
+    "full": "La coordinadora pidió que se encontraran con ella en la oficina",
+    "blanked": "La coordinadora pidió que ____ con ella en la oficina",
+    "subject": "Uds.",
+    "english": "The coordinator asked you all to meet with her at the office."
+  }
+]

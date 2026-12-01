@@ -1,0 +1,73 @@
+{
+  "infinitive": "regodearse",
+  "english": [
+    "to revel (in)",
+    "to bask (in)",
+    "to luxuriate (in), often with a smug or self-satisfied tone"
+  ],
+  "conjugations": {
+    "gerund": "regodeando",
+    "participle": "regodeado",
+    "indicative": {
+      "present": {
+        "yo": "me regodeo",
+        "tú": "te regodeas",
+        "él": "se regodea",
+        "nosotros": "nos regodeamos",
+        "Uds.": "se regodean"
+      },
+      "preterite": {
+        "yo": "me regodeé",
+        "tú": "te regodeaste",
+        "él": "se regodeó",
+        "nosotros": "nos regodeamos",
+        "Uds.": "se regodearon"
+      },
+      "imperfect": {
+        "yo": "me regodeaba",
+        "tú": "te regodeabas",
+        "él": "se regodeaba",
+        "nosotros": "nos regodeábamos",
+        "Uds.": "se regodeaban"
+      },
+      "future": {
+        "yo": "me regodearé",
+        "tú": "te regodearás",
+        "él": "se regodeará",
+        "nosotros": "nos regodearemos",
+        "Uds.": "se regodearán"
+      },
+      "conditional": {
+        "yo": "me regodearía",
+        "tú": "te regodearías",
+        "él": "se regodearía",
+        "nosotros": "nos regodearíamos",
+        "Uds.": "se regodearían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "me regodee",
+        "tú": "te regodees",
+        "él": "se regodee",
+        "nosotros": "nos regodeemos",
+        "Uds.": "se regodeen"
+      },
+      "imperfect": {
+        "yo": "me regodeara",
+        "tú": "te regodearas",
+        "él": "se regodeara",
+        "nosotros": "nos regodeáramos",
+        "Uds.": "se regodearan"
+      }
+    }
+  },
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "yo": "regodeándome",
+    "tú": "regodeándote",
+    "él": "regodeándose",
+    "nosotros": "regodeándonos",
+    "Uds.": "regodeándose"
+  }
+}

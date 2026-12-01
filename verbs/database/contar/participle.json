@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ya he contado el dinero dos veces",
+    "blanked": "Ya he ____ el dinero dos veces",
+    "subject": "yo",
+    "english": "I've counted the money twice already."
+  },
+  {
+    "full": "¿Ya has contado lo que pasó en la junta?",
+    "blanked": "¿Ya has ____ lo que pasó en la junta?",
+    "subject": "tú",
+    "english": "Have you told them what happened at the meeting yet?"
+  },
+  {
+    "full": "Mi mamá ha contado esa anécdota muchas veces",
+    "blanked": "Mi mamá ha ____ esa anécdota muchas veces",
+    "subject": "ella",
+    "english": "My mom has told that story many times."
+  },
+  {
+    "full": "Hemos contado con el apoyo de nuestros vecinos",
+    "blanked": "Hemos ____ con el apoyo de nuestros vecinos",
+    "subject": "nosotros",
+    "english": "We've counted on our neighbors' support."
+  },
+  {
+    "full": "Ustedes han contado los votos con cuidado",
+    "blanked": "Ustedes han ____ los votos con cuidado",
+    "subject": "Uds.",
+    "english": "You all have counted the votes carefully."
+  }
+]

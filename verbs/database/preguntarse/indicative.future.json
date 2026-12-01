@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me preguntaré si tomé la decisión correcta",
+    "blanked": "____ si tomé la decisión correcta",
+    "subject": "yo",
+    "english": "I'll wonder whether I made the right decision."
+  },
+  {
+    "full": "¿Te preguntarás qué pasó con los demás?",
+    "blanked": "¿____ qué pasó con los demás?",
+    "subject": "tú",
+    "english": "Will you wonder what happened to the others?"
+  },
+  {
+    "full": "Mi jefe se preguntará por qué llegamos tarde",
+    "blanked": "Mi jefe ____ por qué llegamos tarde",
+    "subject": "él",
+    "english": "My boss will wonder why we arrived late."
+  },
+  {
+    "full": "Nos preguntaremos si fue buena idea salir tan tarde",
+    "blanked": "____ si fue buena idea salir tan tarde",
+    "subject": "nosotros",
+    "english": "We'll wonder whether it was a good idea to leave so late."
+  },
+  {
+    "full": "Ustedes se preguntarán dónde pueden estacionarse",
+    "blanked": "Ustedes ____ dónde pueden estacionarse",
+    "subject": "Uds.",
+    "english": "You all will wonder where you can park."
+  }
+]

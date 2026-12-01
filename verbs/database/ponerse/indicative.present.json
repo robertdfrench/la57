@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me pongo bloqueador antes de ir a la playa",
+    "blanked": "Yo ____ bloqueador antes de ir a la playa",
+    "subject": "yo",
+    "english": "I put on sunscreen before going to the beach."
+  },
+  {
+    "full": "¿Te pones una chamarra cuando hace frío?",
+    "blanked": "¿____ una chamarra cuando hace frío?",
+    "subject": "tú",
+    "english": "Do you put on a jacket when it's cold?"
+  },
+  {
+    "full": "Mi hermana se pone de malas cuando tiene hambre",
+    "blanked": "Mi hermana ____ de malas cuando tiene hambre",
+    "subject": "ella",
+    "english": "My sister gets cranky when she's hungry."
+  },
+  {
+    "full": "Nos ponemos cómodos en la sala antes de ver una película",
+    "blanked": "____ cómodos en la sala antes de ver una película",
+    "subject": "nosotros",
+    "english": "We get comfortable in the living room before watching a movie."
+  },
+  {
+    "full": "¿Ustedes se ponen de acuerdo por mensaje?",
+    "blanked": "¿Ustedes ____ de acuerdo por mensaje?",
+    "subject": "Uds.",
+    "english": "Do you all reach an agreement by text?"
+  }
+]

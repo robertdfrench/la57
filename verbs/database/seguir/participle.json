@@ -1,0 +1,32 @@
+[
+  {
+    "full": "He seguido tus consejos y me ha ido mejor",
+    "blanked": "He ____ tus consejos y me ha ido mejor",
+    "subject": "yo",
+    "english": "I've followed your advice, and things have gone better for me."
+  },
+  {
+    "full": "¿Has seguido la receta al pie de la letra?",
+    "blanked": "¿Has ____ la receta al pie de la letra?",
+    "subject": "tú",
+    "english": "Have you followed the recipe to the letter?"
+  },
+  {
+    "full": "Mi hermana ha seguido estudiando para el examen",
+    "blanked": "Mi hermana ha ____ estudiando para el examen",
+    "subject": "ella",
+    "english": "My sister has kept studying for the exam."
+  },
+  {
+    "full": "Hemos seguido el partido por la radio",
+    "blanked": "Hemos ____ el partido por la radio",
+    "subject": "nosotros",
+    "english": "We've followed the game on the radio."
+  },
+  {
+    "full": "Los vecinos habían seguido el camino hasta el río",
+    "blanked": "Los vecinos habían ____ el camino hasta el río",
+    "subject": "ellos",
+    "english": "The neighbors had followed the path to the river."
+  }
+]

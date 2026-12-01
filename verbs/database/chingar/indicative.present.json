@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo chingo mucho a mi hermano con que le va al América.",
+    "english": "I give my brother a lot of shit for rooting for América.",
+    "blanked": "Yo ____ mucho a mi hermano con que le va al América.",
+    "subject": "yo"
+  },
+  {
+    "full": "Siempre chingas con lo mismo cuando pierde tu equipo.",
+    "english": "You always bitch about the same thing when your team loses.",
+    "blanked": "Siempre ____ con lo mismo cuando pierde tu equipo.",
+    "subject": "tú"
+  },
+  {
+    "full": "Mi vecino chinga a todo el edificio con sus fiestas.",
+    "english": "My neighbor pisses off the whole building with his parties.",
+    "blanked": "Mi vecino ____ a todo el edificio con sus fiestas.",
+    "subject": "él"
+  },
+  {
+    "full": "Cada vez que pierde el Cruz Azul, chingamos a Beto en el chat.",
+    "english": "Every time Cruz Azul loses, we give Beto shit in the group chat.",
+    "blanked": "Cada vez que pierde el Cruz Azul, ____ a Beto en el chat.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Ustedes nomás chingan cuando uno quiere echarse una siesta.",
+    "english": "You guys always start messing with me when I'm trying to take a nap.",
+    "blanked": "Ustedes nomás ____ cuando uno quiere echarse una siesta.",
+    "subject": "Uds."
+  }
+]

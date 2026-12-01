@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Vuelvo a casa después de las seis",
+    "blanked": "____ a casa después de las seis",
+    "subject": "yo",
+    "english": "I come home after six."
+  },
+  {
+    "full": "¿Vuelves a comer con nosotros el domingo?",
+    "blanked": "¿____ a comer con nosotros el domingo?",
+    "subject": "tú",
+    "english": "Are you coming back to eat with us on Sunday?"
+  },
+  {
+    "full": "Mi mamá vuelve temprano del mercado",
+    "blanked": "Mi mamá ____ temprano del mercado",
+    "subject": "ella",
+    "english": "My mom comes back from the market early."
+  },
+  {
+    "full": "Volvemos a usar esta sala para las juntas",
+    "blanked": "____ a usar esta sala para las juntas",
+    "subject": "nosotros",
+    "english": "We use this room again for meetings."
+  },
+  {
+    "full": "Ustedes vuelven por la misma carretera",
+    "blanked": "Ustedes ____ por la misma carretera",
+    "subject": "Uds.",
+    "english": "You all are returning by the same highway."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que no te desplomes con este calor",
+    "blanked": "Espero que no ____ con este calor",
+    "subject": "tú",
+    "english": "I hope you don't collapse in this heat."
+  },
+  {
+    "full": "Es mejor que nos desplomemos aquí a la sombra para descansar",
+    "blanked": "Es mejor que ____ aquí a la sombra para descansar",
+    "subject": "nosotros",
+    "english": "We'd better collapse here in the shade to rest."
+  },
+  {
+    "full": "Mi mamá teme que me desplome después del turno",
+    "blanked": "Mi mamá teme que ____ después del turno",
+    "subject": "yo",
+    "english": "My mom is afraid I'll collapse after my shift."
+  },
+  {
+    "full": "El entrenador no quiere que el jugador se desplome en la cancha",
+    "blanked": "El entrenador no quiere que el jugador ____ en la cancha",
+    "subject": "él",
+    "english": "The coach doesn't want the player to collapse on the field."
+  },
+  {
+    "full": "Tomen agua para que no se desplomen con el calor",
+    "blanked": "Tomen agua para que no ____ con el calor",
+    "subject": "Uds.",
+    "english": "Drink water so you all don't collapse in the heat."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer ayudé a mi vecino a mover unos muebles",
+    "blanked": "Ayer ____ a mi vecino a mover unos muebles",
+    "subject": "yo",
+    "english": "I helped my neighbor move some furniture yesterday."
+  },
+  {
+    "full": "¿Ayudaste a tu hermana con el proyecto?",
+    "blanked": "¿____ a tu hermana con el proyecto?",
+    "subject": "tú",
+    "english": "Did you help your sister with the project?"
+  },
+  {
+    "full": "Mi papá ayudó a reparar la cerca el sábado",
+    "blanked": "Mi papá ____ a reparar la cerca el sábado",
+    "subject": "él",
+    "english": "My dad helped repair the fence on Saturday."
+  },
+  {
+    "full": "Ayudamos a servir la comida en la kermés",
+    "blanked": "____ a servir la comida en la kermés",
+    "subject": "nosotros",
+    "english": "We helped serve the food at the school fair."
+  },
+  {
+    "full": "Los vecinos ayudaron a recoger la basura del parque",
+    "blanked": "Los vecinos ____ a recoger la basura del parque",
+    "subject": "ellos",
+    "english": "The neighbors helped pick up the trash in the park."
+  }
+]

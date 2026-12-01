@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Cuando llegues, te enseñaré el cuarto donde te vas a quedar.",
+    "english": "When you get there, I'll show you the room where you're staying.",
+    "blanked": "Cuando llegues, te ____ el cuarto donde te vas a quedar.",
+    "subject": "yo"
+  },
+  {
+    "full": "¿Me enseñarás a hacer la salsa cuando vengas?",
+    "english": "Will you teach me how to make the sauce when you come?",
+    "blanked": "¿Me ____ a hacer la salsa cuando vengas?",
+    "subject": "tú"
+  },
+  {
+    "full": "El maestro les enseñará a los alumnos a usar el microscopio.",
+    "english": "The teacher will teach students how to use the microscope.",
+    "blanked": "El maestro les ____ a los alumnos a usar el microscopio.",
+    "subject": "él"
+  },
+  {
+    "full": "En la próxima clase les enseñaremos a preparar masa para tamales.",
+    "english": "In the next class we'll teach you how to prepare dough for tamales.",
+    "blanked": "En la próxima clase les ____ a preparar masa para tamales.",
+    "subject": "nosotros"
+  },
+  {
+    "full": "Las artesanas nos enseñarán cómo se pinta la cerámica.",
+    "english": "The artisans will teach us how to paint ceramics.",
+    "blanked": "Las artesanas nos ____ cómo se pinta la cerámica.",
+    "subject": "ellas"
+  }
+]

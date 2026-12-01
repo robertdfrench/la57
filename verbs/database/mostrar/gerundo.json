@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Estoy mostrando las fotos de mis vacaciones",
+    "blanked": "Estoy ____ las fotos de mis vacaciones",
+    "subject": "yo",
+    "english": "I'm showing the photos from my vacation."
+  },
+  {
+    "full": "Mi hermana está mostrando su nueva casa",
+    "blanked": "Mi hermana está ____ su nueva casa",
+    "subject": "ella",
+    "english": "My sister is showing her new house."
+  },
+  {
+    "full": "Estamos mostrando nuestras identificaciones en la entrada",
+    "blanked": "Estamos ____ nuestras identificaciones en la entrada",
+    "subject": "nosotros",
+    "english": "We're showing our IDs at the entrance."
+  },
+  {
+    "full": "¿Estás mostrando el mensaje a tus amigos?",
+    "blanked": "¿Estás ____ el mensaje a tus amigos?",
+    "subject": "tú",
+    "english": "Are you showing the message to your friends?"
+  },
+  {
+    "full": "Ustedes están mostrando los resultados en la pantalla",
+    "blanked": "Ustedes están ____ los resultados en la pantalla",
+    "subject": "Uds.",
+    "english": "You all are displaying the results on the screen."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he ensañado con él por una tontería",
+    "blanked": "Me he ____ con él por una tontería",
+    "subject": "yo",
+    "english": "I've taken my anger out on him over something silly."
+  },
+  {
+    "full": "¿Te has ensañado con alguien en el trabajo?",
+    "blanked": "¿Te has ____ con alguien en el trabajo?",
+    "subject": "tú",
+    "english": "Have you been merciless toward anyone at work?"
+  },
+  {
+    "full": "Se ha ensañado con su rival desde el primer minuto",
+    "blanked": "Se ha ____ con su rival desde el primer minuto",
+    "subject": "ella",
+    "english": "She's been relentless toward her rival from the first minute."
+  },
+  {
+    "full": "Nos hemos ensañado con el equipo por perder un partido",
+    "blanked": "Nos hemos ____ con el equipo por perder un partido",
+    "subject": "nosotros",
+    "english": "We've been hard on the team for losing one game."
+  },
+  {
+    "full": "Se habían ensañado con los más vulnerables",
+    "blanked": "Se habían ____ con los más vulnerables",
+    "subject": "ellos",
+    "english": "They had been merciless toward the most vulnerable."
+  }
+]

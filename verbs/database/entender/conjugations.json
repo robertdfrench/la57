@@ -1,0 +1,65 @@
+{
+  "infinitive": "entender",
+  "english": [
+    "to understand",
+    "to understand or get (something)",
+    "to comprehend; to make sense of"
+  ],
+  "conjugations": {
+    "gerund": "entendiendo",
+    "participle": "entendido",
+    "indicative": {
+      "present": {
+        "yo": "entiendo",
+        "tú": "entiendes",
+        "él": "entiende",
+        "nosotros": "entendemos",
+        "Uds.": "entienden"
+      },
+      "preterite": {
+        "yo": "entendí",
+        "tú": "entendiste",
+        "él": "entendió",
+        "nosotros": "entendimos",
+        "Uds.": "entendieron"
+      },
+      "imperfect": {
+        "yo": "entendía",
+        "tú": "entendías",
+        "él": "entendía",
+        "nosotros": "entendíamos",
+        "Uds.": "entendían"
+      },
+      "future": {
+        "yo": "entenderé",
+        "tú": "entenderás",
+        "él": "entenderá",
+        "nosotros": "entenderemos",
+        "Uds.": "entenderán"
+      },
+      "conditional": {
+        "yo": "entendería",
+        "tú": "entenderías",
+        "él": "entendería",
+        "nosotros": "entenderíamos",
+        "Uds.": "entenderían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "entienda",
+        "tú": "entiendas",
+        "él": "entienda",
+        "nosotros": "entendamos",
+        "Uds.": "entiendan"
+      },
+      "imperfect": {
+        "yo": "entendiera",
+        "tú": "entendieras",
+        "él": "entendiera",
+        "nosotros": "entendiéramos",
+        "Uds.": "entendieran"
+      }
+    }
+  }
+}

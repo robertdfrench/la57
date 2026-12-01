@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Espero que logres descansar este fin de semana",
+    "blanked": "Espero que ____ descansar este fin de semana",
+    "subject": "tú",
+    "english": "I hope you manage to get some rest this weekend."
+  },
+  {
+    "full": "Es importante que logremos terminar antes del viernes",
+    "blanked": "Es importante que ____ terminar antes del viernes",
+    "subject": "nosotros",
+    "english": "It's important that we manage to finish before Friday."
+  },
+  {
+    "full": "Mi jefa quiere que logre resolverlo hoy",
+    "blanked": "Mi jefa quiere que ____ resolverlo hoy",
+    "subject": "yo",
+    "english": "My boss wants me to manage to solve it today."
+  },
+  {
+    "full": "Ojalá que su equipo logre clasificar a la final",
+    "blanked": "Ojalá que su equipo ____ clasificar a la final",
+    "subject": "él",
+    "english": "I hope his team manages to qualify for the final."
+  },
+  {
+    "full": "Les damos más tiempo para que ustedes logren acabar el examen",
+    "blanked": "Les damos más tiempo para que ustedes ____ acabar el examen",
+    "subject": "Uds.",
+    "english": "We're giving you all more time so you can manage to finish the exam."
+  }
+]

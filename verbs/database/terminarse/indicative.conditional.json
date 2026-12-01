@@ -1,0 +1,32 @@
+[
+  {
+    "full": "La reunión se terminaría antes si todos llegaran puntuales.",
+    "blanked": "La reunión ____ antes si todos llegaran puntuales.",
+    "subject": "ella",
+    "english": "The meeting would end sooner if everyone arrived on time."
+  },
+  {
+    "full": "Me terminaría el libro hoy si tuviera un rato libre.",
+    "blanked": "____ el libro hoy si tuviera un rato libre.",
+    "subject": "yo",
+    "english": "I'd finish the book today if I had some free time."
+  },
+  {
+    "full": "¿Te terminarías el pastel si te guardo una rebanada?",
+    "blanked": "¿____ el pastel si te guardo una rebanada?",
+    "subject": "tú",
+    "english": "Would you finish the cake if I saved you a slice?"
+  },
+  {
+    "full": "Nos terminaríamos el trabajo esta noche si no hubiera tanto ruido.",
+    "blanked": "____ el trabajo esta noche si no hubiera tanto ruido.",
+    "subject": "nosotros",
+    "english": "We'd finish the work tonight if it weren't so noisy."
+  },
+  {
+    "full": "Ellos se terminarían las bebidas antes de que cerrara el bar.",
+    "blanked": "Ellos ____ las bebidas antes de que cerrara el bar.",
+    "subject": "ellos",
+    "english": "They'd finish their drinks before the bar closed."
+  }
+]

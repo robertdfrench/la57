@@ -1,0 +1,64 @@
+{
+  "infinitive": "ir",
+  "english": [
+    "to go",
+    "to be going to do something (ir a)"
+  ],
+  "conjugations": {
+    "gerund": "yendo",
+    "participle": "ido",
+    "indicative": {
+      "present": {
+        "yo": "voy",
+        "tú": "vas",
+        "él": "va",
+        "nosotros": "vamos",
+        "Uds.": "van"
+      },
+      "preterite": {
+        "yo": "fui",
+        "tú": "fuiste",
+        "él": "fue",
+        "nosotros": "fuimos",
+        "Uds.": "fueron"
+      },
+      "imperfect": {
+        "yo": "iba",
+        "tú": "ibas",
+        "él": "iba",
+        "nosotros": "íbamos",
+        "Uds.": "iban"
+      },
+      "future": {
+        "yo": "iré",
+        "tú": "irás",
+        "él": "irá",
+        "nosotros": "iremos",
+        "Uds.": "irán"
+      },
+      "conditional": {
+        "yo": "iría",
+        "tú": "irías",
+        "él": "iría",
+        "nosotros": "iríamos",
+        "Uds.": "irían"
+      }
+    },
+    "subjunctive": {
+      "present": {
+        "yo": "vaya",
+        "tú": "vayas",
+        "él": "vaya",
+        "nosotros": "vayamos",
+        "Uds.": "vayan"
+      },
+      "imperfect": {
+        "yo": "fuera",
+        "tú": "fueras",
+        "él": "fuera",
+        "nosotros": "fuéramos",
+        "Uds.": "fueran"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi abuela quería que me atreviera a bailar",
+    "blanked": "Mi abuela quería que ____ a bailar",
+    "subject": "yo",
+    "english": "My grandmother wanted me to dare to dance."
+  },
+  {
+    "full": "Si te atrevieras a hablar, te escucharían",
+    "blanked": "Si ____ a hablar, te escucharían",
+    "subject": "tú",
+    "english": "If you dared to speak, they would listen to you."
+  },
+  {
+    "full": "Mi papá esperaba que mi hermano se atreviera a manejar",
+    "blanked": "Mi papá esperaba que mi hermano ____ a manejar",
+    "subject": "él",
+    "english": "My dad hoped my brother would dare to drive."
+  },
+  {
+    "full": "Nos pidieron que nos atreviéramos a proponer otra solución",
+    "blanked": "Nos pidieron que ____ a proponer otra solución",
+    "subject": "nosotros",
+    "english": "They asked us to dare to suggest another solution."
+  },
+  {
+    "full": "La entrenadora quería que sus jugadoras se atrevieran a competir",
+    "blanked": "La entrenadora quería que sus jugadoras ____ a competir",
+    "subject": "ellas",
+    "english": "The coach wanted her players to dare to compete."
+  }
+]

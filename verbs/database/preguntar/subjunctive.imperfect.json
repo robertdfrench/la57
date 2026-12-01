@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Mi mamá quería que preguntara por los resultados",
+    "blanked": "Mi mamá quería que ____ por los resultados",
+    "subject": "yo",
+    "english": "My mom wanted me to ask about the results."
+  },
+  {
+    "full": "Si preguntáramos con tiempo, alcanzaríamos lugar",
+    "blanked": "Si ____ con tiempo, alcanzaríamos lugar",
+    "subject": "nosotros",
+    "english": "If we asked in advance, we'd get a spot."
+  },
+  {
+    "full": "Te pedí que preguntaras cuánto faltaba",
+    "blanked": "Te pedí que ____ cuánto faltaba",
+    "subject": "tú",
+    "english": "I asked you to find out how much longer it would take."
+  },
+  {
+    "full": "La directora quería que él preguntara antes de cambiar la fecha",
+    "blanked": "La directora quería que él ____ antes de cambiar la fecha",
+    "subject": "él",
+    "english": "The principal wanted him to ask before changing the date."
+  },
+  {
+    "full": "Les sugerí que preguntaran por el descuento",
+    "blanked": "Les sugerí que ____ por el descuento",
+    "subject": "Uds.",
+    "english": "I suggested that you all ask about the discount."
+  }
+]

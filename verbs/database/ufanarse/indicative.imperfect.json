@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De joven, me ufanaba de mis buenas calificaciones",
+    "blanked": "De joven, ____ de mis buenas calificaciones",
+    "subject": "yo",
+    "english": "When I was young, I used to brag about my good grades."
+  },
+  {
+    "full": "Antes te ufanabas de tus viajes por México",
+    "blanked": "Antes ____ de tus viajes por México",
+    "subject": "tú",
+    "english": "You used to brag about your trips around Mexico."
+  },
+  {
+    "full": "Mi abuelo se ufanaba de conocer a todo el barrio",
+    "blanked": "Mi abuelo ____ de conocer a todo el barrio",
+    "subject": "él",
+    "english": "My grandfather used to boast about knowing everyone in the neighborhood."
+  },
+  {
+    "full": "Nos ufanábamos de preparar la mejor salsa",
+    "blanked": "____ de preparar la mejor salsa",
+    "subject": "nosotros",
+    "english": "We used to take pride in making the best salsa."
+  },
+  {
+    "full": "Mis tíos se ufanaban de sus caballos",
+    "blanked": "Mis tíos ____ de sus caballos",
+    "subject": "ellos",
+    "english": "My uncles used to boast about their horses."
+  }
+]

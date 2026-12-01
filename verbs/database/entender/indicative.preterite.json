@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Entendí el mensaje después de la reunión.",
+    "subject": "yo",
+    "english": "I understood the message after the meeting.",
+    "blanked": "____ el mensaje después de la reunión."
+  },
+  {
+    "full": "¿Entendiste las instrucciones del mapa?",
+    "subject": "tú",
+    "english": "Did you understand the map instructions?",
+    "blanked": "¿____ las instrucciones del mapa?"
+  },
+  {
+    "full": "Él entendió por qué cambiaron la fecha.",
+    "subject": "él",
+    "english": "He understood why they changed the date.",
+    "blanked": "Él ____ por qué cambiaron la fecha."
+  },
+  {
+    "full": "Entendimos el problema cuando vimos los datos.",
+    "subject": "nosotros",
+    "english": "We understood the problem when we saw the data.",
+    "blanked": "____ el problema cuando vimos los datos."
+  },
+  {
+    "full": "Uds. entendieron el aviso antes de salir.",
+    "subject": "Uds.",
+    "english": "You all understood the notice before leaving.",
+    "blanked": "Uds. ____ el aviso antes de salir."
+  }
+]

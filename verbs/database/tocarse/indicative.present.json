@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me toco la nariz cuando estoy nervioso",
+    "blanked": "Yo ____ la nariz cuando estoy nervioso",
+    "subject": "yo",
+    "english": "I touch my nose when I'm nervous."
+  },
+  {
+    "full": "¿Te tocas la barba cuando estás pensando?",
+    "blanked": "¿____ la barba cuando estás pensando?",
+    "subject": "tú",
+    "english": "Do you touch your beard when you're thinking?"
+  },
+  {
+    "full": "Mi papá se toca la frente para acomodarse el sombrero",
+    "blanked": "Mi papá ____ la frente para acomodarse el sombrero",
+    "subject": "él",
+    "english": "My dad touches his forehead to adjust his hat."
+  },
+  {
+    "full": "Nos tocamos los hombros para revisar si traemos bloqueador",
+    "blanked": "____ los hombros para revisar si traemos bloqueador",
+    "subject": "nosotros",
+    "english": "We touch our shoulders to check whether we have sunscreen on."
+  },
+  {
+    "full": "¿Ustedes se tocan la cara cuando están preocupados?",
+    "blanked": "¿Ustedes ____ la cara cuando están preocupados?",
+    "subject": "Uds.",
+    "english": "Do you all touch your faces when you're worried?"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Ayer seguí el consejo de mi papá",
+    "blanked": "Ayer ____ el consejo de mi papá",
+    "subject": "yo",
+    "english": "Yesterday I followed my dad's advice."
+  },
+  {
+    "full": "¿Seguiste la receta para hacer el mole?",
+    "blanked": "¿____ la receta para hacer el mole?",
+    "subject": "tú",
+    "english": "Did you follow the recipe to make the mole?"
+  },
+  {
+    "full": "Mi primo siguió el camino hasta el pueblo",
+    "blanked": "Mi primo ____ el camino hasta el pueblo",
+    "subject": "él",
+    "english": "My cousin followed the road to the town."
+  },
+  {
+    "full": "Seguimos el partido desde la casa",
+    "blanked": "____ el partido desde la casa",
+    "subject": "nosotros",
+    "english": "We followed the game from home."
+  },
+  {
+    "full": "Los turistas siguieron a la guía por el museo",
+    "blanked": "Los turistas ____ a la guía por el museo",
+    "subject": "ellos",
+    "english": "The tourists followed the guide through the museum."
+  }
+]

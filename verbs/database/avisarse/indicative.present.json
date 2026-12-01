@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me aviso cuando cambian la hora de la cita",
+    "blanked": "Yo ____ cuando cambian la hora de la cita",
+    "subject": "yo",
+    "english": "I find out when they change the appointment time."
+  },
+  {
+    "full": "¿Tú te avisas si el camión viene tarde?",
+    "blanked": "¿Tú ____ si el camión viene tarde?",
+    "subject": "tú",
+    "english": "Do you let yourself know if the bus is running late?"
+  },
+  {
+    "full": "Mi hermano se avisa de los partidos por la radio",
+    "blanked": "Mi hermano ____ de los partidos por la radio",
+    "subject": "él",
+    "english": "My brother hears about the games on the radio."
+  },
+  {
+    "full": "Nosotros nos avisamos cuando ya vamos en camino",
+    "blanked": "Nosotros ____ cuando ya vamos en camino",
+    "subject": "nosotros",
+    "english": "We let each other know when we're already on our way."
+  },
+  {
+    "full": "¿Ustedes se avisan cuando llegan a la oficina?",
+    "blanked": "¿Ustedes ____ cuando llegan a la oficina?",
+    "subject": "Uds.",
+    "english": "Do you all let each other know when you get to the office?"
+  }
+]

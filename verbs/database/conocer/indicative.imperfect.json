@@ -1,0 +1,32 @@
+[
+  {
+    "full": "De niña, conocía muy bien las calles de mi pueblo",
+    "blanked": "De niña, ____ muy bien las calles de mi pueblo",
+    "subject": "yo",
+    "english": "When I was a girl, I knew the streets of my town very well."
+  },
+  {
+    "full": "Antes conocías a todos los comerciantes del mercado",
+    "blanked": "Antes ____ a todos los comerciantes del mercado",
+    "subject": "tú",
+    "english": "You used to know all the vendors at the market."
+  },
+  {
+    "full": "Mi abuelo conocía muchas historias de la Revolución",
+    "blanked": "Mi abuelo ____ muchas historias de la Revolución",
+    "subject": "él",
+    "english": "My grandfather knew many stories about the Revolution."
+  },
+  {
+    "full": "Conocíamos ese restaurante desde que éramos estudiantes",
+    "blanked": "____ ese restaurante desde que éramos estudiantes",
+    "subject": "nosotros",
+    "english": "We had known about that restaurant since we were students."
+  },
+  {
+    "full": "Los vecinos conocían bien al dueño de la tiendita",
+    "blanked": "Los vecinos ____ bien al dueño de la tiendita",
+    "subject": "ellos",
+    "english": "The neighbors knew the owner of the little corner store well."
+  }
+]

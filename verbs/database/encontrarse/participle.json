@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Me he encontrado con mi vecino en el mercado",
+    "blanked": "Me he ____ con mi vecino en el mercado",
+    "subject": "yo",
+    "english": "I've run into my neighbor at the market."
+  },
+  {
+    "full": "¿Te has encontrado con Ana últimamente?",
+    "blanked": "¿Te has ____ con Ana últimamente?",
+    "subject": "tú",
+    "english": "Have you run into Ana lately?"
+  },
+  {
+    "full": "Se ha encontrado en una situación complicada",
+    "blanked": "Se ha ____ en una situación complicada",
+    "subject": "ella",
+    "english": "She's found herself in a difficult situation."
+  },
+  {
+    "full": "Nos hemos encontrado varias veces en la misma cafetería",
+    "blanked": "Nos hemos ____ varias veces en la misma cafetería",
+    "subject": "nosotros",
+    "english": "We've run into each other several times at the same coffee shop."
+  },
+  {
+    "full": "Se han encontrado con una sorpresa al llegar a casa",
+    "blanked": "Se han ____ con una sorpresa al llegar a casa",
+    "subject": "Uds.",
+    "english": "You've all found a surprise when you got home."
+  }
+]
