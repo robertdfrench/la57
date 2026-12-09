@@ -1,12 +1,16 @@
+mod conjugation;
+pub(crate) use conjugation::context_cards;
+
 use std::{collections::BTreeMap, rc::Rc};
 
 use anyhow::{Context, Result, ensure};
 use clap::ValueEnum;
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 
 include!(concat!(env!("OUT_DIR"), "/verb_data.rs"));
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
 pub enum Form {
     Present,
     Preterite,
@@ -15,6 +19,15 @@ pub enum Form {
     Conditional,
     PresentSubjunctive,
     ImperfectSubjunctive,
+    PresentPerfect,
+    PastPerfect,
+    PreteriteAnterior,
+    FuturePerfect,
+    ConditionalPerfect,
+    PresentPerfectSubjunctive,
+    PastPerfectSubjunctive,
+    FutureSubjunctive,
+    FuturePerfectSubjunctive,
     Gerund,
     Participle,
 }
@@ -29,7 +42,7 @@ impl Form {
             Self::Conditional => ("indicative", "conditional"),
             Self::PresentSubjunctive => ("subjunctive", "present"),
             Self::ImperfectSubjunctive => ("subjunctive", "imperfect"),
-            Self::Gerund | Self::Participle => return None,
+            _ => return None,
         })
     }
 
@@ -58,15 +71,65 @@ pub enum Exercise {
     Conjugation,
     Nonfinite,
     Sentence,
+    Paired,
 }
 
-pub struct Card {
-    pub id: String,
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Slot {
     pub verb: String,
     pub form: Form,
+    pub answers: Vec<String>,
+}
+
+impl Slot {
+    fn new(verb: &str, form: Form, answer: &str) -> Self {
+        let mut answers: Vec<_> = answer.split('|').map(str::to_owned).collect();
+        if matches!(
+            form,
+            Form::ImperfectSubjunctive | Form::PastPerfectSubjunctive
+        ) {
+            let primary = &answers[0];
+            if let Some(alternate) = primary.split_whitespace().find_map(|word| {
+                conjugation::subjunctive_variant(word, false)
+                    .map(|alt| primary.replacen(word, &alt, 1))
+            }) {
+                answers.push(alternate);
+            }
+        }
+        Self {
+            verb: verb.into(),
+            form,
+            answers,
+        }
+    }
+
+    pub fn accepts(&self, input: &str) -> bool {
+        let input = crate::course::normalized(input);
+        self.answers
+            .iter()
+            .any(|a| crate::course::normalized(a) == input)
+    }
+
+    pub fn cue(&self) -> String {
+        let label = self.form.label().replace('-', " ");
+        let register = if matches!(
+            self.form,
+            Form::PreteriteAnterior | Form::FutureSubjunctive | Form::FuturePerfectSubjunctive
+        ) {
+            " (rare, formal)"
+        } else {
+            ""
+        };
+        format!("{} · {label}{register}", self.verb)
+    }
+}
+
+#[derive(Clone, Debug)]
+pub struct Card {
+    pub id: String,
+    pub slots: Vec<Slot>,
     pub exercise: Exercise,
     pub prompt: String,
-    pub answer: String,
     pub sentence: Option<String>,
     pub subject: Option<String>,
     pub english: Rc<[String]>,
@@ -148,11 +211,9 @@ impl Verb {
                 for (subject, answer) in self.conjugations.moods.get(mood, tense)? {
                     cards.push(Card {
                         id: format!("{verb}/{label}/conjugation/{subject}"),
-                        verb: verb.clone(),
-                        form,
+                        slots: vec![Slot::new(verb, form, answer)],
                         exercise: Exercise::Conjugation,
                         prompt: format!("{verb} + {subject} + {label} = ____"),
-                        answer: answer.clone(),
                         sentence: None,
                         subject: None,
                         english: Rc::clone(&english),
@@ -174,13 +235,11 @@ impl Verb {
                     for (subject, answer) in gerunds {
                         cards.push(Card {
                             id: format!("{verb}/{label}/nonfinite/{subject}"),
-                            verb: verb.clone(),
-                            form,
+                            slots: vec![Slot::new(verb, form, answer)],
                             exercise: Exercise::Nonfinite,
                             prompt: format!(
                                 "{label}({verb}) + {subject} (pronoun attached) = ____"
                             ),
-                            answer: answer.clone(),
                             sentence: None,
                             subject: None,
                             english: Rc::clone(&english),
@@ -190,11 +249,9 @@ impl Verb {
                 } else {
                     cards.push(Card {
                         id: format!("{verb}/{label}/nonfinite"),
-                        verb: verb.clone(),
-                        form,
+                        slots: vec![Slot::new(verb, form, answer)],
                         exercise: Exercise::Nonfinite,
                         prompt: format!("{label}({verb}) = ____"),
-                        answer: answer.clone(),
                         sentence: None,
                         subject: None,
                         english: Rc::clone(&english),
@@ -212,11 +269,9 @@ impl Verb {
                         "{verb}/{label}/sentence/{}/{}",
                         example.blanked, example.full
                     ),
-                    verb: verb.clone(),
-                    form,
+                    slots: vec![Slot::new(verb, form, answer)],
                     exercise: Exercise::Sentence,
                     prompt: example.blanked.clone(),
-                    answer: answer.to_owned(),
                     sentence: Some(example.full.clone()),
                     subject: example.subject.clone(),
                     english: Rc::clone(&english),
@@ -228,9 +283,55 @@ impl Verb {
     }
 }
 
+// Historical sentence IDs contain the exact blanked and completed sentences,
+// even when the example has since been edited or its verb table was retired.
+pub fn restore_retired(id: &str) -> Option<Card> {
+    let mut parts = id.splitn(4, '/');
+    let verb = parts.next()?;
+    let form = Form::from_str(parts.next()?, false).ok()?;
+    let kind = parts.next()?;
+    let detail = parts.next()?;
+    let (exercise, prompt, sentence, answer) = match kind {
+        "sentence" => {
+            let (prompt, full) = detail.split_once('/')?;
+            let (before, after) = prompt.split_once("____")?;
+            let answer = full.strip_prefix(before)?.strip_suffix(after)?;
+            if answer.is_empty() || after.contains("____") {
+                return None;
+            }
+            (
+                Exercise::Sentence,
+                prompt.to_owned(),
+                Some(full.to_owned()),
+                answer,
+            )
+        }
+        "conjugation" if verb == "haber" => {
+            let answer = conjugation::auxiliary(form, detail)?;
+            (
+                Exercise::Conjugation,
+                format!("haber (auxiliary) + {detail} + {} = ____", form.label()),
+                None,
+                answer,
+            )
+        }
+        _ => return None,
+    };
+    Some(Card {
+        id: id.into(),
+        slots: vec![Slot::new(verb, form, answer)],
+        exercise,
+        prompt,
+        sentence,
+        subject: None,
+        english: Rc::from([]),
+        english_sentence: None,
+    })
+}
+
 pub fn load(verbs: &[String], forms: &[Form], exercises: &[Exercise]) -> Result<Vec<Card>> {
     let mut deck = Vec::new();
-    let mut found = Vec::new();
+
     for &(filename, json) in VERBS {
         let stem = filename
             .strip_suffix(".json")
@@ -244,16 +345,24 @@ pub fn load(verbs: &[String], forms: &[Form], exercises: &[Exercise]) -> Result<
             verb.infinitive == stem,
             "{filename}: infinitive does not match filename"
         );
-        found.push(verb.infinitive.clone());
+
         deck.extend(
             verb.cards()
                 .with_context(|| format!("reading embedded {filename}"))?
                 .into_iter()
-                .filter(|card| forms.is_empty() || forms.contains(&card.form))
+                .filter(|card| forms.is_empty() || forms.contains(&card.slots[0].form))
                 .filter(|card| exercises.is_empty() || exercises.contains(&card.exercise)),
         );
     }
-    let missing: Vec<_> = verbs.iter().filter(|verb| !found.contains(verb)).collect();
+    let include_single = exercises.is_empty() || exercises.contains(&Exercise::Conjugation);
+    let include_pair = exercises.is_empty() || exercises.contains(&Exercise::Paired);
+    if include_single || include_pair {
+        deck.extend(context_cards(verbs, forms, include_single, include_pair)?);
+    }
+    let missing: Vec<_> = verbs
+        .iter()
+        .filter(|verb| !HEADWORDS.contains(&verb.as_str()))
+        .collect();
     ensure!(
         missing.is_empty(),
         "verbs missing from the embedded database: {missing:?}"

@@ -1,92 +1,40 @@
 use std::{
-    collections::HashMap,
     env,
     fs::{self, File, OpenOptions},
-    io,
+    io::{BufWriter, Write},
     path::{Path, PathBuf},
     time::{SystemTime, UNIX_EPOCH},
 };
 
 use anyhow::{Context, Result};
-use rand::seq::IteratorRandom;
 use serde::{Deserialize, Serialize};
 use tempfile::NamedTempFile;
 
-use crate::deck::Card;
-
 const DAY: u64 = 86_400;
 
-#[derive(Default, Deserialize, Serialize)]
+#[derive(Clone, Debug, Default, Deserialize, Serialize)]
 pub struct Review {
     pub correct: u64,
     pub incorrect: u64,
     pub due: u64,
     interval: u64,
-}
-
-pub struct Progress {
-    reviews: HashMap<String, Review>,
-    path: PathBuf,
-    _lock: File,
-}
-
-impl Progress {
-    pub fn open() -> Result<Self> {
-        let path = state_path()?;
-        let directory = parent(&path);
-        fs::create_dir_all(directory)
-            .with_context(|| format!("creating state directory {}", directory.display()))?;
-        let mut lock_path = path.as_os_str().to_owned();
-        lock_path.push(".lock");
-        let lock = OpenOptions::new()
-            .write(true)
-            .create(true)
-            .truncate(false)
-            .open(lock_path)?;
-        lock.try_lock()
-            .with_context(|| format!("locking progress file {}", path.display()))?;
-        let reviews = match File::open(&path) {
-            Ok(file) => serde_json::from_reader(file)
-                .with_context(|| format!("reading progress from {}", path.display()))?,
-            Err(error) if error.kind() == io::ErrorKind::NotFound => HashMap::new(),
-            Err(error) => return Err(error).with_context(|| format!("opening {}", path.display())),
-        };
-        Ok(Self {
-            reviews,
-            path,
-            _lock: lock,
-        })
-    }
-
-    pub fn get(&self, card: &Card) -> Option<&Review> {
-        self.reviews.get(&card.id)
-    }
-
-    pub fn next(&self, deck: &[Card], now: u64) -> Option<usize> {
-        deck.iter()
-            .enumerate()
-            .filter(|(_, card)| self.get(card).is_none_or(|review| review.due <= now))
-            .choose(&mut rand::thread_rng())
-            .map(|(index, _)| index)
-    }
-
-    pub fn record(&mut self, card: &Card, right: bool, now: u64) -> Result<u64> {
-        let review = self.reviews.entry(card.id.clone()).or_default();
-        review.grade(right, now);
-        let due = review.due;
-        let mut temporary = NamedTempFile::new_in(parent(&self.path))?;
-        serde_json::to_writer(temporary.as_file_mut(), &self.reviews)?;
-        temporary.as_file().sync_all()?;
-        temporary
-            .persist(&self.path)
-            .with_context(|| format!("saving progress to {}", self.path.display()))?;
-        Ok(due)
-    }
+    #[serde(default)]
+    pub streak: u8,
+    #[serde(default)]
+    last_day: Option<i32>,
 }
 
 impl Review {
-    fn grade(&mut self, right: bool, now: u64) {
+    pub fn grade(&mut self, right: bool, now: u64) {
         if right {
+            let instant =
+                time::OffsetDateTime::from_unix_timestamp(now as i64).expect("valid review time");
+            let offset = time::UtcOffset::local_offset_at(instant).unwrap_or(time::UtcOffset::UTC);
+            let day = instant.to_offset(offset).date().to_julian_day();
+            if self.last_day != Some(day) {
+                self.streak = self.streak.saturating_add(1).min(3);
+                self.last_day = Some(day);
+            }
             self.correct += 1;
             self.interval = match self.interval {
                 0 => DAY,
@@ -96,11 +44,43 @@ impl Review {
             .min(365 * DAY);
             self.due = now + self.interval;
         } else {
+            self.streak = 0;
+            self.last_day = None;
             self.incorrect += 1;
             self.interval = 0;
             self.due = now + 60;
         }
     }
+}
+
+pub fn lock_state(path: &Path) -> Result<File> {
+    let directory = parent(path);
+    fs::create_dir_all(directory)
+        .with_context(|| format!("creating state directory {}", directory.display()))?;
+    let mut lock_path = path.as_os_str().to_owned();
+    lock_path.push(".lock");
+    let lock = OpenOptions::new()
+        .write(true)
+        .create(true)
+        .truncate(false)
+        .open(lock_path)?;
+    lock.try_lock()
+        .with_context(|| format!("locking progress file {}", path.display()))?;
+    Ok(lock)
+}
+
+pub fn save_state(path: &Path, value: &impl Serialize) -> Result<()> {
+    let mut temporary = NamedTempFile::new_in(parent(path))?;
+    {
+        let mut writer = BufWriter::new(temporary.as_file_mut());
+        serde_json::to_writer(&mut writer, value)?;
+        writer.flush()?;
+    }
+    temporary.as_file().sync_all()?;
+    temporary
+        .persist(path)
+        .with_context(|| format!("saving progress to {}", path.display()))?;
+    Ok(())
 }
 
 fn parent(path: &Path) -> &Path {
@@ -109,7 +89,7 @@ fn parent(path: &Path) -> &Path {
         .unwrap_or(Path::new("."))
 }
 
-fn state_path() -> Result<PathBuf> {
+pub fn state_path() -> Result<PathBuf> {
     let state_home = env::var_os("XDG_STATE_HOME")
         .map(PathBuf::from)
         .filter(|path| path.is_absolute())

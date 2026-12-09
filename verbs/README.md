@@ -26,3 +26,19 @@ Review remains automatic.
 Use `sh verbs/split.sh` to split legacy monolithic records. With
 `--remove-source`, the script removes each original after writing its parts.
 Use `make trim` to remove installed parts for verbs absent from the manifest.
+
+## Contextual conjugation drills
+
+Run `cargo run` to study. Single- and two-blank verb exercises appear alongside vocabulary, fill-in-the-blank, and multiple-choice cards. For a verb card with a sentence, type the entire Spanish sentence in one field, filling every blank, then press Enter. For a bare conjugation cue, enter just the requested verb form.
+
+Before a verb sentence appears, its content words are introduced as individual Spanish-to-English meaning cards. For example, *mejilla* accepts “cheek” and *moretón* accepts “bruise.” Each required word must have at least one correct meaning review before the sentence is eligible. A missed word returns on its own schedule. The first correct answer counts for every sentence that uses the word, even after a later miss.
+
+Codex identifies headwords and Mexican Spanish meanings in small batches when unfamiliar sentences come due. The course saves the results locally and continues offering ready reviews during preparation. A blocked sentence can lend its slot to a vocabulary card. Its remaining vocabulary and the sentence itself are admitted through the normal 95% rule, preserving the sentence’s original review history.
+
+Click **Clarify question** or press **F1** on a review card to ask Codex about its wording or cues. Press Enter to send your question. If Codex suggests a correction or retirement, review the proposal and choose whether to apply it. Esc returns to the card with your draft answer. Clarification does not grade the card.
+
+A new course starts with 100 English-meaning cards. At 95% association, new admissions alternate between conjugations and exercises from writing or reading. Conjugation admissions alternate between paired and single cards. If a writing slot is open and there are no saved candidates, the course offers a prompt. To limit future conjugation admissions while continuing your regular reviews, use filters such as `cargo run -- --verb trabajar --tense imperfect --exercise paired`.
+
+All reviews are saved in `course.json`. On first launch after upgrading, previously attempted verb cards from `progress.json` join the active set with their review history and due dates.
+
+The contextual catalog covers ten indicative and six subjunctive tenses. It labels the preterite anterior and the two future subjunctives as rare. The [Diccionario del español de México](https://dem.colmex.mx/Conjugacion/Regular) lists the tense paradigms.
