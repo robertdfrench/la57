@@ -46,6 +46,18 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
         .lines()
         .map(|line| line.split_once('\t').expect("supplemental verb and forms"))
         .collect();
+    let mut vocabulary: Value =
+        serde_json::from_str(include_str!("data/sentence-vocabulary.json"))?;
+    let meanings = vocabulary["meanings"].as_object_mut().unwrap();
+    for line in include_str!("data/starter.tsv")
+        .lines()
+        .chain(include_str!("data/supplemental-meanings.tsv").lines())
+    {
+        let (verb, answers) = line.split_once('\t').expect("verb definition");
+        meanings
+            .entry(verb)
+            .or_insert_with(|| serde_json::json!(answers.split('|').collect::<Vec<_>>()));
+    }
     let mut records = Vec::new();
     for line in clauses.lines() {
         let columns: Vec<_> = line.split('\t').collect();
@@ -61,6 +73,18 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
                 legacy_table
             };
             let table: Value = serde_json::from_slice(&fs::read(path)?)?;
+            let glosses = meanings
+                .entry(verb)
+                .or_insert_with(|| serde_json::json!([]))
+                .as_array_mut()
+                .unwrap();
+            if let Some(english) = table["english"].as_array() {
+                for gloss in english {
+                    if !glosses.contains(gloss) {
+                        glosses.push(gloss.clone());
+                    }
+                }
+            }
             let forms = &table["conjugations"];
             let mut simple = Vec::new();
             for (mood, tense) in [
@@ -103,6 +127,10 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
         records.push(serde_json::json!({"verb":verb,"subject":subject,"clause":clause,"simple":simple,"participle":participle}));
     }
     fs::write(
+        out.join("vocabulary.json"),
+        serde_json::to_vec(&vocabulary)?,
+    )?;
+    fs::write(
         out.join("conjugation-drills.json"),
         serde_json::to_vec(&records)?,
     )
@@ -114,6 +142,9 @@ fn main() -> io::Result<()> {
     println!("cargo:rerun-if-changed={}", database.display());
     println!("cargo:rerun-if-changed=data/verb-clauses.tsv");
     println!("cargo:rerun-if-changed=data/supplemental-forms.tsv");
+    println!("cargo:rerun-if-changed=data/starter.tsv");
+    println!("cargo:rerun-if-changed=data/sentence-vocabulary.json");
+    println!("cargo:rerun-if-changed=data/supplemental-meanings.tsv");
     bundle_clauses(&database, &out)?;
     let mut entries = fs::read_dir(&database)?.collect::<io::Result<Vec<_>>>()?;
     entries.sort_by_key(|e| e.file_name());

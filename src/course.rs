@@ -1,3 +1,4 @@
+pub mod senses;
 pub mod vocabulary;
 use crate::{
     deck::{self, Card, HEADWORDS, Slot},
@@ -11,7 +12,7 @@ use rand::{
 };
 use serde::{Deserialize, Serialize};
 use std::{
-    collections::{HashMap, HashSet, VecDeque},
+    collections::{BTreeSet, HashMap, HashSet, VecDeque},
     fs::File,
     io,
     path::{Path, PathBuf},
@@ -22,6 +23,7 @@ use unicode_normalization::UnicodeNormalization;
 #[serde(tag = "kind", content = "conjugation", rename_all = "snake_case")]
 pub enum Kind {
     Meaning,
+    Sense,
     Blank,
     MultipleChoice,
     Conjugation(Conjugation),
@@ -73,6 +75,8 @@ pub struct Exercise {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub instructions: Option<String>,
     pub prompt: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub target_verbs: Option<Vec<String>>,
     pub answers: Vec<String>,
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     pub choices: Vec<String>,
@@ -100,6 +104,7 @@ impl Exercise {
         Self {
             instructions: None,
             prompt: cues.join("\n"),
+            target_verbs: None,
             kind: Kind::Conjugation(Conjugation {
                 id: card.id,
                 slots: card.slots,
@@ -165,7 +170,7 @@ impl Exercise {
     pub fn accepts(&self, input: &str) -> bool {
         let key = |s: &str| {
             let s = normalized(s);
-            if self.kind == Kind::Meaning {
+            if matches!(self.kind, Kind::Meaning | Kind::Sense) {
                 s.strip_prefix("to ").unwrap_or(&s).to_owned()
             } else {
                 s
@@ -256,6 +261,8 @@ pub struct Course {
     pub writing: Vec<Submission>,
     #[serde(default)]
     vocabulary: vocabulary::Vocabulary,
+    #[serde(default, skip_serializing_if = "BTreeSet::is_empty")]
+    senses_prepared: BTreeSet<String>,
     #[serde(default, skip_serializing_if = "VecDeque::is_empty")]
     pub postponed: VecDeque<Entry>,
     #[serde(default)]
@@ -369,11 +376,32 @@ impl Store {
             }
             course.drills_imported = true;
         }
+        let missing_subjects = course
+            .active
+            .iter()
+            .chain(&course.postponed)
+            .chain(&course.withdrawn)
+            .any(|e| {
+                e.exercise.conjugation().is_some_and(|c| {
+                    c.slots
+                        .iter()
+                        .any(|s| s.form.is_tense() && s.person().is_none())
+                })
+            });
+        let restored =
+            if missing_subjects && !(verbs.is_empty() && forms.is_empty() && types.is_empty()) {
+                course.restore_subjects(&deck::load(&[], &[], &[])?)
+            } else if missing_subjects {
+                course.restore_subjects(&catalog)
+            } else {
+                false
+            };
         let initial = course.active.len();
-        let staged = course.stage_vocabulary(None);
         course.prepare_reserve(catalog);
+        let staged = course.stage_prerequisites(None);
+        let added_senses = course.prepare_bundled_senses();
         course.admit();
-        if migrating || staged || initial != course.active.len() {
+        if added_senses || migrating || restored || staged || initial != course.active.len() {
             save_state(&path, &course)?;
         }
         Ok(Self {
@@ -384,7 +412,7 @@ impl Store {
     }
 
     pub fn next_review(&mut self, now: u64) -> Result<Option<usize>> {
-        if self.course.stage_vocabulary(None) {
+        if self.course.stage_prerequisites(None) {
             self.course.admit();
             self.save()?;
         }
@@ -412,6 +440,7 @@ impl Course {
                         instructions: None,
                         choices: vec![],
                         prompt: word.into(),
+                        target_verbs: None,
                         answers: answers.split('|').map(String::from).collect(),
                     },
                     review: Review::default(),
@@ -453,6 +482,61 @@ impl Course {
         }
     }
 
+    fn restore_subjects(&mut self, catalog: &[Card]) -> bool {
+        let originals: HashMap<_, _> = catalog.iter().map(|c| (c.id.as_str(), c)).collect();
+        let mut restored = false;
+        for entry in self
+            .active
+            .iter_mut()
+            .chain(&mut self.withdrawn)
+            .chain(&mut self.postponed)
+        {
+            let exercise = &mut entry.exercise;
+            let Kind::Conjugation(c) = &mut exercise.kind else {
+                continue;
+            };
+            let original = originals.get(c.id.as_str()).filter(|old| {
+                old.sentence == c.sentence
+                    && exercise.prompt.lines().next() == Some(&old.prompt)
+                    && old.slots.len() == c.slots.len()
+            });
+            let bare = !c.requires_sentence();
+            for (i, slot) in c.slots.iter_mut().enumerate() {
+                if !slot.form.is_tense() || slot.person().is_some() {
+                    continue;
+                }
+                let subject = original
+                    .and_then(|old| {
+                        let target = &old.slots[i];
+                        (target.verb == slot.verb && target.form == slot.form)
+                            .then_some(target.subject.as_deref())
+                            .flatten()
+                    })
+                    .or_else(|| {
+                        if bare {
+                            exercise.prompt.lines().next()?.split(" + ").nth(1)
+                        } else if exercise.instructions.is_none() {
+                            exercise
+                                .prompt
+                                .lines()
+                                .find_map(|line| line.strip_prefix("Subject: "))
+                        } else {
+                            None
+                        }
+                    });
+                if let Some(subject) = subject {
+                    slot.subject = Some(subject.to_owned());
+                    if slot.person().is_some() {
+                        restored = true
+                    } else {
+                        slot.subject = None
+                    }
+                }
+            }
+        }
+        restored
+    }
+
     fn prepare_reserve(&mut self, mut catalog: Vec<Card>) {
         let active: HashSet<_> = self
             .active
@@ -479,11 +563,11 @@ impl Course {
 
     pub fn admit(&mut self) {
         while self.needed() > 0 {
-            if let Some(entry) = self.vocabulary_admission() {
+            if let Some(entry) = self.prerequisite_admission() {
                 self.active.push(entry);
                 continue;
             }
-            let exercise = if !self.writing_turn
+            let mut exercise = if !self.writing_turn
                 && let Some(card) = self.reserve.take(self.catalog_admitted)
             {
                 self.catalog_admitted += 1;
@@ -496,6 +580,7 @@ impl Course {
                 // Leave the writing turn open for a correction or related vocabulary.
                 break;
             };
+            exercise.add_bundled_meanings();
             self.active.push(Entry {
                 exercise,
                 review: Review::default(),
@@ -507,19 +592,23 @@ impl Course {
         let entry = &mut self.active[index];
         entry.review.grade(right, when);
         self.last_review_was_conjugation = Some(entry.exercise.conjugation().is_some());
+        if right && entry.review.correct == 1 && entry.exercise.kind == Kind::Meaning {
+            let word = vocabulary::headword(&entry.exercise.prompt);
+            self.queue_bundled_senses(word);
+        }
         self.admit();
     }
 
     pub fn next(&self, now: u64) -> Option<usize> {
         // Mix formats even when importing a backlog of overdue verb reviews.
         // Within each source, review the oldest due card before introducing an unseen one.
-        let associated = self.meaning_keys(true);
+        let associated = self.practiced_skills(true);
         if let Some(i) = self.next_prerequisite(now, &associated) {
             return Some(i);
         }
         let ready = || {
             self.active.iter().enumerate().filter(|(_, e)| {
-                e.review.due <= now && self.ready_for_sentence(&e.exercise, &associated)
+                e.review.due <= now && self.ready_for_review(&e.exercise, &associated)
             })
         };
         let preferred = self
@@ -575,7 +664,11 @@ impl Course {
             !e.same_card(&entry.exercise) && !replacement.as_ref().is_some_and(|c| e.same_card(c))
         });
         let previous = if let Some(exercise) = replacement {
-            let review = entry.review.clone();
+            let review = if entry.exercise.practiced_skill() == exercise.practiced_skill() {
+                entry.review.clone()
+            } else {
+                Review::default()
+            };
             std::mem::replace(&mut self.active[index], Entry { exercise, review })
         } else {
             self.active.remove(index)
@@ -688,6 +781,7 @@ mod tests {
     fn blank(n: usize) -> Exercise {
         Exercise {
             kind: Kind::Blank,
+            target_verbs: Some(vec![]),
             instructions: None,
             choices: vec![],
             prompt: format!("{n}. Yo ____ (ir, pretérito) al mercado."),
@@ -860,6 +954,22 @@ mod tests {
                 meanings: vec!["to work".into()],
             }],
         );
+        let prior = Exercise::from_card(
+            deck::load(
+                &["trabajar".into()],
+                &[deck::Form::Imperfect],
+                &[deck::Exercise::Conjugation],
+            )
+            .unwrap()
+            .into_iter()
+            .find(|c| c.id == "trabajar/imperfect/conjugation/yo")
+            .unwrap(),
+        );
+        let review = c.active[0].review.clone();
+        c.withdrawn.push(Entry {
+            exercise: prior,
+            review,
+        });
         let next = c.next(200).unwrap();
         assert!(c.active[next].exercise.conjugation().is_none());
         c.record(next, false, 200);
@@ -869,6 +979,13 @@ mod tests {
     #[test]
     fn every_catalog_card_accepts_its_displayed_answer_in_the_right_format() {
         for card in deck::load(&[], &[], &[]).unwrap() {
+            assert!(
+                card.slots
+                    .iter()
+                    .all(|s| !s.form.is_tense() || s.person().is_some()),
+                "{}",
+                card.id
+            );
             let full = card.sentence.is_some();
             let key = card
                 .sentence
@@ -944,6 +1061,7 @@ mod tests {
                 .course
                 .active
                 .iter()
+                .chain(&store.course.postponed)
                 .find(|e| e.exercise.conjugation().is_some_and(|c| c.id == old_id))
                 .unwrap();
             assert!(entry.exercise.grade(answer));

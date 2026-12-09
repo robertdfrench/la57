@@ -127,109 +127,136 @@ struct Pattern {
 
 fn pattern(form: Form) -> Pattern {
     use Form::*;
-    let (sentence, verb, tense, answer) = match form {
-        Present => ("La maestra {other} que {clause}.", "saber", Present, "sabe"),
+    let (sentence, verb, tense, subject, answer) = match form {
+        Present => (
+            "La maestra {other} que {clause}.",
+            "saber",
+            Present,
+            "ella",
+            "sabe",
+        ),
         Preterite => (
             "Ayer, la encargada {other} que {clause}.",
             "contar",
             Preterite,
+            "ella",
             "contó",
         ),
         Imperfect => (
             "Por aquel entonces, nadie {other} que {clause}.",
             "saber",
             Imperfect,
+            "él",
             "sabía",
         ),
         Future => (
             "Según lo que tú me {other} ayer, {clause}.",
             "contar",
             Preterite,
+            "tú",
             "contaste",
         ),
         Conditional => (
             "Si las circunstancias {other} distintas, {clause}.",
             "ser",
             ImperfectSubjunctive,
+            "ellas",
             "fueran",
         ),
         PresentSubjunctive => (
             "Todavía {other} posible que {clause}.",
             "ser",
             Present,
+            "impersonal",
             "es",
         ),
         ImperfectSubjunctive => (
             "La directora no {other} que {clause}.",
             "esperar",
             Imperfect,
+            "ella",
             "esperaba",
         ),
         PresentPerfect => (
             "Los vecinos {other} que últimamente {clause}.",
             "decir",
             Present,
+            "ellos",
             "dicen",
         ),
         PastPerfect => (
             "Cuando tú me {other}, ya {clause}.",
             "llamar",
             Preterite,
+            "tú",
             "llamaste",
         ),
         PreteriteAnterior => (
             "Apenas {clause}, la cronista lo {other} por escrito.",
             "dejar",
             Preterite,
+            "ella",
             "dejó",
         ),
         FuturePerfect => (
             "Cuando tú {other} la noticia mañana, ya {clause}.",
             "recibir",
             PresentSubjunctive,
+            "tú",
             "recibas",
         ),
         ConditionalPerfect => (
             "Según nos {other} la testigo, en otras circunstancias {clause}.",
             "explicar",
             Preterite,
+            "ella",
             "explicó",
         ),
-        PresentPerfectSubjunctive => ("No {other} seguro que {clause}.", "ser", Present, "es"),
+        PresentPerfectSubjunctive => (
+            "No {other} seguro que {clause}.",
+            "ser",
+            Present,
+            "impersonal",
+            "es",
+        ),
         PastPerfectSubjunctive => (
             "A nadie le {other} posible que para entonces {clause}.",
             "parecer",
             Imperfect,
+            "impersonal",
             "parecía",
         ),
         FutureSubjunctive => (
             "Si {clause}, quien dé fe de ello lo {other} por escrito.",
             "hacer",
             Future,
+            "él",
             "hará",
         ),
         FuturePerfectSubjunctive => (
             "Si al cierre del plazo {clause}, la autoridad lo {other} en el informe.",
             "apuntar",
             Future,
+            "ella",
             "apuntará",
         ),
         Gerund | Participle => unreachable!("not a finite tense"),
     };
     Pattern {
         sentence,
-        partner: Slot::new(verb, tense, answer),
+        partner: Slot::new(verb, tense, answer).for_subject(subject),
     }
 }
 
 // In these scenarios both actions matter to the meaning of the English cue.
 fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'static str)> {
     use Form::*;
-    let (sentence, other, tense, answer, english) = match (verb, form) {
+    let (sentence, other, tense, subject, answer, english) = match (verb, form) {
         ("trabajar", Imperfect) => (
             "Yo ya ____ antes de que tú me lo {other}.",
             "decir",
             ImperfectSubjunctive,
+            "tú",
             "dijeras",
             "I was already working before you told me.",
         ),
@@ -237,6 +264,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Cuando tú {other} a mi casa, yo ya ____ rumbo a la central.",
             "llegar",
             Preterite,
+            "tú",
             "llegaste",
             "When you arrived at my house, I had already left for the bus station.",
         ),
@@ -244,6 +272,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Yo ____ los boletos mientras tú {other} dónde estacionarte.",
             "buscar",
             Imperfect,
+            "tú",
             "buscabas",
             "I bought the tickets while you were looking for a place to park.",
         ),
@@ -251,6 +280,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Mi abuela ____ al consultorio en cuanto yo le {other} el número.",
             "dar",
             PresentSubjunctive,
+            "yo",
             "dé",
             "My grandmother will call the clinic as soon as I give her the number.",
         ),
@@ -258,6 +288,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Mi tía ____ a la comida si nosotros la {other} a buscar a su casa.",
             "ir",
             ImperfectSubjunctive,
+            "nosotros",
             "fuéramos",
             "My aunt would come to lunch if we went to pick her up at home.",
         ),
@@ -265,6 +296,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Si tú ____ venir, nosotros te {other} en la entrada.",
             "esperar",
             Conditional,
+            "nosotros",
             "esperaríamos",
             "If you could come, we would wait for you at the entrance.",
         ),
@@ -273,6 +305,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Nosotros ya ____ el mandado, así que tú {other} descansar.",
             "poder",
             Present,
+            "tú",
             "puedes",
             "We have already done the grocery shopping, so you can rest.",
         ),
@@ -280,6 +313,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Cuando tú {other} de trabajar, yo ya ____ el recado.",
             "terminar",
             PresentSubjunctive,
+            "tú",
             "termines",
             "By the time you finish work, I will have written the note.",
         ),
@@ -287,6 +321,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Nosotros ____ el cerro en cuanto la neblina {other}.",
             "irse",
             Preterite,
+            "ella",
             "se fue",
             "We saw the hill as soon as the fog lifted.",
         ),
@@ -294,6 +329,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Cada vez que mi hermano ____ la cuenta, yo {other} la propina.",
             "dejar",
             Present,
+            "yo",
             "dejo",
             "Whenever my brother asks for the check, I leave the tip.",
         ),
@@ -301,6 +337,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Ayer yo ____ el taller antes de que ustedes {other}.",
             "llegar",
             ImperfectSubjunctive,
+            "ustedes",
             "llegaran",
             "Yesterday I opened the workshop before you all arrived.",
         ),
@@ -308,6 +345,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "La tienda ____ cerca de donde nosotros {other} el camión cada mañana.",
             "tomar",
             Imperfect,
+            "nosotros",
             "tomábamos",
             "The store was near where we used to catch the bus every morning.",
         ),
@@ -315,6 +353,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Yo ____ por mi chamarra si tú me {other} que iba a hacer frío.",
             "decir",
             PastPerfectSubjunctive,
+            "tú",
             "hubieras dicho",
             "I would have gone back for my jacket if you had told me it was going to be cold.",
         ),
@@ -322,6 +361,7 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Mi mamá {other} que nosotros ____ la comida para todos.",
             "querer",
             Present,
+            "ella",
             "quiere",
             "My mom wants us to bring food for everyone.",
         ),
@@ -329,16 +369,21 @@ fn paired_scenario(verb: &str, form: Form) -> Option<(&'static str, Slot, &'stat
             "Mientras yo {other} el desayuno, tú ____ por las tortillas.",
             "hacer",
             Imperfect,
+            "yo",
             "hacía",
             "While I was making breakfast, you went to get the tortillas.",
         ),
         _ => return None,
     };
-    Some((sentence, Slot::new(other, tense, answer), english))
+    Some((
+        sentence,
+        Slot::new(other, tense, answer).for_subject(subject),
+        english,
+    ))
 }
 
 fn make_card(row: &Clause, form: Form, paired: bool) -> Result<Card> {
-    let mut main = Slot::new(&row.verb, form, &row.answer(form)?);
+    let mut main = Slot::new(&row.verb, form, &row.answer(form)?).for_subject(&row.subject);
     let (scaffold, other, english) =
         if let Some((sentence, partner, english)) = paired_scenario(&row.verb, form) {
             if row.verb == "trabajar" {

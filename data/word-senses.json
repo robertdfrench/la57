@@ -1,0 +1,42 @@
+{
+  "tratar": [
+    {
+      "context": "La doctora va a «tratar» al paciente con antibióticos.",
+      "answers": ["to provide medical care for", "to treat", "to treat medically", "to give medical treatment to", "to care for a patient", "to provide medical treatment", "to provide medical care"]
+    },
+    {
+      "context": "Aunque está difícil, voy a «tratar» de resolver el problema sin ayuda.",
+      "answers": ["to try", "to attempt", "to make an effort"]
+    },
+    {
+      "context": "La encargada procura «tratar» a todos los clientes con respeto.",
+      "answers": ["to treat", "to behave toward", "to act toward", "to treat someone a certain way"]
+    },
+    {
+      "context": "En la junta vamos a «tratar» el tema de los horarios.",
+      "answers": ["to discuss", "to address", "to cover", "to deal with", "to talk about"]
+    },
+    {
+      "context": "Para comprar la casa, prefiero «tratar» directamente con la dueña.",
+      "answers": ["to deal", "to deal with", "to have dealings with", "to negotiate", "to negotiate with"]
+    }
+  ],
+  "banco": [
+    {
+      "context": "Fui al «banco» a depositar mi quincena.",
+      "answers": ["bank", "a bank", "financial institution"]
+    },
+    {
+      "context": "Me senté en un «banco» de madera a esperar el camión.",
+      "answers": ["bench", "a bench", "seat", "stool"]
+    },
+    {
+      "context": "Desde la lancha vimos un «banco» de sardinas nadando juntas.",
+      "answers": ["school", "shoal", "school of fish", "shoal of fish"]
+    },
+    {
+      "context": "La lancha encalló en un «banco» de arena.",
+      "answers": ["sandbank", "sandbar", "shoal", "bank"]
+    }
+  ]
+}

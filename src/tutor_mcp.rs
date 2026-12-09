@@ -29,9 +29,13 @@ pub fn read<T: serde::de::DeserializeOwned>(dir: &Path, name: &str) -> Result<T>
     )?))?)
 }
 
+pub fn verb_targets_schema() -> Value {
+    json!({"type":"array","items":{"type":"string"},"description":"Dictionary infinitives of verbs whose conjugated forms the learner must supply or choose, including final se for pronominal verbs. Return [] when the exercise tests something else."})
+}
+
 pub fn exercise_schema() -> Value {
     let texts = json!({"type":"array","items":{"type":"string"}});
-    json!({"type":"object","properties":{"kind":{"type":"string","enum":["blank","multiple_choice"]},"instructions":{"type":"string","description":"Directions and hints for the learner. Use an empty string if the question stands alone."},"prompt":{"type":"string","description":"Only the exercise sentence, passage, or question."},"choices":texts,"answers":texts},"required":["kind","instructions","prompt","choices","answers"],"additionalProperties":false})
+    json!({"type":"object","properties":{"kind":{"type":"string","enum":["blank","multiple_choice"]},"instructions":{"type":"string","description":"Directions and hints for the learner. Use an empty string if the question stands alone."},"prompt":{"type":"string","description":"Only the exercise sentence, passage, or question."},"target_verbs":verb_targets_schema(),"choices":texts,"answers":texts},"required":["kind","instructions","prompt","target_verbs","choices","answers"],"additionalProperties":false})
 }
 
 fn tool_list() -> Value {
@@ -118,6 +122,7 @@ fn call(dir: &Path, context: &ContextData, name: &str, args: Value) -> Result<Va
                 "Word already exists"
             );
             let exercise = Exercise {
+                target_verbs: None,
                 kind: Kind::Meaning,
                 instructions: None,
                 choices: vec![],

@@ -9,7 +9,7 @@ use serde::{Deserialize, Serialize};
 
 include!(concat!(env!("OUT_DIR"), "/verb_data.rs"));
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq, ValueEnum, Serialize, Deserialize)]
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash, ValueEnum, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum Form {
     Present,
@@ -46,6 +46,10 @@ impl Form {
         })
     }
 
+    pub fn is_tense(self) -> bool {
+        !matches!(self, Self::Gerund | Self::Participle)
+    }
+
     pub fn label(self) -> String {
         self.to_possible_value()
             .expect("form has a name")
@@ -79,6 +83,8 @@ pub struct Slot {
     pub verb: String,
     pub form: Form,
     pub answers: Vec<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub subject: Option<String>,
 }
 
 impl Slot {
@@ -100,6 +106,26 @@ impl Slot {
             verb: verb.into(),
             form,
             answers,
+            subject: None,
+        }
+    }
+
+    fn for_subject(mut self, subject: &str) -> Self {
+        self.subject = Some(subject.to_owned());
+        self
+    }
+
+    // The catalog uses one paradigm for él/ella/usted and one for ellos/ellas/ustedes.
+    // Identical spellings across paradigms (e.g. yo/ella trabajaba) stay distinct.
+    pub fn person(&self) -> Option<&'static str> {
+        match self.subject.as_deref()? {
+            "yo" => Some("yo"),
+            "tú" => Some("tú"),
+            "él" | "ella" | "Ud" | "Ud." | "usted" => Some("él"),
+            "nosotros" | "nosotras" => Some("nosotros"),
+            "ellos" | "ellas" | "Uds." | "ustedes" => Some("Uds."),
+            "impersonal" => Some("impersonal"),
+            _ => None,
         }
     }
 
@@ -211,7 +237,7 @@ impl Verb {
                 for (subject, answer) in self.conjugations.moods.get(mood, tense)? {
                     cards.push(Card {
                         id: format!("{verb}/{label}/conjugation/{subject}"),
-                        slots: vec![Slot::new(verb, form, answer)],
+                        slots: vec![Slot::new(verb, form, answer).for_subject(subject)],
                         exercise: Exercise::Conjugation,
                         prompt: format!("{verb} + {subject} + {label} = ____"),
                         sentence: None,
@@ -269,7 +295,10 @@ impl Verb {
                         "{verb}/{label}/sentence/{}/{}",
                         example.blanked, example.full
                     ),
-                    slots: vec![Slot::new(verb, form, answer)],
+                    slots: vec![Slot {
+                        subject: example.subject.clone(),
+                        ..Slot::new(verb, form, answer)
+                    }],
                     exercise: Exercise::Sentence,
                     prompt: example.blanked.clone(),
                     sentence: Some(example.full.clone()),
@@ -319,7 +348,10 @@ pub fn restore_retired(id: &str) -> Option<Card> {
     };
     Some(Card {
         id: id.into(),
-        slots: vec![Slot::new(verb, form, answer)],
+        slots: vec![Slot {
+            subject: (kind == "conjugation").then(|| detail.to_owned()),
+            ..Slot::new(verb, form, answer)
+        }],
         exercise,
         prompt,
         sentence,

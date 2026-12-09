@@ -36,6 +36,29 @@ fn direction_style() -> Style {
     Style::new().cyan()
 }
 
+fn mastery_level(mastered: usize) -> Option<char> {
+    let mut level = None;
+    let (mut threshold, mut next) = (1, 2);
+    for letter in "ABCDEFGHIJKLMNÑOPQRSTUVWXYZ".chars() {
+        if mastered < threshold {
+            break;
+        }
+        level = Some(letter);
+        (threshold, next) = (next, threshold + next);
+    }
+    level
+}
+
+fn level_badge(mastered: usize) -> Line<'static> {
+    let (green, white, red) = match mastery_level(mastered) {
+        Some(letter) => ("Ni", "vel ", letter.to_string()),
+        None => ("Sin ", "ni", "vel".into()),
+    };
+    Line::from(vec![green.green(), white.white(), red.red()])
+        .bold()
+        .right_aligned()
+}
+
 // Older correction cards stored directions and the exercise in a single string.
 // Keep the wording and order, using the blank or quoted example to locate the exercise.
 fn legacy_prompt_parts(prompt: &str) -> (&str, &str, &str) {
@@ -88,7 +111,7 @@ fn exercise_lines(exercise: &Exercise) -> Vec<Line<'_>> {
                 .unwrap_or((&exercise.prompt, ""));
             ("", sentence, cues)
         }
-        (Kind::Meaning, _) => ("", exercise.prompt.as_str(), ""),
+        (Kind::Meaning | Kind::Sense, _) => ("", exercise.prompt.as_str(), ""),
         _ => {
             let parts = legacy_prompt_parts(&exercise.prompt);
             if parts.0.is_empty()
@@ -234,11 +257,11 @@ struct Expansion {
     families: Vec<Vec<Exercise>>,
 }
 
-type VocabularyBatch = Vec<(String, Vec<crate::course::vocabulary::Word>)>;
-
 struct Study {
-    vocabulary_job: Option<Pending<VocabularyBatch>>,
+    vocabulary_job: Option<Pending<Vec<crate::course::vocabulary::PreparedVocabulary>>>,
     vocabulary_error: Option<String>,
+    sense_job: Option<Pending<Vec<crate::course::senses::WordSenses>>>,
+    sense_error: Option<String>,
     store: Store,
     screen: Screen,
     current: Option<usize>,
@@ -304,10 +327,10 @@ impl Study {
         if let Some(result) = Pending::poll(&mut self.vocabulary_job) {
             match result {
                 Ok(batch) => {
-                    for (sentence, words) in batch {
-                        self.store.course.remember_vocabulary(sentence, words);
+                    for prepared in batch {
+                        self.store.course.finish_vocabulary_task(prepared);
                     }
-                    self.store.course.stage_vocabulary(self.current);
+                    self.store.course.stage_prerequisites(self.current);
                     self.store.course.admit();
                     self.store.save()?;
                 }
@@ -318,9 +341,33 @@ impl Study {
             let batch = self.store.course.vocabulary_batch(now());
             if !batch.is_empty() {
                 self.vocabulary_job = Some(Pending::start(
-                    format!("Preparing vocabulary for {} sentence(s)", batch.len()),
-                    move |cancel| tutor::sentence_vocabulary(batch, cancel),
+                    format!("Preparing vocabulary for {} item(s)", batch.len()),
+                    move |cancel| tutor::prepare_vocabulary(batch, cancel),
                 ));
+            }
+        }
+        Ok(())
+    }
+
+    fn poll_senses(&mut self) -> Result<()> {
+        if let Some(result) = Pending::poll(&mut self.sense_job) {
+            match result {
+                Ok(batch) => {
+                    for item in batch {
+                        self.store.course.queue_senses(item);
+                    }
+                    self.store.course.admit();
+                    self.store.save()?;
+                }
+                Err(e) => self.sense_error = Some(format!("F5  Retry word meanings · {e:#}")),
+            }
+        }
+        if self.sense_job.is_none() && self.sense_error.is_none() && self.vocabulary_job.is_none() {
+            let batch = self.store.course.sense_batch();
+            if !batch.is_empty() {
+                self.sense_job = Some(Pending::start("Preparing word meanings", move |cancel| {
+                    tutor::prepare_senses(batch, cancel)
+                }));
             }
         }
         Ok(())
@@ -451,7 +498,7 @@ impl Study {
                 });
             }
             (KeyCode::Char('a'), Some(Proposal::Correct(card))) => {
-                if let Err(error) = self.store.course.revise(index, Some(card.clone())) {
+                if let Err(error) = self.store.course.revise(index, Some(card.as_ref().clone())) {
                     self.error = error.to_string();
                     return Ok(());
                 }
@@ -461,7 +508,7 @@ impl Study {
                     || !self
                         .store
                         .course
-                        .vocabulary_ready(&self.store.course.active[index].exercise)
+                        .prerequisites_met(&self.store.course.active[index].exercise)
                 {
                     self.next()?;
                 } else {
@@ -572,7 +619,10 @@ impl Study {
             KeyCode::F(1) if matches!(self.screen, Screen::Review) && self.current.is_some() => {
                 self.open_clarification()
             }
-            KeyCode::F(5) if self.vocabulary_error.is_some() => self.vocabulary_error = None,
+            KeyCode::F(5) if self.vocabulary_error.is_some() || self.sense_error.is_some() => {
+                self.vocabulary_error = None;
+                self.sense_error = None;
+            }
             KeyCode::F(4) if self.expansion_error.is_some() => self.expand_saved(),
             KeyCode::PageUp => self.scroll = self.scroll.saturating_sub(5),
             KeyCode::PageDown => self.scroll = self.scroll.saturating_add(5),
@@ -755,7 +805,9 @@ impl Study {
         let vocabulary_status = self
             .vocabulary_error
             .as_deref()
-            .or_else(|| self.vocabulary_job.as_ref().map(|j| j.label.as_str()));
+            .or(self.sense_error.as_deref())
+            .or_else(|| self.vocabulary_job.as_ref().map(|j| j.label.as_str()))
+            .or_else(|| self.sense_job.as_ref().map(|j| j.label.as_str()));
         let [header, status, vocab_status, body, action_row, footer] = Layout::vertical([
             Constraint::Length(2),
             Constraint::Length(u16::from(expansion_status.is_some())),
@@ -790,15 +842,23 @@ impl Study {
             .count();
         let total = course.active.len();
         let associated = course.associated();
+        let badge = level_badge(mastered);
+        let [heading, counts] =
+            Layout::vertical([Constraint::Length(1), Constraint::Min(0)]).areas(header);
+        let [title_area, level_area] =
+            Layout::horizontal([Constraint::Min(0), Constraint::Length(badge.width() as u16)])
+                .areas(heading);
         frame.render_widget(
-            Paragraph::new(vec![
-                Line::styled("Mexican Spanish", Style::new().bold().cyan()),
-                Line::from(format!(
-                    "{associated}/{total} associated · {mastered} mastered · {} waiting",
-                    course.waiting.len() + course.postponed.len()
-                )),
-            ]),
-            header,
+            Line::styled("Mexican Spanish", Style::new().bold().cyan()),
+            title_area,
+        );
+        frame.render_widget(badge, level_area);
+        frame.render_widget(
+            Line::from(format!(
+                "{associated}/{total} associated · {mastered} mastered · {} waiting",
+                course.waiting.len() + course.postponed.len()
+            )),
+            counts,
         );
         let (title, mut lines, controls) = match &self.screen {
             Screen::Review => {
@@ -810,6 +870,7 @@ impl Study {
                         }
                         Kind::Conjugation(_) => "Supply the verb form",
                         Kind::Meaning => "Give an English meaning",
+                        Kind::Sense => "What does the marked word mean here? Answer in English",
                         Kind::Blank => "Fill in the blank",
                         Kind::MultipleChoice => "Choose an answer",
                     };
@@ -895,7 +956,7 @@ impl Study {
                     };
                     (title, lines, controls)
                 } else {
-                    let mut lines = vec![Line::from(if vocabulary_status.is_some() {
+                    let mut lines = vec![Line::from(if self.vocabulary_job.is_some() {
                         "Sentence reviews are waiting for vocabulary. Press F2 for a writing prompt."
                     } else {
                         "No cards due. Press F2 for a writing prompt."
@@ -1076,6 +1137,8 @@ pub fn run(terminal: &mut DefaultTerminal, store: Store) -> Result<()> {
         store,
         vocabulary_job: None,
         vocabulary_error: None,
+        sense_job: None,
+        sense_error: None,
         screen: Screen::Review,
         current: None,
         button: None,
@@ -1097,6 +1160,7 @@ pub fn run(terminal: &mut DefaultTerminal, store: Store) -> Result<()> {
     app.expand_saved();
     loop {
         app.poll_vocabulary()?;
+        app.poll_senses()?;
         app.poll_expansion()?;
         app.poll_reply()?;
         if matches!(app.screen, Screen::Review) && app.current.is_none() {
@@ -1146,6 +1210,26 @@ mod tests {
     use super::*;
 
     #[test]
+    fn levels_follow_fibonacci_through_the_spanish_alphabet() {
+        for (mastered, expected) in [
+            (0, None),
+            (1, Some('A')),
+            (2, Some('B')),
+            (3, Some('C')),
+            (88, Some('I')),
+            (89, Some('J')),
+            (986, Some('N')),
+            (987, Some('Ñ')),
+            (1597, Some('O')),
+            (317810, Some('Y')),
+            (317811, Some('Z')),
+            (usize::MAX, Some('Z')),
+        ] {
+            assert_eq!(mastery_level(mastered), expected, "{mastered} mastered");
+        }
+    }
+
+    #[test]
     fn directions_and_exercises_keep_distinct_weights_when_wrapped() {
         for (prompt, instructions, direction, exercise) in [
             ("Elige el tiempo: Yo ____ al mercado.", None, "Elige", "Yo"),
@@ -1165,6 +1249,7 @@ mod tests {
             ("No sé ____ hay pan.", Some("Usa una palabra."), "Usa", "No"),
         ] {
             let card = Exercise {
+                target_verbs: None,
                 kind: Kind::Blank,
                 instructions: instructions.map(str::to_owned),
                 prompt: prompt.into(),
