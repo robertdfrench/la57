@@ -9,6 +9,8 @@ is not a valid verb in Mexican Spanish, stop immediately and return an error.
 Set the top-level `english` array to one or more concise American English
 translations of the infinitive. Include its common meanings in Mexican
 Spanish and use natural English equivalents, including any relevant register.
+A short English gloss can cue production of the Spanish infinitive. Use a
+precise first gloss, distinguish separate senses, and retain grammatical roles.
 
 Each example must contain four strings. The field `full` is the complete sentence and
 `blanked` is the same sentence with exactly one occurrence of the target verb

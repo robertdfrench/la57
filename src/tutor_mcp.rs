@@ -1,4 +1,4 @@
-use crate::course::{Exercise, FAMILY_SIZE, Kind, Mistake, normalized, practice_family};
+use crate::course::{Exercise, FAMILY_SIZE, Mistake, normalized, practice_family};
 use crate::review::save_state;
 use anyhow::{Context, Result, bail, ensure};
 use serde::{Deserialize, Serialize};
@@ -35,7 +35,7 @@ pub fn verb_targets_schema() -> Value {
 
 pub fn exercise_schema() -> Value {
     let texts = json!({"type":"array","items":{"type":"string"}});
-    json!({"type":"object","properties":{"kind":{"type":"string","enum":["blank","multiple_choice"]},"instructions":{"type":"string","description":"Directions and hints for the learner. Use an empty string if the question stands alone."},"prompt":{"type":"string","description":"Only the exercise sentence, passage, or question."},"target_verbs":verb_targets_schema(),"choices":texts,"answers":texts},"required":["kind","instructions","prompt","target_verbs","choices","answers"],"additionalProperties":false})
+    json!({"type":"object","properties":{"kind":{"type":"string","enum":["blank","multiple_choice"]},"instructions":{"type":"string","description":"Text-only directions and semantic hints. Never print a phonetic spelling, stressed syllables or an audio cue. Use an empty string if the question stands alone."},"prompt":{"type":"string","description":"Only the exercise sentence, passage, or question."},"english_cue":{"type":["string","null"],"description":"For a Spanish blank, the complete natural English translation with the blank filled. For multiple choice use null."},"target_verbs":verb_targets_schema(),"choices":texts,"answers":texts},"required":["kind","instructions","prompt","english_cue","target_verbs","choices","answers"],"additionalProperties":false})
 }
 
 fn tool_list() -> Value {
@@ -47,7 +47,7 @@ fn tool_list() -> Value {
         {"name":"create_mistake_family","description":"Record one mistake and five distinct exercises targeting the same skill in different situations. Supply three self-contained blanks and two multiple-choice questions. Each blank has one ____ and accepts every natural answer. Each multiple-choice question has four distinct options and one defensible answer.","inputSchema":{
             "type":"object","properties":{"excerpt":string,"correction":string,"explanation":string,"exercises":{"type":"array","minItems":FAMILY_SIZE,"maxItems":FAMILY_SIZE,"items":exercise_schema()}},
             "required":["excerpt","correction","explanation","exercises"],"additionalProperties":false}},
-        {"name":"create_topic_vocabulary","description":"Create an absent, common Mexican Spanish headword related to the writing topic, with accepted English meanings, when expansion needs more cards.","inputSchema":{
+        {"name":"create_topic_vocabulary","description":"Create an absent, common Mexican Spanish headword related to the writing topic, with accepted English meanings, when expansion needs more cards. Put a precise, non-circular English gloss first: the course uses it to cue the paired Mexican Spanish answer. Distinguish easily confused senses and grammatical roles.","inputSchema":{
             "type":"object","properties":{"word":string,"answers":answers},"required":["word","answers"],"additionalProperties":false}}
     ]})
 }
@@ -86,6 +86,9 @@ fn call(dir: &Path, context: &ContextData, name: &str, args: Value) -> Result<Va
                 a.correction != a.excerpt && !a.explanation.trim().is_empty(),
                 "Supply the correction and English explanation"
             );
+            for card in &a.exercises {
+                card.check_sentence_cue(card.english_cue.as_deref())?;
+            }
             let mut family = practice_family(a.exercises)?.into_iter();
             let exercise = family.next().expect("validated family size");
             // A repeated passage can contain the same mistake more than once.
@@ -121,15 +124,7 @@ fn call(dir: &Path, context: &ContextData, name: &str, args: Value) -> Result<Va
                     && !staged.vocabulary.iter().any(|e| e.prompt == word),
                 "Word already exists"
             );
-            let exercise = Exercise {
-                target_verbs: None,
-                kind: Kind::Meaning,
-                instructions: None,
-                choices: vec![],
-                prompt: word,
-                answers: a.answers,
-            };
-            exercise.validate()?;
+            let exercise = Exercise::new_topic_word(word, a.answers)?;
             staged.vocabulary.push(exercise);
             save_state(&dir.join("staged.json"), &staged)?;
             Ok(json!({"recorded_words":staged.vocabulary.len()}))
@@ -189,12 +184,13 @@ pub fn serve(dir: &Path) -> Result<()> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::course::Kind;
 
     fn exercises() -> Vec<Value> {
         vec![
-            json!({"kind":"blank","prompt":"Ayer yo ____ al parque. (ir, pretérito)","answers":["fui"]}),
-            json!({"kind":"blank","prompt":"El sábado ella ____ al cine. (ir, pretérito)","answers":["fue"]}),
-            json!({"kind":"blank","prompt":"Anoche tú ____ al teatro. (ir, pretérito)","answers":["fuiste"]}),
+            json!({"kind":"blank","prompt":"Ayer yo ____ al parque. (ir, pretérito)","answers":["fui"],"english_cue":"Yesterday I went to the park."}),
+            json!({"kind":"blank","prompt":"El sábado ella ____ al cine. (ir, pretérito)","answers":["fue"],"english_cue":"On Saturday she went to the movies."}),
+            json!({"kind":"blank","prompt":"Anoche tú ____ al teatro. (ir, pretérito)","answers":["fuiste"],"english_cue":"Last night you went to the theater."}),
             json!({"kind":"multiple_choice","prompt":"¿Cuál es el pretérito de ir para nosotros?","choices":["vamos","fuimos","iban","irán"],"answers":["fuimos"]}),
             json!({"kind":"multiple_choice","prompt":"Completa en pretérito: Mis primas ____ al centro.","choices":["van","vamos","fui","fueron"],"answers":["fueron"]}),
         ]
@@ -240,6 +236,12 @@ mod tests {
         let mut args = json!({"excerpt":"mañana","correction":"fui","explanation":"Completed trip.","exercises":exercises});
         assert!(call(dir, &context, "create_mistake_family", args.clone()).is_err());
         args["excerpt"] = json!("voy");
+        let mut untranslated = args.clone();
+        untranslated["exercises"][0]["english_cue"] = Value::Null;
+        assert!(call(dir, &context, "create_mistake_family", untranslated).is_err());
+        let mut translated_choice = args.clone();
+        translated_choice["exercises"][3]["english_cue"] = json!("An unrelated hint.");
+        assert!(call(dir, &context, "create_mistake_family", translated_choice).is_err());
         call(dir, &context, "create_mistake_family", args.clone()).unwrap();
         assert!(call(dir, &context, "create_mistake_family", args).is_err());
         assert!(
@@ -248,6 +250,15 @@ mod tests {
                 &context,
                 "create_topic_vocabulary",
                 json!({"word":"Mercado","answers":["market"]})
+            )
+            .is_err()
+        );
+        assert!(
+            call(
+                dir,
+                &context,
+                "create_topic_vocabulary",
+                json!({"word":"puma","answers":["puma"]})
             )
             .is_err()
         );

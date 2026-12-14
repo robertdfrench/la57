@@ -1,4 +1,6 @@
 mod course;
+#[cfg(unix)]
+mod debug;
 mod deck;
 mod digraph;
 mod reading;
@@ -37,6 +39,14 @@ struct Options {
 
 #[derive(clap::Subcommand)]
 enum Command {
+    /// Erase all saved study progress, writing submissions, and personalized cards
+    Clear,
+    /// Inspect the running study session over its local socket
+    #[cfg(unix)]
+    Debug {
+        #[command(subcommand)]
+        command: debug::Command,
+    },
     #[command(hide = true)]
     TutorMcp { directory: std::path::PathBuf },
     /// Compatibility alias for the main course
@@ -46,8 +56,16 @@ enum Command {
 
 fn main() -> Result<()> {
     let options = Options::parse();
-    if let Some(Command::TutorMcp { directory }) = &options.command {
-        return tutor_mcp::serve(directory);
+    match &options.command {
+        #[cfg(unix)]
+        Some(Command::Debug { command }) => return debug::client(*command),
+        Some(Command::Clear) => {
+            review::clear_progress(&review::state_path()?)?;
+            println!("Progress cleared. Run srmeeseeks to start a fresh course.");
+            return Ok(());
+        }
+        Some(Command::TutorMcp { directory }) => return tutor_mcp::serve(directory),
+        Some(Command::Drills) | None => {}
     }
     ensure!(
         io::stdin().is_terminal() && io::stdout().is_terminal(),

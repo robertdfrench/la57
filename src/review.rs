@@ -102,6 +102,26 @@ pub fn state_path() -> Result<PathBuf> {
     Ok(state_home.join("srmeeseeks/progress.json"))
 }
 
+pub fn course_path(legacy: &Path) -> PathBuf {
+    legacy.with_file_name("course.json")
+}
+
+pub fn clear_progress(legacy: &Path) -> Result<()> {
+    let course = course_path(legacy);
+    let _course_lock =
+        lock_state(&course).context("Close any running study session before clearing progress")?;
+    let _legacy_lock = lock_state(legacy).context("Could not lock legacy progress for reset")?;
+    // Remove the migration source first so an interrupted reset cannot revive old reviews.
+    for path in [legacy, &course] {
+        match fs::remove_file(path) {
+            Ok(()) => {}
+            Err(err) if err.kind() == std::io::ErrorKind::NotFound => {}
+            Err(err) => return Err(err).with_context(|| format!("removing {}", path.display())),
+        }
+    }
+    Ok(())
+}
+
 pub fn now() -> u64 {
     SystemTime::now()
         .duration_since(UNIX_EPOCH)

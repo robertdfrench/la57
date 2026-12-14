@@ -29,6 +29,18 @@ struct Clause {
     clause: String,
     simple: [String; 7],
     participle: String,
+    english: EnglishClause,
+}
+
+#[derive(Deserialize)]
+struct EnglishClause {
+    subject: String,
+    base: String,
+    present: String,
+    past: String,
+    participle: String,
+    complement: String,
+    preterite: Option<String>,
 }
 
 // Both the -se imperfect and the literary future share the -ra form's stem,
@@ -51,6 +63,39 @@ pub(super) fn subjunctive_variant(word: &str, future: bool) -> Option<String> {
 }
 
 impl Clause {
+    fn english_clause(&self, form: Form) -> String {
+        use Form::*;
+        let e = &self.english;
+        if form == Preterite
+            && let Some(clause) = &e.preterite
+        {
+            return clause.clone();
+        }
+        let have = match self.subject.as_str() {
+            "él" | "impersonal" => "has",
+            _ => "have",
+        };
+        let base = &e.base;
+        let pp = &e.participle;
+        let action = match form {
+            Present | FutureSubjunctive => e.present.clone(),
+            Preterite | Imperfect => e.past.clone(),
+            Future | PresentSubjunctive => format!("will {base}"),
+            Conditional | ImperfectSubjunctive => format!("would {base}"),
+            PresentPerfect | PresentPerfectSubjunctive | FuturePerfectSubjunctive => {
+                format!("{have} {pp}")
+            }
+            PastPerfect => format!("had already {pp}"),
+            PreteriteAnterior | PastPerfectSubjunctive => format!("had {pp}"),
+            FuturePerfect => format!("will already have {pp}"),
+            ConditionalPerfect => format!("would have {pp}"),
+            Gerund | Participle | AffirmativeImperative | NegativeImperative => {
+                unreachable!("no finite English clause")
+            }
+        };
+        format!("{} {action}{}", e.subject, e.complement)
+    }
+
     fn answer(&self, form: Form) -> Result<String> {
         use Form::*;
         let simple = match form {
@@ -122,14 +167,16 @@ pub(super) fn auxiliary(form: Form, subject: &str) -> Option<&'static str> {
 
 struct Pattern {
     sentence: &'static str,
+    english: &'static str,
     partner: Slot,
 }
 
 fn pattern(form: Form) -> Pattern {
     use Form::*;
-    let (sentence, verb, tense, subject, answer) = match form {
+    let (sentence, english, verb, tense, subject, answer) = match form {
         Present => (
             "La maestra {other} que {clause}.",
+            "The teacher knows that {clause}.",
             "saber",
             Present,
             "ella",
@@ -137,6 +184,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         Preterite => (
             "Ayer, la encargada {other} que {clause}.",
+            "Yesterday, the manager said that {clause}.",
             "contar",
             Preterite,
             "ella",
@@ -144,6 +192,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         Imperfect => (
             "Por aquel entonces, nadie {other} que {clause}.",
+            "Back then, no one knew that {clause}.",
             "saber",
             Imperfect,
             "él",
@@ -151,6 +200,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         Future => (
             "Según lo que tú me {other} ayer, {clause}.",
+            "According to what you told me yesterday, {clause}.",
             "contar",
             Preterite,
             "tú",
@@ -158,6 +208,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         Conditional => (
             "Si las circunstancias {other} distintas, {clause}.",
+            "If circumstances were different, {clause}.",
             "ser",
             ImperfectSubjunctive,
             "ellas",
@@ -165,6 +216,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PresentSubjunctive => (
             "Todavía {other} posible que {clause}.",
+            "It is still possible that {clause}.",
             "ser",
             Present,
             "impersonal",
@@ -172,6 +224,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         ImperfectSubjunctive => (
             "La directora no {other} que {clause}.",
+            "The principal didn't expect that {clause}.",
             "esperar",
             Imperfect,
             "ella",
@@ -179,6 +232,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PresentPerfect => (
             "Los vecinos {other} que últimamente {clause}.",
+            "The neighbors say that lately {clause}.",
             "decir",
             Present,
             "ellos",
@@ -186,6 +240,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PastPerfect => (
             "Cuando tú me {other}, ya {clause}.",
+            "When you called me, {clause}.",
             "llamar",
             Preterite,
             "tú",
@@ -193,6 +248,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PreteriteAnterior => (
             "Apenas {clause}, la cronista lo {other} por escrito.",
+            "As soon as {clause}, the chronicler put it in writing.",
             "dejar",
             Preterite,
             "ella",
@@ -200,6 +256,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         FuturePerfect => (
             "Cuando tú {other} la noticia mañana, ya {clause}.",
+            "By the time you get the news tomorrow, {clause}.",
             "recibir",
             PresentSubjunctive,
             "tú",
@@ -207,6 +264,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         ConditionalPerfect => (
             "Según nos {other} la testigo, en otras circunstancias {clause}.",
+            "According to what the witness told us, under other circumstances {clause}.",
             "explicar",
             Preterite,
             "ella",
@@ -214,6 +272,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PresentPerfectSubjunctive => (
             "No {other} seguro que {clause}.",
+            "It is uncertain whether {clause}.",
             "ser",
             Present,
             "impersonal",
@@ -221,6 +280,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         PastPerfectSubjunctive => (
             "A nadie le {other} posible que para entonces {clause}.",
+            "No one thought it possible that {clause} by then.",
             "parecer",
             Imperfect,
             "impersonal",
@@ -228,6 +288,7 @@ fn pattern(form: Form) -> Pattern {
         ),
         FutureSubjunctive => (
             "Si {clause}, quien dé fe de ello lo {other} por escrito.",
+            "If {clause}, whoever attests to it will do so in writing.",
             "hacer",
             Future,
             "él",
@@ -235,15 +296,19 @@ fn pattern(form: Form) -> Pattern {
         ),
         FuturePerfectSubjunctive => (
             "Si al cierre del plazo {clause}, la autoridad lo {other} en el informe.",
+            "If {clause} by the deadline, the authorities will note it in the report.",
             "apuntar",
             Future,
             "ella",
             "apuntará",
         ),
-        Gerund | Participle => unreachable!("not a finite tense"),
+        Gerund | Participle | AffirmativeImperative | NegativeImperative => {
+            unreachable!("no paired scenario for this form")
+        }
     };
     Pattern {
         sentence,
+        english,
         partner: Slot::new(verb, tense, answer).for_subject(subject),
     }
 }
@@ -392,7 +457,11 @@ fn make_card(row: &Clause, form: Form, paired: bool) -> Result<Card> {
             (sentence.to_owned(), partner, Some(english.to_owned()))
         } else {
             let p = pattern(form);
-            (p.sentence.replace("{clause}", &row.clause), p.partner, None)
+            (
+                p.sentence.replace("{clause}", &row.clause),
+                p.partner,
+                Some(p.english.replace("{clause}", &row.english_clause(form))),
+            )
         };
     let full = scaffold
         .replace("____", &main.answers[0])
@@ -484,6 +553,12 @@ mod tests {
         assert_eq!(cards.len(), words.len() * TENSES.len() * 2);
         for c in cards {
             let n = if c.exercise == Exercise::Paired { 2 } else { 1 };
+            let english = c.english_sentence.as_deref().unwrap();
+            assert!(
+                english.ends_with('.') && !english.contains(['{', '}', '_']),
+                "{}",
+                c.id
+            );
             assert_eq!(c.slots.len(), n);
             assert_eq!(c.prompt.matches("____").count(), n);
             let mut solved = c.prompt.clone();
@@ -501,6 +576,56 @@ mod tests {
                 solved = solved.replacen("____", &slot.answers[0], 1);
             }
             assert_eq!(Some(solved), c.sentence);
+        }
+    }
+
+    #[test]
+    fn english_cues_match_the_inflected_clause_and_preserve_the_spanish_blanks() {
+        let rows: Vec<Clause> = serde_json::from_str(include_str!(concat!(
+            env!("OUT_DIR"),
+            "/conjugation-drills.json"
+        )))
+        .unwrap();
+        for (verb, form, cue) in [
+            (
+                "alegar",
+                Form::Present,
+                "The teacher knows that the defense cites a lack of evidence.",
+            ),
+            (
+                "conocer",
+                Form::Preterite,
+                "Yesterday, the manager said that you met the director.",
+            ),
+            (
+                "conocer",
+                Form::Imperfect,
+                "Back then, no one knew that you knew the director.",
+            ),
+            (
+                "saber",
+                Form::FuturePerfectSubjunctive,
+                "If we have found out the answer by the deadline, the authorities will note it in the report.",
+            ),
+            (
+                "haber",
+                Form::PresentPerfect,
+                "The neighbors say that lately there has been enough water in the cistern.",
+            ),
+            (
+                "trabajar",
+                Form::Imperfect,
+                "I was already working before you told me.",
+            ),
+        ] {
+            let row = rows.iter().find(|r| r.verb == verb).unwrap();
+            let single = make_card(row, form, false).unwrap();
+            let pair = make_card(row, form, true).unwrap();
+            assert_eq!(single.english_sentence.as_deref(), Some(cue));
+            assert_eq!(pair.english_sentence, single.english_sentence);
+            assert_eq!(pair.sentence, single.sentence);
+            assert_eq!(single.prompt.matches("____").count(), 1);
+            assert_eq!(pair.prompt.matches("____").count(), 2);
         }
     }
 

@@ -28,6 +28,8 @@ pub enum Form {
     PastPerfectSubjunctive,
     FutureSubjunctive,
     FuturePerfectSubjunctive,
+    AffirmativeImperative,
+    NegativeImperative,
     Gerund,
     Participle,
 }
@@ -199,6 +201,10 @@ struct Example {
 
 impl Example {
     fn answer(&self) -> Result<&str> {
+        ensure!(
+            !self.english.trim().is_empty() && !self.english.contains("____"),
+            "missing complete English cue"
+        );
         let (before, after) = self.blanked.split_once("____").context("missing blank")?;
         ensure!(!after.contains("____"), "more than one blank");
         self.full

@@ -61,9 +61,33 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
     let mut records = Vec::new();
     for line in clauses.lines() {
         let columns: Vec<_> = line.split('\t').collect();
-        let [verb, subject, clause] = columns[..] else {
+        // A fifth column can supply a distinct English reading of the preterite,
+        // for example "met" for conocí while conocía means "knew".
+        let [verb, subject, clause, translation, ref overrides @ ..] = columns[..] else {
             panic!("invalid clause: {line}")
         };
+        let preterite = match overrides {
+            [] => None,
+            [s] if !s.trim().is_empty() => Some(*s),
+            _ => panic!("{verb}: expected at most one complete preterite translation"),
+        };
+        let (english_subject, action) = translation
+            .split_once(" {")
+            .unwrap_or_else(|| panic!("{verb}: expected an English subject and verb"));
+        let (forms, complement) = action
+            .split_once('}')
+            .unwrap_or_else(|| panic!("{verb}: incomplete English verb"));
+        let forms: Vec<_> = forms.split('|').collect();
+        let [base, present, past, participle_en] = forms[..] else {
+            panic!("{verb}: expected English base, present, past, and past participle")
+        };
+        assert!(
+            [english_subject, base, present, past, participle_en]
+                .iter()
+                .all(|s| !s.trim().is_empty())
+                && !complement.contains(['{', '}']),
+            "{verb}: invalid English clause"
+        );
         let split_table = database.join(verb).join("conjugations.json");
         let legacy_table = database.join(format!("{verb}.json"));
         let (simple, participle) = if split_table.exists() || legacy_table.exists() {
@@ -124,7 +148,15 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
             );
             (fields[..7].to_vec(), fields[7].clone())
         };
-        records.push(serde_json::json!({"verb":verb,"subject":subject,"clause":clause,"simple":simple,"participle":participle}));
+        records.push(serde_json::json!({
+            "verb": verb, "subject": subject, "clause": clause, "simple": simple,
+            "participle": participle,
+            "english": {
+                "subject": english_subject, "base": base, "present": present,
+                "past": past, "participle": participle_en, "complement": complement,
+                "preterite": preterite
+            }
+        }));
     }
     fs::write(
         out.join("vocabulary.json"),

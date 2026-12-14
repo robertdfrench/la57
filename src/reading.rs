@@ -10,9 +10,28 @@ pub struct Reading {
     pub feedback: Vec<String>,
 }
 
+fn words(text: &str) -> impl Iterator<Item = String> + '_ {
+    text.split(|c: char| !c.is_alphabetic())
+        .filter(|w| !w.is_empty())
+        .map(crate::course::normalized)
+}
+
+pub fn uses_introduced_words(text: &str, introduced: &std::collections::HashSet<String>) -> bool {
+    let mut tokens = words(text).peekable();
+    tokens.peek().is_some() && tokens.all(|w| introduced.contains(&w))
+}
+
 impl Reading {
-    pub fn select(index: usize) -> Self {
+    pub fn select(
+        index: usize,
+        introduced: &std::collections::HashSet<String>,
+    ) -> Result<Self, usize> {
         let stories = [
+            (
+                "Dos manzanas",
+                "Caminé dos manzanas para comprar una manzana. Compré dos.",
+                ["¿Caminé una manzana o dos?", "¿Cuántas manzanas compré?"],
+            ),
             (
                 "La última corrida",
                 "Cuando Julia llegó a la central, el último camión a su pueblo ya había salido. Su hermano le ofreció recogerla en coche, pero Julia se acordó de que él entraba a trabajar a las cinco de la mañana. Le dio las gracias y le marcó a una amiga que vivía cerca de la central. Al día siguiente, las dos desayunaron juntas antes de que Julia tomara el primer camión.",
@@ -46,14 +65,27 @@ impl Reading {
                 ],
             ),
         ];
-        let (title, passage, questions) = &stories[index % stories.len()];
-        Self {
-            title: title.to_string(),
-            passage: passage.to_string(),
-            questions: questions.iter().map(|s| s.to_string()).collect(),
-            answers: vec![String::new(); questions.len()],
-            feedback: vec![],
+        let mut closest = usize::MAX;
+        for offset in 0..stories.len() {
+            let (title, passage, questions) = &stories[(index + offset) % stories.len()];
+            let missing = [*title, *passage]
+                .into_iter()
+                .chain(questions.iter().copied())
+                .flat_map(words)
+                .filter(|w| !introduced.contains(w))
+                .collect::<std::collections::HashSet<_>>();
+            if missing.is_empty() {
+                return Ok(Self {
+                    title: title.to_string(),
+                    passage: passage.to_string(),
+                    questions: questions.iter().map(|s| s.to_string()).collect(),
+                    answers: vec![String::new(); questions.len()],
+                    feedback: vec![],
+                });
+            }
+            closest = closest.min(missing.len());
         }
+        Err(closest)
     }
 
     pub fn original(&self) -> String {
@@ -63,5 +95,28 @@ impl Reading {
             .map(|(i, a)| format!("{}. {}", i + 1, a))
             .collect::<Vec<_>>()
             .join("\n")
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_story_waits_for_the_question_vocabulary_too() {
+        let mut seen = "dos manzanas caminé para comprar una manzana compré o"
+            .split_whitespace()
+            .map(str::to_owned)
+            .collect();
+        assert_eq!(Reading::select(0, &seen).unwrap_err(), 1);
+        seen.insert("cuántas".into());
+        let story = Reading::select(0, &seen).unwrap();
+        assert_eq!(story.title, "Dos manzanas");
+        assert!(
+            story
+                .questions
+                .iter()
+                .all(|q| uses_introduced_words(q, &seen))
+        );
     }
 }
