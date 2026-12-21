@@ -1,10 +1,22 @@
-pub(super) const GLOSS_INSTRUCTION: &str = "Give the English meaning of the marked word or expression here. For a verb, give the meaning of its infinitive.";
+pub(crate) const GLOSS_INSTRUCTION: &str = "Give the English meaning of the marked word or expression here. For a verb, give the meaning of its infinitive.";
 use super::vocabulary::{Prerequisite, Skill, headword};
 use super::{Course, Entry, Exercise, Kind, Store, normalized, same_meaning, senses::ReadingUses};
 use crate::deck::{Form, Slot};
 use anyhow::Result;
 use std::collections::{HashMap, HashSet};
 use std::sync::OnceLock;
+
+// Rendered in route order with figlet.js and Glenn Chappell's Big font from
+// https://patorjk.com/software/taag/fonts/Big.flf. Keep the original accents.
+const BANNERS: &str = include_str!("../../data/level-banners.txt");
+
+pub(crate) fn route_stop(level: usize) -> (&'static str, &'static str) {
+    BANNERS
+        .split("\n\n")
+        .nth(level - 1)
+        .and_then(|entry| entry.split_once('\n'))
+        .expect("each route level has a name and Big banner")
+}
 
 struct Lexicon {
     display: HashMap<String, String>,
@@ -86,7 +98,7 @@ pub struct Scene {
     pub description: String,
     pub question: String,
     terms: Vec<Term>,
-    forms: Vec<Slot>,
+    pub(super) forms: Vec<Slot>,
 }
 
 impl Scene {

@@ -52,6 +52,31 @@ impl Form {
         !matches!(self, Self::Gerund | Self::Participle)
     }
 
+    pub fn spanish_label(self) -> &'static str {
+        match self {
+            Self::Present => "presente",
+            Self::Preterite => "pretérito",
+            Self::Imperfect => "copretérito",
+            Self::Future => "futuro",
+            Self::Conditional => "pospretérito",
+            Self::PresentSubjunctive => "presente de subjuntivo",
+            Self::ImperfectSubjunctive => "pretérito imperfecto de subjuntivo",
+            Self::PresentPerfect => "antepresente",
+            Self::PastPerfect => "antecopretérito",
+            Self::PreteriteAnterior => "antepretérito",
+            Self::FuturePerfect => "antefuturo",
+            Self::ConditionalPerfect => "antepospretérito",
+            Self::PresentPerfectSubjunctive => "pretérito perfecto de subjuntivo",
+            Self::PastPerfectSubjunctive => "pretérito pluscuamperfecto de subjuntivo",
+            Self::FutureSubjunctive => "futuro de subjuntivo",
+            Self::FuturePerfectSubjunctive => "futuro perfecto de subjuntivo",
+            Self::AffirmativeImperative => "imperativo afirmativo",
+            Self::NegativeImperative => "imperativo negativo",
+            Self::Gerund => "gerundio",
+            Self::Participle => "participio",
+        }
+    }
+
     pub fn label(self) -> String {
         self.to_possible_value()
             .expect("form has a name")
@@ -138,13 +163,21 @@ impl Slot {
             .any(|a| crate::course::normalized(a) == input)
     }
 
-    pub fn cue(&self) -> String {
-        let label = self.form.label().replace('-', " ");
+    pub fn cue(&self, mx: bool) -> String {
+        let label = if mx {
+            self.form.spanish_label().to_owned()
+        } else {
+            self.form.label().replace('-', " ")
+        };
         let register = if matches!(
             self.form,
             Form::PreteriteAnterior | Form::FutureSubjunctive | Form::FuturePerfectSubjunctive
         ) {
-            " (rare, formal)"
+            if mx {
+                " (poco común, formal)"
+            } else {
+                " (rare, formal)"
+            }
         } else {
             ""
         };

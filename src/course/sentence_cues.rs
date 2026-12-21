@@ -23,7 +23,7 @@ impl Exercise {
 }
 
 impl Course {
-    fn saved_exercises_mut(&mut self) -> impl Iterator<Item = &mut Exercise> {
+    pub(super) fn saved_exercises_mut(&mut self) -> impl Iterator<Item = &mut Exercise> {
         self.active
             .iter_mut()
             .chain(&mut self.postponed)

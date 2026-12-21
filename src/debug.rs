@@ -161,6 +161,10 @@ impl Server {
         action: Option<&str>,
         detail: impl Fn() -> Value,
     ) -> Result<()> {
+        if action == Some("course_restarted") {
+            self.history.clear();
+            self.previous = Value::Null;
+        }
         if self.previous != state || action.is_some() {
             self.sequence += 1;
             let event = action.unwrap_or_else(|| {

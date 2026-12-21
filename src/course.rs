@@ -1,4 +1,6 @@
+pub(crate) mod adaptive;
 mod corrections;
+mod custom;
 mod sentence_cues;
 pub use corrections::ReviewSource;
 pub mod senses;
@@ -8,7 +10,8 @@ pub mod trip;
 pub mod vocabulary;
 use crate::{
     deck::{self, Card, HEADWORDS, Slot},
-    review::{Review, course_path, lock_state, save_state, state_path},
+    reading::puzzles::{PUZZLES, Puzzle},
+    review::{Points, Review, course_path, lock_state, save_state, state_path},
 };
 use anyhow::{Context, Result, ensure};
 use rand::{
@@ -52,28 +55,6 @@ impl Conjugation {
         // Older clarification edits also set 'sentence' on bare catalog drills.
         self.sentence.is_some()
             && !matches!(self.id.split('/').nth(2), Some("conjugation" | "nonfinite"))
-    }
-
-    fn accepts_sentence(&self, template: &str, input: &str) -> bool {
-        fn matches_slots(template: &str, slots: &[Slot], input: &str) -> bool {
-            match slots.split_first() {
-                None => normalized(template) == input,
-                Some((slot, rest)) => slot.answers.iter().any(|answer| {
-                    matches_slots(&template.replacen("____", answer, 1), rest, input)
-                }),
-            }
-        }
-        let input = normalized(input);
-        if template.matches("____").count() != self.slots.len() {
-            return false;
-        }
-        matches_slots(template, &self.slots, &input)
-            || self.alternatives.iter().any(|forms| {
-                forms.len() == self.slots.len()
-                    && normalized(&forms.iter().fold(template.to_owned(), |sentence, form| {
-                        sentence.replacen("____", form, 1)
-                    })) == input
-            })
     }
 }
 
@@ -200,17 +181,47 @@ impl Exercise {
         }
     }
 
+    // Grading can stop at the first match. Feedback can visit the same keys
+    // to find the closest valid sentence, including accepted disputes.
+    pub(crate) fn any_sentence(&self, mut test: impl FnMut(&str) -> bool) -> bool {
+        fn fill(template: &str, slots: &[Slot], test: &mut impl FnMut(&str) -> bool) -> bool {
+            match slots.split_first() {
+                None => test(template),
+                Some((slot, rest)) => slot
+                    .answers
+                    .iter()
+                    .any(|answer| fill(&template.replacen("____", answer, 1), rest, test)),
+            }
+        }
+        let Some(card) = self.conjugation().filter(|c| c.requires_sentence()) else {
+            return false;
+        };
+        if self.answers.iter().any(|s| test(s)) {
+            return true;
+        }
+        // Imported catalog prompts append cues on subsequent lines.
+        let template = if self.instructions.is_some() {
+            self.prompt.as_str()
+        } else {
+            self.prompt.lines().next().unwrap_or_default()
+        };
+        if template.matches("____").count() != card.slots.len() {
+            return false;
+        }
+        fill(template, &card.slots, &mut test)
+            || card.alternatives.iter().any(|forms| {
+                forms.len() == card.slots.len()
+                    && test(&forms.iter().fold(template.to_owned(), |sentence, form| {
+                        sentence.replacen("____", form, 1)
+                    }))
+            })
+    }
+
     pub fn grade(&self, input: &str) -> bool {
         if let Some(card) = self.conjugation() {
             if card.requires_sentence() {
-                // Imported catalog prompts append English and subject cues on subsequent lines.
-                // Clarification edits already store directions separately.
-                let template = if self.instructions.is_some() {
-                    self.prompt.as_str()
-                } else {
-                    self.prompt.lines().next().unwrap_or_default()
-                };
-                return self.accepts(input) || card.accepts_sentence(template, input);
+                let input = normalized(input);
+                return self.any_sentence(|sentence| normalized(sentence) == input);
             }
             return card.slots.first().is_some_and(|slot| slot.accepts(input))
                 || card.alternatives.iter().any(|forms| matches!(forms.as_slice(), [form] if normalized(form) == normalized(input)));
@@ -333,8 +344,31 @@ pub fn practice_family(exercises: Vec<Exercise>) -> Result<Vec<Exercise>> {
     Ok(family)
 }
 
-#[derive(Default, Debug, Deserialize, Serialize)]
+// Cumulative driving distances from Knoxville, via New Orleans and the
+// Puente Internacional Puerta de las Américas border crossing.
+pub const ROUTE_KM: [f64; 11] = [
+    0.0, 504.2, 973.1, 1_845.2, 2_097.2, 2_098.7, 2_321.8, 2_833.5, 3_041.0, 3_260.0, 3_333.2,
+];
+
+pub const FRONTERA_LEVEL: usize = 6;
+
+pub fn level_at(km: f64) -> usize {
+    ROUTE_KM.partition_point(|&stop| stop <= km)
+}
+
+#[derive(Clone, Default, Debug, Deserialize, Serialize)]
 pub struct Course {
+    #[serde(flatten)]
+    pub points: Points,
+    #[serde(default)]
+    pub earned_km: u64,
+    // Persist just the latest checkpoint atomically with the live course.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    checkpoint: Option<Box<Course>>,
+    #[serde(default, skip_serializing_if = "HashMap::is_empty")]
+    pub puzzle_reviews: HashMap<String, Review>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    last_puzzle_km: Option<u64>,
     #[serde(default, skip_serializing_if = "std::ops::Not::not")]
     pub trip_requested: bool,
     #[serde(default)]
@@ -344,10 +378,18 @@ pub struct Course {
     #[serde(default, skip_serializing_if = "Vec::is_empty")]
     withdrawn: Vec<Entry>,
     pub writing: Vec<Submission>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub draft: Option<WritingDraft>,
+    #[serde(default, skip_serializing_if = "HashMap::is_empty")]
+    pub spanish_directions: HashMap<String, String>,
     #[serde(default)]
     pending_corrections: Option<Vec<u64>>,
+    #[serde(default, skip_serializing_if = "Vec::is_empty")]
+    pending_custom: Vec<u64>,
+    #[serde(default)]
+    adaptive: adaptive::Adaptive,
     #[serde(skip)]
-    correction_support: HashSet<String>,
+    priority_support: HashSet<String>,
     #[serde(skip)]
     pub review_source: ReviewSource,
     #[serde(default)]
@@ -380,7 +422,7 @@ pub struct Course {
     last_waiting_was_translation: bool,
 }
 
-#[derive(Default, Debug)]
+#[derive(Clone, Default, Debug)]
 struct Reserve {
     singles: Vec<Card>,
     pairs: Vec<Card>,
@@ -396,7 +438,7 @@ impl Reserve {
     }
 }
 
-#[derive(Debug, Deserialize, Serialize)]
+#[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct Entry {
     pub exercise: Exercise,
     pub review: Review,
@@ -434,9 +476,21 @@ pub struct Submission {
     pub reading: Option<crate::reading::Reading>,
 }
 
+#[derive(Clone, Debug, Deserialize, Serialize)]
+pub struct WritingDraft {
+    pub trip_step: Option<usize>,
+    pub prompt: String,
+    pub original: String,
+    pub reading: Option<crate::reading::Reading>,
+}
+
 pub struct Store {
     pub course: Course,
     path: PathBuf,
+    legacy: PathBuf,
+    verbs: Vec<String>,
+    forms: Vec<deck::Form>,
+    types: Vec<deck::Exercise>,
     _lock: File,
 }
 
@@ -445,7 +499,7 @@ impl Store {
         Self::open_at(&state_path()?, verbs, forms, types)
     }
 
-    fn open_at(
+    pub(crate) fn open_at(
         legacy: &Path,
         verbs: &[String],
         forms: &[deck::Form],
@@ -453,13 +507,43 @@ impl Store {
     ) -> Result<Self> {
         let path = course_path(legacy);
         let lock = lock_state(&path)?;
-        let mut course: Course = match File::open(&path) {
+        let course: Course = match File::open(&path) {
             Ok(file) => serde_json::from_reader(io::BufReader::new(file))
                 .with_context(|| format!("Reading {}", path.display()))?,
             Err(err) if err.kind() == io::ErrorKind::NotFound => Course::starter(),
             Err(err) => return Err(err.into()),
         };
-        let catalog = deck::load(verbs, forms, types)?;
+        let mut store = Self {
+            course,
+            path,
+            legacy: legacy.to_owned(),
+            verbs: verbs.to_vec(),
+            forms: forms.to_vec(),
+            types: types.to_vec(),
+            _lock: lock,
+        };
+        store.prepare()?;
+        Ok(store)
+    }
+
+    fn prepare(&mut self) -> Result<()> {
+        let course = &mut self.course;
+        let legacy = &self.legacy;
+        let catalog = deck::load(&self.verbs, &self.forms, &self.types)?;
+        let filtered = !(self.verbs.is_empty() && self.forms.is_empty() && self.types.is_empty());
+        let capped_health = course.points.remove_excess();
+        let restarting = course.points.depleted();
+        if restarting {
+            let _legacy_lock = lock_state(legacy)?;
+            crate::review::remove_progress_file(legacy)?;
+            if let Some(checkpoint) = course.checkpoint.take() {
+                *course = (*checkpoint).clone();
+                course.checkpoint = Some(checkpoint);
+            } else {
+                *course = Course::starter();
+            }
+            course.drills_imported = true;
+        }
         let migrating = !course.drills_imported;
         if migrating {
             let _legacy_lock = lock_state(legacy)?;
@@ -471,7 +555,7 @@ impl Store {
             };
             if !history.is_empty() {
                 // Filters govern future admissions. Migrate all previously attempted cards.
-                if verbs.is_empty() && forms.is_empty() && types.is_empty() {
+                if !filtered {
                     course.import_reviews(&catalog, history);
                 } else {
                     course.import_reviews(&deck::load(&[], &[], &[])?, history);
@@ -479,6 +563,8 @@ impl Store {
             }
             course.drills_imported = true;
         }
+        // Count saved reviews before any cards are moved, retired or rewritten.
+        let restored_distance = course.restore_distance();
         let missing_subjects = course
             .active
             .iter()
@@ -491,7 +577,6 @@ impl Store {
                         .any(|s| s.form.is_tense() && s.person().is_none())
                 })
             });
-        let filtered = !(verbs.is_empty() && forms.is_empty() && types.is_empty());
         let full_catalog = if filtered && (missing_subjects || course.needs_catalog_cues()) {
             Some(deck::load(&[], &[], &[])?)
         } else {
@@ -507,11 +592,25 @@ impl Store {
         let migrated_ids = course.assign_card_ids();
         let repaired_text = course.repair_text_cues();
         let restored_corrections = course.restore_corrections();
+        let removed_suffix = course.retire_plural_suffix();
         let staged = course.stage_prerequisites(None);
         let translations = course.sync_translations();
         let orphaned = course.postpone_orphaned_translations();
         course.admit();
-        if restored_english
+        // Older saves have no historical snapshot. Keep the player's known
+        // reviews and place their first fallback at the latest route stop.
+        let seed_checkpoint = course.checkpoint.is_none() && course.level() > 1;
+        if seed_checkpoint {
+            course.checkpoint_at(
+                ROUTE_KM[course.level() - 1].ceil() as u64,
+                Points::default(),
+            );
+        }
+        if seed_checkpoint
+            || capped_health
+            || restored_distance
+            || removed_suffix
+            || restored_english
             || migrated_ids
             || translations
             || orphaned
@@ -519,19 +618,16 @@ impl Store {
             || restored_corrections
             || restored_senses
             || added_senses
+            || restarting
             || migrating
             || restored
             || staged
             || initial != course.active.len()
         {
             course.assign_card_ids();
-            save_state(&path, &course)?;
+            save_state(&self.path, course)?;
         }
-        Ok(Self {
-            course,
-            path,
-            _lock: lock,
-        })
+        Ok(())
     }
 
     pub fn next_review(&mut self, now: u64) -> Result<Option<usize>> {
@@ -547,9 +643,9 @@ impl Store {
 
     pub fn scheduled_review(&mut self, now: u64) -> Result<Option<usize>> {
         let orphaned = self.course.postpone_orphaned_translations();
-        let (correction, changed) = self.course.next_correction(now);
+        let (priority, changed) = self.course.next_priority_review(now);
         let changed = changed || orphaned;
-        if let Some(i) = correction {
+        if let Some(i) = priority {
             if changed {
                 self.save()?;
             }
@@ -577,14 +673,18 @@ impl Store {
     }
 
     pub fn save(&mut self) -> Result<()> {
+        // Restore under the same lock as the original save.
+        if self.course.points.depleted() {
+            return self.prepare();
+        }
         self.course.sync_translations();
         self.course.assign_card_ids();
         save_state(&self.path, &self.course)
     }
 }
 
-pub fn admissions_needed(associated: usize, active: usize) -> usize {
-    (20 * associated / 19 + 1).saturating_sub(active)
+pub fn admissions_needed(answered_correctly: usize, active: usize) -> usize {
+    (20 * answered_correctly / 19 + 1).saturating_sub(active)
 }
 
 impl Course {
@@ -645,12 +745,121 @@ impl Course {
         course
     }
 
-    pub fn associated(&self) -> usize {
+    fn answered_correctly(&self) -> usize {
         self.active.iter().filter(|e| e.review.correct > 0).count()
     }
 
+    fn restore_distance(&mut self) -> bool {
+        if self.earned_km != 0 {
+            return false;
+        }
+        // A revision can copy its review to a replacement with the same card
+        // number and skill. Count only the newest copy of that history.
+        let mut seen = HashSet::new();
+        for entry in self
+            .active
+            .iter_mut()
+            .chain(&mut self.postponed)
+            .chain(self.withdrawn.iter_mut().rev())
+        {
+            if entry.review.correct == 0 {
+                continue;
+            }
+            if let Some(&id) = self.card_ids.get(&entry.exercise.identity())
+                && !seen.insert((id, entry.exercise.practiced_skill()))
+            {
+                continue;
+            }
+            self.earned_km = self
+                .earned_km
+                .saturating_add(entry.review.restore_distance());
+        }
+        for review in self.retired_reviews.values_mut() {
+            self.earned_km = self.earned_km.saturating_add(review.restore_distance());
+        }
+        self.earned_km > 0
+    }
+
+    pub fn progress_km(&self) -> f64 {
+        (self.earned_km as f64).min(ROUTE_KM[ROUTE_KM.len() - 1])
+    }
+
+    pub fn direction(&self, text: &str) -> String {
+        if self.in_mexico()
+            && let Some(translation) = self.spanish_directions.get(text)
+        {
+            return translation.clone();
+        }
+        text.to_owned()
+    }
+
+    pub fn in_mexico(&self) -> bool {
+        self.level() >= FRONTERA_LEVEL
+    }
+
+    pub fn level(&self) -> usize {
+        level_at(self.progress_km())
+    }
+
+    fn checkpoint_at(&mut self, km: u64, points: Points) {
+        // The reserve is rebuilt on open. Never nest earlier checkpoints.
+        self.checkpoint = None;
+        let reserve = std::mem::take(&mut self.reserve);
+        let mut snapshot = Box::new(self.clone());
+        self.reserve = reserve;
+        snapshot.earned_km = km;
+        snapshot.points = points;
+        self.checkpoint = Some(snapshot);
+    }
+
+    fn finish_review(&mut self, previous_level: usize) {
+        self.adaptive.turns += 1;
+        if self.level() > previous_level {
+            self.points.refill();
+            self.checkpoint_at(self.earned_km, self.points);
+        }
+    }
+
+    pub fn next_puzzle(&self, when: u64, requested: bool) -> Option<Puzzle> {
+        if self.corrections_remaining() > 0 {
+            return None;
+        }
+        let allow_new = requested
+            || self
+                .last_puzzle_km
+                .is_none_or(|last| self.earned_km.saturating_sub(last) >= 10);
+        let mut introduced = None;
+        self.adaptive
+            .puzzles
+            .iter()
+            .chain(PUZZLES.iter())
+            .filter_map(|puzzle| {
+                let due = match self.puzzle_reviews.get(&puzzle.id) {
+                    Some(review) if review.due <= when => review.due,
+                    None if allow_new => u64::MAX,
+                    _ => return None,
+                };
+                puzzle
+                    .ready(introduced.get_or_insert_with(|| self.introduced_spanish()))
+                    .then_some((due, puzzle))
+            })
+            .min_by_key(|(due, _)| *due)
+            .map(|(_, p)| p.clone())
+    }
+
+    pub fn record_puzzle(&mut self, puzzle: &Puzzle, right: bool, when: u64) {
+        let level = self.level();
+        let review = self.puzzle_reviews.entry(puzzle.id.clone()).or_default();
+        if right {
+            self.earned_km = self.earned_km.saturating_add(review.next_km());
+        }
+        review.grade_with_points(right, when, &mut self.points);
+        self.last_puzzle_km = Some(self.earned_km);
+        self.finish_review(level);
+    }
+
     pub fn needed(&self) -> usize {
-        admissions_needed(self.associated(), self.active.len())
+        admissions_needed(self.answered_correctly(), self.active.len())
     }
 
     fn import_reviews(&mut self, catalog: &[Card], mut history: HashMap<String, Review>) {
@@ -785,6 +994,12 @@ impl Course {
         }
     }
 
+    pub fn replace_disputed_miss(&mut self, index: usize, answer: &str, when: u64) {
+        // The first grading already counted this turn toward the next lesson.
+        self.adaptive.turns = self.adaptive.turns.saturating_sub(1);
+        self.record_answer(index, answer, when);
+    }
+
     pub fn record_answer(&mut self, index: usize, answer: &str, when: u64) -> bool {
         let exercise = &self.active[index].exercise;
         let right = exercise.grade(answer);
@@ -799,9 +1014,15 @@ impl Course {
     }
 
     pub(crate) fn record(&mut self, index: usize, right: bool, when: u64) {
-        self.complete_correction(index);
+        self.complete_priority_review(index);
+        let previous_level = self.level();
         let entry = &mut self.active[index];
-        entry.review.grade(right, when);
+        if right {
+            self.earned_km = self.earned_km.saturating_add(entry.review.next_km());
+        }
+        entry
+            .review
+            .grade_with_points(right, when, &mut self.points);
         self.last_review_was_conjugation = Some(entry.exercise.conjugation().is_some());
         if right
             && entry.review.correct == 1
@@ -811,6 +1032,7 @@ impl Course {
             self.queue_related(&word);
         }
         self.admit();
+        self.finish_review(previous_level);
     }
 
     pub fn next(&self, now: u64) -> Option<usize> {
@@ -839,7 +1061,7 @@ impl Course {
         candidates()
             .filter(|(_, e)| e.review.due > 0)
             .min_by_key(|(_, e)| e.review.due)
-            .or_else(|| candidates().choose(&mut rand::thread_rng()))
+            .or_else(|| candidates().choose(&mut rand::rng()))
             .map(|(i, _)| i)
     }
 
@@ -950,7 +1172,7 @@ impl Course {
             };
             std::mem::replace(&mut self.active[index], Entry { exercise, review })
         } else {
-            self.complete_correction(index);
+            self.complete_priority_review(index);
             self.active.remove(index)
         };
         if let Some(key) = previous.exercise.sense_key()
@@ -1014,12 +1236,13 @@ impl Course {
             }
         } else {
             let mut card = exercise.clone();
-            card.choices.shuffle(&mut rand::thread_rng());
+            card.choices.shuffle(&mut rand::rng());
             self.waiting.push_back(card);
         }
     }
 
     pub fn finish_writing(&mut self, mut submission: Submission) {
+        self.draft = None;
         // Interleave corrections so the first few admissions cover different skills.
         for i in 0..FAMILY_SIZE {
             for mistake in &submission.mistakes {
@@ -1129,6 +1352,10 @@ impl Course {
             && let Some(submission) = self.writing.iter().rev().find(|s| !s.mistakes.is_empty())
         {
             if !submission.follow_up.trim().is_empty()
+                && !self
+                    .writing
+                    .iter()
+                    .any(|s| s.prompt == submission.follow_up)
                 && crate::reading::uses_introduced_words(
                     &submission.follow_up,
                     &self.introduced_spanish(),
@@ -1143,10 +1370,28 @@ impl Course {
                 .flat_map(|c| c.target_verbs.iter().flatten())
                 .find(|verb| words.contains(verb));
             if let Some(verb) = related {
+                if self.in_mexico() {
+                    return Some(format!(
+                        "Escribe una oración nueva con «{verb}» para practicar tu última corrección. Tú eliges la situación."
+                    ));
+                }
                 return Some(format!(
                     "Write a new sentence using «{verb}» to practice your last correction. Choose the situation."
                 ));
             }
+        }
+        if self.in_mexico() {
+            return Some(match n % 3 {
+                0 => format!(
+                    "Escríbele un mensaje breve a un amigo con la palabra «{word}». Usa otras palabras que ya conozcas."
+                ),
+                1 => format!(
+                    "Hazle una pregunta a alguien con la palabra «{word}». Elige una situación cotidiana."
+                ),
+                _ => format!(
+                    "Escribe una línea de diálogo con «{word}» y otras palabras que conozcas."
+                ),
+            });
         }
         if words.len() == 1 {
             let gloss = self
@@ -1303,7 +1548,7 @@ mod tests {
         course.queue(&corrected);
         assert!(course.waiting.is_empty());
         assert_eq!(course.active.len(), 99);
-        assert_eq!(course.associated(), 0);
+        assert_eq!(course.answered_correctly(), 0);
         assert_eq!(
             serde_json::to_value(&course.withdrawn[1].review).unwrap(),
             before
@@ -1392,7 +1637,7 @@ mod tests {
         assert_eq!(c.writing[0].mistakes[0].exercises().count(), 5);
         assert_eq!(
             (
-                c.associated(),
+                c.answered_correctly(),
                 c.active.len(),
                 c.postponed.len(),
                 c.corrections_remaining()
@@ -1441,7 +1686,7 @@ mod tests {
         assert_eq!((c.active.len(), c.needed()), (102, 0));
         assert_eq!(c.active[101].exercise.prompt, blank(0).prompt);
         c.record(100, true, 100);
-        assert_eq!(c.associated(), 97);
+        assert_eq!(c.answered_correctly(), 97);
         assert_eq!(c.active.len(), 103);
         assert_eq!(c.active[102].exercise.conjugation().unwrap().slots.len(), 1);
         c.active[0].exercise = senses::first_card("trabajar");
@@ -1545,7 +1790,7 @@ mod tests {
         assert!(course.record_answer(j, "to open", 101));
         let words = course.introduced_spanish();
         assert!(words.contains("abrazar") && !words.contains("abandonar"));
-        assert!(crate::reading::Reading::select(0, &words).is_err());
+        assert!(course.next_story().is_err());
         let mut submission: Submission = serde_json::from_value(serde_json::json!({
             "prompt":"Practice","original":"x","corrected":"y","feedback":"ok","follow_up":"Describe tu colonia.",
             "mistakes":[],"vocabulary":[]
@@ -1563,6 +1808,396 @@ mod tests {
         assert!(prompt.contains("«abrir»"));
         course.writing[0].follow_up = "¿Abrazar?".into();
         assert_eq!(course.post_trip_prompt().as_deref(), Some("¿Abrazar?"));
+    }
+
+    #[test]
+    fn correct_run_spans_cards_and_reloads_while_recovery_bonuses_stay_per_card() {
+        let mut course = Course::starter();
+        course.points = Points::new(900);
+        course.record(1, false, 100);
+        assert_eq!(course.points.balance(), 888.0);
+        // The second card was previously missed. Its 5× bonus is one-off
+        // and doesn't compound into the third card's base reward.
+        let mut expected = 888.0;
+        for (index, gain) in [1.2, 7.2, 1.728, 2.0736, 2.48832].into_iter().enumerate() {
+            if index == 1 {
+                course = serde_json::from_slice(&serde_json::to_vec(&course).unwrap()).unwrap();
+            }
+            course.record(index, true, 160 + index as u64);
+            expected += gain;
+            assert!((course.points.balance() - expected).abs() < 1e-8);
+            assert_eq!(course.points.correct_run, index as u32 + 1);
+        }
+        course.record(4, false, 200);
+        assert_eq!(course.points.correct_run, 0);
+        assert_eq!(
+            course.points.next_correct_gain(&course.active[1].review),
+            1.2
+        );
+        assert_eq!(
+            course.points.next_correct_gain(&course.active[4].review),
+            6.0
+        );
+    }
+
+    #[test]
+    fn any_miss_streak_gives_one_fivefold_reward_and_resets_the_global_run() {
+        for misses in 1..=3 {
+            let mut course = Course::starter();
+            for _ in 0..misses {
+                course.record(0, false, course.active[0].review.due);
+            }
+            let balance = course.points.balance();
+            course.record(0, true, 500);
+            assert_eq!(course.points.balance(), (balance + 6.0).min(1000.0));
+            course.record(0, true, 501);
+            assert_eq!(course.points.balance(), (balance + 7.44).min(1000.0));
+            assert_eq!(course.points.next_miss_damage(&course.active[0].review), 12);
+        }
+    }
+
+    #[test]
+    fn fractional_health_only_resets_at_zero() {
+        let mut course = Course::starter();
+        course.points = Points::new(11);
+        course.record(0, true, 100);
+        course.record(1, false, 101);
+        assert_eq!(course.points.balance(), 0.2);
+        assert!(!course.points.depleted());
+        course.record(2, false, 102);
+        assert!(course.points.depleted());
+    }
+
+    #[test]
+    fn consecutive_misses_on_different_cards_double_until_the_seventh_exhausts_full_health() {
+        let mut course = Course::starter();
+        for (i, (damage, remaining)) in [
+            (12, 988),
+            (24, 964),
+            (48, 916),
+            (96, 820),
+            (192, 628),
+            (384, 244),
+            (768, 0),
+        ]
+        .into_iter()
+        .enumerate()
+        {
+            let review = &course.active[i].review;
+            assert_eq!(course.points.next_miss_damage(review), damage);
+            course.record(i, false, i as u64);
+            assert_eq!(course.points.balance(), remaining as f64);
+        }
+    }
+
+    #[test]
+    fn overall_and_card_misses_stack_across_reloads_and_reset_independently() {
+        let mut c = Course::starter();
+        c.record(0, false, 100);
+        c.record(1, true, 101);
+        assert_eq!(c.points.miss_run, 0);
+        assert_eq!(c.points.next_miss_damage(&c.active[0].review), 24);
+        c.record(2, false, 159);
+        let mut c: Course = serde_json::from_slice(&serde_json::to_vec(&c).unwrap()).unwrap();
+        assert_eq!(c.points.miss_run, 1);
+        assert_eq!(c.points.next_miss_damage(&c.active[0].review), 48);
+        assert_eq!(c.points.next_miss_damage(&c.active[1].review), 24);
+        c.record(0, false, 160);
+        assert_eq!(c.points.balance(), 929.2);
+        assert_eq!(c.points.next_miss_damage(&c.active[0].review), 192);
+        c.record(0, true, 220);
+        assert_eq!(c.points.miss_run, 0);
+        assert_eq!(c.points.next_miss_damage(&c.active[0].review), 12);
+        assert_eq!(c.points.next_miss_damage(&c.active[2].review), 24);
+    }
+
+    #[test]
+    fn uninterrupted_misses_on_one_card_quadruple_the_cost() {
+        let mut c = Course::starter();
+        for damage in [12, 48, 192, 768] {
+            let review = &c.active[0].review;
+            assert_eq!(c.points.next_miss_damage(review), damage);
+            assert!(!c.points.depleted());
+            c.record(0, false, review.due);
+        }
+        assert!(c.points.depleted());
+    }
+
+    #[test]
+    fn new_levels_reset_health_once_and_misses_preserve_earned_km() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("progress.json");
+        let open = || Store::open_at(&path, &[], &[], &[]).unwrap();
+        let mut store = open();
+        let c = &mut store.course;
+        c.earned_km = 504;
+        c.points = Points::new(7);
+        c.record(15, true, 100);
+        assert_eq!((c.level(), c.points.balance()), (2, 1_000.0));
+        assert_eq!(c.points.correct_run, 1);
+        c.record(15, false, 101);
+        assert_eq!(c.earned_km, 505);
+        store.save().unwrap();
+        drop(store);
+
+        let mut reopened = open();
+        let c = &mut reopened.course;
+        assert_eq!((c.level(), c.points.balance()), (2, 988.0));
+        c.record(15, true, 161);
+        assert_eq!((c.earned_km, c.points.balance()), (506, 994.0));
+        c.earned_km = 973;
+        c.record(15, true, c.active[15].review.due);
+        assert_eq!((c.level(), c.points.balance()), (3, 1_000.0));
+        assert_eq!(c.earned_km, 975);
+    }
+
+    #[test]
+    fn repeated_failures_restore_the_last_city_including_its_review_history() {
+        let dir = tempfile::tempdir().unwrap();
+        let legacy = dir.path().join("progress.json");
+        let open = || Store::open_at(&legacy, &[], &[], &[]).unwrap();
+        let mut store = open();
+        let c = &mut store.course;
+        c.earned_km = 504;
+        c.record(0, true, 100);
+        c.earned_km = 973;
+        c.points = Points::new(20);
+        c.record_puzzle(&PUZZLES[0], true, 123);
+        assert_eq!(c.points.health_percent(), 100.0);
+        assert_eq!(c.level(), 3);
+        let due = c.active[0].review.due;
+        assert!(c.checkpoint.as_ref().unwrap().checkpoint.is_none());
+        c.record(0, true, due);
+        c.record_puzzle(&PUZZLES[1], true, 456);
+        c.trip_requested = true;
+        store.save().unwrap();
+        drop(store);
+        for _ in 0..2 {
+            let mut store = open();
+            store.course.record(1, true, 500);
+            store.course.points = Points::new(1);
+            store.course.record(0, false, 501);
+            store.save().unwrap();
+            let c = &store.course;
+            assert_eq!(
+                (c.level(), c.earned_km, c.points.balance()),
+                (3, 974, 1000.0)
+            );
+            assert_eq!(c.active[0].review.due, due);
+            assert_eq!(c.active[0].review.correct, 1);
+            assert_eq!(c.active[1].review.correct, 0);
+            assert_eq!(c.puzzle_reviews.len(), 1);
+            assert_eq!(c.puzzle_reviews["edades"].correct, 1);
+            assert!(!c.trip_requested);
+        }
+        crate::review::clear_progress(&legacy).unwrap();
+        assert_eq!(open().course.level(), 1);
+    }
+
+    #[test]
+    fn upgrade_seeds_a_checkpoint_without_losing_existing_history_or_health() {
+        let dir = tempfile::tempdir().unwrap();
+        let legacy = dir.path().join("progress.json");
+        let mut c = Course::starter();
+        c.record(0, true, 100);
+        c.earned_km = 1389;
+        c.points = Points::new(11);
+        save_state(&course_path(&legacy), &c).unwrap();
+        let mut store = Store::open_at(&legacy, &[], &[], &[]).unwrap();
+        assert_eq!(store.course.earned_km, 1389);
+        assert_eq!(store.course.points.balance(), 11.0);
+        store.course.record(0, false, 200);
+        store.save().unwrap();
+        assert_eq!(store.course.earned_km, 974);
+        assert_eq!(store.course.active[0].review.correct, 1);
+        assert_eq!(store.course.active[0].review.incorrect, 0);
+        assert_eq!(store.course.points.balance(), 1000.0);
+    }
+
+    #[test]
+    fn puzzle_selection_requires_reviewed_vocabulary_and_respects_due_times() {
+        let mut c = Course::starter();
+        let text = "el viaje ana luis kevin tren bici camión no va en";
+        c.active[0].exercise = Exercise::meaning(text.into(), vec!["test".into()]).unwrap();
+        assert!(c.next_puzzle(100, true).is_none());
+        c.active[0].review.grade(true, 100);
+        let puzzle = c.next_puzzle(101, false).unwrap();
+        assert_eq!(puzzle.id, "viaje");
+        c.record_puzzle(&puzzle, false, 101);
+        assert!(c.next_puzzle(160, true).is_none());
+        assert_eq!(c.next_puzzle(161, false).unwrap().id, "viaje");
+        c.pending_corrections = Some(vec![1]);
+        assert!(c.next_puzzle(161, true).is_none());
+        c.pending_corrections = None;
+        c.record_puzzle(&puzzle, true, 161);
+        c.record_puzzle(&puzzle, true, 161 + 86400);
+        assert_eq!(c.earned_km, 3);
+        assert_eq!(c.puzzle_reviews["viaje"].due, 161 + 4 * 86400);
+    }
+
+    #[test]
+    fn existing_players_start_in_knoxville_without_a_health_reset() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("progress.json");
+        let mut course = Course::starter();
+        course.points = Points::new(600);
+        save_state(&course_path(&path), &course).unwrap();
+        let mut store = Store::open_at(&path, &[], &[], &[]).unwrap();
+        assert_eq!(
+            (store.course.level(), store.course.points.balance()),
+            (1, 600.0)
+        );
+        store.course.record(0, true, 100);
+        assert_eq!(store.course.points.balance(), 601.2);
+    }
+
+    #[test]
+    fn old_revisions_with_the_same_history_are_counted_once() {
+        let mut c = Course::starter();
+        c.active[0].exercise = blank(1);
+        c.assign_card_ids();
+        c.active[0].review.grade(true, 100);
+        c.revise(0, Some(blank(2))).unwrap();
+        c.active[0].review.grade(true, 200);
+        assert!(c.restore_distance());
+        assert_eq!(c.earned_km, 3);
+        assert!(!c.restore_distance());
+    }
+
+    #[test]
+    fn upgrade_restores_km_once_without_a_health_reset() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("progress.json");
+        let mut course = Course::starter();
+        for entry in course.active.iter_mut().take(51) {
+            for _ in 0..4 {
+                entry.review.grade(true, entry.review.due);
+            }
+        }
+        course.points = Points::new(600);
+        let mut saved = serde_json::to_value(course).unwrap();
+        saved.as_object_mut().unwrap().remove("earned_km");
+        saved["highest_level"] = serde_json::json!(4);
+        save_state(&course_path(&path), &saved).unwrap();
+        let mut store = Store::open_at(&path, &[], &[], &[]).unwrap();
+        assert_eq!(
+            (store.course.level(), store.course.points.balance()),
+            (2, 600.0)
+        );
+        assert_eq!(store.course.earned_km, 510);
+        store.course.record(16, true, 100);
+        assert_eq!(store.course.earned_km, 515);
+        assert_eq!(store.course.points.balance(), 601.2);
+        store.course.record(16, false, 101);
+        store.save().unwrap();
+        drop(store);
+        let reopened = Store::open_at(&path, &[], &[], &[]).unwrap();
+        assert_eq!(reopened.course.earned_km, 515);
+    }
+
+    #[test]
+    fn full_health_never_banks_a_reward_even_after_a_long_streak() {
+        let mut review = Review::default();
+        let mut points = Points::new(999);
+        assert_eq!(points.next_correct_gain(&review), 1.0);
+        for _ in 0..300 {
+            review.grade_with_points(true, 100, &mut points);
+        }
+        assert_eq!(review.next_km(), 301);
+        assert_eq!(points.balance(), 1000.0);
+        assert_eq!(points.next_correct_gain(&review), 0.0);
+        review.grade_with_points(false, 101, &mut points);
+        assert_eq!(points.health_percent(), 98.8);
+        review.grade_with_points(true, 161, &mut points);
+        assert_eq!(points.balance(), 994.0);
+        review.grade_with_points(false, 162, &mut points);
+        assert_eq!(points.balance(), 982.0);
+    }
+
+    #[test]
+    fn opening_an_old_save_removes_excess_health_including_fractions() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("progress.json");
+        let open = || Store::open_at(&path, &[], &[], &[]).unwrap();
+        let mut saved = serde_json::to_value(open().course).unwrap();
+        for whole in [1_000, u64::MAX] {
+            saved["points"] = whole.into();
+            saved["point_billionths"] = 1.into();
+            saved["correct_run"] = 50.into();
+            save_state(&course_path(&path), &saved).unwrap();
+            let mut store = open();
+            let disk: serde_json::Value =
+                serde_json::from_reader(File::open(course_path(&path)).unwrap()).unwrap();
+            assert_eq!(disk["points"], 1000);
+            assert_eq!(disk["point_billionths"], 0);
+            assert_eq!(disk["correct_run"], 50);
+            store.course.record(0, false, 100);
+            assert_eq!(store.course.points.health_percent(), 98.8);
+        }
+    }
+
+    #[test]
+    fn pre_scoring_saves_keep_reviews_and_start_at_a_thousand() {
+        // Keep this 0.1 fixture independent of the current serializer so a
+        // newly required field cannot silently change the compatibility test.
+        let saved = serde_json::json!({
+            "active": [{
+                "exercise": {"kind":"meaning", "prompt":"duda", "answers":["doubt"]},
+                "review": {"correct":1, "incorrect":0, "due":200, "interval":100, "streak":1}
+            }],
+            "waiting": [],
+            "writing": []
+        });
+        let directory = tempfile::tempdir().unwrap();
+        let legacy = directory.path().join("progress.json");
+        save_state(&course_path(&legacy), &saved).unwrap();
+        let mut store = Store::open_at(&legacy, &[], &[], &[]).unwrap();
+        let course = &mut store.course;
+        assert_eq!(course.points.balance(), 1_000.0);
+        assert_eq!(course.level(), 1);
+        assert_eq!(course.active[0].exercise.prompt, "duda");
+        assert_eq!(course.answered_correctly(), 1);
+        assert_eq!(course.earned_km, 1);
+        course.record(0, true, 101);
+        assert_eq!(course.earned_km, 3);
+        assert_eq!(course.points.balance(), 1_000.0);
+        assert_eq!(course.active[0].review.correct, 2);
+    }
+
+    #[test]
+    fn zero_and_overdrawn_scores_reopen_as_a_fresh_filtered_course() {
+        for balance in [12, 1] {
+            let directory = tempfile::tempdir().unwrap();
+            let legacy = directory.path().join("progress.json");
+            let open =
+                || Store::open_at(&legacy, &["ir".into()], &[deck::Form::Future], &[]).unwrap();
+            let mut store = open();
+            let fresh = serde_json::to_value(&store.course).unwrap();
+            let reserve = store.course.reserve.singles.len();
+            store.course.record(0, true, 100);
+            store.course.trip_requested = true;
+            store.course.writing.push(
+                serde_json::from_value(serde_json::json!({
+                    "prompt":"Practice","original":"x","corrected":"y","feedback":"ok",
+                    "follow_up":"Describe tu colonia.","mistakes":[],"vocabulary":[]
+                }))
+                .unwrap(),
+            );
+            store.course.points = Points::new(balance);
+            store.save().unwrap();
+            save_state(
+                &legacy,
+                &HashMap::from([("old", &store.course.active[0].review)]),
+            )
+            .unwrap();
+            store.course.record(1, false, 101);
+            store.save().unwrap();
+            assert!(!legacy.exists());
+            assert_eq!(store.course.reserve.singles.len(), reserve);
+            assert_eq!(serde_json::to_value(&store.course).unwrap(), fresh);
+            drop(store);
+            assert_eq!(serde_json::to_value(open().course).unwrap(), fresh);
+        }
     }
 
     #[test]
@@ -1648,20 +2283,45 @@ mod tests {
     }
 
     #[test]
-    fn streak_resets_without_losing_association() {
-        let mut r = Review::default();
-        let start = 1_700_000_000;
-        r.grade(false, start);
-        r.grade(true, start + 60);
-        r.grade(true, start + 120);
-        assert_eq!(r.streak, 1);
-        r.grade(true, r.due);
-        r.grade(true, r.due);
-        assert_eq!(r.streak, 3);
-        r.grade(false, r.due);
-        assert!(r.correct > 0);
-        assert_eq!(r.streak, 0);
-        r.grade(true, r.due);
-        assert_eq!(r.streak, 1);
+    fn every_correct_answer_extends_only_its_own_run_even_on_the_same_day() {
+        let mut c = Course::starter();
+        assert_eq!(c.progress_km(), 0.0);
+        for (i, card) in [0, 1, 0, 0, 1, 0, 0].into_iter().enumerate() {
+            c.record(card, true, 100 + i as u64);
+            assert_eq!(c.earned_km, [1, 2, 4, 7, 9, 13, 18][i]);
+        }
+        let mut c: Course = serde_json::from_slice(&serde_json::to_vec(&c).unwrap()).unwrap();
+        c.record(1, false, 200);
+        c.record(0, true, 201);
+        assert_eq!(c.earned_km, 24);
+        c.record(1, true, 260);
+        assert_eq!(c.earned_km, 25);
+        assert_eq!(c.active[1].review.due, 260 + 86_400);
+    }
+
+    #[test]
+    fn distance_stops_at_cuernavaca_but_reviews_continue() {
+        let mut c = Course::starter();
+        c.earned_km = 3333;
+        c.record(0, true, 100);
+        assert_eq!(c.progress_km(), 3333.2);
+        assert_eq!(c.level(), ROUTE_KM.len());
+        c.record(0, true, 101);
+        assert_eq!(c.progress_km(), 3333.2);
+        assert_eq!(c.earned_km, 3336);
+        assert_eq!(c.points.balance(), 1000.0);
+    }
+
+    #[test]
+    fn old_reviews_keep_known_runs_and_credit_earlier_successes_once() {
+        let mut r: Review = serde_json::from_str(
+            r#"{"correct":6,"incorrect":2,"due":100,"interval":0,"streak":2,"answer_streak":3}"#,
+        )
+        .unwrap();
+        assert_eq!(r.restore_distance(), 9);
+        assert_eq!(r.next_km(), 4);
+        r.grade(false, 100);
+        assert_eq!(r.next_km(), 1);
+        assert_eq!(Points::default().next_miss_damage(&r), 24);
     }
 }

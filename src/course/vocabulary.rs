@@ -1,5 +1,5 @@
 use super::senses::{ReadingUses, Sense, marked_word};
-use super::{Conjugation, Course, Entry, Exercise, Kind, normalized};
+use super::{Course, Entry, Exercise, Kind, normalized};
 use crate::deck::{Form, Slot};
 use serde::{Deserialize, Serialize};
 use std::{
@@ -7,7 +7,7 @@ use std::{
     sync::OnceLock,
 };
 
-#[derive(Default, Debug, Deserialize, Serialize)]
+#[derive(Clone, Default, Debug, Deserialize, Serialize)]
 pub struct Vocabulary {
     #[serde(default)]
     uses: BTreeMap<String, Vec<String>>,
@@ -142,6 +142,10 @@ impl VocabularyTask {
         }
         let (before, marked) = self.sentence.split_once('«')?;
         let (_, after) = marked.split_once('»')?;
+        // The marker can enclose the dictionary form inside an inflected word,
+        // as in «todo»s. Its attached letters are part of the target occurrence.
+        let before = before.trim_end_matches(char::is_alphabetic);
+        let after = after.trim_start_matches(char::is_alphabetic);
         Some(format!("{before} {after}"))
     }
 
@@ -288,15 +292,18 @@ impl Course {
             .iter()
             .chain(&self.postponed)
             .filter(|e| {
-                (e.review.due <= now || self.correction_rank(&e.exercise) != usize::MAX)
+                (e.review.due <= now || self.priority_rank(&e.exercise) != usize::MAX)
                     && !matches!(
                         e.exercise.kind,
                         Kind::Meaning | Kind::Translation | Kind::Introduction
                     )
             })
             .collect();
-        if self.corrections_remaining() > 0 {
-            due.sort_by_cached_key(|e| (self.correction_rank(&e.exercise), e.review.due));
+        if !self.pending_custom.is_empty()
+            || self.corrections_remaining() > 0
+            || !self.adaptive.pending.is_empty()
+        {
+            due.sort_by_cached_key(|e| (self.priority_rank(&e.exercise), e.review.due));
         } else {
             due.sort_by_key(|e| e.review.due);
         }
@@ -329,6 +336,50 @@ impl Course {
             }
         }
         batch
+    }
+
+    pub(super) fn retire_plural_suffix(&mut self) -> bool {
+        let suffix_card = |card: &Exercise| card.kind == Kind::Meaning && card.prompt == "-s";
+        let mut changed = false;
+        for card in self.saved_exercises_mut() {
+            if card.kind == Kind::Sense
+                && card.prompt.contains("»s")
+                && let Some(reading) = &mut card.reading
+            {
+                let before = reading.keys.len();
+                reading
+                    .keys
+                    .retain(|key| marked_word(key).as_deref() != Some("-s"));
+                changed |= reading.keys.len() != before;
+            }
+        }
+        // Withdraw the definition using its lexical identity. Numeric IDs are per course.
+        for i in (0..self.active.len()).rev() {
+            if suffix_card(&self.active[i].exercise) {
+                self.complete_priority_review(i);
+                self.withdrawn.push(self.active.remove(i));
+                changed = true;
+            }
+        }
+        for i in (0..self.postponed.len()).rev() {
+            if suffix_card(&self.postponed[i].exercise) {
+                self.withdrawn.push(self.postponed.remove(i).unwrap());
+                changed = true;
+            }
+        }
+        self.waiting.retain(|card| {
+            if suffix_card(card) {
+                self.withdrawn.push(Entry {
+                    exercise: card.clone(),
+                    review: Default::default(),
+                });
+                changed = true;
+                false
+            } else {
+                true
+            }
+        });
+        changed
     }
 
     pub fn finish_vocabulary_task(&mut self, prepared: PreparedVocabulary) {
@@ -751,11 +802,7 @@ impl Course {
             return self.postponed.remove(index).unwrap();
         }
         let label = slot.form.label();
-        let id = format!(
-            "{}/{label}/conjugation/{}",
-            slot.verb,
-            slot.person().unwrap()
-        );
+        let id = slot.drill_id();
         let subject = slot.subject.as_deref().unwrap();
         let prompt = format!("{} + {subject} + {label} = ____", slot.verb);
         let exercise = if let Some(i) = self.reserve.singles.iter().position(|c| c.id == id) {
@@ -777,23 +824,7 @@ impl Course {
             } else {
                 format!("{id}/practice/{conflicts}")
             };
-            Exercise {
-                sense_id: None,
-                translation: None,
-                english_cue: None,
-                reading: None,
-                target_verbs: None,
-                kind: Kind::Conjugation(Conjugation {
-                    id,
-                    slots: vec![slot],
-                    sentence: None,
-                    alternatives: vec![],
-                }),
-                instructions: None,
-                prompt,
-                answers: vec![],
-                choices: vec![],
-            }
+            Exercise::drill(slot, id)
         };
         Entry {
             exercise,
@@ -1222,6 +1253,40 @@ mod tests {
                     .any(|e| e.exercise.same_card(o) && e.review.correct > 0)
             })
         }
+    }
+
+    #[test]
+    fn plural_letters_attached_to_the_marked_word_are_not_prerequisites() {
+        let mut course = Course::default();
+        let mut example = context_entry("abrir");
+        example.exercise.prompt = "Se rieron «todo»s cuando oyeron el chiste.".into();
+        let keep = "Hoy te voy a contar un «chiste».";
+        let suffix = "Fíjate en la «-s» al final de gatos.";
+        example.exercise.reading = Some(Box::new(ReadingUses {
+            keys: vec![keep.into(), suffix.into()],
+            ..Default::default()
+        }));
+        let task = VocabularyTask::sense_context(&example.exercise);
+        assert_eq!(
+            task.supporting_text()
+                .unwrap()
+                .split_whitespace()
+                .collect::<Vec<_>>(),
+            ["Se", "rieron", "cuando", "oyeron", "el", "chiste."]
+        );
+        course.postponed.push_back(example);
+        course.active.push(Entry {
+            exercise: Exercise::meaning("-s".into(), vec!["plural ending".into()]).unwrap(),
+            review: Default::default(),
+        });
+        assert!(course.retire_plural_suffix());
+        assert!(course.active.is_empty());
+        assert_eq!(course.withdrawn[0].exercise.prompt, "-s");
+        assert_eq!(
+            course.postponed[0].exercise.reading.as_ref().unwrap().keys,
+            [keep]
+        );
+        assert!(!course.retire_plural_suffix());
     }
 
     #[test]
@@ -1669,7 +1734,7 @@ mod tests {
         c.record(0, false, 10);
         assert!(!c.prerequisites_met(&c.postponed[0].exercise));
         assert!(!c.prerequisites_met(&c.postponed[1].exercise));
-        assert_eq!(c.associated(), 0);
+        assert_eq!(c.answered_correctly(), 0);
         c.mark_test_contexts_analyzed();
         assert_eq!(c.next(10), Some(1));
         assert!(c.record_answer(0, "cheek", 70));

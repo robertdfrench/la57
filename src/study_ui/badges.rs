@@ -1,24 +1,28 @@
+use crate::course::ROUTE_KM;
 use ratatui::{Frame, prelude::*, widgets::Paragraph};
 
-// ISO 3166-2:MX, sorted by Spanish subdivision name. Ciudad de México uses its local abbreviation.
-const CODES: [&str; 32] = [
-    "MX-AGU", "MX-BCN", "MX-BCS", "MX-CAM", "MX-CHP", "MX-CHH", "CDMX", "MX-COA", "MX-COL",
-    "MX-DUR", "MX-GUA", "MX-GRO", "MX-HID", "MX-JAL", "MX-MEX", "MX-MIC", "MX-MOR", "MX-NAY",
-    "MX-NLE", "MX-OAX", "MX-PUE", "MX-QUE", "MX-ROO", "MX-SLP", "MX-SIN", "MX-SON", "MX-TAB",
-    "MX-TAM", "MX-TLA", "MX-VER", "MX-YUC", "MX-ZAC",
+const FRONTERA: &str = "Frontera";
+
+// UN/LOCODE cities, ISO 3166-2 for Louisiana, and the local abbreviation CDMX.
+const ROUTE: [&str; ROUTE_KM.len()] = [
+    "US-TYS", // Knoxville
+    "US-TCL", // Tuscaloosa
+    "US-LA",  // Louisiana
+    "US-SAT", // San Antonio
+    "US-LRD", // Laredo
+    FRONTERA, // Border crossing
+    "MX-MTY", // Monterrey
+    "MX-SLP", // San Luis Potosí
+    "MX-QRO", // Querétaro
+    "CDMX",   // Ciudad de México
+    "MX-CVC", // Cuernavaca
 ];
 
-fn earned(mastered: usize, associated: usize) -> &'static [&'static str] {
-    // Fibonacci thresholds are integers, so only the whole part of log2 matters.
-    let association_points = (associated as u128 + 1).ilog2() as usize;
-    let score = mastered.saturating_add(association_points);
-    let (mut threshold, mut next) = (1, 2);
-    let mut count = 0;
-    while count < CODES.len() && score >= threshold {
-        count += 1;
-        (threshold, next) = (next, threshold + next);
-    }
-    &CODES[..count]
+// Each stack shares borders between badges. Frontera occupies just one row.
+fn height(levels: &[&str]) -> usize {
+    2 * levels.len() + 1
+        - usize::from(levels.first() == Some(&FRONTERA))
+        - usize::from(levels.last() == Some(&FRONTERA))
 }
 
 #[derive(Default)]
@@ -30,61 +34,70 @@ pub(super) struct Badges {
 
 impl Badges {
     // Return the area available to the study interface beside the stack.
-    pub fn draw(
-        &mut self,
-        frame: &mut Frame,
-        area: Rect,
-        mastered: usize,
-        associated: usize,
-    ) -> Rect {
+    pub fn draw(&mut self, frame: &mut Frame, area: Rect, level: usize) -> Rect {
         const WIDTH: u16 = 10;
-        let codes = earned(mastered, associated);
-        let capacity = usize::from(area.height.saturating_sub(1) / 2);
-        if codes.is_empty() || area.width <= WIDTH || capacity == 0 {
-            self.area = Rect::default();
+        let levels = &ROUTE[..level];
+        if levels.is_empty() || area.width <= WIDTH || area.height < 3 {
+            *self = Self::default();
             return area;
         }
-        self.max_offset = codes.len().saturating_sub(capacity);
+        self.max_offset = 0;
+        while height(&levels[self.max_offset..]) > usize::from(area.height) {
+            self.max_offset += 1;
+        }
         self.offset = self.offset.min(self.max_offset);
-        let visible = &codes[self.offset..codes.len().min(self.offset + capacity)];
-        self.area = Rect::new(
-            area.right() - WIDTH,
-            area.y,
-            WIDTH,
-            (2 * visible.len() + 1) as u16,
-        );
+        let mut visible = &levels[self.offset..];
+        while height(visible) > usize::from(area.height) {
+            visible = &visible[..visible.len() - 1];
+        }
 
-        let edge = |left: &'static str, middle: &'static str, right: &'static str| {
-            Line::from(vec![left.green(), middle.white(), right.red()])
-        };
-        let mut lines = vec![edge(
-            "╭──",
-            if self.offset > 0 {
-                "─▲──"
+        let mut lines = Vec::new();
+        for (i, &code) in visible.iter().enumerate() {
+            if code == FRONTERA {
+                lines.push(Line::from(FRONTERA).centered());
+                continue;
+            }
+            let (left, right) = if code.starts_with("US-") {
+                (Color::Red, Color::Blue)
             } else {
-                "────"
-            },
-            "──╮",
-        )];
-        for (i, code) in visible.iter().enumerate() {
-            if i > 0 {
+                (Color::Green, Color::Red)
+            };
+            let edge = |start: &'static str, middle: &'static str, end: &'static str| {
+                Line::from(vec![start.fg(left), middle.white(), end.fg(right)])
+            };
+            if i == 0 || visible[i - 1] == FRONTERA {
+                let above = self.offset > 0 && lines.len() <= 1;
+                lines.push(edge(
+                    "╭──",
+                    if above {
+                        "─▲──"
+                    } else {
+                        "────"
+                    },
+                    "──╮",
+                ));
+            } else {
                 lines.push(edge("├──", "────", "──┤"));
             }
             lines.push(Line::from(vec![
-                "│".green(),
+                "│".fg(left),
                 Span::raw(format!("{code:^8}")),
-                "│".red(),
+                "│".fg(right),
             ]));
+            if i + 1 == visible.len() || visible[i + 1] == FRONTERA {
+                let below = self.offset < self.max_offset && i + 2 >= visible.len();
+                lines.push(edge(
+                    "╰──",
+                    if below {
+                        "─▼──"
+                    } else {
+                        "────"
+                    },
+                    "──╯",
+                ));
+            }
         }
-        lines.push(edge(
-            "╰──",
-            if self.offset < self.max_offset {
-                "─▼──"
-            } else {
-                "────"
-            },
-            "──╯",
-        ));
+        self.area = Rect::new(area.right() - WIDTH, area.y, WIDTH, lines.len() as u16);
         frame.render_widget(Paragraph::new(lines), self.area);
         Rect {
             width: area.width - WIDTH,
@@ -111,66 +124,111 @@ mod tests {
     use ratatui::backend::TestBackend;
 
     #[test]
-    fn fibonacci_levels_earn_subdivisions_in_order() {
-        for (mastered, associated, expected) in [
-            (0, 0, None),
-            (0, 1, Some("MX-AGU")),
-            (0, 2, Some("MX-AGU")),
-            (0, 3, Some("MX-BCN")),
-            (1, 4, Some("MX-BCS")),
-            (0, 877, Some("MX-CHP")),
-            (16, 31, Some("CDMX")),
-            (82, 126, Some("MX-COL")),
-            (82, 127, Some("MX-DUR")),
-            (3524577 - 22, 4194304, Some("MX-YUC")),
-            (3524578 - 22, 4194304, Some("MX-ZAC")),
-            (usize::MAX, usize::MAX, Some("MX-ZAC")),
+    fn cities_unlock_at_their_driving_distances() {
+        use crate::course::level_at;
+        assert_eq!(&ROUTE[..level_at(0.0)], ["US-TYS"]);
+        assert_eq!(&ROUTE[..level_at(505.0)], ["US-TYS", "US-TCL"]);
+        for (i, &km) in ROUTE_KM.iter().enumerate().skip(1) {
+            assert_eq!(level_at(km - 0.01), i);
+            assert_eq!(level_at(km), i + 1);
+        }
+        assert_eq!(level_at(3334.0), ROUTE.len());
+    }
+
+    fn row(buf: &Buffer, y: u16) -> String {
+        (40..50).map(|x| buf[(x, y)].symbol()).collect()
+    }
+
+    #[test]
+    fn frontera_is_plain_between_two_closed_stacks() {
+        let mut terminal = Terminal::new(TestBackend::new(50, 23)).unwrap();
+        let mut stack = Badges::default();
+        terminal
+            .draw(|frame| {
+                assert_eq!(stack.draw(frame, frame.area(), ROUTE.len()).width, 40);
+            })
+            .unwrap();
+        let buf = terminal.backend().buffer();
+        for (y, expected) in [
+            (1, "│ US-TYS │"),
+            (3, "│ US-TCL │"),
+            (5, "│ US-LA  │"),
+            (7, "│ US-SAT │"),
+            (9, "│ US-LRD │"),
+            (10, "╰────────╯"),
+            (11, " Frontera "),
+            (12, "╭────────╮"),
+            (13, "│ MX-MTY │"),
+            (15, "│ MX-SLP │"),
+            (17, "│ MX-QRO │"),
+            (19, "│  CDMX  │"),
+            (21, "│ MX-CVC │"),
         ] {
-            assert_eq!(earned(mastered, associated).last().copied(), expected);
+            assert_eq!(row(buf, y), expected);
+        }
+        for y in 0..23 {
+            if y == 11 {
+                for x in 40..50 {
+                    assert_eq!(buf[(x, y)].fg, Color::Reset);
+                    assert!(buf[(x, y)].modifier.is_empty());
+                }
+                continue;
+            }
+            let sides = if y < 11 {
+                [Color::Red, Color::Blue]
+            } else {
+                [Color::Green, Color::Red]
+            };
+            assert_eq!([buf[(40, y)].fg, buf[(49, y)].fg], sides);
+            assert_eq!(
+                buf[(44, y)].fg,
+                if y % 2 == 0 {
+                    Color::White
+                } else {
+                    Color::Reset
+                }
+            );
         }
     }
 
     #[test]
-    fn stack_is_empty_at_zero_and_scrolls_to_the_final_plain_badge() {
+    fn short_stack_scrolls_across_the_border_and_shrinks_when_progress_drops() {
         let mut terminal = Terminal::new(TestBackend::new(50, 9)).unwrap();
         let mut stack = Badges::default();
         terminal
             .draw(|frame| {
-                assert_eq!(stack.draw(frame, frame.area(), 0, 0), frame.area());
+                assert_eq!(stack.draw(frame, frame.area(), 1).width, 40);
             })
             .unwrap();
+        assert_eq!(row(terminal.backend().buffer(), 1), "│ US-TYS │");
+        assert_eq!(row(terminal.backend().buffer(), 3), "          ");
         terminal
             .draw(|frame| {
-                assert_eq!(stack.draw(frame, frame.area(), usize::MAX, 0).width, 40);
+                stack.draw(frame, frame.area(), ROUTE.len());
             })
             .unwrap();
-        let buf = terminal.backend().buffer();
-        let row = |y| (40..50).map(|x| buf[(x, y)].symbol()).collect::<String>();
-        assert_eq!(row(1), "│ MX-AGU │");
-        assert_eq!(row(3), "│ MX-BCN │");
-        assert_eq!(
-            [buf[(40, 0)].fg, buf[(44, 0)].fg, buf[(49, 0)].fg],
-            [Color::Green, Color::White, Color::Red]
-        );
-        assert_eq!(
-            [buf[(40, 1)].fg, buf[(49, 1)].fg],
-            [Color::Green, Color::Red]
-        );
-        assert_eq!(buf[(42, 1)].fg, Color::Reset);
-        assert!(!buf[(42, 1)].modifier.contains(Modifier::BOLD));
         assert!(!stack.scroll(Position::new(0, 0), true));
-        for _ in 0..CODES.len() {
+        for _ in 0..ROUTE.len() {
             assert!(stack.scroll(Position::new(41, 1), true));
         }
         terminal
             .draw(|frame| {
-                stack.draw(frame, frame.area(), usize::MAX, 0);
+                stack.draw(frame, frame.area(), ROUTE.len());
             })
             .unwrap();
-        let buf = terminal.backend().buffer();
-        assert_eq!(
-            (40..50).map(|x| buf[(x, 7)].symbol()).collect::<String>(),
-            "│ MX-ZAC │"
-        );
+        assert_eq!(row(terminal.backend().buffer(), 7), "│ MX-CVC │");
+        terminal
+            .draw(|frame| {
+                stack.draw(frame, frame.area(), 6);
+            })
+            .unwrap();
+        assert_eq!(row(terminal.backend().buffer(), 7), " Frontera ");
+        terminal
+            .draw(|frame| {
+                stack.draw(frame, frame.area(), 1);
+            })
+            .unwrap();
+        assert_eq!(row(terminal.backend().buffer(), 1), "│ US-TYS │");
+        assert_eq!(row(terminal.backend().buffer(), 7), "          ");
     }
 }

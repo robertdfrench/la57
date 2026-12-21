@@ -3,6 +3,7 @@ use ratatui::{
     Frame,
     crossterm::event::{KeyCode, KeyEvent, KeyModifiers},
     prelude::*,
+    widgets::{Block, Borders},
 };
 use std::time::{Duration, Instant};
 
@@ -45,11 +46,87 @@ impl Shortcut {
 
 impl Study {
     fn shortcuts(&self) -> Vec<Shortcut> {
+        let mut keys = self.actions();
+        if self.store.course.in_mexico() {
+            for button in &mut keys {
+                if button.key == "Space" {
+                    button.key = "Espacio";
+                }
+                button.label = match button.label {
+                    "Rule out" => "Descartar",
+                    "Mark" => "Marcar",
+                    "Clear" => "Borrar",
+                    "Quit" => "Salir",
+                    "Cancel" => "Cancelar",
+                    "Request practice" => "Pedir ejercicios",
+                    "New line" => "Salto de línea",
+                    "Digraph" => "Dígrafo",
+                    "Return to card" => "Volver a la tarjeta",
+                    "Close explanation" => "Cerrar explicación",
+                    "Write" => "Escribir",
+                    "Read" => "Leer",
+                    "Scroll up" => "Subir",
+                    "Scroll down" => "Bajar",
+                    "Clarify question" => "Aclarar pregunta",
+                    "Dispute result" => "Cuestionar resultado",
+                    "Explain" => "Explicar",
+                    "Check" => "Revisar",
+                    "Next" => "Siguiente",
+                    "Dispute card" => "Cuestionar tarjeta",
+                    "Choose" => "Elegir",
+                    "Submit" => "Enviar",
+                    "Follow up" => "Responder",
+                    "Keep card" => "Conservar tarjeta",
+                    "Apply correction" => "Aplicar corrección",
+                    "Retire card" => "Retirar tarjeta",
+                    "Submit dispute" => "Enviar objeción",
+                    "Send follow-up" => "Enviar respuesta",
+                    "Ask Codex" => "Preguntar a Codex",
+                    "Continue" => "Continuar",
+                    "Custom practice" => "Práctica personalizada",
+                    "Retry saved corrections" => "Reintentar correcciones",
+                    "Retry preparation" => "Reintentar preparación",
+                    "Give up" => "Rendirse",
+                    "Back to reply" => "Volver a la respuesta",
+                    "Cancel dispute" => "Cancelar objeción",
+                    "Reviews" => "Repasar",
+                    label => label,
+                };
+            }
+        }
+        keys
+    }
+
+    fn actions(&self) -> Vec<Shortcut> {
         use KeyCode::*;
         let reviewing = matches!(self.screen, Screen::Review) && self.current.is_some();
         let quit = shortcut("Ctrl+C", "Quit", Char('c'));
+        if matches!(self.screen, Screen::Puzzle(_)) {
+            let mut keys = if self.attempt.is_some() {
+                vec![shortcut("Enter", "Continue", Enter)]
+            } else {
+                vec![
+                    shortcut("X", "Rule out", Char('x')),
+                    shortcut("O", "Mark", Char('o')),
+                    shortcut("Space", "Clear", Char(' ')),
+                    shortcut("Enter", "Check", Enter),
+                    shortcut("Esc", "Give up", Esc),
+                ]
+            };
+            keys.push(quit);
+            return keys;
+        }
         if self.pending.is_some() && !reviewing {
             return vec![shortcut("Esc", "Cancel", Esc), quit];
+        }
+        if matches!(self.screen, Screen::Custom { .. }) {
+            return vec![
+                shortcut("Enter", "Request practice", Enter),
+                shortcut("Ctrl+N", "New line", Char('n')),
+                shortcut("Ctrl+K", "Digraph", Char('k')),
+                shortcut("Esc", "Cancel", Esc),
+                quit,
+            ];
         }
         if matches!(self.screen, Screen::Explanation { .. }) {
             return vec![
@@ -86,25 +163,37 @@ impl Study {
         let mut add = |key, label, code| keys.push(shortcut(key, label, code));
         match &self.screen {
             Screen::Writing => {
-                if self.reading.is_some() {
-                    add("Tab", "Next question", Tab);
-                    add("Shift+Tab", "Previous question", BackTab);
-                    add("Ctrl+S", "Submit all", Char('s'));
-                } else {
-                    add("Ctrl+S", "Submit", Char('s'));
-                }
-                add("Enter", "New line", Enter);
+                add("Enter", "Submit", Enter);
+                add("Ctrl+N", "New line", Char('n'));
             }
             Screen::CardFeedback {
                 kind: CardInquiry::Dispute,
                 reply,
+                history,
                 ..
             } => {
-                if reply.is_some() {
-                    add("Enter", "Continue", Enter);
+                if let Some(reply) = reply {
+                    add("F6", "Follow up", F(6));
+                    add(
+                        "Enter",
+                        match reply.proposal {
+                            Proposal::Keep => "Keep card",
+                            Proposal::Correct(_) => "Apply correction",
+                            Proposal::Retire => "Retire card",
+                        },
+                        Enter,
+                    );
                 } else {
-                    add("Ctrl+S", "Submit dispute", Char('s'));
-                    add("Enter", "New line", Enter);
+                    add(
+                        "Enter",
+                        if history.is_empty() {
+                            "Submit dispute"
+                        } else {
+                            "Send follow-up"
+                        },
+                        Enter,
+                    );
+                    add("Ctrl+N", "New line", Char('n'));
                 }
             }
             Screen::CardFeedback { reply, .. } => match reply.as_deref().map(|r| &r.proposal) {
@@ -114,11 +203,21 @@ impl Study {
                 Some(Proposal::Keep) => add("Enter", "Return to card", Enter),
             },
             Screen::Feedback => add("Enter", "Continue", Enter),
-            Screen::Review | Screen::Explanation { .. } => {}
+            Screen::Review
+            | Screen::Custom { .. }
+            | Screen::Explanation { .. }
+            | Screen::Puzzle(_)
+            | Screen::LevelUp(_) => {}
         }
         if matches!(self.screen, Screen::Review | Screen::Feedback) {
             add("F2", "Write", F(2));
             add("F3", "Read", F(3));
+        }
+        if matches!(
+            self.screen,
+            Screen::Review | Screen::Writing | Screen::Feedback
+        ) {
+            add("F8", "Custom practice", F(8));
         }
         // Keep the digraph slot when a typed review switches from Check to Next.
         if self.editable() || (reviewing && self.review_choices().is_empty()) {
@@ -132,11 +231,11 @@ impl Study {
             if self.expansion_error.is_some() {
                 add("F4", "Retry saved corrections", F(4));
             }
-            if self.vocabulary_error.is_some()
-                || self.sense_error.is_some()
-                || self.cue_error.is_some()
-            {
-                add("F5", "Retry vocabulary", F(5));
+            if self.vocabulary_errors().next().is_some() {
+                if matches!(self.screen, Screen::Review) && !reviewing {
+                    add("F7", "Explain", F(7));
+                }
+                add("F5", "Retry preparation", F(5));
             }
         }
         let escape = shortcut(
@@ -146,9 +245,14 @@ impl Study {
                 Screen::Review => "Give up",
                 Screen::CardFeedback {
                     kind: CardInquiry::Dispute,
-                    reply: Some(_),
+                    reply: None,
+                    ref history,
                     ..
-                } => "Continue",
+                } if !history.is_empty() => "Back to reply",
+                Screen::CardFeedback {
+                    kind: CardInquiry::Dispute,
+                    ..
+                } => "Cancel dispute",
                 Screen::CardFeedback { .. } => "Return to card",
                 _ => "Reviews",
             },
@@ -213,9 +317,15 @@ impl ShortcutBar {
         let reviewing = keys.first().is_some_and(|s| s.event.code == KeyCode::F(1));
         let mut upper = reviewing;
         for &s in keys {
-            let size = (s.key.len() + 1 + s.label.len()) as u16;
+            let size = (Span::raw(s.key).width() + 1 + Span::raw(s.label).width()) as u16;
             // Check/Next and Give up/Cancel share slots across review states.
             let slot = match (reviewing, s.event.code) {
+                (true, KeyCode::Enter) if matches!(s.label, "Revisar" | "Siguiente") => {
+                    "Enter Siguiente".len() as u16
+                }
+                (true, KeyCode::Esc) if matches!(s.label, "Rendirse" | "Cancelar") => {
+                    "Esc Rendirse".len() as u16
+                }
                 (true, KeyCode::Enter) => "Enter Check".len() as u16,
                 (true, KeyCode::Esc) => "Esc Give up".len() as u16,
                 _ => size,
@@ -266,6 +376,16 @@ impl ShortcutBar {
             );
         }
         self.buttons.retain(|(_, s)| current.contains(s));
+        if height < area.height {
+            let divider = Rect::new(area.x, area.bottom() - height - 1, area.width, 1);
+            frame.render_widget(
+                Block::default()
+                    .borders(Borders::TOP)
+                    .border_style(Style::new().dark_gray()),
+                divider,
+            );
+            return height + 1;
+        }
         height
     }
 
@@ -363,10 +483,14 @@ mod tests {
         let mut bar = ShortcutBar::default();
         let mut term = Terminal::new(TestBackend::new(17, 6)).unwrap();
         term.draw(|frame| {
-            assert_eq!(bar.draw(frame, vec![check, digraph]), 2);
+            assert_eq!(bar.draw(frame, vec![check, digraph]), 3);
         })
         .unwrap();
         let buf = term.backend().buffer();
+        for x in 0..17 {
+            assert_eq!(buf[(x, 3)].symbol(), "─");
+        }
+        assert_eq!(bar.click(Position::new(0, 3)), None);
         assert_eq!(buf[(0, 4)].fg, Color::Cyan);
         assert_eq!(buf[(6, 4)].fg, Color::White);
         assert_eq!(buf[(0, 5)].symbol(), "C");

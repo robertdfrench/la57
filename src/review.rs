@@ -12,29 +12,152 @@ use tempfile::NamedTempFile;
 
 const DAY: u64 = 86_400;
 
+#[derive(Clone, Copy, Debug, Deserialize, Serialize)]
+#[serde(default)]
+pub struct Points {
+    // Keep the old whole-point field readable by earlier releases.
+    #[serde(rename = "points")]
+    whole: u64,
+    point_billionths: u32,
+    pub correct_run: u32,
+    pub miss_run: u32,
+}
+
+impl Default for Points {
+    fn default() -> Self {
+        Self::new(Self::FULL)
+    }
+}
+
+impl Points {
+    const FULL: u64 = 1_000;
+    pub const FIRST_MISS_DAMAGE: u64 = 12;
+    const SCALE: u128 = 1_000_000_000;
+    const MAX_BALANCE: u128 = Self::FULL as u128 * Self::SCALE;
+
+    pub fn new(whole: u64) -> Self {
+        Self {
+            whole: whole.min(Self::FULL),
+            point_billionths: 0,
+            correct_run: 0,
+            miss_run: 0,
+        }
+    }
+
+    pub fn refill(&mut self) {
+        self.whole = Self::FULL;
+        self.point_billionths = 0;
+    }
+
+    fn units(self) -> u128 {
+        u128::from(self.whole) * Self::SCALE + u128::from(self.point_billionths)
+    }
+
+    // Older saves could bank health above 100%, including fractional points.
+    pub fn remove_excess(&mut self) -> bool {
+        if self.units() <= Self::MAX_BALANCE {
+            return false;
+        }
+        self.refill();
+        true
+    }
+
+    pub fn balance(self) -> f64 {
+        self.units().min(Self::MAX_BALANCE) as f64 / Self::SCALE as f64
+    }
+
+    pub fn depleted(self) -> bool {
+        self.whole == 0 && self.point_billionths == 0
+    }
+
+    pub fn health_percent(self) -> f64 {
+        self.balance() * 100.0 / Self::FULL as f64
+    }
+
+    // Full-health emojis still reflect the streak even when no healing is possible.
+    pub fn streak_reward(self, review: &Review) -> f64 {
+        // The highest emoji tier starts at 10,000 points on answer 51.
+        let n = self.correct_run.min(50) as i32 + 1;
+        let multiplier = if review.was_missed() { 5.0 } else { 1.0 };
+        1.2_f64.powi(n) * multiplier
+    }
+
+    pub fn next_correct_gain(self, review: &Review) -> f64 {
+        self.streak_reward(review)
+            .min(Self::FULL as f64 - self.balance())
+    }
+
+    pub fn next_miss_damage(self, review: &Review) -> u64 {
+        // Each prior miss in either unbroken run contributes one doubling.
+        let doubles = u64::from(self.miss_run) + review.miss_run();
+        Self::FIRST_MISS_DAMAGE.saturating_mul(2_u64.saturating_pow(doubles.min(64) as u32))
+    }
+
+    fn apply(&mut self, review: &Review, right: bool) {
+        let balance = self.units().min(Self::MAX_BALANCE);
+        let updated = if right {
+            let gain = (self.next_correct_gain(review) * Self::SCALE as f64).round() as u128;
+            self.correct_run = self.correct_run.saturating_add(1);
+            self.miss_run = 0;
+            (balance + gain).min(Self::MAX_BALANCE)
+        } else {
+            let damage = self.next_miss_damage(review);
+            self.correct_run = 0;
+            self.miss_run = self.miss_run.saturating_add(1);
+            balance.saturating_sub(u128::from(damage) * Self::SCALE)
+        };
+        self.whole = (updated / Self::SCALE) as u64;
+        self.point_billionths = (updated % Self::SCALE) as u32;
+    }
+}
+
 #[derive(Clone, Debug, Default, Deserialize, Serialize)]
 pub struct Review {
     pub correct: u64,
     pub incorrect: u64,
     pub due: u64,
     interval: u64,
+    // Positive for consecutive correct answers, negative for consecutive misses.
     #[serde(default)]
-    pub streak: u8,
-    #[serde(default)]
-    last_day: Option<i32>,
+    answer_streak: i64,
+    #[serde(default, rename = "streak", skip_serializing)]
+    legacy_streak: u8,
 }
 
 impl Review {
+    // Old saves kept totals and the current run, but no record of earlier
+    // runs broken by a miss. Credit at least 1 km for every earlier success.
+    pub fn restore_distance(&mut self) -> u64 {
+        if self.incorrect == 0 {
+            self.answer_streak = self.correct.min(i64::MAX as u64) as i64;
+        } else if self.answer_streak == 0 {
+            self.answer_streak = self.legacy_streak.into();
+        }
+        let run = self.answer_streak.max(0) as u64;
+        self.correct
+            .saturating_add(run.saturating_mul(run.saturating_sub(1)) / 2)
+    }
+
+    pub fn next_km(&self) -> u64 {
+        self.answer_streak.max(0) as u64 + 1
+    }
+
+    pub fn miss_run(&self) -> u64 {
+        self.answer_streak.min(0).unsigned_abs()
+    }
+
+    pub fn was_missed(&self) -> bool {
+        self.answer_streak < 0
+    }
+
+    pub fn grade_with_points(&mut self, right: bool, now: u64, points: &mut Points) {
+        points.apply(self, right);
+        self.grade(right, now);
+    }
+
     pub fn grade(&mut self, right: bool, now: u64) {
         if right {
-            let instant =
-                time::OffsetDateTime::from_unix_timestamp(now as i64).expect("valid review time");
-            let offset = time::UtcOffset::local_offset_at(instant).unwrap_or(time::UtcOffset::UTC);
-            let day = instant.to_offset(offset).date().to_julian_day();
-            if self.last_day != Some(day) {
-                self.streak = self.streak.saturating_add(1).min(3);
-                self.last_day = Some(day);
-            }
+            self.answer_streak = self.answer_streak.max(0).saturating_add(1);
             self.correct += 1;
             self.interval = match self.interval {
                 0 => DAY,
@@ -44,8 +167,7 @@ impl Review {
             .min(365 * DAY);
             self.due = now + self.interval;
         } else {
-            self.streak = 0;
-            self.last_day = None;
+            self.answer_streak = self.answer_streak.min(0).saturating_sub(1);
             self.incorrect += 1;
             self.interval = 0;
             self.due = now + 60;
@@ -112,14 +234,16 @@ pub fn clear_progress(legacy: &Path) -> Result<()> {
         lock_state(&course).context("Close any running study session before clearing progress")?;
     let _legacy_lock = lock_state(legacy).context("Could not lock legacy progress for reset")?;
     // Remove the migration source first so an interrupted reset cannot revive old reviews.
-    for path in [legacy, &course] {
-        match fs::remove_file(path) {
-            Ok(()) => {}
-            Err(err) if err.kind() == std::io::ErrorKind::NotFound => {}
-            Err(err) => return Err(err).with_context(|| format!("removing {}", path.display())),
-        }
+    remove_progress_file(legacy)?;
+    remove_progress_file(&course)
+}
+
+pub(crate) fn remove_progress_file(path: &Path) -> Result<()> {
+    match fs::remove_file(path) {
+        Ok(()) => Ok(()),
+        Err(err) if err.kind() == std::io::ErrorKind::NotFound => Ok(()),
+        Err(err) => Err(err).with_context(|| format!("removing {}", path.display())),
     }
-    Ok(())
 }
 
 pub fn now() -> u64 {

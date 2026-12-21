@@ -98,6 +98,12 @@ impl Exercise {
         Ok(word)
     }
 
+    pub(super) fn translates_any(&self, words: &HashSet<String>) -> bool {
+        self.translation
+            .as_ref()
+            .is_some_and(|source| source.readings.iter().any(|r| words.contains(&r.word)))
+    }
+
     pub(super) fn validate_translation(&self) -> Result<()> {
         ensure!(
             self.translation.as_ref().is_some_and(|s| !s.key.is_empty()),
@@ -535,6 +541,32 @@ mod tests {
             exercise: card,
             review: Default::default(),
         }
+    }
+
+    #[test]
+    fn translation_directions_earn_progress_and_lose_streaks_independently() {
+        let mut course = Course::default();
+        course.active.push(entry(meaning("guayaba", &["guava"])));
+        assert!(course.sync_translations());
+        let reverse = course.waiting.pop_front().unwrap();
+        course.active.push(entry(reverse));
+        for _ in 0..4 {
+            for (i, answer) in ["guava", "guayaba"].into_iter().enumerate() {
+                let due = course.active[i].review.due;
+                assert!(course.record_answer(i, answer, due));
+            }
+        }
+        assert_eq!(course.earned_km, 20);
+
+        let forward_due = course.active[0].review.due;
+        let reverse_due = course.active[1].review.due;
+        assert!(!course.record_answer(1, "manzana", reverse_due));
+        assert_eq!(course.active[0].review.due, forward_due);
+        assert_eq!(course.earned_km, 20);
+        assert!(course.record_answer(0, "guava", forward_due));
+        assert_eq!(course.earned_km, 25);
+        assert!(course.record_answer(1, "guayaba", reverse_due + 60));
+        assert_eq!(course.earned_km, 26);
     }
 
     #[test]

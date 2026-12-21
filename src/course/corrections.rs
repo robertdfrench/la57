@@ -8,12 +8,16 @@ pub enum ReviewSource {
     #[default]
     Regular,
     ContinuedPractice,
+    CustomPractice,
+    CustomPrerequisite,
     WritingCorrection,
     RepeatedCorrection,
     CorrectionPrerequisite {
         correction_id: u64,
     },
     ScenePrerequisite,
+    AdaptivePractice,
+    AdaptivePrerequisite,
 }
 
 #[derive(Clone, Copy)]
@@ -62,21 +66,24 @@ impl Course {
         }).collect()
     }
 
-    pub(super) fn correction_rank(&self, exercise: &Exercise) -> usize {
-        let Some(pending) = self
-            .pending_corrections
-            .as_ref()
-            .filter(|ids| !ids.is_empty())
-        else {
+    fn priority_ids(&self) -> impl Iterator<Item = &u64> {
+        self.pending_custom
+            .iter()
+            .chain(self.pending_correction_ids())
+            .chain(&self.adaptive.pending)
+    }
+
+    pub(super) fn priority_rank(&self, exercise: &Exercise) -> usize {
+        if self.priority_ids().next().is_none() {
             return usize::MAX;
-        };
+        }
         let key = exercise.identity();
-        if self.correction_support.contains(&key) {
+        if self.priority_support.contains(&key) {
             return 0;
         }
         self.card_ids
             .get(&key)
-            .and_then(|id| pending.iter().position(|item| item == id))
+            .and_then(|id| self.priority_ids().position(|item| item == id))
             .map_or(usize::MAX, |rank| rank + 1)
     }
 
@@ -127,32 +134,36 @@ impl Course {
                 .collect();
             ids.retain(|id| live.contains(id));
         }
-        self.correction_support.clear();
-        if !ids.is_empty() {
-            // Postponed cards can have their vocabulary analyzed before admission.
-            self.waiting.retain(|exercise| {
-                if ids.contains(&self.card_ids[&exercise.identity()]) {
-                    self.postponed.push_back(Entry {
-                        exercise: exercise.clone(),
-                        review: Default::default(),
-                    });
-                    false
-                } else {
-                    true
-                }
-            });
-        }
+        self.priority_support.clear();
+        self.stage_priority_cards(&ids);
         self.pending_corrections = Some(ids);
     }
 
-    pub(super) fn complete_correction(&mut self, index: usize) {
-        if self.corrections_remaining() > 0
-            && let Some(id) = self.card_ids.get(&self.active[index].exercise.identity())
-        {
-            self.pending_corrections
-                .as_mut()
-                .unwrap()
-                .retain(|item| item != id);
+    pub(super) fn stage_priority_cards(&mut self, ids: &[u64]) {
+        if ids.is_empty() {
+            return;
+        }
+        // Postponed cards can have their vocabulary analyzed before admission.
+        self.waiting.retain(|exercise| {
+            if ids.contains(&self.card_ids[&exercise.identity()]) {
+                self.postponed.push_back(Entry {
+                    exercise: exercise.clone(),
+                    review: Default::default(),
+                });
+                false
+            } else {
+                true
+            }
+        });
+    }
+
+    pub(super) fn complete_priority_review(&mut self, index: usize) {
+        if let Some(id) = self.card_ids.get(&self.active[index].exercise.identity()) {
+            self.adaptive.pending.retain(|item| item != id);
+            self.pending_custom.retain(|item| item != id);
+            if let Some(ids) = &mut self.pending_corrections {
+                ids.retain(|item| item != id);
+            }
         }
     }
 
@@ -163,7 +174,7 @@ impl Course {
         }
     }
 
-    fn correction_slot(&mut self, place: Place) -> (Option<usize>, bool) {
+    fn priority_slot(&mut self, place: Place) -> (Option<usize>, bool) {
         let i = match place {
             Place::Active(i) => return (Some(i), false),
             Place::Postponed(i) => i,
@@ -190,9 +201,16 @@ impl Course {
         (Some(slot), true)
     }
 
-    pub(super) fn next_correction(&mut self, now: u64) -> (Option<usize>, bool) {
+    pub(super) fn next_priority_review(&mut self, now: u64) -> (Option<usize>, bool) {
         self.review_source = ReviewSource::Regular;
-        if self.corrections_remaining() == 0 {
+        // Interleave new personalized practice with ordinary spaced reviews.
+        // Never jump ahead of a requested topic, writing corrections or trip.
+        let adaptive = self.pending_custom.is_empty() && self.corrections_remaining() == 0;
+        if adaptive
+            && (self.adaptive.pending.is_empty()
+                || self.trip_requested
+                || !self.adaptive.turns.is_multiple_of(3))
+        {
             return (None, false);
         }
         let known = self.practiced_skills(true);
@@ -209,38 +227,54 @@ impl Course {
             )
             .filter_map(|(place, e)| {
                 let id = self.card_ids.get(&e.exercise.identity())?;
-                let rank = self
-                    .pending_corrections
-                    .as_ref()?
-                    .iter()
-                    .position(|item| item == id)?;
+                let rank = self.priority_ids().position(|item| item == id)?;
+                // Requests may reuse existing cards. Keep their due dates intact.
+                if !adaptive && rank >= self.pending_custom.len() + self.corrections_remaining() {
+                    return None;
+                }
+                if (adaptive || rank < self.pending_custom.len()) && e.review.due > now {
+                    return None;
+                }
                 Some((rank, place))
             })
             .collect();
         roots.sort_by_key(|(rank, _)| *rank);
-        if let Some((_, place)) = roots
+        if let Some((rank, place)) = roots
             .iter()
             .find(|(_, p)| self.ready_for_review(&self.at_place(*p).exercise, &known))
         {
-            let selected = self.correction_slot(*place);
+            let selected = self.priority_slot(*place);
             if selected.0.is_some() {
-                self.review_source = ReviewSource::WritingCorrection;
+                self.review_source = if adaptive {
+                    ReviewSource::AdaptivePractice
+                } else if *rank < self.pending_custom.len() {
+                    ReviewSource::CustomPractice
+                } else {
+                    ReviewSource::WritingCorrection
+                };
             }
             return selected;
         }
 
         let mut changed = false;
-        self.correction_support.clear();
+        self.priority_support.clear();
         for (rank, mut place) in roots {
             let mut visited = HashSet::new();
             loop {
                 let card = &self.at_place(place).exercise;
                 if self.ready_for_review(card, &known) {
                     if self.at_place(place).review.due <= now {
-                        let (index, moved) = self.correction_slot(place);
+                        let (index, moved) = self.priority_slot(place);
                         if index.is_some() {
-                            self.review_source = ReviewSource::CorrectionPrerequisite {
-                                correction_id: self.pending_correction_ids()[rank],
+                            self.review_source = if adaptive {
+                                ReviewSource::AdaptivePrerequisite
+                            } else if rank < self.pending_custom.len() {
+                                ReviewSource::CustomPrerequisite
+                            } else {
+                                ReviewSource::CorrectionPrerequisite {
+                                    correction_id: self.pending_correction_ids()
+                                        [rank - self.pending_custom.len()],
+                                }
                             };
                         }
                         return (index, changed || moved);
@@ -249,7 +283,7 @@ impl Course {
                 }
                 if card.kind == super::Kind::Meaning && card.answers.is_empty() {
                     // Word-meaning preparation works on active vocabulary cards.
-                    let (_, moved) = self.correction_slot(place);
+                    let (_, moved) = self.priority_slot(place);
                     if moved {
                         return (None, true);
                     }
@@ -258,7 +292,7 @@ impl Course {
                 let Some(prerequisite) = self.missing_prerequisite(card, &known) else {
                     if !visited.is_empty() {
                         let key = card.identity();
-                        self.correction_support.insert(key);
+                        self.priority_support.insert(key);
                     }
                     break;
                 };
@@ -368,7 +402,7 @@ mod tests {
             }
         }
         assert_eq!(store.course.corrections_remaining(), 0);
-        assert_eq!(store.course.next_correction(1000), (None, false));
+        assert_eq!(store.course.next_priority_review(1000), (None, false));
 
         // Reusing a previous exercise for a fresh mistake gives it another timely turn.
         store.course.finish_writing(submission(&[vec![blank(5)]]));
@@ -395,7 +429,7 @@ mod tests {
             .push(submission(&[vec![fresh.clone(), attempted]]));
         assert!(course.restore_corrections());
         assert_eq!(course.corrections_remaining(), 1);
-        assert_eq!(course.next_correction(100).0, None);
+        assert_eq!(course.next_priority_review(100).0, None);
         let task = course.vocabulary_batch(100).remove(0);
         assert_eq!(task.sentence, fresh.prompt);
         course.finish_vocabulary_task(PreparedVocabulary {
@@ -407,21 +441,21 @@ mod tests {
             hint: String::new(),
             verbs: vec!["ir".into()],
         });
-        let (Some(vocab), _) = course.next_correction(100) else {
+        let (Some(vocab), _) = course.next_priority_review(100) else {
             panic!("missing definition")
         };
         assert_eq!(course.active[vocab].exercise.prompt, "ir");
         assert!(!course.record_answer(vocab, "sleep", 100));
-        assert_eq!(course.next_correction(159).0, None);
-        assert_eq!(course.next_correction(160).0, Some(vocab));
+        assert_eq!(course.next_priority_review(159).0, None);
+        assert_eq!(course.next_priority_review(160).0, Some(vocab));
         assert!(course.record_answer(vocab, "to go", 160));
-        let (Some(index), _) = course.next_correction(160) else {
+        let (Some(index), _) = course.next_priority_review(160) else {
             panic!("missing correction")
         };
         assert!(course.active[index].exercise.same_card(&fresh));
         course.assign_card_ids();
         course.revise(index, Some(blank(4))).unwrap();
-        assert_eq!(course.next_correction(160).0, Some(index));
+        assert_eq!(course.next_priority_review(160).0, Some(index));
         course.record_answer(index, "fui", 160);
         assert_eq!(course.corrections_remaining(), 0);
     }

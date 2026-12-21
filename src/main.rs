@@ -20,7 +20,10 @@ use ratatui::crossterm::{
 };
 
 #[derive(Parser)]
-#[command(about = "Practice Mexican Spanish verbs with spaced repetition")]
+#[command(
+    version,
+    about = "Practice Mexican Spanish verbs with spaced repetition"
+)]
 struct Options {
     #[command(subcommand)]
     command: Option<Command>,

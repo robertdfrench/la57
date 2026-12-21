@@ -9,7 +9,7 @@ pub(super) const WRITING: Color = Color::Rgb(253, 227, 166);
 pub(super) const READING: Color = Color::Rgb(235, 208, 228);
 pub(super) const NEUTRAL: Color = Color::Rgb(219, 222, 231);
 const CHOICES: Color = Color::Rgb(252, 208, 177);
-const INK: Color = Color::Rgb(36, 40, 55);
+pub(super) const INK: Color = Color::Rgb(36, 40, 55);
 
 pub(super) fn exercise_color(card: &Exercise) -> Color {
     match card.kind {

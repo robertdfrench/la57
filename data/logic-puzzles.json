@@ -1,0 +1,147 @@
+[
+  {
+    "id": "edades",
+    "title": "Los años",
+    "rows": ["Juan", "Carlos", "Pablo"],
+    "columns": ["25", "30", "40"],
+    "clues": [
+      ["Juan tiene 25 años.", {"is":["Juan","25"]}],
+      ["Carlos tiene cinco años más que Juan.", {"more":["Carlos","Juan",5]}],
+      ["Pablo tenía 15 años cuando nació Juan.", {"more":["Pablo","Juan",15]}]
+    ]
+  },
+  {
+    "id": "viaje",
+    "title": "El viaje",
+    "rows": ["Ana", "Luis", "Kevin"],
+    "columns": ["Tren", "Bici", "Camión"],
+    "clues": [
+      ["Ana no va en tren.", {"not":["Ana","Tren"]}],
+      ["Luis va en bici.", {"is":["Luis","Bici"]}],
+      ["Kevin no va en camión.", {"not":["Kevin","Camión"]}]
+    ]
+  },
+  {
+    "id": "comida",
+    "title": "Menú de un restaurante en Estados Unidos · Precios en dólares",
+    "rows": ["Arroz", "Café", "Pastel"],
+    "columns": ["2", "3", "5"],
+    "clues": [
+      ["Una taza de café cuesta un dólar más que una porción de arroz.", {"more":["Café","Arroz",1]}],
+      ["Una rebanada de pastel cuesta más que una taza de café.", {"before":["Café","Pastel"]}]
+    ]
+  },
+  {
+    "id": "pedidos",
+    "title": "La comida",
+    "rows": ["Ana", "Luis", "Kevin", "Papá"],
+    "columns": ["Tacos", "Arroz", "Café", "Pastel"],
+    "clues": [
+      ["Ana no quiere tacos.", {"not":["Ana","Tacos"]}],
+      ["Papá no quiere café.", {"not":["Papá","Café"]}],
+      ["Luis no quiere arroz.", {"not":["Luis","Arroz"]}],
+      ["Luis no quiere tacos.", {"not":["Luis","Tacos"]}],
+      ["Papá no quiere tacos.", {"not":["Papá","Tacos"]}],
+      ["Papá no quiere arroz.", {"not":["Papá","Arroz"]}]
+    ]
+  },
+  {
+    "id": "salida",
+    "title": "La salida",
+    "rows": ["Ana", "Luis", "Kevin", "Papá"],
+    "columns": ["1", "2", "3", "4"],
+    "clues": [
+      ["Kevin salió antes que Ana.", {"before":["Kevin","Ana"]}],
+      ["Papá salió después de Luis.", {"before":["Luis","Papá"]}],
+      ["Ana salió antes que papá.", {"before":["Ana","Papá"]}],
+      ["Kevin no salió primero.", {"not":["Kevin","1"]}]
+    ]
+  },
+  {
+    "id": "mercado",
+    "title": "Venta de segunda mano en México · Precios en pesos",
+    "rows": ["Camisa", "Falda", "Mochila", "Cobija"],
+    "columns": ["80", "90", "100", "120"],
+    "clues": [
+      ["La falda cuesta 20 pesos más que la camisa.", {"more":["Falda","Camisa",20]}],
+      ["La mochila cuesta más que la falda.", {"before":["Falda","Mochila"]}],
+      ["La cobija cuesta más que la camisa.", {"before":["Camisa","Cobija"]}]
+    ]
+  },
+  {
+    "id": "escuela",
+    "title": "La escuela",
+    "rows": ["Ana", "Luis", "Kevin", "Maestra", "Director"],
+    "columns": ["1", "2", "3", "4", "5"],
+    "clues": [
+      ["La maestra salió antes que Luis.", {"before":["Maestra","Luis"]}],
+      ["Kevin salió después de Ana, pero antes que la maestra.", {"order":["Ana","Kevin","Maestra"]}],
+      ["El director no salió primero.", {"not":["Director","1"]}],
+      ["El director salió antes que Kevin.", {"before":["Director","Kevin"]}]
+    ]
+  },
+  {
+    "id": "caja",
+    "title": "¿Cuántos pesos mexicanos lleva cada quien en monedas?",
+    "rows": ["Ana", "Luis", "Kevin", "Abuela", "Abuelo"],
+    "columns": ["5", "10", "15", "25", "35"],
+    "clues": [
+      ["La abuela lleva 10 pesos más que Luis.", {"more":["Abuela","Luis",10]}],
+      ["Ana lleva 5 pesos más que el abuelo.", {"more":["Ana","Abuelo",5]}],
+      ["Kevin lleva más que la abuela.", {"before":["Abuela","Kevin"]}],
+      ["Luis lleva más que el abuelo.", {"before":["Abuelo","Luis"]}]
+    ]
+  },
+  {
+    "id": "citas",
+    "title": "Las citas",
+    "rows": ["Ana", "Luis", "Kevin", "Julia", "Raúl"],
+    "columns": ["9", "10", "11", "12", "13"],
+    "clues": [
+      ["La cita de Luis es dos horas después de la de Julia.", {"more":["Luis","Julia",2]}],
+      ["Ana tiene cita una hora antes que Kevin.", {"more":["Kevin","Ana",1]}],
+      ["Raúl no tiene cita a las 9.", {"not":["Raúl","9"]}],
+      ["La cita de Raúl es antes que la de Ana.", {"before":["Raúl","Ana"]}]
+    ]
+  },
+  {
+    "id": "camiones",
+    "title": "La central de camiones",
+    "rows": ["Puebla", "Toluca", "León", "Oaxaca", "Morelia"],
+    "columns": ["1", "2", "3", "4", "5"],
+    "clues": [
+      ["El camión a León salió justo después del de Oaxaca.", {"more":["León","Oaxaca",1]}],
+      ["Entre la salida del camión a Puebla y la del camión a Toluca salió un solo camión.", {"apart":["Puebla","Toluca",2]}],
+      ["El camión a Morelia salió antes que el de Puebla.", {"before":["Morelia","Puebla"]}],
+      ["El camión a Toluca no salió primero.", {"not":["Toluca","1"]}],
+      ["El camión a León salió antes que el de Toluca.", {"before":["León","Toluca"]}]
+    ]
+  },
+  {
+    "id": "tacos",
+    "title": "Los tacos",
+    "rows": ["Ana", "Luis", "Kevin", "Papá", "Abuela", "Abuelo"],
+    "columns": ["1", "2", "3", "4", "5", "6"],
+    "clues": [
+      ["La abuela quiere dos tacos más que Ana.", {"more":["Abuela","Ana",2]}],
+      ["Luis quiere un taco más que el abuelo.", {"more":["Luis","Abuelo",1]}],
+      ["Papá quiere 4 tacos más que Kevin.", {"more":["Papá","Kevin",4]}],
+      ["Kevin quiere más tacos que Ana.", {"before":["Ana","Kevin"]}],
+      ["El abuelo quiere más tacos que la abuela.", {"before":["Abuela","Abuelo"]}]
+    ]
+  },
+  {
+    "id": "carrera",
+    "title": "La carrera",
+    "rows": ["Ana", "Luis", "Kevin", "Julia", "Raúl", "Inés"],
+    "columns": ["1", "2", "3", "4", "5", "6"],
+    "clues": [
+      ["Inés llegó justo antes que Luis.", {"more":["Luis","Inés",1]}],
+      ["Ana llegó dos lugares después de Raúl.", {"more":["Ana","Raúl",2]}],
+      ["Entre Julia y Kevin llegaron tres personas.", {"apart":["Julia","Kevin",4]}],
+      ["Kevin llegó antes que Inés.", {"before":["Kevin","Inés"]}],
+      ["Raúl llegó antes que Julia.", {"before":["Raúl","Julia"]}],
+      ["Kevin no llegó primero.", {"not":["Kevin","1"]}]
+    ]
+  }
+]

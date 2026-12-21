@@ -120,7 +120,7 @@ pub struct ReadingUses {
     pub hint: String,
 }
 
-#[derive(Default, Debug, Deserialize, Serialize)]
+#[derive(Clone, Default, Debug, Deserialize, Serialize)]
 pub struct Inventory(BTreeMap<String, Vec<Sense>>);
 
 impl Inventory {
@@ -166,7 +166,7 @@ impl Sense {
         if card.comprehension_question() && !self.distractors.is_empty() {
             card.choices.extend(self.answers.first().cloned());
             card.choices.extend(self.distractors.iter().cloned());
-            card.choices.shuffle(&mut rand::thread_rng());
+            card.choices.shuffle(&mut rand::rng());
         } else {
             card.apply_bundled_options();
         }
@@ -200,7 +200,7 @@ impl Exercise {
                 let choices: Vec<_> = fields.map(str::to_owned).collect();
                 if self.valid_comprehension_options(&choices) {
                     self.choices = choices;
-                    self.choices.shuffle(&mut rand::thread_rng());
+                    self.choices.shuffle(&mut rand::rng());
                     return true;
                 }
             }
@@ -413,10 +413,10 @@ impl Course {
             .filter(|e| {
                 e.exercise.comprehension_question()
                     && e.exercise.choices.is_empty()
-                    && (e.review.due <= now || self.correction_rank(&e.exercise) != usize::MAX)
+                    && (e.review.due <= now || self.priority_rank(&e.exercise) != usize::MAX)
             })
             .collect();
-        cards.sort_by_cached_key(|e| (self.correction_rank(&e.exercise), e.review.due));
+        cards.sort_by_cached_key(|e| (self.priority_rank(&e.exercise), e.review.due));
         cards
             .into_iter()
             .take(6)
@@ -425,7 +425,7 @@ impl Course {
     }
 
     pub fn finish_choices(&mut self, original: &Exercise, mut options: Vec<String>) {
-        options.shuffle(&mut rand::thread_rng());
+        options.shuffle(&mut rand::rng());
         if let Some(card) = self
             .active
             .iter_mut()
