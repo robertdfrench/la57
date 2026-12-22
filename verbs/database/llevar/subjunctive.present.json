@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi mamá quiere que yo ____ las bolsas al coche.",
+    "english": "My mom wants me to carry the bags to the car.",
+    "full": "Mi mamá quiere que yo lleve las bolsas al coche.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que tú ____ los documentos a la oficina.",
+    "english": "It's important that you take the documents to the office.",
+    "full": "Es importante que tú lleves los documentos a la oficina.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Quiero que él ____ puesta una chamarra esta noche.",
+    "english": "I want him to wear a jacket tonight.",
+    "full": "Quiero que él lleve puesta una chamarra esta noche.",
+    "subject": "él"
+  },
+  {
+    "blanked": "El entrenador sugiere que nosotros ____ al equipo a la cancha.",
+    "english": "The coach suggests that we lead the team onto the field.",
+    "full": "El entrenador sugiere que nosotros llevemos al equipo a la cancha.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Recomiendo que Uds. ____ a los niños al museo.",
+    "english": "I recommend that you all take the kids to the museum.",
+    "full": "Recomiendo que Uds. lleven a los niños al museo.",
+    "subject": "Uds."
+  }
+]

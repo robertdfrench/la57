@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ las cajas al piso de arriba.",
+    "english": "I would carry the boxes upstairs.",
+    "full": "Yo llevaría las cajas al piso de arriba.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ a tu hermana al doctor.",
+    "english": "You would take your sister to the doctor.",
+    "full": "Tú llevarías a tu hermana al doctor.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ una chamarra azul al trabajo.",
+    "english": "He would wear a blue jacket to work.",
+    "full": "Él llevaría una chamarra azul al trabajo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ al grupo por el museo.",
+    "english": "We would lead the group through the museum.",
+    "full": "Nosotros llevaríamos al grupo por el museo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ la comida al picnic.",
+    "english": "You all would carry the food to the picnic.",
+    "full": "Uds. llevarían la comida al picnic.",
+    "subject": "Uds."
+  }
+]

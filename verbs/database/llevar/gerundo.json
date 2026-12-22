@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ el mandado a la cocina.",
+    "english": "I am carrying the groceries to the kitchen.",
+    "full": "Yo estoy llevando el mandado a la cocina.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ a los niños a la escuela.",
+    "english": "You are taking the kids to school.",
+    "full": "Tú estás llevando a los niños a la escuela.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él entró al salón ____ puesta una chamarra azul.",
+    "english": "He entered the room wearing a blue jacket.",
+    "full": "Él entró al salón llevando puesta una chamarra azul.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ al grupo por el museo.",
+    "english": "We are leading the group through the museum.",
+    "full": "Nosotros estamos llevando al grupo por el museo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ las sillas afuera.",
+    "english": "You all are carrying the chairs outside.",
+    "full": "Uds. están llevando las sillas afuera.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ las cajas al piso de arriba todas las mañanas.",
+    "english": "I carry the boxes upstairs every morning.",
+    "full": "Yo llevo las cajas al piso de arriba todas las mañanas.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ a los niños a la escuela en autobús.",
+    "english": "You take the kids to school on the bus.",
+    "full": "Tú llevas a los niños a la escuela en autobús.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ una chamarra incluso cuando hace calor.",
+    "english": "He wears a jacket even when it’s warm.",
+    "full": "Él lleva una chamarra incluso cuando hace calor.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ la batuta en la discusión después de comer.",
+    "english": "We lead the discussion after we eat.",
+    "full": "Nosotros llevamos la batuta en la discusión después de comer.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ los documentos a la oficina hoy.",
+    "english": "You all take the documents to the office today.",
+    "full": "Uds. llevan los documentos a la oficina hoy.",
+    "subject": "Uds."
+  }
+]

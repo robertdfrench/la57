@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mañana, tú ____ las cajas arriba.",
+    "english": "Tomorrow, you'll carry the boxes upstairs.",
+    "full": "Mañana, tú llevarás las cajas arriba.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El sábado, nosotros ____ a los niños al parque.",
+    "english": "We'll take the kids to the park on Saturday.",
+    "full": "El sábado, nosotros llevaremos a los niños al parque.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Él ____ su chamarra nueva al trabajo.",
+    "english": "He'll wear his new jacket to work.",
+    "full": "Él llevará su chamarra nueva al trabajo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Yo ____ la batuta en la reunión la próxima semana.",
+    "english": "I'll take the lead at the meeting next week.",
+    "full": "Yo llevaré la batuta en la reunión la próxima semana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Uds. ____ el equipo al campo.",
+    "english": "You all will carry the equipment to the field.",
+    "full": "Uds. llevarán el equipo al campo.",
+    "subject": "Uds."
+  }
+]

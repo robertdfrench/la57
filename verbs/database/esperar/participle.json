@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____ dos semanas para recibir el paquete.",
+    "english": "I have waited two weeks to receive the package.",
+    "full": "He esperado dos semanas para recibir el paquete.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____ que haga mejor tiempo esta semana.",
+    "english": "You have hoped for better weather this week.",
+    "full": "Has esperado que haga mejor tiempo esta semana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ el autobús durante veinte minutos.",
+    "english": "He has waited for the bus for twenty minutes.",
+    "full": "Él ha esperado el autobús durante veinte minutos.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ este cambio por mucho tiempo.",
+    "english": "We have waited for this change for a long time.",
+    "full": "Hemos esperado este cambio por mucho tiempo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Han ____ una respuesta rápida.",
+    "english": "You all have hoped for a quick answer.",
+    "full": "Han esperado una respuesta rápida.",
+    "subject": "Uds."
+  }
+]

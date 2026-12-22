@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Estabas ____ a la clínica para pedir una cita.",
+    "english": "You were calling the clinic to make an appointment.",
+    "full": "Estabas llamando a la clínica para pedir una cita.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Estamos ____ a los vecinos para invitarlos a cenar.",
+    "english": "We are calling the neighbors to invite them to dinner.",
+    "full": "Estamos llamando a los vecinos para invitarlos a cenar.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Estoy ____ a mi hermana para contarle la noticia.",
+    "english": "I’m calling my sister to tell her the news.",
+    "full": "Estoy llamando a mi hermana para contarle la noticia.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él está ____ a su nueva gata Frida.",
+    "english": "He is calling his new cat Frida.",
+    "full": "Él está llamando a su nueva gata Frida.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Están ____ al restaurante para confirmar la reservación.",
+    "english": "You all are calling the restaurant to confirm the reservation.",
+    "full": "Están llamando al restaurante para confirmar la reservación.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Esperaba que ____ las cajas arriba.",
+    "english": "I hoped you would carry the boxes upstairs.",
+    "full": "Esperaba que llevaras las cajas arriba.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El entrenador quería que ____ al equipo al campo.",
+    "english": "The coach wanted us to take the team to the field.",
+    "full": "El entrenador quería que lleváramos al equipo al campo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Era importante que ____ una chaqueta a la reunión.",
+    "english": "It was important that I wear a jacket to the meeting.",
+    "full": "Era importante que llevara una chaqueta a la reunión.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Dudaban que él ____ el proyecto.",
+    "english": "They doubted that he would lead the project.",
+    "full": "Dudaban que él llevara el proyecto.",
+    "subject": "él"
+  },
+  {
+    "blanked": "La maestra pidió que ____ los libros a la oficina.",
+    "english": "The teacher asked you all to take the books to the office.",
+    "full": "La maestra pidió que llevaran los libros a la oficina.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ las cajas al piso de arriba.",
+    "english": "I was carrying the boxes upstairs.",
+    "full": "Yo llevaba las cajas al piso de arriba.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ tu almuerzo al trabajo.",
+    "english": "You were taking your lunch to work.",
+    "full": "Tú llevabas tu almuerzo al trabajo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ una chamarra azul.",
+    "english": "He was wearing a blue jacket.",
+    "full": "Él llevaba una chamarra azul.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ a los invitados a sus lugares.",
+    "english": "We were leading the guests to their seats.",
+    "full": "Nosotros llevábamos a los invitados a sus lugares.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las sillas al cuarto.",
+    "english": "You all were carrying the chairs into the room.",
+    "full": "Uds. llevaban las sillas al cuarto.",
+    "subject": "Uds."
+  }
+]
