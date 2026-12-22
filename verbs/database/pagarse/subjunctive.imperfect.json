@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El director pidió que yo ____ un sueldo.",
+    "english": "The director asked me to pay myself a salary.",
+    "full": "El director pidió que yo me pagara un sueldo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Yo esperaba que tú ____ un sueldo justo.",
+    "english": "I hoped you would pay yourself a fair salary.",
+    "full": "Yo esperaba que tú te pagaras un sueldo justo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Era importante que él ____ primero.",
+    "english": "It was important that he pay himself first.",
+    "full": "Era importante que él se pagara primero.",
+    "subject": "él"
+  },
+  {
+    "blanked": "El contador sugirió que nosotros ____ en efectivo.",
+    "english": "The accountant suggested that we pay ourselves in cash.",
+    "full": "El contador sugirió que nosotros nos pagáramos en efectivo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El gerente insistió en que Uds. ____ la cantidad acordada.",
+    "english": "The manager insisted that you all pay yourselves the agreed amount.",
+    "full": "El gerente insistió en que Uds. se pagaran la cantidad acordada.",
+    "subject": "Uds."
+  }
+]

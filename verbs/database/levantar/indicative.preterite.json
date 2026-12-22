@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ la caja y la puse sobre la mesa.",
+    "english": "I lifted the box and put it on the table.",
+    "full": "Levanté la caja y la puse sobre la mesa.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ la mano para hacer una pregunta.",
+    "english": "You raised your hand to ask a question.",
+    "full": "Levantaste la mano para hacer una pregunta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ la maleta y la metió al coche.",
+    "english": "He lifted the suitcase and put it in the car.",
+    "full": "Él levantó la maleta y la metió al coche.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ las sillas para limpiar debajo de ellas.",
+    "english": "We lifted the chairs to clean underneath them.",
+    "full": "Levantamos las sillas para limpiar debajo de ellas.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las cajas y las subieron a la camioneta.",
+    "english": "You all lifted the boxes and loaded them into the pickup truck.",
+    "full": "Uds. levantaron las cajas y las subieron a la camioneta.",
+    "subject": "Uds."
+  }
+]

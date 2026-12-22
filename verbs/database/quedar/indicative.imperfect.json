@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El museo ____ en el centro histórico.",
+    "english": "The museum was located in the historic center.",
+    "full": "El museo quedaba en el centro histórico.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ tres boletos.",
+    "english": "There were three tickets left.",
+    "full": "Quedaban tres boletos.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Cada viernes ____ en llamarnos después del trabajo.",
+    "english": "Every Friday, we would agree to call each other after work.",
+    "full": "Cada viernes quedábamos en llamarnos después del trabajo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El hotel ____ cerca de la estación de tren.",
+    "english": "The hotel was located near the train station.",
+    "full": "El hotel quedaba cerca de la estación de tren.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Cada lunes yo ____ de ver a Ana en el café a las seis.",
+    "english": "Every Monday, I would arrange to meet Ana at the café at six.",
+    "full": "Cada lunes yo quedaba de ver a Ana en el café a las seis.",
+    "subject": "yo"
+  }
+]

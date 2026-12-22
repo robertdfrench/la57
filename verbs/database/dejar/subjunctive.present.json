@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe quiere que yo ____ la oficina antes de que se ponga pesado el tráfico.",
+    "english": "My boss wants me to leave the office before traffic gets bad.",
+    "full": "Mi jefe quiere que yo deje la oficina antes de que se ponga pesado el tráfico.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que tú ____ que tu hermana elija.",
+    "english": "It's important that you let your sister choose.",
+    "full": "Es importante que tú dejes que tu hermana elija.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El doctor recomienda que él ____ de fumar.",
+    "english": "The doctor recommends that he quit smoking.",
+    "full": "El doctor recomienda que él deje de fumar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mi mamá quiere que nosotros ____ de trabajar tan tarde.",
+    "english": "My mom wants us to stop working so late.",
+    "full": "Mi mamá quiere que nosotros dejemos de trabajar tan tarde.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "No creo que Uds. ____ sus bolsas aquí.",
+    "english": "I don't think you all will leave your bags here.",
+    "full": "No creo que Uds. dejen sus bolsas aquí.",
+    "subject": "Uds."
+  }
+]

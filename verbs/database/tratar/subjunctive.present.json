@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe espera que yo ____ el problema con calma.",
+    "english": "My boss hopes that I deal with the problem calmly.",
+    "full": "Mi jefe espera que yo trate el problema con calma.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que tú ____ este asunto hoy.",
+    "english": "It's important that you deal with this matter today.",
+    "full": "Es importante que tú trates este asunto hoy.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Quiero que él ____ a los pacientes con respeto.",
+    "english": "I want him to treat the patients with respect.",
+    "full": "Quiero que él trate a los pacientes con respeto.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mi jefe quiere que nosotros ____ de resolverlo otra vez.",
+    "english": "My boss wants us to try to solve it again.",
+    "full": "Mi jefe quiere que nosotros tratemos de resolverlo otra vez.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Queremos que Uds. ____ el tema del presupuesto en la reunión.",
+    "english": "We want you all to address the budget issue at the meeting.",
+    "full": "Queremos que Uds. traten el tema del presupuesto en la reunión.",
+    "subject": "Uds."
+  }
+]

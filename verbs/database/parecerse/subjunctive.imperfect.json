@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Esperaba que yo ____ a mi madre.",
+    "english": "I hoped that I would look like my mother.",
+    "full": "Esperaba que yo me pareciera a mi madre.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Querías que yo ____ a tu hermano.",
+    "english": "You wanted me to be like your brother.",
+    "full": "Querías que yo me pareciera a tu hermano.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él dudaba que ____ a tu padre.",
+    "english": "He doubted that you looked like your father.",
+    "full": "Él dudaba que te parecieras a tu padre.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Deseábamos que ____ más a ellos.",
+    "english": "We wished that we were more like them.",
+    "full": "Deseábamos que nos pareciéramos más a ellos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "No creían que Uds. ____ a los actores.",
+    "english": "They didn't think that you all looked like the actors.",
+    "full": "No creían que Uds. se parecieran a los actores.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ problemas si sigues burlándote del entrenador.",
+    "english": "You'll get yourself into trouble if you keep making fun of the coach.",
+    "full": "Tú te buscarás problemas si sigues burlándote del entrenador.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ellos ____ problemas graves si comparten la contraseña.",
+    "english": "They'll get themselves into serious trouble if they share the password.",
+    "full": "Ellos se buscarán problemas graves si comparten la contraseña.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Nosotros ____ un departamento cuando nos mudemos a Guadalajara.",
+    "english": "We'll look for an apartment for ourselves when we move to Guadalajara.",
+    "full": "Nosotros nos buscaremos un departamento cuando nos mudemos a Guadalajara.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo ____ un novio después de adaptarme al nuevo trabajo.",
+    "english": "I'll look for a boyfriend after I've settled into the new job.",
+    "full": "Yo me buscaré un novio después de adaptarme al nuevo trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Uds. ____ problemas si ignoran la advertencia.",
+    "english": "You'll all get yourselves into trouble if you ignore the warning.",
+    "full": "Uds. se buscarán problemas si ignoran la advertencia.",
+    "subject": "Uds."
+  }
+]

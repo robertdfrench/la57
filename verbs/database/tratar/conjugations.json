@@ -1,0 +1,67 @@
+{
+  "conjugations": {
+    "gerund": "tratando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "tratarían",
+        "nosotros": "trataríamos",
+        "tú": "tratarías",
+        "yo": "trataría",
+        "él": "trataría"
+      },
+      "future": {
+        "Uds.": "tratarán",
+        "nosotros": "trataremos",
+        "tú": "tratarás",
+        "yo": "trataré",
+        "él": "tratará"
+      },
+      "imperfect": {
+        "Uds.": "trataban",
+        "nosotros": "tratábamos",
+        "tú": "tratabas",
+        "yo": "trataba",
+        "él": "trataba"
+      },
+      "present": {
+        "Uds.": "tratan",
+        "nosotros": "tratamos",
+        "tú": "tratas",
+        "yo": "trato",
+        "él": "trata"
+      },
+      "preterite": {
+        "Uds.": "trataron",
+        "nosotros": "tratamos",
+        "tú": "trataste",
+        "yo": "traté",
+        "él": "trató"
+      }
+    },
+    "participle": "tratado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "trataran",
+        "nosotros": "tratáramos",
+        "tú": "trataras",
+        "yo": "tratara",
+        "él": "tratara"
+      },
+      "present": {
+        "Uds.": "traten",
+        "nosotros": "tratemos",
+        "tú": "trates",
+        "yo": "trate",
+        "él": "trate"
+      }
+    }
+  },
+  "english": [
+    "to treat",
+    "to deal with",
+    "to handle",
+    "to try to / to attempt to (tratar de + infinitive)",
+    "to be about (tratar de/sobre + topic)"
+  ],
+  "infinitive": "tratar"
+}

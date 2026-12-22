@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El equipo espera que ____ el plan esta semana.",
+    "english": "The team hopes that we carry out the plan this week.",
+    "full": "El equipo espera que realicemos el plan esta semana.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Necesito que ____ la inspección antes de abrir.",
+    "english": "I need you to perform the inspection before opening.",
+    "full": "Necesito que realices la inspección antes de abrir.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Es importante que ____ la tarea hoy.",
+    "english": "It’s important that I accomplish the task today.",
+    "full": "Es importante que realice la tarea hoy.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "El director insiste en que ____ los cambios con cuidado.",
+    "english": "The director insists that he carry out the changes carefully.",
+    "full": "El director insiste en que realice los cambios con cuidado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Sugerimos que ____ el ejercicio otra vez.",
+    "english": "We suggest that you all perform the exercise again.",
+    "full": "Sugerimos que realicen el ejercicio otra vez.",
+    "subject": "Uds."
+  }
+]

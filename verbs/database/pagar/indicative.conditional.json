@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ la renta a tiempo.",
+    "english": "You would pay the rent on time.",
+    "full": "Tú pagarías la renta a tiempo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nosotros ____ la cena.",
+    "english": "We would pay for dinner.",
+    "full": "Nosotros pagaríamos la cena.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo ____ en efectivo.",
+    "english": "I would pay in cash.",
+    "full": "Yo pagaría en efectivo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ la cuenta hoy.",
+    "english": "He would pay the bill today.",
+    "full": "Él pagaría la cuenta hoy.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. le ____ al hotel directamente.",
+    "english": "You all would pay the hotel directly.",
+    "full": "Uds. le pagarían al hotel directamente.",
+    "subject": "Uds."
+  }
+]

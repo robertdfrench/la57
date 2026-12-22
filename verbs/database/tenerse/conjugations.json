@@ -1,0 +1,71 @@
+{
+  "conjugations": {
+    "gerund": "teniendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se tendrían",
+        "nosotros": "nos tendríamos",
+        "tú": "te tendrías",
+        "yo": "me tendría",
+        "él": "se tendría"
+      },
+      "future": {
+        "Uds.": "se tendrán",
+        "nosotros": "nos tendremos",
+        "tú": "te tendrás",
+        "yo": "me tendré",
+        "él": "se tendrá"
+      },
+      "imperfect": {
+        "Uds.": "se tenían",
+        "nosotros": "nos teníamos",
+        "tú": "te tenías",
+        "yo": "me tenía",
+        "él": "se tenía"
+      },
+      "present": {
+        "Uds.": "se tienen",
+        "nosotros": "nos tenemos",
+        "tú": "te tienes",
+        "yo": "me tengo",
+        "él": "se tiene"
+      },
+      "preterite": {
+        "Uds.": "se tuvieron",
+        "nosotros": "nos tuvimos",
+        "tú": "te tuviste",
+        "yo": "me tuve",
+        "él": "se tuvo"
+      }
+    },
+    "participle": "tenido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se tuvieran",
+        "nosotros": "nos tuviéramos",
+        "tú": "te tuvieras",
+        "yo": "me tuviera",
+        "él": "se tuviera"
+      },
+      "present": {
+        "Uds.": "se tengan",
+        "nosotros": "nos tengamos",
+        "tú": "te tengas",
+        "yo": "me tenga",
+        "él": "se tenga"
+      }
+    }
+  },
+  "english": [
+    "to stop oneself; to halt"
+  ],
+  "infinitive": "tenerse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "teniéndose",
+    "nosotros": "teniéndonos",
+    "tú": "teniéndote",
+    "yo": "teniéndome",
+    "él": "teniéndose"
+  }
+}

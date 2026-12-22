@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "La coordinadora quería que ____ entre los voluntarios.",
+    "english": "The coordinator wanted me to count myself among the volunteers.",
+    "full": "La coordinadora quería que me contara entre los voluntarios.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tu entrenador esperaba que ____ entre los finalistas.",
+    "english": "Your coach hoped you would count yourself among the finalists.",
+    "full": "Tu entrenador esperaba que te contaras entre los finalistas.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Aunque ____ entre los invitados, él sabía que no tenía lugar en la mesa.",
+    "english": "Even if he counted himself among the guests, he knew there was no place for him at the table.",
+    "full": "Aunque se contara entre los invitados, él sabía que no tenía lugar en la mesa.",
+    "subject": "él"
+  },
+  {
+    "blanked": "La organizadora quería que ____ entre los vecinos que ayudarían.",
+    "english": "The organizer wanted us to count ourselves among the neighbors who would help.",
+    "full": "La organizadora quería que nos contáramos entre los vecinos que ayudarían.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "La organizadora esperaba que ____ entre los participantes.",
+    "english": "The organizer hoped you all would count yourselves among the participants.",
+    "full": "La organizadora esperaba que se contaran entre los participantes.",
+    "subject": "Uds."
+  }
+]

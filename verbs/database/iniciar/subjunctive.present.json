@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi equipo espera que yo ____ la reunión a tiempo.",
+    "english": "My team hopes I start the meeting on time.",
+    "full": "Mi equipo espera que yo inicie la reunión a tiempo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "El gerente quiere que tú ____ la capacitación hoy.",
+    "english": "The manager wants you to start the training today.",
+    "full": "El gerente quiere que tú inicies la capacitación hoy.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Es importante que él ____ la revisión esta semana.",
+    "english": "It’s important that he begin the review this week.",
+    "full": "Es importante que él inicie la revisión esta semana.",
+    "subject": "él"
+  },
+  {
+    "blanked": "La directora necesita que nosotros ____ el proyecto antes del lunes.",
+    "english": "The director needs us to start the project before Monday.",
+    "full": "La directora necesita que nosotros iniciemos el proyecto antes del lunes.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El director pide que Uds. ____ el proceso de solicitud en línea.",
+    "english": "The director asks you all to begin the application process online.",
+    "full": "El director pide que Uds. inicien el proceso de solicitud en línea.",
+    "subject": "Uds."
+  }
+]

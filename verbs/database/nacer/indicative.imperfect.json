@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mientras yo ____ en un pueblo pequeño de México, mi padre esperaba afuera del hospital.",
+    "english": "While I was being born in a small town in Mexico, my father was waiting outside the hospital.",
+    "full": "Mientras yo nacía en un pueblo pequeño de México, mi padre esperaba afuera del hospital.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Mientras tú ____ aquella noche de verano, llovía sin parar.",
+    "english": "While you were being born that summer night, it was raining nonstop.",
+    "full": "Mientras tú nacías aquella noche de verano, llovía sin parar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Mientras él ____ en el hospital, su familia preparaba la mudanza.",
+    "english": "While he was being born in the hospital, his family was preparing to move.",
+    "full": "Mientras él nacía en el hospital, su familia preparaba la mudanza.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mientras nosotros ____, nuestro padre esperaba afuera del quirófano.",
+    "english": "While we were being born, our father was waiting outside the operating room.",
+    "full": "Mientras nosotros nacíamos, nuestro padre esperaba afuera del quirófano.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Mientras Uds. ____ en ciudades distintas aquella noche, una tormenta azotaba todo el estado.",
+    "english": "While you were being born in different cities that night, a storm was sweeping across the entire state.",
+    "full": "Mientras Uds. nacían en ciudades distintas aquella noche, una tormenta azotaba todo el estado.",
+    "subject": "Uds."
+  }
+]

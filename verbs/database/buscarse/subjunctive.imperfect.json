@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El supervisor les advirtió que no ____ un problema por ignorar las reglas de seguridad.",
+    "english": "The supervisor warned you all not to get yourselves into trouble by ignoring the safety rules.",
+    "full": "El supervisor les advirtió que no se buscaran un problema por ignorar las reglas de seguridad.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "El entrenador sugirió que ____ un nuevo portero antes de que empezara la temporada.",
+    "english": "The coach suggested that we look for a new goalkeeper before the season started.",
+    "full": "El entrenador sugirió que nos buscáramos un nuevo portero antes de que empezara la temporada.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Mi hermana te dijo que ____ un novio que te tratara bien.",
+    "english": "My sister told you to find yourself a boyfriend who would treat you well.",
+    "full": "Mi hermana te dijo que te buscaras un novio que te tratara bien.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Me daba miedo que ____ un problema al reclamarle al casero.",
+    "english": "I was afraid I'd get myself into trouble by complaining to the landlord.",
+    "full": "Me daba miedo que me buscara un problema al reclamarle al casero.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "El juez le advirtió que no ____ un problema por seguir amenazando al testigo.",
+    "english": "The judge warned him not to get himself into trouble by continuing to threaten the witness.",
+    "full": "El juez le advirtió que no se buscara un problema por seguir amenazando al testigo.",
+    "subject": "él"
+  }
+]

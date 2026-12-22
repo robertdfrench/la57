@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ la estación antes del mediodía.",
+    "english": "You'll reach the station before noon.",
+    "full": "Tú alcanzarás la estación antes del mediodía.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nosotros los ____ en el sendero.",
+    "english": "We'll catch up with them on the trail.",
+    "full": "Nosotros los alcanzaremos en el sendero.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo ____ un boleto para el espectáculo.",
+    "english": "I'll manage to get a ticket for the show.",
+    "full": "Yo alcanzaré un boleto para el espectáculo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ella ____ a terminar el informe esta noche.",
+    "english": "She'll manage to finish the report tonight.",
+    "full": "Ella alcanzará a terminar el informe esta noche.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Les ____ el tiempo para comer antes de la película.",
+    "english": "There will be enough time for you all to eat before the movie.",
+    "full": "Les alcanzará el tiempo para comer antes de la película.",
+    "subject": "él"
+  }
+]

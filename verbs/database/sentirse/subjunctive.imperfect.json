@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El médico esperaba que ____ mejor antes de volver al trabajo.",
+    "english": "The doctor hoped I would feel better before I went back to work.",
+    "full": "El médico esperaba que me sintiera mejor antes de volver al trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Quería que ____ cómodo en la reunión familiar.",
+    "english": "I wanted you to feel comfortable at the family gathering.",
+    "full": "Quería que te sintieras cómodo en la reunión familiar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Era importante que ____ lo bastante bien para manejar.",
+    "english": "It was important that he feel well enough to drive.",
+    "full": "Era importante que se sintiera lo bastante bien para manejar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "La terapeuta quería que ____ cómodos al hablar de nuestras emociones.",
+    "english": "The therapist wanted us to feel comfortable talking about our emotions.",
+    "full": "La terapeuta quería que nos sintiéramos cómodos al hablar de nuestras emociones.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El entrenador esperaba que ustedes ____ seguros de sí mismos antes del partido.",
+    "english": "The coach hoped you all would feel confident before the game.",
+    "full": "El entrenador esperaba que ustedes se sintieran seguros de sí mismos antes del partido.",
+    "subject": "Uds."
+  }
+]

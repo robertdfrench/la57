@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ la llave en la cerradura.",
+    "english": "I insert the key into the lock.",
+    "full": "Yo meto la llave en la cerradura.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ los papeles en la carpeta.",
+    "english": "You put the papers inside the folder.",
+    "full": "Tú metes los papeles en la carpeta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ las verduras en el refrigerador.",
+    "english": "He puts the vegetables in the refrigerator.",
+    "full": "Él mete las verduras en el refrigerador.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ la tarjeta en la máquina.",
+    "english": "We insert the card into the machine.",
+    "full": "Nosotros metemos la tarjeta en la máquina.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las sillas dentro del cuarto.",
+    "english": "You all put the chairs inside the room.",
+    "full": "Uds. meten las sillas dentro del cuarto.",
+    "subject": "Uds."
+  }
+]

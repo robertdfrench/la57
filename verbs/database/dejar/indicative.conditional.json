@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ las llaves sobre la mesa.",
+    "english": "I would leave the keys on the table.",
+    "full": "Yo dejaría las llaves sobre la mesa.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ que tu hermana usara tu coche.",
+    "english": "You would let your sister use your car.",
+    "full": "Tú dejarías que tu hermana usara tu coche.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ de fumar si su médico se lo pidiera.",
+    "english": "He would quit smoking if his doctor asked him to.",
+    "full": "Él dejaría de fumar si su médico se lo pidiera.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ la fiesta temprano para evitar el tráfico.",
+    "english": "We would leave the party early to avoid traffic.",
+    "full": "Nosotros dejaríamos la fiesta temprano para evitar el tráfico.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ que los niños se desvelaran.",
+    "english": "You all would allow the children to stay up late.",
+    "full": "Uds. dejarían que los niños se desvelaran.",
+    "subject": "Uds."
+  }
+]

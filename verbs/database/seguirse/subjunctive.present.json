@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Es posible que ____ de largo sin ver la entrada.",
+    "english": "I might keep going past the entrance without seeing it.",
+    "full": "Es posible que me siga de largo sin ver la entrada.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es posible que ____ de largo sin ver la parada.",
+    "english": "You might keep going past the stop without seeing it.",
+    "full": "Es posible que te sigas de largo sin ver la parada.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Les pido que ____ de largo sin detenerse frente a la tienda.",
+    "english": "I'm asking you all to keep going past the store without stopping in front of it.",
+    "full": "Les pido que se sigan de largo sin detenerse frente a la tienda.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Ojalá ____ de largo sin detenernos frente a la casa.",
+    "english": "I hope we keep going past the house without stopping in front of it.",
+    "full": "Ojalá nos sigamos de largo sin detenernos frente a la casa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Dudo que él ____ de largo sin ver las señales de advertencia.",
+    "english": "I doubt that he'll keep going past the warning signs without seeing them.",
+    "full": "Dudo que él se siga de largo sin ver las señales de advertencia.",
+    "subject": "él"
+  }
+]

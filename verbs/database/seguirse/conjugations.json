@@ -1,0 +1,72 @@
+{
+  "conjugations": {
+    "gerund": "siguiendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se seguirían",
+        "nosotros": "nos seguiríamos",
+        "tú": "te seguirías",
+        "yo": "me seguiría",
+        "él": "se seguiría"
+      },
+      "future": {
+        "Uds.": "se seguirán",
+        "nosotros": "nos seguiremos",
+        "tú": "te seguirás",
+        "yo": "me seguiré",
+        "él": "se seguirá"
+      },
+      "imperfect": {
+        "Uds.": "se seguían",
+        "nosotros": "nos seguíamos",
+        "tú": "te seguías",
+        "yo": "me seguía",
+        "él": "se seguía"
+      },
+      "present": {
+        "Uds.": "se siguen",
+        "nosotros": "nos seguimos",
+        "tú": "te sigues",
+        "yo": "me sigo",
+        "él": "se sigue"
+      },
+      "preterite": {
+        "Uds.": "se siguieron",
+        "nosotros": "nos seguimos",
+        "tú": "te seguiste",
+        "yo": "me seguí",
+        "él": "se siguió"
+      }
+    },
+    "participle": "seguido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se siguieran",
+        "nosotros": "nos siguiéramos",
+        "tú": "te siguieras",
+        "yo": "me siguiera",
+        "él": "se siguiera"
+      },
+      "present": {
+        "Uds.": "se sigan",
+        "nosotros": "nos sigamos",
+        "tú": "te sigas",
+        "yo": "me siga",
+        "él": "se siga"
+      }
+    }
+  },
+  "english": [
+    "to follow from; to be inferred from",
+    "to continue past without stopping or paying attention (Mexican Spanish; seguirse de largo)"
+  ],
+  "infinitive": "seguirse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "siguiéndose",
+    "nosotros": "siguiéndonos",
+    "tú": "siguiéndote",
+    "yo": "siguiéndome",
+    "él": "siguiéndose"
+  }
+}

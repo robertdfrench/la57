@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ nervios antes de la entrevista.",
+    "english": "I felt nervous before the interview.",
+    "full": "Yo sentía nervios antes de la entrevista.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ que algo andaba mal.",
+    "english": "You sensed that something was wrong.",
+    "full": "Tú sentías que algo andaba mal.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ mucho haber tomado esa decisión.",
+    "english": "He was very sorry he had made that decision.",
+    "full": "Él sentía mucho haber tomado esa decisión.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ mucho lo que había pasado.",
+    "english": "We were very sorry about what had happened.",
+    "full": "Nosotros sentíamos mucho lo que había pasado.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ el frío cada vez que salían.",
+    "english": "You all felt the cold every time you went out.",
+    "full": "Uds. sentían el frío cada vez que salían.",
+    "subject": "Uds."
+  }
+]

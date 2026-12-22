@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ en el sofá después del trabajo.",
+    "english": "I sprawl out with my legs spread on the couch after work.",
+    "full": "Me despatarro en el sofá después del trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ en el piso mientras ves la tele.",
+    "english": "You sprawl out with your legs spread on the floor while watching TV.",
+    "full": "Te despatarras en el piso mientras ves la tele.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ en el sillón.",
+    "english": "He sprawls out with his legs spread in the armchair.",
+    "full": "Se despatarra en el sillón.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ en el pasto durante el picnic.",
+    "english": "We sprawl out with our legs spread on the grass during the picnic.",
+    "full": "Nos despatarramos en el pasto durante el picnic.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ en la sala.",
+    "english": "You all sprawl out with your legs spread in the living room.",
+    "full": "Se despatarran en la sala.",
+    "subject": "Uds."
+  }
+]

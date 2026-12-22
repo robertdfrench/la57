@@ -3,7 +3,7 @@ use serde_json::{Value, json};
 use unicode_normalization::UnicodeNormalization;
 
 pub const SUBJECTS: [&str; 5] = ["yo", "tú", "él", "nosotros", "Uds."];
-const CLITICS: [&str; 5] = ["me", "te", "se", "nos", "se"];
+pub const CLITICS: [&str; 5] = ["me", "te", "se", "nos", "se"];
 pub const FINITE: [&str; 7] = [
     "indicative.present",
     "indicative.preterite",
@@ -103,6 +103,10 @@ pub fn correct(table: &mut Value, tense: &str, subject: &str, spelling: &str) ->
         );
         &mut table["conjugations"][tense]
     } else {
+        ensure!(
+            tense != "pronominal_gerunds" || table["kind"] == "pronominal",
+            "this is a non-pronominal table; only the bare gerund belongs here"
+        );
         let Some(i) = SUBJECTS.iter().position(|s| *s == subject) else {
             bail!("unknown subject")
         };

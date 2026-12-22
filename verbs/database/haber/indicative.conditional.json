@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Nosotros ____ terminado el informe para el viernes.",
+    "english": "We would have finished the report by Friday.",
+    "full": "Nosotros habríamos terminado el informe para el viernes.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____ tenido que llamar a la oficina antes del mediodía si hubieras querido cancelar la cita.",
+    "english": "You would have had to call the office before noon if you had wanted to cancel the appointment.",
+    "full": "Tú habrías tenido que llamar a la oficina antes del mediodía si hubieras querido cancelar la cita.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____ salido temprano por la tormenta si no hubiera tenido que esperar a Ana.",
+    "english": "I would have left early because of the storm if I hadn't had to wait for Ana.",
+    "full": "Yo habría salido temprano por la tormenta si no hubiera tenido que esperar a Ana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Si hubiéramos llegado más tarde, Uds. ya ____ comido.",
+    "english": "If we had arrived later, you all would have already eaten.",
+    "full": "Si hubiéramos llegado más tarde, Uds. ya habrían comido.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Él ____ enviado los documentos si hubiera tenido la dirección.",
+    "english": "He would have sent the documents if he had had the address.",
+    "full": "Él habría enviado los documentos si hubiera tenido la dirección.",
+    "subject": "él"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ que el paquete llegara mañana.",
+    "english": "I would expect the package to arrive tomorrow.",
+    "full": "Yo esperaría que el paquete llegara mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ buenas noticias después de la entrevista.",
+    "english": "You would hope for good news after the interview.",
+    "full": "Tú esperarías buenas noticias después de la entrevista.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ a su hermana afuera del teatro.",
+    "english": "He would wait for his sister outside the theater.",
+    "full": "Él esperaría a su hermana afuera del teatro.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ que el restaurante estuviera lleno el sábado.",
+    "english": "We would expect the restaurant to be full on Saturday.",
+    "full": "Nosotros esperaríamos que el restaurante estuviera lleno el sábado.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ mejor clima durante el viaje.",
+    "english": "You all would hope for better weather during the trip.",
+    "full": "Uds. esperarían mejor clima durante el viaje.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Nosotros ____ las revisiones de seguridad cada mañana antes de abrir la tienda.",
+    "english": "We carried out the safety checks every morning before opening the shop.",
+    "full": "Nosotros realizábamos las revisiones de seguridad cada mañana antes de abrir la tienda.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____ los ejercicios de calentamiento con el equipo antes de cada partido.",
+    "english": "You performed the warm-up exercises with the team before every game.",
+    "full": "Tú realizabas los ejercicios de calentamiento con el equipo antes de cada partido.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____ las tareas administrativas en la oficina mientras mis compañeros se encargaban de las entregas.",
+    "english": "I performed the administrative tasks at the office while my coworkers handled the deliveries.",
+    "full": "Yo realizaba las tareas administrativas en la oficina mientras mis compañeros se encargaban de las entregas.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ las reparaciones él mismo cada vez que se descomponía una máquina.",
+    "english": "He carried out the repairs himself whenever a machine broke down.",
+    "full": "Él realizaba las reparaciones él mismo cada vez que se descomponía una máquina.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. ____ las inspecciones juntos en la fábrica todos los viernes.",
+    "english": "You all performed the inspections together at the factory every Friday.",
+    "full": "Uds. realizaban las inspecciones juntos en la fábrica todos los viernes.",
+    "subject": "Uds."
+  }
+]

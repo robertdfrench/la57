@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe espera que yo ____ un reembolso al gerente.",
+    "english": "My boss expects me to ask the manager for a refund.",
+    "full": "Mi jefe espera que yo pida un reembolso al gerente.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que tú ____ indicaciones antes de que salgamos.",
+    "english": "It's important that you ask for directions before we leave.",
+    "full": "Es importante que tú pidas indicaciones antes de que salgamos.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El mesero quiere que él ____ la sopa.",
+    "english": "The server wants him to order the soup.",
+    "full": "El mesero quiere que él pida la sopa.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mis papás insisten en que nosotros ____ una habitación más silenciosa.",
+    "english": "My parents insist that we request a quieter room.",
+    "full": "Mis papás insisten en que nosotros pidamos una habitación más silenciosa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El chef recomienda que Uds. ____ los tacos de pescado.",
+    "english": "The chef recommends that you all order the fish tacos.",
+    "full": "El chef recomienda que Uds. pidan los tacos de pescado.",
+    "subject": "Uds."
+  }
+]

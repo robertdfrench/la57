@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ en el hospital cuando llegó tu familia.",
+    "english": "You were dying in the hospital when your family arrived.",
+    "full": "Morías en el hospital cuando llegó tu familia.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ en el hospital cuando llegaron mis hijos.",
+    "english": "I was dying in the hospital when my children arrived.",
+    "full": "Moría en el hospital cuando llegaron mis hijos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "La lengua antigua ____ poco a poco en la región.",
+    "english": "The old language was slowly dying out in the region.",
+    "full": "La lengua antigua moría poco a poco en la región.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "____ de frío en la montaña cuando llegaron los rescatistas.",
+    "english": "We were dying from the cold in the mountains when the rescuers arrived.",
+    "full": "Moríamos de frío en la montaña cuando llegaron los rescatistas.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ de sed en el desierto cuando los encontraron los rescatistas.",
+    "english": "You all were dying of thirst in the desert when the rescuers found you.",
+    "full": "Morían de sed en el desierto cuando los encontraron los rescatistas.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ el corte de pelo cada mes.",
+    "english": "I paid for my own haircut every month.",
+    "full": "Yo me pagaba el corte de pelo cada mes.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ lo tuyo cuando salíamos a comer.",
+    "english": "You paid your own share whenever we went out to eat.",
+    "full": "Tú te pagabas lo tuyo cuando salíamos a comer.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ un sueldo del negocio.",
+    "english": "He used to pay himself a salary from the business.",
+    "full": "Él se pagaba un sueldo del negocio.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el hospedaje cuando viajábamos.",
+    "english": "We paid for our own lodging whenever we traveled.",
+    "full": "Nosotros nos pagábamos el hospedaje cuando viajábamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ los boletos cada vez que viajaban.",
+    "english": "You all paid for your own tickets whenever you traveled.",
+    "full": "Uds. se pagaban los boletos cada vez que viajaban.",
+    "subject": "Uds."
+  }
+]

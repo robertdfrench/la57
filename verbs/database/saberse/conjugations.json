@@ -1,0 +1,72 @@
+{
+  "conjugations": {
+    "gerund": "sabiendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se sabrían",
+        "nosotros": "nos sabríamos",
+        "tú": "te sabrías",
+        "yo": "me sabría",
+        "él": "se sabría"
+      },
+      "future": {
+        "Uds.": "se sabrán",
+        "nosotros": "nos sabremos",
+        "tú": "te sabrás",
+        "yo": "me sabré",
+        "él": "se sabrá"
+      },
+      "imperfect": {
+        "Uds.": "se sabían",
+        "nosotros": "nos sabíamos",
+        "tú": "te sabías",
+        "yo": "me sabía",
+        "él": "se sabía"
+      },
+      "present": {
+        "Uds.": "se saben",
+        "nosotros": "nos sabemos",
+        "tú": "te sabes",
+        "yo": "me sé",
+        "él": "se sabe"
+      },
+      "preterite": {
+        "Uds.": "se supieron",
+        "nosotros": "nos supimos",
+        "tú": "te supiste",
+        "yo": "me supe",
+        "él": "se supo"
+      }
+    },
+    "participle": "sabido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se supieran",
+        "nosotros": "nos supiéramos",
+        "tú": "te supieras",
+        "yo": "me supiera",
+        "él": "se supiera"
+      },
+      "present": {
+        "Uds.": "se sepan",
+        "nosotros": "nos sepamos",
+        "tú": "te sepas",
+        "yo": "me sepa",
+        "él": "se sepa"
+      }
+    }
+  },
+  "english": [
+    "to know (something) by heart",
+    "to know (a song, text, or other learned material) well"
+  ],
+  "infinitive": "saberse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "sabiéndose",
+    "nosotros": "sabiéndonos",
+    "tú": "sabiéndote",
+    "yo": "sabiéndome",
+    "él": "sabiéndose"
+  }
+}

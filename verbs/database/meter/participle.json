@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____ la llave en el cajón.",
+    "english": "I’ve put the key inside the drawer.",
+    "full": "He metido la llave en el cajón.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____ la tarjeta en el lector.",
+    "english": "You’ve inserted the card into the reader.",
+    "full": "Has metido la tarjeta en el lector.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ha ____ la nota dentro del libro.",
+    "english": "He’s stuck the note inside the book.",
+    "full": "Ha metido la nota dentro del libro.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ los documentos en la carpeta.",
+    "english": "We’ve put the documents inside the folder.",
+    "full": "Hemos metido los documentos en la carpeta.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Han ____ las monedas en la alcancía.",
+    "english": "You all have put the coins in the piggy bank.",
+    "full": "Han metido las monedas en la alcancía.",
+    "subject": "Uds."
+  }
+]

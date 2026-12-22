@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ si cayera desde esa altura.",
+    "english": "I would die if I fell from that height.",
+    "full": "Yo moriría si cayera desde esa altura.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ si cruzaras el desierto sin agua.",
+    "english": "You would die if you crossed the desert without water.",
+    "full": "Tú morirías si cruzaras el desierto sin agua.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ si no recibiera tratamiento a tiempo.",
+    "english": "He would die if he didn't receive treatment in time.",
+    "full": "Él moriría si no recibiera tratamiento a tiempo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ si la cueva se derrumbara.",
+    "english": "We would die if the cave collapsed.",
+    "full": "Nosotros moriríamos si la cueva se derrumbara.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ si comieran esos hongos.",
+    "english": "You all would die if you ate those mushrooms.",
+    "full": "Uds. morirían si comieran esos hongos.",
+    "subject": "Uds."
+  }
+]

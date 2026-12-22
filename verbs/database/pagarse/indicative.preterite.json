@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ la cena.",
+    "english": "I paid for my own dinner.",
+    "full": "Me pagué la cena.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ el boleto de autobús.",
+    "english": "You paid for your own bus ticket.",
+    "full": "Te pagaste el boleto de autobús.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ la carrera trabajando los fines de semana.",
+    "english": "He paid for his own college education by working on weekends.",
+    "full": "Se pagó la carrera trabajando los fines de semana.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ el viaje con nuestros ahorros.",
+    "english": "We paid for our own trip with our savings.",
+    "full": "Nos pagamos el viaje con nuestros ahorros.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes ____ la comida.",
+    "english": "You all paid for your own meal.",
+    "full": "Ustedes se pagaron la comida.",
+    "subject": "Uds."
+  }
+]

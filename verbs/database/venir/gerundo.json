@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ a la oficina temprano hoy.",
+    "english": "I’m coming to the office early today.",
+    "full": "Yo estoy viniendo a la oficina temprano hoy.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ a la estación justo ahora.",
+    "english": "You’re coming to the station right now.",
+    "full": "Tú estás viniendo a la estación justo ahora.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ del gimnasio.",
+    "english": "He’s coming from the gym.",
+    "full": "Él está viniendo del gimnasio.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ a tu casa después del trabajo.",
+    "english": "We’re coming to your house after work.",
+    "full": "Nosotros estamos viniendo a tu casa después del trabajo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ de la Ciudad de México esta tarde.",
+    "english": "You all are coming from Mexico City this afternoon.",
+    "full": "Uds. están viniendo de la Ciudad de México esta tarde.",
+    "subject": "Uds."
+  }
+]

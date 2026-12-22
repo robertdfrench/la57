@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ una revisión de seguridad antes de cada turno.",
+    "english": "I carry out a safety check before each shift.",
+    "full": "Yo realizo una revisión de seguridad antes de cada turno.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ una prueba de sonido antes del festival del barrio.",
+    "english": "You carry out a sound check before the neighborhood festival.",
+    "full": "Tú realizas una prueba de sonido antes del festival del barrio.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ sus sueños con paciencia.",
+    "english": "He makes his dreams come true with patience.",
+    "full": "Él realiza sus sueños con paciencia.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el plan esta tarde.",
+    "english": "We carry out the plan this afternoon.",
+    "full": "Nosotros realizamos el plan esta tarde.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las inspecciones cada mes.",
+    "english": "You all perform the inspections every month.",
+    "full": "Uds. realizan las inspecciones cada mes.",
+    "subject": "Uds."
+  }
+]

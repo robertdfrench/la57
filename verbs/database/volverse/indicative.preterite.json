@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ más nervioso durante el año que trabajé de noche.",
+    "english": "I became more nervous during the year I worked nights.",
+    "full": "Me volví más nervioso durante el año que trabajé de noche.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ más paciente con tus hijos a medida que fueron creciendo.",
+    "english": "You became more patient with your children as they grew older.",
+    "full": "Te volviste más paciente con tus hijos a medida que fueron creciendo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ un hombre muy reservado después de vivir tantos años solo.",
+    "english": "He became a very reserved man after living alone for so many years.",
+    "full": "Se volvió un hombre muy reservado después de vivir tantos años solo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ más unidos durante el año que vivimos juntos.",
+    "english": "We grew closer during the year we lived together.",
+    "full": "Nos volvimos más unidos durante el año que vivimos juntos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ más reservados después de mudarse a la ciudad.",
+    "english": "You all became more reserved after moving to the city.",
+    "full": "Se volvieron más reservados después de mudarse a la ciudad.",
+    "subject": "Uds."
+  }
+]

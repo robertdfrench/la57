@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ problemas cuando ignoras las advertencias.",
+    "english": "You bring trouble on yourself when you ignore the warnings.",
+    "full": "Tú te buscas problemas cuando ignoras las advertencias.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____ un novio en las aplicaciones de citas.",
+    "english": "I try to find myself a boyfriend on dating apps.",
+    "full": "Yo me busco un novio en las aplicaciones de citas.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ellos ____ problemas por pelearse con todos.",
+    "english": "They bring trouble on themselves by picking fights with everyone.",
+    "full": "Ellos se buscan problemas por pelearse con todos.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Nosotros ____ un departamento para rentar cerca del trabajo.",
+    "english": "We try to find ourselves an apartment to rent near work.",
+    "full": "Nosotros nos buscamos un departamento para rentar cerca del trabajo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ problemas si siguen tratando así a la gente.",
+    "english": "You all are asking for trouble if you keep treating people like that.",
+    "full": "Uds. se buscan problemas si siguen tratando así a la gente.",
+    "subject": "Uds."
+  }
+]

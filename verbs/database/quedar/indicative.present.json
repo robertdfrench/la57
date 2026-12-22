@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "La farmacia ____ a dos cuadras de aquí.",
+    "english": "The pharmacy is located two blocks from here.",
+    "full": "La farmacia queda a dos cuadras de aquí.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "____ en verme mañana a las seis.",
+    "english": "You agree to meet me tomorrow at six.",
+    "full": "Quedas en verme mañana a las seis.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Siempre ____ en vernos en el café a las seis.",
+    "english": "We always agree to meet at the café at six.",
+    "full": "Siempre quedamos en vernos en el café a las seis.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ en llamarte mañana.",
+    "english": "I agree to call you tomorrow.",
+    "full": "Quedo en llamarte mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ tres boletos para ustedes.",
+    "english": "There are three tickets left for you all.",
+    "full": "Quedan tres boletos para ustedes.",
+    "subject": "ellos"
+  }
+]

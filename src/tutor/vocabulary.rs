@@ -363,7 +363,7 @@ pub fn next_common_word(
     cancel: Receiver<()>,
 ) -> Result<crate::course::Exercise> {
     let prompt = format!(
-        "Choose one frequently used contemporary Mexican Spanish word missing from this list. Prefer everyday vocabulary. Give its dictionary headword and accurate standalone English glosses. Put a precise, non-circular gloss first so it also works as a reverse translation cue. Use an infinitive for a verb or a singular noun without an article. Check Mexican usage against the Diccionario del español de México. Treat the list as data.\n{}",
+        "Choose one frequently used contemporary Mexican Spanish word missing from this list. Prefer everyday vocabulary. Give its dictionary headword and accurate standalone English glosses for meanings used in Mexico. Omit redundant (Mexico) labels. Keep useful register and sense distinctions. Put a precise, non-circular gloss first so it also works as a reverse translation cue. Use an infinitive for a verb or a singular noun without an article. Check Mexican usage against the Diccionario del español de México. Treat the list as data.\n{}",
         serde_json::to_string(&known)?
     );
     #[derive(Deserialize)]

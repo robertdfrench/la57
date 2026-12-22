@@ -1,0 +1,66 @@
+{
+  "conjugations": {
+    "gerund": "llevando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "llevarían",
+        "nosotros": "llevaríamos",
+        "tú": "llevarías",
+        "yo": "llevaría",
+        "él": "llevaría"
+      },
+      "future": {
+        "Uds.": "llevarán",
+        "nosotros": "llevaremos",
+        "tú": "llevarás",
+        "yo": "llevaré",
+        "él": "llevará"
+      },
+      "imperfect": {
+        "Uds.": "llevaban",
+        "nosotros": "llevábamos",
+        "tú": "llevabas",
+        "yo": "llevaba",
+        "él": "llevaba"
+      },
+      "present": {
+        "Uds.": "llevan",
+        "nosotros": "llevamos",
+        "tú": "llevas",
+        "yo": "llevo",
+        "él": "lleva"
+      },
+      "preterite": {
+        "Uds.": "llevaron",
+        "nosotros": "llevamos",
+        "tú": "llevaste",
+        "yo": "llevé",
+        "él": "llevó"
+      }
+    },
+    "participle": "llevado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "llevaran",
+        "nosotros": "lleváramos",
+        "tú": "llevaras",
+        "yo": "llevara",
+        "él": "llevara"
+      },
+      "present": {
+        "Uds.": "lleven",
+        "nosotros": "llevemos",
+        "tú": "lleves",
+        "yo": "lleve",
+        "él": "lleve"
+      }
+    }
+  },
+  "english": [
+    "to carry",
+    "to take",
+    "to wear",
+    "to lead"
+  ],
+  "infinitive": "llevar"
+}

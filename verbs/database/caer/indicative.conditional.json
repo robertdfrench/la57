@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Uds. ____.",
+    "english": "You all would fall.",
+    "full": "Uds. caerían.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Nosotros ____.",
+    "english": "We would fall.",
+    "full": "Nosotros caeríamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____.",
+    "english": "You would fall.",
+    "full": "Tú caerías.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____.",
+    "english": "I would fall.",
+    "full": "Yo caería.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____.",
+    "english": "He would fall.",
+    "full": "Él caería.",
+    "subject": "él"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quería que la biblioteca ____ cerca de la estación.",
+    "english": "I wanted the library to be located near the station.",
+    "full": "Quería que la biblioteca quedara cerca de la estación.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Necesitábamos que ____ tres boletos.",
+    "english": "We needed there to be three tickets left.",
+    "full": "Necesitábamos que quedaran tres boletos.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Esperaba que ____ de verme a las dos.",
+    "english": "I hoped you would agree to meet me at two.",
+    "full": "Esperaba que quedaras de verme a las dos.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ella insistió en que Uds. ____ de verse en el café.",
+    "english": "She insisted that you all agree to meet at the café.",
+    "full": "Ella insistió en que Uds. quedaran de verse en el café.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Él sugirió que ____ en ayudar con la mudanza.",
+    "english": "He suggested that we agree to help with the move.",
+    "full": "Él sugirió que quedáramos en ayudar con la mudanza.",
+    "subject": "nosotros"
+  }
+]

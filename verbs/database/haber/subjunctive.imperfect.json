@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quería asegurarme de que ya ____ enviado el informe antes de la reunión.",
+    "english": "I wanted to make sure you had already sent the report before the meeting.",
+    "full": "Quería asegurarme de que ya hubieras enviado el informe antes de la reunión.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El abogado lamentó que no ____ tenido los documentos listos antes de firmar.",
+    "english": "The lawyer regretted that we hadn't had the documents ready before signing.",
+    "full": "El abogado lamentó que no hubiéramos tenido los documentos listos antes de firmar.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Era poco probable que Uds. ____ encontrado la dirección sin ayuda.",
+    "english": "It was unlikely that all of you had found the address without help.",
+    "full": "Era poco probable que Uds. hubieran encontrado la dirección sin ayuda.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Mi jefe dudaba que yo ____ recibido el mensaje a tiempo.",
+    "english": "My boss doubted that I had received the message on time.",
+    "full": "Mi jefe dudaba que yo hubiera recibido el mensaje a tiempo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Me sorprendió que él ____ terminado el trabajo tan temprano.",
+    "english": "It surprised me that he had finished the work so early.",
+    "full": "Me sorprendió que él hubiera terminado el trabajo tan temprano.",
+    "subject": "él"
+  }
+]

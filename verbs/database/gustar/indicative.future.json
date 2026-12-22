@@ -2,7 +2,7 @@
   {
     "full": "Me gustará probar ese mole oaxaqueño",
     "blanked": "Me ____ probar ese mole oaxaqueño",
-    "subject": "yo",
+    "subject": "él",
     "english": "I'll like trying that Oaxacan mole."
   },
   {
@@ -20,7 +20,7 @@
   {
     "full": "Nos gustará vivir cerca del metro",
     "blanked": "Nos ____ vivir cerca del metro",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "We'll like living near the subway."
   },
   {

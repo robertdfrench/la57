@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ a tu hermana.",
+    "english": "You look like your sister.",
+    "full": "Te pareces a tu hermana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ a mi abuelo.",
+    "english": "I resemble my grandfather.",
+    "full": "Me parezco a mi abuelo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ a su papá.",
+    "english": "He looks like his father.",
+    "full": "Se parece a su papá.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ a nuestros vecinos.",
+    "english": "We are similar to our neighbors.",
+    "full": "Nos parecemos a nuestros vecinos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ a sus primos.",
+    "english": "You all look like your cousins.",
+    "full": "Se parecen a sus primos.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe espera que yo ____ el informe hoy.",
+    "english": "My boss hopes I finish the report today.",
+    "full": "Mi jefe espera que yo termine el informe hoy.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que ____ la tarea antes de la cena.",
+    "english": "It's important that you finish your homework before dinner.",
+    "full": "Es importante que termines la tarea antes de la cena.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "La maestra quiere que él ____ el proyecto esta semana.",
+    "english": "The teacher wants him to finish the project this week.",
+    "full": "La maestra quiere que él termine el proyecto esta semana.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Es importante que ____ de limpiar la cocina antes de que lleguen nuestros invitados.",
+    "english": "It's important that we finish cleaning the kitchen before our guests arrive.",
+    "full": "Es importante que terminemos de limpiar la cocina antes de que lleguen nuestros invitados.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "No creo que Uds. ____ la reunión a tiempo.",
+    "english": "I don't think you all will finish the meeting on time.",
+    "full": "No creo que Uds. terminen la reunión a tiempo.",
+    "subject": "Uds."
+  }
+]

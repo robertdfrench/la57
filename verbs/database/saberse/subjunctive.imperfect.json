@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quería que ____ la canción de memoria.",
+    "english": "I wanted you to know the song by heart.",
+    "full": "Quería que te supieras la canción de memoria.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ella quería que ____ el poema de memoria.",
+    "english": "She wanted me to know the poem by heart.",
+    "full": "Ella quería que me supiera el poema de memoria.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Era importante que él ____ el discurso de memoria.",
+    "english": "It was important for him to know the speech by heart.",
+    "full": "Era importante que él se supiera el discurso de memoria.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Insistieron en que ____ el texto de memoria.",
+    "english": "They insisted that we know the text by heart.",
+    "full": "Insistieron en que nos supiéramos el texto de memoria.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Esperaba que ____ la letra de memoria.",
+    "english": "I hoped you all would know the lyrics by heart.",
+    "full": "Esperaba que se supieran la letra de memoria.",
+    "subject": "Uds."
+  }
+]

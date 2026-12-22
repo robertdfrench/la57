@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "En mi sueño, yo ____ en la Ciudad de México.",
+    "english": "In my dream, I died in Mexico City.",
+    "full": "En mi sueño, yo morí en la Ciudad de México.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "En mi sueño, tú ____ antes de que llegara la ambulancia.",
+    "english": "In my dream, you died before the ambulance arrived.",
+    "full": "En mi sueño, tú moriste antes de que llegara la ambulancia.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ en paz en casa.",
+    "english": "He died peacefully at home.",
+    "full": "Él murió en paz en casa.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ de risa con ese chiste.",
+    "english": "We died laughing at that joke.",
+    "full": "Nosotros morimos de risa con ese chiste.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ en la última ronda del videojuego.",
+    "english": "You all died in the last round of the video game.",
+    "full": "Uds. murieron en la última ronda del videojuego.",
+    "subject": "Uds."
+  }
+]

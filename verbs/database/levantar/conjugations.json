@@ -1,0 +1,63 @@
+{
+  "conjugations": {
+    "gerund": "levantando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "levantarían",
+        "nosotros": "levantaríamos",
+        "tú": "levantarías",
+        "yo": "levantaría",
+        "él": "levantaría"
+      },
+      "future": {
+        "Uds.": "levantarán",
+        "nosotros": "levantaremos",
+        "tú": "levantarás",
+        "yo": "levantaré",
+        "él": "levantará"
+      },
+      "imperfect": {
+        "Uds.": "levantaban",
+        "nosotros": "levantábamos",
+        "tú": "levantabas",
+        "yo": "levantaba",
+        "él": "levantaba"
+      },
+      "present": {
+        "Uds.": "levantan",
+        "nosotros": "levantamos",
+        "tú": "levantas",
+        "yo": "levanto",
+        "él": "levanta"
+      },
+      "preterite": {
+        "Uds.": "levantaron",
+        "nosotros": "levantamos",
+        "tú": "levantaste",
+        "yo": "levanté",
+        "él": "levantó"
+      }
+    },
+    "participle": "levantado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "levantaran",
+        "nosotros": "levantáramos",
+        "tú": "levantaras",
+        "yo": "levantara",
+        "él": "levantara"
+      },
+      "present": {
+        "Uds.": "levanten",
+        "nosotros": "levantemos",
+        "tú": "levantes",
+        "yo": "levante",
+        "él": "levante"
+      }
+    }
+  },
+  "english": [
+    "to lift; to raise"
+  ],
+  "infinitive": "levantar"
+}

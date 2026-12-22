@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Espero que ____ a mí mismo antes de contestar.",
+    "english": "I hope I speak to myself before I answer.",
+    "full": "Espero que me hable a mí mismo antes de contestar.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Espero que ____ a ti mismo cuando necesites un consejo.",
+    "english": "I hope you talk to yourself when you need advice.",
+    "full": "Espero que te hables a ti mismo cuando necesites un consejo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Espero que él ____ en voz baja.",
+    "english": "I hope he speaks to himself quietly.",
+    "full": "Espero que él se hable en voz baja.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Espero que ____ después de la reunión.",
+    "english": "I hope we speak to each other after the meeting.",
+    "full": "Espero que nos hablemos después de la reunión.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Espero que ustedes ____ de nuevo después de la discusión.",
+    "english": "I hope you all speak to each other again after the argument.",
+    "full": "Espero que ustedes se hablen de nuevo después de la discusión.",
+    "subject": "Uds."
+  }
+]

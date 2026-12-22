@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Después de comer, te has ____ en el sillón.",
+    "english": "After eating, you’ve sprawled out in the armchair with your legs spread.",
+    "full": "Después de comer, te has despatarrado en el sillón.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nos hemos ____ en el pasto.",
+    "english": "We’ve sprawled out on the grass with our legs spread.",
+    "full": "Nos hemos despatarrado en el pasto.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Me he ____ en la cama.",
+    "english": "I’ve sprawled out on the bed with my legs spread.",
+    "full": "Me he despatarrado en la cama.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él se ha ____ en el sillón.",
+    "english": "He’s sprawled out in the armchair with his legs spread.",
+    "full": "Él se ha despatarrado en el sillón.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. se han ____ en el piso.",
+    "english": "You all have sprawled out on the floor with your legs spread.",
+    "full": "Uds. se han despatarrado en el piso.",
+    "subject": "Uds."
+  }
+]

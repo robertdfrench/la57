@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ el recibo después de pagar.",
+    "english": "I ask for the receipt after paying.",
+    "full": "Yo pido el recibo después de pagar.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ al gerente una mesa más tranquila.",
+    "english": "You ask the manager for a quieter table.",
+    "full": "Tú pides al gerente una mesa más tranquila.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ella ____ una prórroga a su profesor.",
+    "english": "She requests an extension from her professor.",
+    "full": "Ella pide una prórroga a su profesor.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Nosotros ____ tacos para el almuerzo.",
+    "english": "We order tacos for lunch.",
+    "full": "Nosotros pedimos tacos para el almuerzo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ cuentas separadas.",
+    "english": "You all ask for separate checks.",
+    "full": "Uds. piden cuentas separadas.",
+    "subject": "Uds."
+  }
+]

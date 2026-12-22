@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefa espera que yo ____ terminado el informe antes de la reunión.",
+    "english": "My boss hopes I'll have finished the report before the meeting.",
+    "full": "Mi jefa espera que yo haya terminado el informe antes de la reunión.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que tú ____ comido algo antes de la cita.",
+    "english": "It's important that you have eaten something before the appointment.",
+    "full": "Es importante que tú hayas comido algo antes de la cita.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "La maestra quiere que él ____ leído primero las instrucciones.",
+    "english": "The teacher wants him to have read the instructions first.",
+    "full": "La maestra quiere que él haya leído primero las instrucciones.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Dudo que nosotros ____ recibido el paquete todavía.",
+    "english": "I doubt that we have received the package yet.",
+    "full": "Dudo que nosotros hayamos recibido el paquete todavía.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El gerente quiere que Uds. ____ enviado los formularios antes de que termine el día.",
+    "english": "The manager wants you all to have sent the forms before the end of the day.",
+    "full": "El gerente quiere que Uds. hayan enviado los formularios antes de que termine el día.",
+    "subject": "Uds."
+  }
+]

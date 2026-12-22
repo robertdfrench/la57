@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "La oficina nos ____ estacionarnos en el estacionamiento de empleados ayer.",
+    "english": "The office allowed us to park in the employee lot yesterday.",
+    "full": "La oficina nos permitió estacionarnos en el estacionamiento de empleados ayer.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "____ que tus amigos se quedaran en tu casa el fin de semana pasado.",
+    "english": "You let your friends stay at your place last weekend.",
+    "full": "Permitiste que tus amigos se quedaran en tu casa el fin de semana pasado.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ que los niños usaran mi computadora.",
+    "english": "I allowed the children to use my computer.",
+    "full": "Permití que los niños usaran mi computadora.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ que los residentes entraran por la puerta lateral.",
+    "english": "We permitted the residents to enter through the side door.",
+    "full": "Permitimos que los residentes entraran por la puerta lateral.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes ____ que el equipo terminara el proyecto a tiempo.",
+    "english": "You all enabled the team to finish the project on time.",
+    "full": "Ustedes permitieron que el equipo terminara el proyecto a tiempo.",
+    "subject": "Uds."
+  }
+]

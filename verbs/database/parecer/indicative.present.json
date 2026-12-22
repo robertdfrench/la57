@@ -8,7 +8,7 @@
   {
     "full": "¿Te parece bien si nos vemos a las ocho?",
     "blanked": "¿Te ____ bien si nos vemos a las ocho?",
-    "subject": "tú",
+    "subject": "él",
     "english": "Does it work for you if we meet at eight?"
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Nos parece buena idea pedir tacos para todos",
     "blanked": "Nos ____ buena idea pedir tacos para todos",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "It seems like a good idea to us to order tacos for everyone."
   },
   {
     "full": "¿A ustedes les parece justo el precio?",
     "blanked": "¿A ustedes les ____ justo el precio?",
-    "subject": "Uds.",
+    "subject": "él",
     "english": "Does the price seem fair to you all?"
   }
 ]

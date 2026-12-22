@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ellos querían que Uds. ____ antes del mediodía.",
+    "english": "They wanted you all to call before noon.",
+    "full": "Ellos querían que Uds. llamaran antes del mediodía.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Esperaba que nosotros ____ juntos a la oficina.",
+    "english": "I hoped we would call the office together.",
+    "full": "Esperaba que nosotros llamáramos juntos a la oficina.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Era importante que tú ____ a tu mamá esa noche.",
+    "english": "It was important that you call your mother that night.",
+    "full": "Era importante que tú llamaras a tu mamá esa noche.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "La maestra pidió que yo ____ «Raíces» al nuevo proyecto.",
+    "english": "The teacher asked me to call the new project “Roots”.",
+    "full": "La maestra pidió que yo llamara «Raíces» al nuevo proyecto.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Insistieron en que él ____ al doctor de inmediato.",
+    "english": "They insisted that he call the doctor right away.",
+    "full": "Insistieron en que él llamara al doctor de inmediato.",
+    "subject": "él"
+  }
+]

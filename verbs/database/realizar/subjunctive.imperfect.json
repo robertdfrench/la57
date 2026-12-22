@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe esperaba que yo ____ el proyecto antes de la fecha límite.",
+    "english": "My boss hoped that I would carry out the project before the deadline.",
+    "full": "Mi jefe esperaba que yo realizara el proyecto antes de la fecha límite.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "La directora sugirió que ____ una entrevista durante el festival.",
+    "english": "The director suggested that you conduct an interview during the festival.",
+    "full": "La directora sugirió que realizaras una entrevista durante el festival.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ella quería que él ____ la tarea sin ayuda.",
+    "english": "She wanted him to do the task without help.",
+    "full": "Ella quería que él realizara la tarea sin ayuda.",
+    "subject": "él"
+  },
+  {
+    "blanked": "La coordinadora pidió que ____ el proyecto juntos.",
+    "english": "The coordinator asked us to carry out the project together.",
+    "full": "La coordinadora pidió que realizáramos el proyecto juntos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Insistieron en que Uds. ____ la inspección esa tarde.",
+    "english": "They insisted that you all conduct the inspection that afternoon.",
+    "full": "Insistieron en que Uds. realizaran la inspección esa tarde.",
+    "subject": "Uds."
+  }
+]

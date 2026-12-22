@@ -251,6 +251,44 @@ impl Slot {
     }
 }
 
+// The course has a single dialect. Only strip a standalone country tag
+// from an English definition, keeping sense, register and grammar notes.
+fn unlabelled_gloss(answer: &str) -> &str {
+    [" (Mexico)", " (México)"]
+        .into_iter()
+        .find_map(|suffix| answer.trim_end().strip_suffix(suffix))
+        .map(str::trim_end)
+        .filter(|meaning| !meaning.is_empty())
+        .unwrap_or(answer)
+}
+
+impl Exercise {
+    pub(super) fn clean_definition_labels(&mut self) -> bool {
+        if self.kind != Kind::Meaning || !self.answers.iter().any(|a| unlabelled_gloss(a) != a) {
+            return false;
+        }
+        let mut seen = HashSet::new();
+        self.answers.retain_mut(|answer| {
+            answer.truncate(unlabelled_gloss(answer).len());
+            seen.insert(answer.clone())
+        });
+        true
+    }
+}
+
+impl Course {
+    pub(super) fn clean_definition_labels(&mut self) -> bool {
+        let mut changed = false;
+        for card in self.saved_exercises_mut() {
+            changed |= card.clean_definition_labels();
+        }
+        if let Some(checkpoint) = self.checkpoint.as_mut() {
+            changed |= checkpoint.clean_definition_labels();
+        }
+        changed
+    }
+}
+
 impl Exercise {
     pub(super) fn practiced_skill(&self) -> Option<Skill> {
         if self.kind == Kind::Meaning {
@@ -508,8 +546,9 @@ impl Course {
                 .for_word(word)
                 .flat_map(|s| self.sense_translations(s)),
         ) {
-            if !answers.contains(answer) && !previous.iter().any(|c| c.accepts(answer)) {
-                answers.push(answer.clone());
+            let answer = unlabelled_gloss(answer);
+            if !answers.iter().any(|a| a == answer) && !previous.iter().any(|c| c.accepts(answer)) {
+                answers.push(answer.to_owned());
             }
         }
         answers
@@ -1073,6 +1112,88 @@ mod tests {
             exercise: super::super::senses::first_card(word),
             review: Review::default(),
         }
+    }
+
+    #[test]
+    fn saved_mexican_glosses_keep_their_meanings_and_review_on_reload() {
+        let dir = tempfile::tempdir().unwrap();
+        let legacy = dir.path().join("progress.json");
+        let path = dir.path().join("course.json");
+        let mut course = Course::starter();
+        let card: Exercise = serde_json::from_value(serde_json::json!({
+            "kind":"meaning", "prompt":"alzar",
+            "answers":["to lift something up", "to lift", "to raise", "to hold up",
+                "to raise one’s voice", "to put something away (Mexico)", "to clear the table (Mexico)"]
+        })).unwrap();
+        let mut review = Review::default();
+        review.grade(false, 50);
+        review.grade(false, 100);
+        course.active.push(Entry {
+            exercise: card,
+            review: review.clone(),
+        });
+        course.assign_card_ids();
+        let id = course.card_ids["meaning/alzar"];
+        course.checkpoint = Some(Box::new(course.clone()));
+        crate::review::save_state(&path, &course).unwrap();
+        drop(Store::open_at(&legacy, &[], &[], &[]).unwrap());
+        let mut saved: Course =
+            serde_json::from_reader(std::fs::File::open(path).unwrap()).unwrap();
+        for snapshot in [&saved, saved.checkpoint.as_deref().unwrap()] {
+            let entry = snapshot
+                .active
+                .iter()
+                .find(|e| e.exercise.prompt == "alzar")
+                .unwrap();
+            assert_eq!(snapshot.card_id(&entry.exercise), id);
+            assert_eq!(
+                serde_json::to_value(&entry.review).unwrap(),
+                serde_json::to_value(&review).unwrap()
+            );
+            assert_eq!(entry.exercise.answers.len(), 7);
+            assert!(entry.exercise.grade("put something away"));
+            assert!(entry.exercise.grade("to clear the table"));
+            assert!(entry.exercise.grade("lift"));
+            assert!(
+                !entry
+                    .exercise
+                    .answers
+                    .iter()
+                    .any(|a| a.contains("(Mexico)"))
+            );
+        }
+        assert!(!saved.clean_definition_labels());
+    }
+
+    #[test]
+    fn new_and_refreshed_glosses_keep_useful_qualifiers() {
+        let card = Exercise::meaning(
+            "alzar".into(),
+            vec![
+                "to lift".into(),
+                "to lift (Mexico)".into(),
+                "to raise (a flag)".into(),
+                "to put away (informal) (México)".into(),
+            ],
+        )
+        .unwrap();
+        assert_eq!(
+            card.answers,
+            ["to lift", "to raise (a flag)", "to put away (informal)"]
+        );
+        let mut course = Course::default();
+        course.active.push(Entry {
+            exercise: card,
+            review: Review::default(),
+        });
+        course.vocabulary.remember_words(vec![Word {
+            surface: "alzar".into(),
+            headword: "alzar".into(),
+            meanings: vec!["to clear the table (Mexico)".into()],
+        }]);
+        assert!(course.refresh_word("alzar"));
+        assert!(course.active[0].exercise.grade("clear the table"));
+        assert!(!course.refresh_word("alzar"));
     }
 
     #[test]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo me he ____ a mi papá desde que era niño.",
+    "english": "I’ve looked like my dad since I was a kid.",
+    "full": "Yo me he parecido a mi papá desde que era niño.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú siempre te has ____ a tu hermana mayor.",
+    "english": "You’ve always resembled your older sister.",
+    "full": "Tú siempre te has parecido a tu hermana mayor.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él siempre se ha ____ mucho a su abuelo.",
+    "english": "He has always looked a lot like his grandfather.",
+    "full": "Él siempre se ha parecido mucho a su abuelo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros nos hemos ____ mucho desde que éramos niños.",
+    "english": "We have looked a lot alike since we were kids.",
+    "full": "Nosotros nos hemos parecido mucho desde que éramos niños.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. se han ____ a sus padres desde que eran niños.",
+    "english": "You have looked like your parents since you were children.",
+    "full": "Uds. se han parecido a sus padres desde que eran niños.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ un recibo en el restaurante.",
+    "english": "I asked for a receipt at the restaurant.",
+    "full": "Yo pedí un recibo en el restaurante.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ tacos para el almuerzo.",
+    "english": "You ordered tacos for lunch.",
+    "full": "Tú pediste tacos para el almuerzo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ un vaso de agua.",
+    "english": "He asked for a glass of water.",
+    "full": "Él pidió un vaso de agua.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ más tiempo para terminar el proyecto.",
+    "english": "We requested more time to finish the project.",
+    "full": "Nosotros pedimos más tiempo para terminar el proyecto.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ enchiladas para la cena.",
+    "english": "You all ordered enchiladas for dinner.",
+    "full": "Uds. pidieron enchiladas para la cena.",
+    "subject": "Uds."
+  }
+]

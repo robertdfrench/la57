@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Del informe ____ que el proyecto iba retrasado.",
+    "english": "From the report, it followed that the project was behind schedule.",
+    "full": "Del informe se seguía que el proyecto iba retrasado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "De las pruebas ____ que el conductor se había pasado la salida.",
+    "english": "From the evidence, it followed that the driver had missed the exit.",
+    "full": "De las pruebas se seguía que el conductor se había pasado la salida.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Cada vez que llegábamos al cruce, ____ de largo sin ver dónde teníamos que dar vuelta.",
+    "english": "Every time we reached the intersection, we kept going past our turn without noticing where we needed to turn.",
+    "full": "Cada vez que llegábamos al cruce, nos seguíamos de largo sin ver dónde teníamos que dar vuelta.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Cuando manejabas, ____ de largo al pasar frente a la escuela sin darte cuenta.",
+    "english": "When you were driving, you kept going right past the school without noticing.",
+    "full": "Cuando manejabas, te seguías de largo al pasar frente a la escuela sin darte cuenta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Cada vez que llegaban a la parada del camión, Uds. ____ de largo sin fijarse.",
+    "english": "Every time you all reached the bus stop, you kept going past it without noticing.",
+    "full": "Cada vez que llegaban a la parada del camión, Uds. se seguían de largo sin fijarse.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ la caja cada mañana.",
+    "english": "I used to lift the box every morning.",
+    "full": "Yo levantaba la caja cada mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ las persianas antes del desayuno.",
+    "english": "You used to raise the blinds before breakfast.",
+    "full": "Tú levantabas las persianas antes del desayuno.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ pesas en el gimnasio.",
+    "english": "He used to lift weights at the gym.",
+    "full": "Él levantaba pesas en el gimnasio.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ la mano para hacer una pregunta.",
+    "english": "We used to raise our hands to ask a question.",
+    "full": "Nosotros levantábamos la mano para hacer una pregunta.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las sillas después de clase.",
+    "english": "You all used to lift the chairs after class.",
+    "full": "Uds. levantaban las sillas después de clase.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "conjugations": {
+    "gerund": "sintiendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "sentirían",
+        "nosotros": "sentiríamos",
+        "tú": "sentirías",
+        "yo": "sentiría",
+        "él": "sentiría"
+      },
+      "future": {
+        "Uds.": "sentirán",
+        "nosotros": "sentiremos",
+        "tú": "sentirás",
+        "yo": "sentiré",
+        "él": "sentirá"
+      },
+      "imperfect": {
+        "Uds.": "sentían",
+        "nosotros": "sentíamos",
+        "tú": "sentías",
+        "yo": "sentía",
+        "él": "sentía"
+      },
+      "present": {
+        "Uds.": "sienten",
+        "nosotros": "sentimos",
+        "tú": "sientes",
+        "yo": "siento",
+        "él": "siente"
+      },
+      "preterite": {
+        "Uds.": "sintieron",
+        "nosotros": "sentimos",
+        "tú": "sentiste",
+        "yo": "sentí",
+        "él": "sintió"
+      }
+    },
+    "participle": "sentido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "sintieran",
+        "nosotros": "sintiéramos",
+        "tú": "sintieras",
+        "yo": "sintiera",
+        "él": "sintiera"
+      },
+      "present": {
+        "Uds.": "sientan",
+        "nosotros": "sintamos",
+        "tú": "sientas",
+        "yo": "sienta",
+        "él": "sienta"
+      }
+    }
+  },
+  "english": [
+    "to feel",
+    "to sense",
+    "to regret",
+    "to be sorry"
+  ],
+  "infinitive": "sentir"
+}

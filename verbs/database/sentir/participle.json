@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____ alivio desde que hablé con mi hermana.",
+    "english": "I have felt relief since I talked to my sister.",
+    "full": "He sentido alivio desde que hablé con mi hermana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____ que el cuarto se estaba volviendo más silencioso.",
+    "english": "You have sensed that the room was getting quieter.",
+    "full": "Has sentido que el cuarto se estaba volviendo más silencioso.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ha ____ culpa por haber mandado ese mensaje.",
+    "english": "He has felt guilty about sending that message.",
+    "full": "Ha sentido culpa por haber mandado ese mensaje.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ mucho haber tratado así a nuestros amigos.",
+    "english": "We have been very sorry for treating our friends that way.",
+    "full": "Hemos sentido mucho haber tratado así a nuestros amigos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Han ____ el aire frío que entra por la ventana.",
+    "english": "You all have felt the cold air coming through the window.",
+    "full": "Han sentido el aire frío que entra por la ventana.",
+    "subject": "Uds."
+  }
+]

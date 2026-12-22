@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ a ti mismo.",
+    "english": "You would speak to yourself.",
+    "full": "Tú te hablarías a ti mismo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nosotros ____.",
+    "english": "We would speak to each other.",
+    "full": "Nosotros nos hablaríamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Él ____ a sí mismo.",
+    "english": "He would talk to himself.",
+    "full": "Él se hablaría a sí mismo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Yo ____ a mí mismo.",
+    "english": "I would talk to myself.",
+    "full": "Yo me hablaría a mí mismo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Uds. ____ si resolvieran sus diferencias.",
+    "english": "You all would be on speaking terms if you settled your differences.",
+    "full": "Uds. se hablarían si resolvieran sus diferencias.",
+    "subject": "Uds."
+  }
+]

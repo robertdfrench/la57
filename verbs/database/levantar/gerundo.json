@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ la caja.",
+    "english": "I am lifting the box.",
+    "full": "Yo estoy levantando la caja.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ la mano.",
+    "english": "You are raising your hand.",
+    "full": "Tú estás levantando la mano.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ las pesas.",
+    "english": "He is lifting the weights.",
+    "full": "Él está levantando las pesas.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ la reja.",
+    "english": "We are raising the gate.",
+    "full": "Nosotros estamos levantando la reja.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ la mesa.",
+    "english": "You all are lifting the table.",
+    "full": "Uds. están levantando la mesa.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ entre los voluntarios del proyecto.",
+    "english": "I counted myself among the project volunteers.",
+    "full": "Yo me conté entre los voluntarios del proyecto.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ entre los jugadores más fuertes del equipo.",
+    "english": "You counted yourself among the team’s strongest players.",
+    "full": "Tú te contaste entre los jugadores más fuertes del equipo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ entre los músicos más respetados del barrio.",
+    "english": "He counted himself among the neighborhood's most respected musicians.",
+    "full": "Él se contó entre los músicos más respetados del barrio.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ entre los afortunados.",
+    "english": "We counted ourselves among the lucky ones.",
+    "full": "Nosotros nos contamos entre los afortunados.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ entre los empleados con más experiencia.",
+    "english": "You all counted yourselves among the most experienced employees.",
+    "full": "Uds. se contaron entre los empleados con más experiencia.",
+    "subject": "Uds."
+  }
+]

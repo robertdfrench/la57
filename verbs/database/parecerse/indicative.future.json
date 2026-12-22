@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El próximo año, ____ mucho a tu papá.",
+    "english": "Next year, you’ll look a lot like your dad.",
+    "full": "El próximo año, te parecerás mucho a tu papá.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ más a nuestros vecinos después de mudarnos.",
+    "english": "We’ll be more like our neighbors after we move.",
+    "full": "Nos pareceremos más a nuestros vecinos después de mudarnos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Cuando sea mayor, ____ a mi mamá.",
+    "english": "When I'm older, I'll look like my mom.",
+    "full": "Cuando sea mayor, me pareceré a mi mamá.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Uds. ____ a los equipos de la temporada pasada.",
+    "english": "You all will be similar to the teams from last season.",
+    "full": "Uds. se parecerán a los equipos de la temporada pasada.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Cuando crezca, ____ a su hermano mayor.",
+    "english": "He’ll be like his older brother when he grows up.",
+    "full": "Cuando crezca, se parecerá a su hermano mayor.",
+    "subject": "él"
+  }
+]

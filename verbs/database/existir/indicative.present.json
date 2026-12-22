@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ aquí, aunque nadie me note.",
+    "english": "I exist here, even if no one notices me.",
+    "full": "Yo existo aquí, aunque nadie me note.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____, y eso basta.",
+    "english": "You exist, and that's enough.",
+    "full": "Tú existes, y eso basta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ en la vida real; no es un personaje de ficción.",
+    "english": "He exists in real life; he isn't a fictional character.",
+    "full": "Él existe en la vida real; no es un personaje de ficción.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ para ayudar a nuestra comunidad.",
+    "english": "We exist to help our community.",
+    "full": "Nosotros existimos para ayudar a nuestra comunidad.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____, y sus necesidades importan.",
+    "english": "You all exist, and your needs matter.",
+    "full": "Uds. existen, y sus necesidades importan.",
+    "subject": "Uds."
+  }
+]

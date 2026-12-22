@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____.",
+    "english": "I have died.",
+    "full": "He muerto.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____.",
+    "english": "You have died.",
+    "full": "Has muerto.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ha ____.",
+    "english": "He has died.",
+    "full": "Ha muerto.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nuestra lengua ha ____.",
+    "english": "Our language has died out.",
+    "full": "Nuestra lengua ha muerto.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Han ____.",
+    "english": "You all have died.",
+    "full": "Han muerto.",
+    "subject": "Uds."
+  }
+]

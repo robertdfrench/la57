@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Espero que yo ____ sin lastimarme.",
+    "english": "I hope I fall without hurting myself.",
+    "full": "Espero que yo caiga sin lastimarme.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Espero que tú ____ sobre el pasto suave.",
+    "english": "I hope you fall on the soft grass.",
+    "full": "Espero que tú caigas sobre el pasto suave.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Espero que él ____ dormido pronto.",
+    "english": "I hope he falls asleep soon.",
+    "full": "Espero que él caiga dormido pronto.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Espero que nosotros ____ sobre el pasto y no sobre el cemento.",
+    "english": "I hope we fall on the grass and not on the concrete.",
+    "full": "Espero que nosotros caigamos sobre el pasto y no sobre el cemento.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Espero que Uds. ____ en la alberca.",
+    "english": "I hope you all fall into the pool.",
+    "full": "Espero que Uds. caigan en la alberca.",
+    "subject": "Uds."
+  }
+]

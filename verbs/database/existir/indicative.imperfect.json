@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "En ese entonces, ____ una librería pequeña en esta cuadra.",
+    "english": "Back then, a small bookstore existed on this block.",
+    "full": "En ese entonces, existía una librería pequeña en esta cuadra.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Nosotros ____ como comunidad antes de que se fundara la ciudad.",
+    "english": "We existed as a community before the city was founded.",
+    "full": "Nosotros existíamos como comunidad antes de que se fundara la ciudad.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ya ____ antes de que hubiera teléfonos inteligentes.",
+    "english": "You already existed before there were smartphones.",
+    "full": "Tú ya existías antes de que hubiera teléfonos inteligentes.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo estaba seguro de que ____ una opción mejor.",
+    "english": "I was sure that a better option existed.",
+    "full": "Yo estaba seguro de que existía una opción mejor.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Esas tiendas ____ en el barrio antes de que construyeran el centro comercial.",
+    "english": "Those stores existed in the neighborhood before the mall was built.",
+    "full": "Esas tiendas existían en el barrio antes de que construyeran el centro comercial.",
+    "subject": "ellas"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "La conclusión de que la reunión está cancelada se ha ____ de lo que ella dijo.",
+    "english": "The conclusion that the meeting is canceled has followed from what she said.",
+    "full": "La conclusión de que la reunión está cancelada se ha seguido de lo que ella dijo.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "La conclusión de que la carretera está cerrada se ha ____ de los datos del informe.",
+    "english": "The conclusion that the road is closed has followed from the information in the report.",
+    "full": "La conclusión de que la carretera está cerrada se ha seguido de los datos del informe.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "La conclusión de que vas tarde se ha ____ de lo que dice tu mensaje.",
+    "english": "The conclusion that you're running late has followed from what your message says.",
+    "full": "La conclusión de que vas tarde se ha seguido de lo que dice tu mensaje.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Te has ____ de largo al llegar a la salida, sin detenerte ni fijarte.",
+    "english": "You have gone right past the exit without stopping or paying attention.",
+    "full": "Te has seguido de largo al llegar a la salida, sin detenerte ni fijarte.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Se han ____ de largo al llegar a la calle donde tenían que dar vuelta.",
+    "english": "You all have gone right past the street where you were supposed to turn.",
+    "full": "Se han seguido de largo al llegar a la calle donde tenían que dar vuelta.",
+    "subject": "Uds."
+  }
+]

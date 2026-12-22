@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ más paciente mientras practico todos los días.",
+    "english": "I'm becoming more patient as I practice every day.",
+    "full": "Yo estoy volviéndome más paciente mientras practico todos los días.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ el tipo de vecino con quien todos pueden contar.",
+    "english": "You're becoming the kind of neighbor everyone can count on.",
+    "full": "Tú estás volviéndote el tipo de vecino con quien todos pueden contar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ más seguro de sí mismo después de cada presentación.",
+    "english": "He's becoming more confident after each presentation.",
+    "full": "Él está volviéndose más seguro de sí mismo después de cada presentación.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ más organizados con el nuevo horario.",
+    "english": "We're becoming more organized with the new schedule.",
+    "full": "Nosotros estamos volviéndonos más organizados con el nuevo horario.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ clientes frecuentes de ese café.",
+    "english": "You all are becoming regulars at that café.",
+    "full": "Uds. están volviéndose clientes frecuentes de ese café.",
+    "subject": "Uds."
+  }
+]

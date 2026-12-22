@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Espero que la escuela te ____ usar tu celular a la hora de la comida.",
+    "english": "I hope the school lets you use your cell phone at lunchtime.",
+    "full": "Espero que la escuela te permita usar tu celular a la hora de la comida.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mi jefe quiere que yo ____ que mi equipo salga temprano hoy.",
+    "english": "My boss wants me to let my team leave early today.",
+    "full": "Mi jefe quiere que yo permita que mi equipo salga temprano hoy.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Es importante que ____ a los vecinos estacionarse aquí.",
+    "english": "It’s important that you all allow the neighbors to park here.",
+    "full": "Es importante que permitan a los vecinos estacionarse aquí.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "El nuevo horario hace posible que ____ que nuestros hijos pasen más tiempo con sus amigos.",
+    "english": "The new schedule makes it possible for us to let our kids spend more time with their friends.",
+    "full": "El nuevo horario hace posible que permitamos que nuestros hijos pasen más tiempo con sus amigos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Te pido que ____ que mi hermana use tu carro esta noche.",
+    "english": "I'm asking you to let my sister use your car tonight.",
+    "full": "Te pido que permitas que mi hermana use tu carro esta noche.",
+    "subject": "tú"
+  }
+]

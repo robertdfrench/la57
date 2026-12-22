@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ el paquete mañana.",
+    "english": "I will wait for the package tomorrow.",
+    "full": "Yo esperaré el paquete mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú me ____ afuera de la estación.",
+    "english": "You will wait for me outside the station.",
+    "full": "Tú me esperarás afuera de la estación.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ buenas noticias.",
+    "english": "He will hope for good news.",
+    "full": "Él esperará buenas noticias.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el autobús aquí.",
+    "english": "We will wait for the bus here.",
+    "full": "Nosotros esperaremos el autobús aquí.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ los resultados la próxima semana.",
+    "english": "You all will expect the results next week.",
+    "full": "Uds. esperarán los resultados la próxima semana.",
+    "subject": "Uds."
+  }
+]

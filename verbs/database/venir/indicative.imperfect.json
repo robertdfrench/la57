@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ aquí después del trabajo.",
+    "english": "I used to come here after work.",
+    "full": "Yo venía aquí después del trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ temprano a clase.",
+    "english": "You used to come to class early.",
+    "full": "Tú venías temprano a clase.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ aquí de México cada verano.",
+    "english": "He used to come here from Mexico every summer.",
+    "full": "Él venía aquí de México cada verano.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ aquí juntos los viernes.",
+    "english": "We used to come here together on Fridays.",
+    "full": "Nosotros veníamos aquí juntos los viernes.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ en autobús.",
+    "english": "You all used to come by bus.",
+    "full": "Uds. venían en autobús.",
+    "subject": "Uds."
+  }
+]

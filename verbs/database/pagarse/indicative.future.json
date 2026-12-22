@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ un bono.",
+    "english": "I'll pay myself a bonus.",
+    "full": "Me pagaré un bono.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ el café en la cafetería.",
+    "english": "You'll pay for your own coffee at the café.",
+    "full": "Te pagarás el café en la cafetería.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ la comida después de cobrar.",
+    "english": "He'll pay for his own meal after he gets paid.",
+    "full": "Él se pagará la comida después de cobrar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ la cena en el restaurante.",
+    "english": "We'll pay for our own dinner at the restaurant.",
+    "full": "Nos pagaremos la cena en el restaurante.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes ____ sus propias habitaciones en el hotel.",
+    "english": "You all will pay for your own rooms at the hotel.",
+    "full": "Ustedes se pagarán sus propias habitaciones en el hotel.",
+    "subject": "Uds."
+  }
+]

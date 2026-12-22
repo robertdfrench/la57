@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ un poco más de tiempo para terminar el informe.",
+    "english": "I needed a little more time to finish the report.",
+    "full": "Yo necesitaba un poco más de tiempo para terminar el informe.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ que alguien te llevara a casa después del concierto.",
+    "english": "You needed someone to take you home after the concert.",
+    "full": "Tú necesitabas que alguien te llevara a casa después del concierto.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ una receta para recoger el medicamento.",
+    "english": "He needed a prescription to pick up the medicine.",
+    "full": "Él necesitaba una receta para recoger el medicamento.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ reservar una mesa para seis personas.",
+    "english": "We needed to reserve a table for six people.",
+    "full": "Nosotros necesitábamos reservar una mesa para seis personas.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ llevar sus identificaciones a la cita.",
+    "english": "You all needed to bring your IDs to the appointment.",
+    "full": "Uds. necesitaban llevar sus identificaciones a la cita.",
+    "subject": "Uds."
+  }
+]

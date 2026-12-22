@@ -1,0 +1,72 @@
+{
+  "conjugations": {
+    "gerund": "pareciendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se parecerían",
+        "nosotros": "nos pareceríamos",
+        "tú": "te parecerías",
+        "yo": "me parecería",
+        "él": "se parecería"
+      },
+      "future": {
+        "Uds.": "se parecerán",
+        "nosotros": "nos pareceremos",
+        "tú": "te parecerás",
+        "yo": "me pareceré",
+        "él": "se parecerá"
+      },
+      "imperfect": {
+        "Uds.": "se parecían",
+        "nosotros": "nos parecíamos",
+        "tú": "te parecías",
+        "yo": "me parecía",
+        "él": "se parecía"
+      },
+      "present": {
+        "Uds.": "se parecen",
+        "nosotros": "nos parecemos",
+        "tú": "te pareces",
+        "yo": "me parezco",
+        "él": "se parece"
+      },
+      "preterite": {
+        "Uds.": "se parecieron",
+        "nosotros": "nos parecimos",
+        "tú": "te pareciste",
+        "yo": "me parecí",
+        "él": "se pareció"
+      }
+    },
+    "participle": "parecido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se parecieran",
+        "nosotros": "nos pareciéramos",
+        "tú": "te parecieras",
+        "yo": "me pareciera",
+        "él": "se pareciera"
+      },
+      "present": {
+        "Uds.": "se parezcan",
+        "nosotros": "nos parezcamos",
+        "tú": "te parezcas",
+        "yo": "me parezca",
+        "él": "se parezca"
+      }
+    }
+  },
+  "english": [
+    "to look like; to resemble",
+    "to be like; to be similar to"
+  ],
+  "infinitive": "parecerse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "pareciéndose",
+    "nosotros": "pareciéndonos",
+    "tú": "pareciéndote",
+    "yo": "pareciéndome",
+    "él": "pareciéndose"
+  }
+}

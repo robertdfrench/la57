@@ -8,7 +8,7 @@
   {
     "full": "¿Te pareció difícil el examen de matemáticas?",
     "blanked": "¿Te ____ difícil el examen de matemáticas?",
-    "subject": "tú",
+    "subject": "él",
     "english": "Did the math test seem difficult to you?"
   },
   {
@@ -20,7 +20,7 @@
   {
     "full": "Nos pareció mejor tomar un taxi después del concierto",
     "blanked": "Nos ____ mejor tomar un taxi después del concierto",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "It seemed better to us to take a taxi after the concert."
   },
   {

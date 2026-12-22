@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Si yo ____ que ellos llegaran a tiempo, saldría más tarde.",
+    "english": "If I expected them to arrive on time, I would leave later.",
+    "full": "Si yo esperara que ellos llegaran a tiempo, saldría más tarde.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Si ____ el autobús hasta que dejara de llover, llegarías tarde.",
+    "english": "If you waited for the bus until it stopped raining, you would arrive late.",
+    "full": "Si esperaras el autobús hasta que dejara de llover, llegarías tarde.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Si él ____ que cancelaran la reunión, no prepararía su presentación.",
+    "english": "If he expected the meeting to be canceled, he wouldn't prepare his presentation.",
+    "full": "Si él esperara que cancelaran la reunión, no prepararía su presentación.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Si ____ buenas noticias del doctor, estaríamos más tranquilos.",
+    "english": "If we were expecting good news from the doctor, we would feel more at ease.",
+    "full": "Si esperáramos buenas noticias del doctor, estaríamos más tranquilos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Si Uds. nos ____ afuera del restaurante, podríamos irnos juntos.",
+    "english": "If you all waited for us outside the restaurant, we could leave together.",
+    "full": "Si Uds. nos esperaran afuera del restaurante, podríamos irnos juntos.",
+    "subject": "Uds."
+  }
+]

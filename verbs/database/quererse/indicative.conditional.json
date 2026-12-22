@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ustedes ____.",
+    "english": "You all would love each other.",
+    "full": "Ustedes se querrían.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Nosotros ____.",
+    "english": "We would love each other.",
+    "full": "Nosotros nos querríamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____.",
+    "english": "You would love yourself.",
+    "full": "Tú te querrías.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____.",
+    "english": "I would love myself.",
+    "full": "Yo me querría.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ más si dejara de criticarse tanto.",
+    "english": "He would love himself more if he stopped criticizing himself so much.",
+    "full": "Él se querría más si dejara de criticarse tanto.",
+    "subject": "él"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ la llave que falta antes de que nos vayamos.",
+    "english": "I’ll find the missing key before we leave.",
+    "full": "Encontraré la llave que falta antes de que nos vayamos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ un buen lugar para comer cerca del hotel.",
+    "english": "You’ll find a good place to eat near the hotel.",
+    "full": "Encontrarás un buen lugar para comer cerca del hotel.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ algunos problemas con el programa nuevo.",
+    "english": "He’ll encounter some problems with the new software.",
+    "full": "Él encontrará algunos problemas con el programa nuevo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ a nuestros amigos en el mercado mañana.",
+    "english": "We'll find our friends at the market tomorrow.",
+    "full": "Encontraremos a nuestros amigos en el mercado mañana.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ los boletos en el bolsillo de enfrente.",
+    "english": "You all will find the tickets in the front pocket.",
+    "full": "Encontrarán los boletos en el bolsillo de enfrente.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ la canción de memoria.",
+    "english": "I know the song by heart.",
+    "full": "Me sé la canción de memoria.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ el poema de memoria.",
+    "english": "You know the poem by heart.",
+    "full": "Te sabes el poema de memoria.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ el discurso de memoria.",
+    "english": "He knows the speech by heart.",
+    "full": "Se sabe el discurso de memoria.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ la letra de memoria.",
+    "english": "We know the lyrics by heart.",
+    "full": "Nos sabemos la letra de memoria.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ el texto de memoria.",
+    "english": "You all know the text by heart.",
+    "full": "Se saben el texto de memoria.",
+    "subject": "Uds."
+  }
+]

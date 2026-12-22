@@ -8,7 +8,7 @@
   {
     "full": "Antes te parecía más fácil hablar en público",
     "blanked": "Antes te ____ más fácil hablar en público",
-    "subject": "tú",
+    "subject": "él",
     "english": "Speaking in public used to seem easier to you."
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Nos parecía que el camión tardaba mucho",
     "blanked": "Nos ____ que el camión tardaba mucho",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "It seemed to us that the bus was taking a long time."
   },
   {
     "full": "A ustedes les parecía normal llegar temprano",
     "blanked": "A ustedes les ____ normal llegar temprano",
-    "subject": "Uds.",
+    "subject": "él",
     "english": "It seemed normal to you all to arrive early."
   }
 ]

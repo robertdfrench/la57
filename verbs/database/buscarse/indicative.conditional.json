@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Si siguieras provocando a los vecinos, ____ problemas.",
+    "english": "If you kept provoking the neighbors, you'd be asking for trouble.",
+    "full": "Si siguieras provocando a los vecinos, te buscarías problemas.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Si él repitiera esa imprudencia, ____ problemas.",
+    "english": "If he repeated that reckless act, he'd be asking for trouble.",
+    "full": "Si él repitiera esa imprudencia, se buscaría problemas.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ problemas graves si ignoráramos la advertencia.",
+    "english": "We'd be asking for serious trouble if we ignored the warning.",
+    "full": "Nos buscaríamos problemas graves si ignoráramos la advertencia.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ pareja en el baile si quisieran.",
+    "english": "You all would look for partners at the dance if you wanted to.",
+    "full": "Uds. se buscarían pareja en el baile si quisieran.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "____ un nuevo trabajo en la Ciudad de México.",
+    "english": "I’d try to find myself a new job in Mexico City.",
+    "full": "Me buscaría un nuevo trabajo en la Ciudad de México.",
+    "subject": "yo"
+  }
+]

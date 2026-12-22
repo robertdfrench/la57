@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ mis llaves en la mesa de la cocina cada mañana.",
+    "english": "I left my keys on the kitchen table every morning.",
+    "full": "Yo dejaba mis llaves en la mesa de la cocina cada mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ que tu hermana usara tu carro los fines de semana.",
+    "english": "You used to let your sister use your car on weekends.",
+    "full": "Tú dejabas que tu hermana usara tu carro los fines de semana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ de tomar refresco cada vez que empezaba a entrenar.",
+    "english": "He would stop drinking soda whenever he started training.",
+    "full": "Él dejaba de tomar refresco cada vez que empezaba a entrenar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ de trabajar a las seis todos los días.",
+    "english": "We used to stop working at six every day.",
+    "full": "Nosotros dejábamos de trabajar a las seis todos los días.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ que los niños jugaran afuera después de comer.",
+    "english": "You all let the kids play outside after lunch.",
+    "full": "Uds. dejaban que los niños jugaran afuera después de comer.",
+    "subject": "Uds."
+  }
+]

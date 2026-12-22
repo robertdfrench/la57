@@ -8,7 +8,7 @@
   {
     "full": "¿Te parecería bien cambiar la cita para el viernes?",
     "blanked": "¿Te ____ bien cambiar la cita para el viernes?",
-    "subject": "tú",
+    "subject": "él",
     "english": "Would it work for you to move the appointment to Friday?"
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Nos parecería mejor salir temprano para evitar el tráfico",
     "blanked": "Nos ____ mejor salir temprano para evitar el tráfico",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "It would seem better to us to leave early to avoid traffic."
   },
   {
     "full": "¿A ustedes les parecería raro pedir otra cuenta?",
     "blanked": "¿A ustedes les ____ raro pedir otra cuenta?",
-    "subject": "Uds.",
+    "subject": "él",
     "english": "Would it seem strange to you all to ask for another bill?"
   }
 ]

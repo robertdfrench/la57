@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Me he ____ veinte minutos para subir al autobús.",
+    "english": "I've waited twenty minutes to get on the bus.",
+    "full": "Me he esperado veinte minutos para subir al autobús.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Te has ____ hasta hoy para responder.",
+    "english": "You've waited until today to respond.",
+    "full": "Te has esperado hasta hoy para responder.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él se ha ____ afuera para hablar con nosotros.",
+    "english": "He has waited outside to talk with us.",
+    "full": "Él se ha esperado afuera para hablar con nosotros.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nos hemos ____ hasta hoy para conocer el resultado.",
+    "english": "We've waited until today to find out the result.",
+    "full": "Nos hemos esperado hasta hoy para conocer el resultado.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes se han ____ hasta el mediodía para ver al doctor.",
+    "english": "You all have waited until noon to see the doctor.",
+    "full": "Ustedes se han esperado hasta el mediodía para ver al doctor.",
+    "subject": "Uds."
+  }
+]

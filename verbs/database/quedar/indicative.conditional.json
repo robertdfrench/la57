@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El café ____ en el centro.",
+    "english": "The café would be located downtown.",
+    "full": "El café quedaría en el centro.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Después de pagar la renta, ____ 200 dólares.",
+    "english": "After paying the rent, $200 would be left.",
+    "full": "Después de pagar la renta, quedarían 200 dólares.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Yo ____ en llamarte mañana.",
+    "english": "I would agree to call you tomorrow.",
+    "full": "Yo quedaría en llamarte mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ de vernos en el museo.",
+    "english": "We would arrange to meet at the museum.",
+    "full": "Quedaríamos de vernos en el museo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Los hoteles ____ cerca de la estación.",
+    "english": "The hotels would be located near the station.",
+    "full": "Los hoteles quedarían cerca de la estación.",
+    "subject": "ellos"
+  }
+]

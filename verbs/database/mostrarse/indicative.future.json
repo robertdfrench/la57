@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ optimista ante la propuesta.",
+    "english": "I will appear optimistic about the proposal.",
+    "full": "Yo me mostraré optimista ante la propuesta.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ seguro durante la entrevista.",
+    "english": "You will appear confident during the interview.",
+    "full": "Tú te mostrarás seguro durante la entrevista.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ tranquilo cuando hable con el equipo.",
+    "english": "He will seem calm when he talks to the team.",
+    "full": "Él se mostrará tranquilo cuando hable con el equipo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ seguros durante la presentación.",
+    "english": "We will appear confident during the presentation.",
+    "full": "Nosotros nos mostraremos seguros durante la presentación.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ abiertos a nuevas ideas durante la reunión.",
+    "english": "You all will appear open to new ideas during the meeting.",
+    "full": "Uds. se mostrarán abiertos a nuevas ideas durante la reunión.",
+    "subject": "Uds."
+  }
+]

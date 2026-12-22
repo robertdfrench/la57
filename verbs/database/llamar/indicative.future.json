@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ a la clínica mañana por la mañana.",
+    "english": "I’ll call the clinic tomorrow morning.",
+    "full": "Yo llamaré a la clínica mañana por la mañana.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ a tu hermana después del trabajo.",
+    "english": "You’ll call your sister after work.",
+    "full": "Tú llamarás a tu hermana después del trabajo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ al nuevo cachorro Bruno.",
+    "english": "He’ll name the new puppy Bruno.",
+    "full": "Él llamará al nuevo cachorro Bruno.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ al propietario si la fuga empeora.",
+    "english": "We’ll call the landlord if the leak gets worse.",
+    "full": "Nosotros llamaremos al propietario si la fuga empeora.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ al hotel para confirmar la reservación.",
+    "english": "You all will call the hotel to confirm the reservation.",
+    "full": "Uds. llamarán al hotel para confirmar la reservación.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "conjugations": {
+    "gerund": "cayendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "caerían",
+        "nosotros": "caeríamos",
+        "tú": "caerías",
+        "yo": "caería",
+        "él": "caería"
+      },
+      "future": {
+        "Uds.": "caerán",
+        "nosotros": "caeremos",
+        "tú": "caerás",
+        "yo": "caeré",
+        "él": "caerá"
+      },
+      "imperfect": {
+        "Uds.": "caían",
+        "nosotros": "caíamos",
+        "tú": "caías",
+        "yo": "caía",
+        "él": "caía"
+      },
+      "present": {
+        "Uds.": "caen",
+        "nosotros": "caemos",
+        "tú": "caes",
+        "yo": "caigo",
+        "él": "cae"
+      },
+      "preterite": {
+        "Uds.": "cayeron",
+        "nosotros": "caímos",
+        "tú": "caíste",
+        "yo": "caí",
+        "él": "cayó"
+      }
+    },
+    "participle": "caído",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "cayeran",
+        "nosotros": "cayéramos",
+        "tú": "cayeras",
+        "yo": "cayera",
+        "él": "cayera"
+      },
+      "present": {
+        "Uds.": "caigan",
+        "nosotros": "caigamos",
+        "tú": "caigas",
+        "yo": "caiga",
+        "él": "caiga"
+      }
+    }
+  },
+  "english": [
+    "to fall"
+  ],
+  "infinitive": "caer"
+}

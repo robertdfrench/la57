@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ más abierto con mis compañeros de trabajo.",
+    "english": "I'm showing a more open side of myself to my coworkers.",
+    "full": "Yo estoy mostrándome más abierto con mis compañeros de trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ tranquilo, aunque estás nervioso.",
+    "english": "You’re appearing calm, even though you’re nervous.",
+    "full": "Tú estás mostrándote tranquilo, aunque estás nervioso.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ seguro durante la entrevista.",
+    "english": "He's coming across as confident during the interview.",
+    "full": "Él está mostrándose seguro durante la entrevista.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ dispuestos a colaborar con el personal.",
+    "english": "We're showing that we're willing to work with the staff.",
+    "full": "Nosotros estamos mostrándonos dispuestos a colaborar con el personal.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ muy amables con los visitantes.",
+    "english": "You all are showing the visitors how kind you are.",
+    "full": "Uds. están mostrándose muy amables con los visitantes.",
+    "subject": "Uds."
+  }
+]

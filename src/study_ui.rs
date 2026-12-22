@@ -86,6 +86,33 @@ fn exercise_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> 
     if exercise.kind == Kind::Meaning {
         return vec![Line::styled(exercise.prompt.as_str(), Style::new().bold())];
     }
+    if course.in_mexico()
+        && exercise
+            .conjugation()
+            .is_some_and(|c| c.requires_sentence())
+    {
+        // Keep the Spanish scaffold while optional directions await translation.
+        // Catalog prompts can also contain a subject and English verb glosses.
+        let mut lines = exercise
+            .reading
+            .iter()
+            .map(|reading| reading.hint.as_str())
+            .chain(exercise.instructions.iter().flat_map(|s| s.trim().lines()))
+            .filter_map(|text| course.spanish_direction(text))
+            .map(|text| Line::styled(text.to_owned(), direction_style()))
+            .collect::<Vec<_>>();
+        let mut prompt = exercise.prompt.trim().lines();
+        if let Some(sentence) = prompt.next() {
+            lines.push(Line::from(sentence).bold());
+        }
+        for subject in prompt.filter_map(|s| s.strip_prefix("Subject: ")) {
+            lines.push(Line::styled(
+                format!("Sujeto: {subject}"),
+                direction_style(),
+            ));
+        }
+        return lines;
+    }
     let mut lines = prompt_lines(exercise, course);
     if let Some(english) = &exercise.english_cue {
         lines.insert(0, Line::styled(english.as_str(), direction_style()));
@@ -99,6 +126,12 @@ fn exercise_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> 
         );
     }
     lines
+}
+
+// A choice card may store a second direction in its prompt. The sentence
+// containing a blank and the answer options are always exercise content.
+fn choice_direction(card: &Exercise) -> bool {
+    card.kind == Kind::MultipleChoice && !card.prompt.contains("____")
 }
 
 fn prompt_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> {
@@ -153,6 +186,8 @@ fn prompt_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> {
         {
             mark_target = false;
             Line::from(vec![before.into(), target.underlined(), after.into()])
+        } else if mx && choice_direction(exercise) {
+            Line::from(course.direction(line))
         } else if mx
             && let Some(c) = exercise.conjugation()
             && !c.requires_sentence()
@@ -882,16 +917,23 @@ impl Study {
                     self.store.course.spanish_directions.extend(translations);
                     self.store.save()?;
                 }
-                Err(e) => self.directions_error = Some(format!("Card instructions · {e:#}")),
+                Err(e) => {
+                    self.checked_directions = Some(Instant::now());
+                    self.directions_error = Some(format!("Card instructions · {e:#}"));
+                }
             }
         }
         let course = &self.store.course;
         if course.level() + 1 < crate::course::FRONTERA_LEVEL
             || self.directions_job.is_some()
-            || self.directions_error.is_some()
-            || self
-                .checked_directions
-                .is_some_and(|t| t.elapsed() < Duration::from_secs(5))
+            || self.checked_directions.is_some_and(|t| {
+                t.elapsed()
+                    < Duration::from_secs(if self.directions_error.is_some() {
+                        60
+                    } else {
+                        5
+                    })
+            })
         {
             return Ok(());
         }
@@ -902,18 +944,24 @@ impl Study {
             if batch.len() < 32
                 && !s.trim().is_empty()
                 && s != crate::course::trip::GLOSS_INSTRUCTION
-                && !course.spanish_directions.contains_key(s)
+                && course.spanish_direction(s).is_none()
                 && !batch.iter().any(|t| t == s)
             {
                 batch.push(s.to_owned());
             }
         };
-        for entry in current
+        for card in current
             .into_iter()
             .chain(&course.active)
             .chain(&course.postponed)
+            .map(|entry| &entry.exercise)
+            .chain(&course.waiting)
         {
-            let card = &entry.exercise;
+            if choice_direction(card) {
+                for line in card.prompt.trim().lines() {
+                    add(line);
+                }
+            }
             if let Some(directions) = &card.instructions {
                 for line in directions.trim().lines() {
                     add(line);
@@ -932,6 +980,7 @@ impl Study {
             add(&mistake.explanation);
         }
         if !batch.is_empty() {
+            self.directions_error = None;
             self.directions_job = Some(Pending::start(
                 "Preparing Spanish instructions",
                 move |cancel| tutor::translate_directions(batch, cancel),
@@ -2608,6 +2657,105 @@ mod tests {
             x += Span::raw(symbol).width().max(1) as u16;
         }
         line.trim().to_owned()
+    }
+
+    #[test]
+    fn frontera_shows_only_spanish_on_complete_sentence_cards() {
+        let mut course = Course::default();
+        let prompt = "¿Cómo le ____ el precio de la mudanza a tu amigo si todo ____ en el coche?";
+        let answer =
+            "¿Cómo le explicas el precio de la mudanza a tu amigo si todo cabe en el coche?";
+        let cue = "How do you explain the price of the move to your friend if everything fits in the car?";
+        let hint = "Your friend wants to understand the moving company's high bill, even though the car has room for all the belongings.";
+        let mut card: Exercise = serde_json::from_value(serde_json::json!({
+            "kind":"conjugation", "conjugation":{
+                "id":"custom/sentence/mudanza", "sentence":answer,
+                "slots":[
+                    {"verb":"explicar","form":"present","subject":"tú","answers":["explicas"]},
+                    {"verb":"caber","form":"present","subject":"él","answers":["cabe"]}
+                ]
+            },
+            "prompt":prompt, "english_cue":cue, "answers":[],
+            "reading":{"keys":[], "hint":hint}
+        }))
+        .unwrap();
+        let lines = |card: &Exercise, course: &Course| {
+            exercise_lines(card, course)
+                .into_iter()
+                .map(|line| line.to_string())
+                .collect::<Vec<_>>()
+        };
+        course.earned_km = 2098;
+        assert_eq!(lines(&card, &course), [hint, cue, prompt]);
+        course.earned_km = 2099;
+        assert_eq!(
+            lines(&card, &course),
+            [
+                "Tu amigo quiere saber por qué la empresa de mudanzas cobra tanto si hay espacio en el coche para todas sus cosas.",
+                prompt
+            ]
+        );
+        assert!(card.grade(answer));
+        card.reading.as_mut().unwrap().hint = "The move is expensive.".into();
+        card.prompt.push_str("\nSubject: tú\nto explain");
+        assert_eq!(lines(&card, &course), [prompt, "Sujeto: tú"]);
+        course.spanish_directions.insert(
+            "The move is expensive.".into(),
+            "La mudanza sale cara.".into(),
+        );
+        assert_eq!(
+            lines(&card, &course),
+            ["La mudanza sale cara.", prompt, "Sujeto: tú"]
+        );
+    }
+
+    #[test]
+    fn frontera_localizes_both_choice_directions_without_changing_the_key() {
+        let mut course = Course::default();
+        let mut card: Exercise = serde_json::from_value(serde_json::json!({
+            "kind":"multiple_choice",
+            "instructions":"Which sentence uses standard Spanish punctuation for an exclamation?",
+            "prompt":"Choose the exclamation about the date.",
+            "reading":{"keys":[], "hint":"You're surprised at how quickly the year has gone by."},
+            "choices":["!Ya es diciembre¡","Ya es diciembre!","¡Ya es diciembre!","¡Ya es diciembre."],
+            "answers":["¡Ya es diciembre!"]
+        })).unwrap();
+        let lines = |card: &Exercise, course: &Course| {
+            exercise_lines(card, course)
+                .into_iter()
+                .map(|line| line.to_string())
+                .collect::<Vec<_>>()
+        };
+        course.earned_km = 2098;
+        assert_eq!(
+            lines(&card, &course),
+            [
+                "You're surprised at how quickly the year has gone by.",
+                card.instructions.as_ref().unwrap().as_str(),
+                card.prompt.as_str()
+            ]
+        );
+        course.earned_km = 2099;
+        assert_eq!(
+            lines(&card, &course),
+            [
+                "Te sorprende lo rápido que se ha pasado el año.",
+                "¿Qué oración usa correctamente los signos de exclamación en español?",
+                "Elige la exclamación que habla de la fecha."
+            ]
+        );
+        assert!(card.grade("¡Ya es diciembre!"));
+        card.reading = None;
+        card.prompt = "Choose the greeting.".into();
+        course
+            .spanish_directions
+            .insert(card.prompt.clone(), "Elige el saludo.".into());
+        assert_eq!(lines(&card, &course)[1], "Elige el saludo.");
+        card.prompt = "Hoy ____ al cine.".into();
+        course
+            .spanish_directions
+            .insert(card.prompt.clone(), "Should be ignored".into());
+        assert_eq!(lines(&card, &course)[1], "Hoy ____ al cine.");
     }
 
     #[test]

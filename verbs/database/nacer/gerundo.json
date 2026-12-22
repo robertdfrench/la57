@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estaba ____ cuando se fue la luz en el hospital.",
+    "english": "I was being born when the power went out at the hospital.",
+    "full": "Yo estaba naciendo cuando se fue la luz en el hospital.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estabas ____ cuando llegó tu abuela al hospital.",
+    "english": "You were being born when your grandmother arrived at the hospital.",
+    "full": "Tú estabas naciendo cuando llegó tu abuela al hospital.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él estaba ____ mientras su familia esperaba noticias.",
+    "english": "He was being born while his family waited for news.",
+    "full": "Él estaba naciendo mientras su familia esperaba noticias.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estábamos ____ mientras nuestra abuela esperaba en casa.",
+    "english": "We were being born while our grandmother waited at home.",
+    "full": "Nosotros estábamos naciendo mientras nuestra abuela esperaba en casa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes dos estaban ____ mientras sus padres escuchaban las indicaciones del médico.",
+    "english": "Both of you were being born while your parents listened to the doctor's instructions.",
+    "full": "Ustedes dos estaban naciendo mientras sus padres escuchaban las indicaciones del médico.",
+    "subject": "Uds."
+  }
+]

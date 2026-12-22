@@ -1,7 +1,10 @@
+Review **@VERB@** in contemporary Mexican Spanish. Give a separate verdict
+with approved and reason for each requested section. Only assess sections
+present in your output schema. An issue in one section cannot block the other.
 
-Review only the candidate conjugations and English glosses for **@VERB@**.
-Check every conjugation and accent independently. Verify the pronominal status
-and that every gloss reflects contemporary usage in Mexico. Flag unsupported
-senses and missing register labels.
-Only the five personal subjects in the table are in scope. Impersonal
-haber is covered separately. Check that the imperfect subjunctive uses -ra.
+For forms, verify every conjugation, accent, pronoun, gerund and participle.
+Check the -ra imperfect subjunctive. Only the five personal subjects are in
+scope. Impersonal haber is covered separately.
+
+For glosses, check each American English meaning and register label. Give
+a specific replacement for any misleading or unsupported sense.

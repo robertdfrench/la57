@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "De las pruebas, ____ que el informe está incompleto.",
+    "english": "From the evidence, it follows that the report is incomplete.",
+    "full": "De las pruebas, se sigue que el informe está incompleto.",
+    "subject": "él"
+  },
+  {
+    "blanked": "De esos números, ____ que el proyecto va a costar más.",
+    "english": "From those numbers, it follows that the project will cost more.",
+    "full": "De esos números, se sigue que el proyecto va a costar más.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ de largo sin fijarme en la vuelta.",
+    "english": "I keep going past the turn without paying attention to it.",
+    "full": "Me sigo de largo sin fijarme en la vuelta.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ de largo sin detenerte en la salida.",
+    "english": "You keep going past the exit without stopping.",
+    "full": "Te sigues de largo sin detenerte en la salida.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ de largo sin darnos cuenta del hotel.",
+    "english": "We keep going past the hotel without noticing it.",
+    "full": "Nos seguimos de largo sin darnos cuenta del hotel.",
+    "subject": "nosotros"
+  }
+]

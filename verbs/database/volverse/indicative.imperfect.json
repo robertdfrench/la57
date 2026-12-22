@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Después de cada tormenta, Uds. ____ más cautelosos.",
+    "english": "After each storm, you all would become more cautious.",
+    "full": "Después de cada tormenta, Uds. se volvían más cautelosos.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Con el tiempo, nosotros ____ más cercanos.",
+    "english": "Over time, we were becoming closer.",
+    "full": "Con el tiempo, nosotros nos volvíamos más cercanos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Con cada examen, ____ más nervioso.",
+    "english": "With each exam, you would get more nervous.",
+    "full": "Con cada examen, te volvías más nervioso.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ más paciente con mis hijos.",
+    "english": "I was becoming more patient with my children.",
+    "full": "Me volvía más paciente con mis hijos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ muy irritable cada vez que ellos llegaban tarde.",
+    "english": "He would become very irritable whenever they arrived late.",
+    "full": "Él se volvía muy irritable cada vez que ellos llegaban tarde.",
+    "subject": "él"
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ayer ____ la auditoría.",
+    "english": "I carried out the audit yesterday.",
+    "full": "Ayer realicé la auditoría.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ la prueba de sonido para el concierto escolar.",
+    "english": "You carried out the sound check for the school concert.",
+    "full": "Realizaste la prueba de sonido para el concierto escolar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ su proyecto el año pasado.",
+    "english": "He carried out his project last year.",
+    "full": "Él realizó su proyecto el año pasado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ el proyecto sin demoras.",
+    "english": "We carried out the project without delays.",
+    "full": "Realizamos el proyecto sin demoras.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las revisiones de seguridad antes de abrir.",
+    "english": "You all performed the safety checks before opening.",
+    "full": "Uds. realizaron las revisiones de seguridad antes de abrir.",
+    "subject": "Uds."
+  }
+]

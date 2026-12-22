@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "El anciano está ____ en el hospital.",
+    "english": "The old man is dying in the hospital.",
+    "full": "El anciano está muriendo en el hospital.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Te estás ____ a causa de una enfermedad grave.",
+    "english": "You are dying from a serious illness.",
+    "full": "Te estás muriendo a causa de una enfermedad grave.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nos estamos ____ por falta de atención médica.",
+    "english": "We are dying from a lack of medical care.",
+    "full": "Nos estamos muriendo por falta de atención médica.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Temo que la lengua esté ____ en la región.",
+    "english": "I fear that the language is dying out in the region.",
+    "full": "Temo que la lengua esté muriendo en la región.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Uds. están viendo cómo la tradición va ____ en la comunidad.",
+    "english": "You all are watching how the tradition is gradually dying out in the community.",
+    "full": "Uds. están viendo cómo la tradición va muriendo en la comunidad.",
+    "subject": "ella"
+  }
+]

@@ -1,10 +1,13 @@
 mod mcp;
 mod model;
+mod review;
 mod table;
+mod verify;
 
 use anyhow::{Context, Result, bail, ensure};
 use serde::{Deserialize, Serialize, de::DeserializeOwned};
 use serde_json::{Value, json};
+use std::collections::BTreeSet;
 use std::{
     env,
     fs::{self, File},
@@ -15,7 +18,7 @@ use std::{
 use tempfile::NamedTempFile;
 
 const TABLE: &str = "conjugations";
-const SCHEMA: &str = include_str!("../review-schema.json");
+const ATTEMPTS: usize = 3;
 
 #[derive(Serialize, Deserialize, PartialEq, Debug)]
 enum Stage {
@@ -31,6 +34,17 @@ struct State {
     stage: Stage,
     feedback: String,
     session: Option<String>,
+    // Old checkpoints have no partial approvals.
+    #[serde(default)]
+    forms_approved: bool,
+    #[serde(default)]
+    glosses_approved: bool,
+    #[serde(default = "all_rows")]
+    pending_rows: BTreeSet<usize>,
+}
+
+fn all_rows() -> BTreeSet<usize> {
+    (1..=5).collect()
 }
 
 fn load<T: DeserializeOwned>(path: &Path) -> Result<T> {
@@ -58,6 +72,8 @@ fn save(path: &Path, value: &impl Serialize) -> Result<()> {
 
 fn jq(verb: &str, part: &str, filter: &str, input: &Value) -> Result<Value> {
     let mut child = Command::new("jq")
+        // MCP starts in a temporary directory, outside the verb project.
+        .current_dir(env!("CARGO_MANIFEST_DIR"))
         .args([
             "-e",
             "-L",
@@ -103,68 +119,18 @@ fn check(verb: &str, part: &str, schema: &Value, state: &State) -> Result<Value>
     )
 }
 
-fn verdict(value: &Value) -> Result<(bool, String)> {
-    let approved = value["approved"].as_bool().context("missing verdict")?;
-    let reason = value["reason"]
-        .as_str()
-        .filter(|s| !s.trim().is_empty())
-        .context("missing reason")?;
-    Ok((approved, reason.to_owned()))
-}
-
-fn prompt(template: &str, verb: &str, part: &str, context: &Value, candidate: &Value) -> String {
-    let text = template.replace("@VERB@", verb).replace("@PART@", part);
-    format!("{text}\nContext: {context}\nCandidate: {candidate}\n")
-}
-
-fn edit(verb: &str, part: &str, path: &Path, state: &mut State, schema: &Value) -> Result<()> {
-    let template = if part == TABLE {
-        include_str!("../prompts/conjugations.md")
-    } else {
-        include_str!("../prompts/examples.md")
-    };
-    let prompt = format!(
-        "{}\nPrevious issues to fix: {}\n",
-        prompt(template, verb, part, &state.context, &state.draft),
-        state.feedback
-    );
-    let log = path.with_extension("edit.log");
-    if part == TABLE {
-        // Invalidate any editor left running by an interrupted parent.
-        let token = NamedTempFile::new()?;
-        let session = token.path().to_string_lossy().to_string();
-        state.session = Some(session.clone());
-        save(path, state)?;
-        let result = model::ask(
-            &log,
-            &prompt,
-            &serde_json::from_str(SCHEMA)?,
-            false,
-            Some((path, &session)),
-        );
-        let _lock = mcp::guard(path)?;
-        *state = load(path)?;
-        state.session = None;
-        save(path, state)?;
-        let (ready, reason) = verdict(&result?)?;
-        if !ready {
-            state.feedback = reason;
-            save(path, state)?;
-            bail!("{}", state.feedback);
-        }
-    } else {
-        state.draft = model::ask(&log, &prompt, schema, false, None)?;
-    }
-    state.stage = Stage::Review;
-    save(path, state)
-}
-
 fn generate(verb: &str, part: &str, work: &Path, table: &Value) -> Result<Value> {
     let output = Path::new("database")
         .join(verb)
         .join(format!("{part}.json"));
     if output.try_exists()? {
-        return load(&output);
+        let installed = load(&output)?;
+        if part == TABLE {
+            verify::require_table(verb, &installed)?;
+        } else {
+            verify::exercise(table, part, &installed)?;
+        }
+        return Ok(installed);
     }
     eprintln!("{verb}/{part}");
     let path = work.join(format!("{part}.json"));
@@ -192,9 +158,21 @@ fn generate(verb: &str, part: &str, work: &Path, table: &Value) -> Result<Value>
                 feedback: String::new(),
                 stage: Stage::Edit,
                 session: None,
+                forms_approved: false,
+                glosses_approved: false,
+                pending_rows: all_rows(),
             },
         };
         state.session = None;
+        // An old approval can predate a reference or an installed counterpart.
+        if part == TABLE && (state.forms_approved || state.stage == Stage::Approved) {
+            let issues = verify::problems(verb, &state.draft)?;
+            if !issues.is_empty() {
+                state.forms_approved = false;
+                state.stage = Stage::Edit;
+                state.feedback = issues.join("\n");
+            }
+        }
         save(&path, &state)?;
         state
     };
@@ -205,54 +183,39 @@ fn generate(verb: &str, part: &str, work: &Path, table: &Value) -> Result<Value>
             "part_schema($verb; $part; $extension[0])",
             &load(Path::new("schema.json"))?,
         )?;
-        if state.stage == Stage::Edit {
-            edit(verb, part, &path, &mut state, &schema)?;
-        }
-        let candidate = match check(verb, part, &schema, &state) {
-            Ok(data) => data,
-            Err(err) => {
-                state.stage = Stage::Edit;
-                state.feedback = err.to_string();
-                save(&path, &state)?;
-                return Err(err);
+        for attempt in 1..=ATTEMPTS {
+            if part == TABLE {
+                review::table(verb, &path, &mut state, &schema)?;
+            } else {
+                review::examples(verb, part, &path, &mut state, &schema)?;
             }
-        };
-        let template = if part == TABLE {
-            include_str!("../prompts/review-conjugations.md")
-        } else {
-            include_str!("../prompts/review-examples.md")
-        };
-        let review = format!(
-            "{}\n{}",
-            include_str!("../review.md"),
-            prompt(template, verb, part, &state.context, &candidate)
-        );
-        let response = model::ask(
-            &path.with_extension("review.log"),
-            &review,
-            &serde_json::from_str(SCHEMA)?,
-            true,
-            None,
-        )?;
-        let (approved, reason) = verdict(&response)?;
-        state.feedback = reason;
-        state.stage = if approved {
-            // Freeze the exact candidate that the reviewer saw,
-            // including deterministic blanks, across publication failures.
-            state.draft = candidate;
-            Stage::Approved
-        } else {
-            Stage::Edit
-        };
-        save(&path, &state)?;
+            save(&path, &state)?;
+            if state.stage == Stage::Approved {
+                break;
+            }
+            eprintln!(
+                "{verb}/{part} attempt {attempt}/{ATTEMPTS}: {}",
+                state.feedback
+            );
+        }
         ensure!(
-            approved,
-            "review rejected {verb}/{part}: {}",
-            state.feedback
+            state.stage == Stage::Approved,
+            "{verb}/{part} still needs work after {ATTEMPTS} attempts"
         );
     }
     let mut bytes = serde_json::to_vec_pretty(&state.draft)?;
     bytes.push(b'\n');
+    // Parallel builds can finish both sides of a pair at once. Serialize
+    // the last comparison and publication so the second one sees the first.
+    let pair_lock;
+    if part == TABLE {
+        let base = verb.strip_suffix("se").unwrap_or(verb);
+        pair_lock = File::create(Path::new("work").join(format!("{base}.pair.lock")))?;
+        pair_lock.lock()?;
+        verify::require_table(verb, &state.draft)?;
+    } else {
+        verify::exercise(table, part, &state.draft)?;
+    }
     write_atomic(&output, &bytes, false)?;
     Ok(state.draft)
 }
@@ -359,9 +322,10 @@ fn discover(batch: &str) -> Result<()> {
 fn main() -> Result<()> {
     let args: Vec<_> = env::args().skip(1).collect();
     match args.as_slice() {
+        [cmd] if cmd == "audit" => verify::audit(),
         [cmd, target] if cmd == "build" => build(target),
         [cmd, batch] if cmd == "discover" => discover(batch),
         [cmd, path, session] if cmd == "mcp" => mcp::serve(Path::new(path), session),
-        _ => bail!("expected build VERB[/PART] or discover BATCH"),
+        _ => bail!("expected audit, build VERB[/PART] or discover BATCH"),
     }
 }

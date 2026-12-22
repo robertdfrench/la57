@@ -1,0 +1,64 @@
+{
+  "conjugations": {
+    "gerund": "muriendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "morirían",
+        "nosotros": "moriríamos",
+        "tú": "morirías",
+        "yo": "moriría",
+        "él": "moriría"
+      },
+      "future": {
+        "Uds.": "morirán",
+        "nosotros": "moriremos",
+        "tú": "morirás",
+        "yo": "moriré",
+        "él": "morirá"
+      },
+      "imperfect": {
+        "Uds.": "morían",
+        "nosotros": "moríamos",
+        "tú": "morías",
+        "yo": "moría",
+        "él": "moría"
+      },
+      "present": {
+        "Uds.": "mueren",
+        "nosotros": "morimos",
+        "tú": "mueres",
+        "yo": "muero",
+        "él": "muere"
+      },
+      "preterite": {
+        "Uds.": "murieron",
+        "nosotros": "morimos",
+        "tú": "moriste",
+        "yo": "morí",
+        "él": "murió"
+      }
+    },
+    "participle": "muerto",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "murieran",
+        "nosotros": "muriéramos",
+        "tú": "murieras",
+        "yo": "muriera",
+        "él": "muriera"
+      },
+      "present": {
+        "Uds.": "mueran",
+        "nosotros": "muramos",
+        "tú": "mueras",
+        "yo": "muera",
+        "él": "muera"
+      }
+    }
+  },
+  "english": [
+    "to die",
+    "to cease to exist (of a language, tradition, etc.)"
+  ],
+  "infinitive": "morir"
+}

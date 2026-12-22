@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ que me llamaras antes de llegar a mi casa.",
+    "english": "I'd expect that you'd call before showing up at my house.",
+    "full": "Me esperaría que me llamaras antes de llegar a mi casa.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Si llegaras primero, ____ afuera de la estación del metro hasta que llegara tu hermana.",
+    "english": "If you arrived first, you'd wait outside the subway station until your sister arrived.",
+    "full": "Si llegaras primero, te esperarías afuera de la estación del metro hasta que llegara tu hermana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ una respuesta clara de su jefe.",
+    "english": "He'd expect a clear answer from his boss.",
+    "full": "Él se esperaría una respuesta clara de su jefe.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Si empezara a llover, ____ hasta que dejara de llover antes de tomar el camión.",
+    "english": "If it started raining, we'd wait until it stopped before taking the bus.",
+    "full": "Si empezara a llover, nos esperaríamos hasta que dejara de llover antes de tomar el camión.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ que termináramos el reporte hoy.",
+    "english": "You all would expect us to finish the report today.",
+    "full": "Uds. se esperarían que termináramos el reporte hoy.",
+    "subject": "Uds."
+  }
+]

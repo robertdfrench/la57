@@ -8,7 +8,7 @@
   {
     "full": "Si te pareciera bien, podríamos cenar más temprano",
     "blanked": "Si te ____ bien, podríamos cenar más temprano",
-    "subject": "tú",
+    "subject": "él",
     "english": "If it worked for you, we could have dinner earlier."
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Queríamos que nos pareciera justo el acuerdo",
     "blanked": "Queríamos que nos ____ justo el acuerdo",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "We wanted the agreement to seem fair to us."
   },
   {
     "full": "La maestra pidió que a ustedes les pareciera clara la explicación",
     "blanked": "La maestra pidió que a ustedes les ____ clara la explicación",
-    "subject": "Uds.",
+    "subject": "ella",
     "english": "The teacher asked that the explanation seem clear to you all."
   }
 ]

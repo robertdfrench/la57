@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Estas tradiciones ____ dentro de cien años si las cuidamos.",
+    "english": "These traditions will exist a hundred years from now if we take care of them.",
+    "full": "Estas tradiciones existirán dentro de cien años si las cuidamos.",
+    "subject": "ellas"
+  },
+  {
+    "blanked": "____ como equipo mientras sigamos trabajando juntos.",
+    "english": "We will exist as a team as long as we keep working together.",
+    "full": "Existiremos como equipo mientras sigamos trabajando juntos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Según esta teoría, ____ de alguna forma después de la muerte.",
+    "english": "According to this theory, you will exist in some form after death.",
+    "full": "Según esta teoría, existirás de alguna forma después de la muerte.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Según esa teoría, ____ en varios universos al mismo tiempo.",
+    "english": "According to that theory, I will exist in several universes at the same time.",
+    "full": "Según esa teoría, existiré en varios universos al mismo tiempo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ese personaje ____ solo en la imaginación de la autora.",
+    "english": "That character will exist only in the author's imagination.",
+    "full": "Ese personaje existirá solo en la imaginación de la autora.",
+    "subject": "él"
+  }
+]

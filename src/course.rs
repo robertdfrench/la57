@@ -95,7 +95,7 @@ fn same_meaning(a: &str, b: &str) -> bool {
 
 impl Exercise {
     pub fn meaning(word: String, answers: Vec<String>) -> Result<Self> {
-        let exercise = Self {
+        let mut exercise = Self {
             kind: Kind::Meaning,
             prompt: word,
             answers,
@@ -107,6 +107,7 @@ impl Exercise {
             reading: None,
             target_verbs: None,
         };
+        exercise.clean_definition_labels();
         exercise.validate()?;
         Ok(exercise)
     }
@@ -587,6 +588,7 @@ impl Store {
         let restored_english = course.restore_sentence_cues(originals);
         let initial = course.active.len();
         course.prepare_reserve(catalog);
+        let cleaned_definitions = course.clean_definition_labels();
         let restored_senses = course.restore_sense_inventory();
         let added_senses = course.upgrade_definitions();
         let migrated_ids = course.assign_card_ids();
@@ -616,6 +618,7 @@ impl Store {
             || orphaned
             || repaired_text
             || restored_corrections
+            || cleaned_definitions
             || restored_senses
             || added_senses
             || restarting
@@ -784,13 +787,25 @@ impl Course {
         (self.earned_km as f64).min(ROUTE_KM[ROUTE_KM.len() - 1])
     }
 
+    pub fn spanish_direction(&self, text: &str) -> Option<&str> {
+        static LOCAL: std::sync::LazyLock<HashMap<&str, &str>> = std::sync::LazyLock::new(|| {
+            include_str!("../data/card-directions.tsv")
+                .lines()
+                .map(|line| line.split_once('\t').expect("bilingual card direction"))
+                .collect()
+        });
+        LOCAL
+            .get(text)
+            .copied()
+            .or_else(|| self.spanish_directions.get(text).map(String::as_str))
+    }
+
     pub fn direction(&self, text: &str) -> String {
-        if self.in_mexico()
-            && let Some(translation) = self.spanish_directions.get(text)
-        {
-            return translation.clone();
+        if self.in_mexico() {
+            self.spanish_direction(text).unwrap_or(text).to_owned()
+        } else {
+            text.to_owned()
         }
-        text.to_owned()
     }
 
     pub fn in_mexico(&self) -> bool {

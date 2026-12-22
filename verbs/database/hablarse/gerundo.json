@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Estamos ____ otra vez después de la discusión.",
+    "english": "We're speaking to each other again after the argument.",
+    "full": "Estamos hablándonos otra vez después de la discusión.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Estás ____ en voz alta frente al espejo.",
+    "english": "You're talking to yourself out loud in front of the mirror.",
+    "full": "Estás hablándote en voz alta frente al espejo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ a sí mismo en voz baja.",
+    "english": "He's talking to himself quietly.",
+    "full": "Él está hablándose a sí mismo en voz baja.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Estoy ____ en voz alta para practicar mi discurso.",
+    "english": "I'm talking to myself out loud to practice my speech.",
+    "full": "Estoy hablándome en voz alta para practicar mi discurso.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ustedes están ____ otra vez después de la pelea.",
+    "english": "You all are speaking to each other again after the fight.",
+    "full": "Ustedes están hablándose otra vez después de la pelea.",
+    "subject": "Uds."
+  }
+]

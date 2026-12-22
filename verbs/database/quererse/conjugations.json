@@ -1,0 +1,73 @@
+{
+  "conjugations": {
+    "gerund": "queriendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se querrían",
+        "nosotros": "nos querríamos",
+        "tú": "te querrías",
+        "yo": "me querría",
+        "él": "se querría"
+      },
+      "future": {
+        "Uds.": "se querrán",
+        "nosotros": "nos querremos",
+        "tú": "te querrás",
+        "yo": "me querré",
+        "él": "se querrá"
+      },
+      "imperfect": {
+        "Uds.": "se querían",
+        "nosotros": "nos queríamos",
+        "tú": "te querías",
+        "yo": "me quería",
+        "él": "se quería"
+      },
+      "present": {
+        "Uds.": "se quieren",
+        "nosotros": "nos queremos",
+        "tú": "te quieres",
+        "yo": "me quiero",
+        "él": "se quiere"
+      },
+      "preterite": {
+        "Uds.": "se quisieron",
+        "nosotros": "nos quisimos",
+        "tú": "te quisiste",
+        "yo": "me quise",
+        "él": "se quiso"
+      }
+    },
+    "participle": "querido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se quisieran",
+        "nosotros": "nos quisiéramos",
+        "tú": "te quisieras",
+        "yo": "me quisiera",
+        "él": "se quisiera"
+      },
+      "present": {
+        "Uds.": "se quieran",
+        "nosotros": "nos queramos",
+        "tú": "te quieras",
+        "yo": "me quiera",
+        "él": "se quiera"
+      }
+    }
+  },
+  "english": [
+    "to love each other",
+    "to love oneself",
+    "to care for each other"
+  ],
+  "infinitive": "quererse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "queriéndose",
+    "nosotros": "queriéndonos",
+    "tú": "queriéndote",
+    "yo": "queriéndome",
+    "él": "queriéndose"
+  }
+}

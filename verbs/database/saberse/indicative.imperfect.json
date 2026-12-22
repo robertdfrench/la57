@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ el poema de memoria.",
+    "english": "I knew the poem by heart.",
+    "full": "Yo me sabía el poema de memoria.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ la canción de memoria.",
+    "english": "You knew the song by heart.",
+    "full": "Tú te sabías la canción de memoria.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ el discurso de memoria.",
+    "english": "He knew the speech by heart.",
+    "full": "Él se sabía el discurso de memoria.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ los diálogos de la obra de memoria.",
+    "english": "We knew the lines of the play by heart.",
+    "full": "Nosotros nos sabíamos los diálogos de la obra de memoria.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ bien la letra.",
+    "english": "You all knew the lyrics well.",
+    "full": "Uds. se sabían bien la letra.",
+    "subject": "Uds."
+  }
+]

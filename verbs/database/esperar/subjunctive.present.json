@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi mamá quiere que yo ____ afuera.",
+    "english": "My mom wants me to wait outside.",
+    "full": "Mi mamá quiere que yo espere afuera.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "El maestro quiere que ____ aquí.",
+    "english": "The teacher wants us to wait here.",
+    "full": "El maestro quiere que esperemos aquí.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Mi mamá quiere que ____ afuera.",
+    "english": "My mom wants you to wait outside.",
+    "full": "Mi mamá quiere que esperes afuera.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Es mejor que ustedes ____ aquí.",
+    "english": "It's better for you all to wait here.",
+    "full": "Es mejor que ustedes esperen aquí.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Espero que ella nos ____ afuera.",
+    "english": "I hope she waits for us outside.",
+    "full": "Espero que ella nos espere afuera.",
+    "subject": "ella"
+  }
+]

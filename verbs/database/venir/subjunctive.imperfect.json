@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quería que ____ a la reunión.",
+    "english": "I wanted you to come to the meeting.",
+    "full": "Quería que vinieras a la reunión.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Mis padres esperaban que ____ antes de que oscureciera.",
+    "english": "My parents hoped we would arrive before dark.",
+    "full": "Mis padres esperaban que viniéramos antes de que oscureciera.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Le pedí que ____ desde la Ciudad de México para la reunión.",
+    "english": "I asked him to come from Mexico City for the meeting.",
+    "full": "Le pedí que viniera desde la Ciudad de México para la reunión.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Mi hermana quería que yo ____ contigo.",
+    "english": "My sister wanted me to come with you.",
+    "full": "Mi hermana quería que yo viniera contigo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Preferíamos que ____ temprano.",
+    "english": "We preferred that you all come early.",
+    "full": "Preferíamos que vinieran temprano.",
+    "subject": "Uds."
+  }
+]

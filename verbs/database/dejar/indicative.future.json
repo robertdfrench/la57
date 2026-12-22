@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ las llaves en la mesa.",
+    "english": "We’ll leave the keys on the table.",
+    "full": "Dejaremos las llaves en la mesa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ que tu hermana use tu carro.",
+    "english": "You’ll let your sister use your car.",
+    "full": "Dejarás que tu hermana use tu carro.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ de fumar el próximo mes.",
+    "english": "He’ll quit smoking next month.",
+    "full": "Él dejará de fumar el próximo mes.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ la oficina a las seis.",
+    "english": "I’ll leave the office at six.",
+    "full": "Dejaré la oficina a las seis.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ustedes ____ que los niños jueguen afuera.",
+    "english": "You’ll let the kids play outside.",
+    "full": "Ustedes dejarán que los niños jueguen afuera.",
+    "subject": "Uds."
+  }
+]

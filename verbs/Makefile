@@ -6,7 +6,7 @@ PARTS := conjugations gerundo participle indicative.present indicative.preterite
 GENERATOR := target/debug/verbgen
 BATCH ?= default
 
-.PHONY: all tool discover test clean trim force
+.PHONY: audit all tool discover test clean trim force
 .PRECIOUS: database/%.json
 all: $(addprefix generate-,$(VERBS))
 
@@ -21,6 +21,9 @@ database/%.json: force tool
 
 discover: tool
 	@$(GENERATOR) discover "$(BATCH)"
+
+audit: tool
+	@$(GENERATOR) audit
 
 test:
 	cargo test --locked

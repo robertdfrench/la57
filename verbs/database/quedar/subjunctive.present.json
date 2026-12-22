@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quiero que la oficina ____ en el centro.",
+    "english": "I want the office to be located downtown.",
+    "full": "Quiero que la oficina quede en el centro.",
+    "subject": "ella"
+  },
+  {
+    "blanked": "Es importante que solo ____ dos boletos.",
+    "english": "It’s important that only two tickets remain.",
+    "full": "Es importante que solo queden dos boletos.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Espero que ____ en ayudarnos mañana.",
+    "english": "I hope you agree to help us tomorrow.",
+    "full": "Espero que quedes en ayudarnos mañana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "El gerente insiste en que ____ de vernos en el café.",
+    "english": "The manager insists that we arrange to meet at the café.",
+    "full": "El gerente insiste en que quedemos de vernos en el café.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Sugiero que las oficinas ____ cerca del hotel.",
+    "english": "I suggest that the offices be located near the hotel.",
+    "full": "Sugiero que las oficinas queden cerca del hotel.",
+    "subject": "ellas"
+  }
+]

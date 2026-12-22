@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Sigo ____ un poco cansado después del viaje.",
+    "english": "I'm still feeling a little tired after the trip.",
+    "full": "Sigo sintiéndome un poco cansado después del viaje.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Hoy sigues ____ mejor.",
+    "english": "You're still feeling better today.",
+    "full": "Hoy sigues sintiéndote mejor.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él sigue ____ nervioso por la entrevista.",
+    "english": "He's still feeling nervous about the interview.",
+    "full": "Él sigue sintiéndose nervioso por la entrevista.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Ahora seguimos ____ más relajados.",
+    "english": "We're still feeling more relaxed now.",
+    "full": "Ahora seguimos sintiéndonos más relajados.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. siguen ____ como en casa aquí.",
+    "english": "You all still feel at home here.",
+    "full": "Uds. siguen sintiéndose como en casa aquí.",
+    "subject": "Uds."
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ la comida en efectivo.",
+    "english": "I'm paying for my own meal in cash.",
+    "full": "Yo estoy pagándome la comida en efectivo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ el almuerzo en la caja.",
+    "english": "You're paying for your own lunch at the register.",
+    "full": "Tú estás pagándote el almuerzo en la caja.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ la cena con su propia tarjeta.",
+    "english": "He's paying for his own dinner with his own card.",
+    "full": "Él está pagándose la cena con su propia tarjeta.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ la comida por separado.",
+    "english": "We're each paying for our own meal separately.",
+    "full": "Nosotros estamos pagándonos la comida por separado.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ los boletos juntos.",
+    "english": "You're all paying for your own tickets together.",
+    "full": "Uds. están pagándose los boletos juntos.",
+    "subject": "Uds."
+  }
+]

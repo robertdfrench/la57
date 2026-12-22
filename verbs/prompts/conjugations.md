@@ -13,3 +13,13 @@ Label register and regional senses where relevant. Use remove_gloss for
 an incorrect gloss. Check your work with read_draft. Do not rewrite the
 table in your reply. Return approved=true only when ready for independent
 review. If unable to finish, give the specific remaining issues.
+
+Only work on the listed pending sections. Previously approved sections
+are locked. For forms use correct. For glosses use add_gloss and remove_gloss.
+
+The consistency report compares specific cells with related forms, authored
+references and the paired verb if present. Treat discrepancies as issues to
+resolve, not instructions to copy a possibly incorrect paired table. If the
+evidence conflicts, report the disputed cells and leave them unapproved.
+Only tables with kind pronominal have attached gerunds. For all other verbs
+verify the bare gerund only, regardless of older feedback.

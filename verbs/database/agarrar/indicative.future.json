@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú ____ las llaves antes de que nos vayamos.",
+    "english": "You will grab the keys before we leave.",
+    "full": "Tú agarrarás las llaves antes de que nos vayamos.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nosotros ____ el pasamanos cuando el autobús empiece a moverse.",
+    "english": "We will grab hold of the railing when the bus starts moving.",
+    "full": "Nosotros agarraremos el pasamanos cuando el autobús empiece a moverse.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Él ____ la pelota si se la lanzas.",
+    "english": "He will catch the ball if you throw it to him.",
+    "full": "Él agarrará la pelota si se la lanzas.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Yo ____ un resfriado si salgo sin chamarra.",
+    "english": "I will get a cold if I go out without a jacket.",
+    "full": "Yo agarraré un resfriado si salgo sin chamarra.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Uds. ____ la onda cuando el maestro explique el tema.",
+    "english": "You all will get it when the teacher explains the topic.",
+    "full": "Uds. agarrarán la onda cuando el maestro explique el tema.",
+    "subject": "Uds."
+  }
+]

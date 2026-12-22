@@ -1,0 +1,72 @@
+{
+  "conjugations": {
+    "gerund": "contando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se contarían",
+        "nosotros": "nos contaríamos",
+        "tú": "te contarías",
+        "yo": "me contaría",
+        "él": "se contaría"
+      },
+      "future": {
+        "Uds.": "se contarán",
+        "nosotros": "nos contaremos",
+        "tú": "te contarás",
+        "yo": "me contaré",
+        "él": "se contará"
+      },
+      "imperfect": {
+        "Uds.": "se contaban",
+        "nosotros": "nos contábamos",
+        "tú": "te contabas",
+        "yo": "me contaba",
+        "él": "se contaba"
+      },
+      "present": {
+        "Uds.": "se cuentan",
+        "nosotros": "nos contamos",
+        "tú": "te cuentas",
+        "yo": "me cuento",
+        "él": "se cuenta"
+      },
+      "preterite": {
+        "Uds.": "se contaron",
+        "nosotros": "nos contamos",
+        "tú": "te contaste",
+        "yo": "me conté",
+        "él": "se contó"
+      }
+    },
+    "participle": "contado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se contaran",
+        "nosotros": "nos contáramos",
+        "tú": "te contaras",
+        "yo": "me contara",
+        "él": "se contara"
+      },
+      "present": {
+        "Uds.": "se cuenten",
+        "nosotros": "nos contemos",
+        "tú": "te cuentes",
+        "yo": "me cuente",
+        "él": "se cuente"
+      }
+    }
+  },
+  "english": [
+    "to be counted",
+    "to count oneself among"
+  ],
+  "infinitive": "contarse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "contándose",
+    "nosotros": "contándonos",
+    "tú": "contándote",
+    "yo": "contándome",
+    "él": "contándose"
+  }
+}

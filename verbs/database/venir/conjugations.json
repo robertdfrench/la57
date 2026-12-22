@@ -1,0 +1,65 @@
+{
+  "conjugations": {
+    "gerund": "viniendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "vendrían",
+        "nosotros": "vendríamos",
+        "tú": "vendrías",
+        "yo": "vendría",
+        "él": "vendría"
+      },
+      "future": {
+        "Uds.": "vendrán",
+        "nosotros": "vendremos",
+        "tú": "vendrás",
+        "yo": "vendré",
+        "él": "vendrá"
+      },
+      "imperfect": {
+        "Uds.": "venían",
+        "nosotros": "veníamos",
+        "tú": "venías",
+        "yo": "venía",
+        "él": "venía"
+      },
+      "present": {
+        "Uds.": "vienen",
+        "nosotros": "venimos",
+        "tú": "vienes",
+        "yo": "vengo",
+        "él": "viene"
+      },
+      "preterite": {
+        "Uds.": "vinieron",
+        "nosotros": "vinimos",
+        "tú": "viniste",
+        "yo": "vine",
+        "él": "vino"
+      }
+    },
+    "participle": "venido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "vinieran",
+        "nosotros": "viniéramos",
+        "tú": "vinieras",
+        "yo": "viniera",
+        "él": "viniera"
+      },
+      "present": {
+        "Uds.": "vengan",
+        "nosotros": "vengamos",
+        "tú": "vengas",
+        "yo": "venga",
+        "él": "venga"
+      }
+    }
+  },
+  "english": [
+    "to come",
+    "to arrive",
+    "to come from"
+  ],
+  "infinitive": "venir"
+}

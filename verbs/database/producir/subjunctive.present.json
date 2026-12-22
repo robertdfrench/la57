@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quieren que ustedes ____ las piezas localmente.",
+    "english": "They want you all to manufacture the parts locally.",
+    "full": "Quieren que ustedes produzcan las piezas localmente.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Espero que ____ suficiente energía para todo el pueblo.",
+    "english": "I hope we generate enough energy for the whole town.",
+    "full": "Espero que produzcamos suficiente energía para todo el pueblo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "El gerente insiste en que ____ las piezas hoy.",
+    "english": "The manager insists that you manufacture the parts today.",
+    "full": "El gerente insiste en que produzcas las piezas hoy.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Es importante que yo ____ resultados duraderos.",
+    "english": "It's important that I produce lasting results.",
+    "full": "Es importante que yo produzca resultados duraderos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Esperan que él ____ suficiente maíz para el mercado.",
+    "english": "They hope he grows enough corn for the market.",
+    "full": "Esperan que él produzca suficiente maíz para el mercado.",
+    "subject": "él"
+  }
+]

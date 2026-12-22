@@ -2,7 +2,7 @@
   {
     "full": "Espero que te parezca bien el plan",
     "blanked": "Espero que te ____ bien el plan",
-    "subject": "tú",
+    "subject": "él",
     "english": "I hope the plan works for you."
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Ojalá nos parezca bien el horario de la nueva ruta",
     "blanked": "Ojalá nos ____ bien el horario de la nueva ruta",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "I hope the new route's schedule works for us."
   },
   {
     "full": "Diles que les parezca justo el reparto",
     "blanked": "Diles que les ____ justo el reparto",
-    "subject": "Uds.",
+    "subject": "él",
     "english": "Tell them that the division seems fair to you all."
   }
 ]

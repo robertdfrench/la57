@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Nosotros ____ todos los días.",
+    "english": "We talk to each other every day.",
+    "full": "Nosotros nos hablamos todos los días.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____ a ti mismo en voz alta cuando estudias.",
+    "english": "You talk to yourself out loud when you study.",
+    "full": "Tú te hablas a ti mismo en voz alta cuando estudias.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____ a mí mismo en voz alta cuando estoy solo.",
+    "english": "I talk to myself out loud when I'm alone.",
+    "full": "Yo me hablo a mí mismo en voz alta cuando estoy solo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ a sí mismo cuando está nervioso.",
+    "english": "He talks to himself when he's nervous.",
+    "full": "Él se habla a sí mismo cuando está nervioso.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. ____ todos los días.",
+    "english": "You all talk to each other every day.",
+    "full": "Uds. se hablan todos los días.",
+    "subject": "Uds."
+  }
+]

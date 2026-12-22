@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Estoy ____ varias direcciones posibles en el mapa.",
+    "english": "I'm finding several possible addresses on the map.",
+    "full": "Estoy encontrando varias direcciones posibles en el mapa.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Estás ____ varios errores en la aplicación nueva.",
+    "english": "You're finding several errors in the new app.",
+    "full": "Estás encontrando varios errores en la aplicación nueva.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él se está ____ con varios antiguos compañeros de trabajo mientras recorre el mercado.",
+    "english": "He's running into several former coworkers as he walks through the market.",
+    "full": "Él se está encontrando con varios antiguos compañeros de trabajo mientras recorre el mercado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Estamos ____ buenos lugares para comer cerca del hotel.",
+    "english": "We’re finding good places to eat near the hotel.",
+    "full": "Estamos encontrando buenos lugares para comer cerca del hotel.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ varios pasos confusos en las instrucciones.",
+    "english": "You're all finding several confusing steps in the instructions.",
+    "full": "Uds. están encontrando varios pasos confusos en las instrucciones.",
+    "subject": "Uds."
+  }
+]

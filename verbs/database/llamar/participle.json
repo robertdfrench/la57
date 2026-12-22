@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ya he ____ al doctor.",
+    "english": "I have called the doctor already.",
+    "full": "Ya he llamado al doctor.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____ a tus papás esta mañana.",
+    "english": "You have called your parents this morning.",
+    "full": "Has llamado a tus papás esta mañana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ Bruno a su nuevo perro.",
+    "english": "He has named his new dog Bruno.",
+    "full": "Él ha llamado Bruno a su nuevo perro.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ al nuevo café La Esquina.",
+    "english": "We have named the new café La Esquina.",
+    "full": "Hemos llamado al nuevo café La Esquina.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Ustedes han ____ para cancelar la reunión.",
+    "english": "You all have called to cancel the meeting.",
+    "full": "Ustedes han llamado para cancelar la reunión.",
+    "subject": "Uds."
+  }
+]

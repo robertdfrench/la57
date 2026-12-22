@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Mi jefe esperaba que ____ las llaves antes de que empezara la reunión.",
+    "english": "My boss hoped I would find the keys before the meeting started.",
+    "full": "Mi jefe esperaba que encontrara las llaves antes de que empezara la reunión.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Me sorprendió que ____ a tu amigo por casualidad en el café.",
+    "english": "I was surprised that you ran into your friend by chance at the café.",
+    "full": "Me sorprendió que encontraras a tu amigo por casualidad en el café.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Su esposa se sorprendió de que él ____ a su antiguo maestro en el mercado.",
+    "english": "His wife was surprised that he ran into his former teacher at the market.",
+    "full": "Su esposa se sorprendió de que él encontrara a su antiguo maestro en el mercado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "El guía esperaba que ____ un lugar más tranquilo para platicar.",
+    "english": "The guide hoped we would find a quieter place to talk.",
+    "full": "El guía esperaba que encontráramos un lugar más tranquilo para platicar.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo esperaba que ustedes ____ el hotel antes de que oscureciera.",
+    "english": "I hoped you all would find the hotel before it got dark.",
+    "full": "Yo esperaba que ustedes encontraran el hotel antes de que oscureciera.",
+    "subject": "Uds."
+  }
+]

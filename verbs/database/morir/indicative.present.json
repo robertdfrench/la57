@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ si toco esa planta.",
+    "english": "I die if I touch that plant.",
+    "full": "Yo muero si toco esa planta.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ de risa con sus chistes.",
+    "english": "You die laughing at his jokes.",
+    "full": "Tú mueres de risa con sus chistes.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ en paz mientras duerme.",
+    "english": "He dies peacefully in his sleep.",
+    "full": "Él muere en paz mientras duerme.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ un poco cuando pierde el equipo.",
+    "english": "We die a little when the team loses.",
+    "full": "Nosotros morimos un poco cuando pierde el equipo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Las lenguas indígenas ____ cuando dejan de transmitirse.",
+    "english": "Indigenous languages die when they are no longer passed down.",
+    "full": "Las lenguas indígenas mueren cuando dejan de transmitirse.",
+    "subject": "ellas"
+  }
+]

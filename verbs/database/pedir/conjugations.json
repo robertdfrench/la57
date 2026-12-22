@@ -1,0 +1,64 @@
+{
+  "conjugations": {
+    "gerund": "pidiendo",
+    "indicative": {
+      "conditional": {
+        "Uds.": "pedirían",
+        "nosotros": "pediríamos",
+        "tú": "pedirías",
+        "yo": "pediría",
+        "él": "pediría"
+      },
+      "future": {
+        "Uds.": "pedirán",
+        "nosotros": "pediremos",
+        "tú": "pedirás",
+        "yo": "pediré",
+        "él": "pedirá"
+      },
+      "imperfect": {
+        "Uds.": "pedían",
+        "nosotros": "pedíamos",
+        "tú": "pedías",
+        "yo": "pedía",
+        "él": "pedía"
+      },
+      "present": {
+        "Uds.": "piden",
+        "nosotros": "pedimos",
+        "tú": "pides",
+        "yo": "pido",
+        "él": "pide"
+      },
+      "preterite": {
+        "Uds.": "pidieron",
+        "nosotros": "pedimos",
+        "tú": "pediste",
+        "yo": "pedí",
+        "él": "pidió"
+      }
+    },
+    "participle": "pedido",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "pidieran",
+        "nosotros": "pidiéramos",
+        "tú": "pidieras",
+        "yo": "pidiera",
+        "él": "pidiera"
+      },
+      "present": {
+        "Uds.": "pidan",
+        "nosotros": "pidamos",
+        "tú": "pidas",
+        "yo": "pida",
+        "él": "pida"
+      }
+    }
+  },
+  "english": [
+    "to ask for; to request",
+    "to order (food)"
+  ],
+  "infinitive": "pedir"
+}

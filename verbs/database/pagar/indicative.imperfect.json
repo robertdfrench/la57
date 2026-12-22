@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ la cuenta cada mes.",
+    "english": "I paid the bill every month.",
+    "full": "Yo pagaba la cuenta cada mes.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ la renta a tiempo.",
+    "english": "You used to pay the rent on time.",
+    "full": "Tú pagabas la renta a tiempo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ la cena.",
+    "english": "He used to pay for dinner.",
+    "full": "Él pagaba la cena.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el recibo de la luz.",
+    "english": "We used to pay the electricity bill.",
+    "full": "Nosotros pagábamos el recibo de la luz.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ en efectivo.",
+    "english": "You all used to pay in cash.",
+    "full": "Uds. pagaban en efectivo.",
+    "subject": "Uds."
+  }
+]

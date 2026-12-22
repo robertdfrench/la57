@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ayer ____ las llaves en la mesa.",
+    "english": "We left the keys on the table yesterday.",
+    "full": "Ayer dejamos las llaves en la mesa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "¿____ que tu hermano usara el coche?",
+    "english": "Did you let your brother use the car?",
+    "full": "¿Dejaste que tu hermano usara el coche?",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ de fumar el año pasado.",
+    "english": "I quit smoking last year.",
+    "full": "Dejé de fumar el año pasado.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ el restaurante a medianoche.",
+    "english": "They left the restaurant at midnight.",
+    "full": "Dejaron el restaurante a medianoche.",
+    "subject": "ellos"
+  },
+  {
+    "blanked": "Él ____ que su hija fuera a la fiesta.",
+    "english": "He allowed his daughter to go to the party.",
+    "full": "Él dejó que su hija fuera a la fiesta.",
+    "subject": "él"
+  }
+]

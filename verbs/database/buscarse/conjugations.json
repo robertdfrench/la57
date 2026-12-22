@@ -1,0 +1,72 @@
+{
+  "conjugations": {
+    "gerund": "buscando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se buscarían",
+        "nosotros": "nos buscaríamos",
+        "tú": "te buscarías",
+        "yo": "me buscaría",
+        "él": "se buscaría"
+      },
+      "future": {
+        "Uds.": "se buscarán",
+        "nosotros": "nos buscaremos",
+        "tú": "te buscarás",
+        "yo": "me buscaré",
+        "él": "se buscará"
+      },
+      "imperfect": {
+        "Uds.": "se buscaban",
+        "nosotros": "nos buscábamos",
+        "tú": "te buscabas",
+        "yo": "me buscaba",
+        "él": "se buscaba"
+      },
+      "present": {
+        "Uds.": "se buscan",
+        "nosotros": "nos buscamos",
+        "tú": "te buscas",
+        "yo": "me busco",
+        "él": "se busca"
+      },
+      "preterite": {
+        "Uds.": "se buscaron",
+        "nosotros": "nos buscamos",
+        "tú": "te buscaste",
+        "yo": "me busqué",
+        "él": "se buscó"
+      }
+    },
+    "participle": "buscado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se buscaran",
+        "nosotros": "nos buscáramos",
+        "tú": "te buscaras",
+        "yo": "me buscara",
+        "él": "se buscara"
+      },
+      "present": {
+        "Uds.": "se busquen",
+        "nosotros": "nos busquemos",
+        "tú": "te busques",
+        "yo": "me busque",
+        "él": "se busque"
+      }
+    }
+  },
+  "english": [
+    "to bring an adverse consequence on oneself; to have it coming (buscarse algo or buscársela, popular Mexican Spanish)",
+    "to look for or try to get oneself something (e.g., buscarse un novio)"
+  ],
+  "infinitive": "buscarse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "buscándose",
+    "nosotros": "buscándonos",
+    "tú": "buscándote",
+    "yo": "buscándome",
+    "él": "buscándose"
+  }
+}

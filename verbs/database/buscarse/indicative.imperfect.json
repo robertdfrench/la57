@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ problemas cuando seguías provocando a los vecinos.",
+    "english": "You were asking for trouble when you kept provoking the neighbors.",
+    "full": "Te buscabas problemas cuando seguías provocando a los vecinos.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ problemas al ignorar las señales de advertencia.",
+    "english": "I was bringing trouble on myself by ignoring the warning signs.",
+    "full": "Me buscaba problemas al ignorar las señales de advertencia.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ novia por medio de sus amigos del trabajo.",
+    "english": "He was looking for a girlfriend through friends from work.",
+    "full": "Se buscaba novia por medio de sus amigos del trabajo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ problemas al manejar de regreso a casa después de tomar.",
+    "english": "We were asking for trouble by driving home after drinking.",
+    "full": "Nos buscábamos problemas al manejar de regreso a casa después de tomar.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ problemas al meterse en esa discusión.",
+    "english": "You all were bringing trouble on yourselves by getting involved in that argument.",
+    "full": "Se buscaban problemas al meterse en esa discusión.",
+    "subject": "Uds."
+  }
+]

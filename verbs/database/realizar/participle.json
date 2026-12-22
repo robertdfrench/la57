@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____ el plan.",
+    "english": "I have carried out the plan.",
+    "full": "He realizado el plan.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Has ____ las revisiones necesarias.",
+    "english": "You have performed the necessary checks.",
+    "full": "Has realizado las revisiones necesarias.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ su sueño.",
+    "english": "He has realized his dream.",
+    "full": "Él ha realizado su sueño.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ el proyecto con éxito.",
+    "english": "We have carried out the project successfully.",
+    "full": "Hemos realizado el proyecto con éxito.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. han ____ la tarea con cuidado.",
+    "english": "You all have performed the task carefully.",
+    "full": "Uds. han realizado la tarea con cuidado.",
+    "subject": "Uds."
+  }
+]

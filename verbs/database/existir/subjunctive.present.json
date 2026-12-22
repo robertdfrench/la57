@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Es posible que todavía ____ especies raras en este bosque.",
+    "english": "It's possible that rare species still exist in this forest.",
+    "full": "Es posible que todavía existan especies raras en este bosque.",
+    "subject": "ellas"
+  },
+  {
+    "blanked": "Es importante que ____ como comunidad más allá de las redes sociales.",
+    "english": "It's important that we exist as a community beyond social media.",
+    "full": "Es importante que existamos como comunidad más allá de las redes sociales.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Espero que ____ de verdad y no seas solo un perfil falso.",
+    "english": "I hope you really exist and aren't just a fake profile.",
+    "full": "Espero que existas de verdad y no seas solo un perfil falso.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Dudo que ____ un lugar así.",
+    "english": "I doubt that such a place exists.",
+    "full": "Dudo que exista un lugar así.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Quiero que él ____ de verdad, no solo en la historia.",
+    "english": "I want him to really exist, not just in the story.",
+    "full": "Quiero que él exista de verdad, no solo en la historia.",
+    "subject": "él"
+  }
+]

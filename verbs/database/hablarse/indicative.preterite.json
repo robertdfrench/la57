@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Nosotros ____.",
+    "english": "We spoke to each other.",
+    "full": "Nosotros nos hablamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú ____ a ti mismo frente al espejo.",
+    "english": "You talked to yourself in front of the mirror.",
+    "full": "Tú te hablaste a ti mismo frente al espejo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo ____ a mí mismo para darme ánimo.",
+    "english": "I talked to myself to encourage myself.",
+    "full": "Yo me hablé a mí mismo para darme ánimo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él ____ a sí mismo en voz baja.",
+    "english": "He talked to himself quietly.",
+    "full": "Él se habló a sí mismo en voz baja.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. ____.",
+    "english": "You all spoke to each other.",
+    "full": "Uds. se hablaron.",
+    "subject": "Uds."
+  }
+]

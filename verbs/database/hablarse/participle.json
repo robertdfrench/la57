@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Nosotros nos hemos ____.",
+    "english": "We have spoken to each other.",
+    "full": "Nosotros nos hemos hablado.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú te has ____ a ti mismo para tranquilizarte.",
+    "english": "You have talked to yourself to calm yourself down.",
+    "full": "Tú te has hablado a ti mismo para tranquilizarte.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él se ha ____ a sí mismo en voz alta.",
+    "english": "He has talked to himself out loud.",
+    "full": "Él se ha hablado a sí mismo en voz alta.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. se han ____.",
+    "english": "You all have talked to each other.",
+    "full": "Uds. se han hablado.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Yo me he ____ a mí mismo para darme ánimo.",
+    "english": "I have talked to myself to encourage myself.",
+    "full": "Yo me he hablado a mí mismo para darme ánimo.",
+    "subject": "yo"
+  }
+]

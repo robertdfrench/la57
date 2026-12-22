@@ -1,0 +1,71 @@
+{
+  "conjugations": {
+    "gerund": "despatarrando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se despatarrarían",
+        "nosotros": "nos despatarraríamos",
+        "tú": "te despatarrarías",
+        "yo": "me despatarraría",
+        "él": "se despatarraría"
+      },
+      "future": {
+        "Uds.": "se despatarrarán",
+        "nosotros": "nos despatarraremos",
+        "tú": "te despatarrarás",
+        "yo": "me despatarraré",
+        "él": "se despatarrará"
+      },
+      "imperfect": {
+        "Uds.": "se despatarraban",
+        "nosotros": "nos despatarrábamos",
+        "tú": "te despatarrabas",
+        "yo": "me despatarraba",
+        "él": "se despatarraba"
+      },
+      "present": {
+        "Uds.": "se despatarran",
+        "nosotros": "nos despatarramos",
+        "tú": "te despatarras",
+        "yo": "me despatarro",
+        "él": "se despatarra"
+      },
+      "preterite": {
+        "Uds.": "se despatarraron",
+        "nosotros": "nos despatarramos",
+        "tú": "te despatarraste",
+        "yo": "me despatarré",
+        "él": "se despatarró"
+      }
+    },
+    "participle": "despatarrado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se despatarraran",
+        "nosotros": "nos despatarráramos",
+        "tú": "te despatarraras",
+        "yo": "me despatarrara",
+        "él": "se despatarrara"
+      },
+      "present": {
+        "Uds.": "se despatarren",
+        "nosotros": "nos despatarremos",
+        "tú": "te despatarres",
+        "yo": "me despatarre",
+        "él": "se despatarre"
+      }
+    }
+  },
+  "english": [
+    "(colloquial) to sprawl (with one's legs spread)"
+  ],
+  "infinitive": "despatarrarse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "despatarrándose",
+    "nosotros": "despatarrándonos",
+    "tú": "despatarrándote",
+    "yo": "despatarrándome",
+    "él": "despatarrándose"
+  }
+}

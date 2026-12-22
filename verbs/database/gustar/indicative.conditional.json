@@ -8,7 +8,7 @@
   {
     "full": "¿Te gustaría venir a la fiesta?",
     "blanked": "¿Te ____ venir a la fiesta?",
-    "subject": "tú",
+    "subject": "él",
     "english": "Would you like to come to the party?"
   },
   {
@@ -20,13 +20,13 @@
   {
     "full": "Nos gustaría apartar una mesa para cuatro",
     "blanked": "Nos ____ apartar una mesa para cuatro",
-    "subject": "nosotros",
+    "subject": "él",
     "english": "We'd like to reserve a table for four."
   },
   {
     "full": "A ustedes les gustaría probar los chiles en nogada",
     "blanked": "A ustedes les ____ probar los chiles en nogada",
-    "subject": "Uds.",
+    "subject": "él",
     "english": "You all would like to try chiles en nogada."
   }
 ]

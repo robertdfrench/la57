@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Me sorprendió que tú ____ más tiempo para terminar el examen.",
+    "english": "I was surprised that you needed more time to finish the exam.",
+    "full": "Me sorprendió que tú necesitaras más tiempo para terminar el examen.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "No creíamos que Uds. ____ tanta paciencia para armar la mesa.",
+    "english": "We didn't think you all needed that much patience to put the table together.",
+    "full": "No creíamos que Uds. necesitaran tanta paciencia para armar la mesa.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "A mi jefe le sorprendió que yo ____ una respuesta clara antes de empezar.",
+    "english": "My boss was surprised that I needed a clear answer before starting.",
+    "full": "A mi jefe le sorprendió que yo necesitara una respuesta clara antes de empezar.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Dudaban que él ____ más ayuda.",
+    "english": "They doubted that he needed more help.",
+    "full": "Dudaban que él necesitara más ayuda.",
+    "subject": "él"
+  },
+  {
+    "blanked": "El doctor se alegró de que nosotros ____ menos medicamento para el dolor después de la cirugía.",
+    "english": "The doctor was glad that we needed less pain medication after the surgery.",
+    "full": "El doctor se alegró de que nosotros necesitáramos menos medicamento para el dolor después de la cirugía.",
+    "subject": "nosotros"
+  }
+]

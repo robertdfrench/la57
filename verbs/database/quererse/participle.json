@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Uds. se han ____.",
+    "english": "You all have loved each other.",
+    "full": "Uds. se han querido.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Nosotros nos hemos ____.",
+    "english": "We have loved each other.",
+    "full": "Nosotros nos hemos querido.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Tú te has ____.",
+    "english": "You have loved yourself.",
+    "full": "Tú te has querido.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Yo me he ____.",
+    "english": "I have loved myself.",
+    "full": "Yo me he querido.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él se ha ____ a sí mismo.",
+    "english": "He has loved himself.",
+    "full": "Él se ha querido a sí mismo.",
+    "subject": "él"
+  }
+]

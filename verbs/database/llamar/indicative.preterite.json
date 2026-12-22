@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ a mi hermana después de cenar.",
+    "english": "I called my sister after dinner.",
+    "full": "Llamé a mi hermana después de cenar.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ al doctor esta mañana.",
+    "english": "You called the doctor this morning.",
+    "full": "Llamaste al doctor esta mañana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ al cachorro Max.",
+    "english": "He named the puppy Max.",
+    "full": "Él llamó al cachorro Max.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ al hotel para confirmar nuestra reservación.",
+    "english": "We called the hotel to confirm our reservation.",
+    "full": "Llamamos al hotel para confirmar nuestra reservación.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ a la escuela ayer.",
+    "english": "You all called the school yesterday.",
+    "full": "Uds. llamaron a la escuela ayer.",
+    "subject": "Uds."
+  }
+]

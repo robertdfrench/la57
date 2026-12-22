@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ de México.",
+    "english": "I come from Mexico.",
+    "full": "Vengo de México.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "¿____ a la fiesta esta noche?",
+    "english": "Are you coming to the party tonight?",
+    "full": "¿Vienes a la fiesta esta noche?",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ a la oficina a las nueve.",
+    "english": "He comes to the office at nine.",
+    "full": "Él viene a la oficina a las nueve.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ aquí todos los domingos.",
+    "english": "We come here every Sunday.",
+    "full": "Venimos aquí todos los domingos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ de Guadalajara.",
+    "english": "You all come from Guadalajara.",
+    "full": "Uds. vienen de Guadalajara.",
+    "subject": "Uds."
+  }
+]

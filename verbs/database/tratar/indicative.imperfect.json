@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ a cada cliente con paciencia.",
+    "english": "I used to treat each customer with patience.",
+    "full": "Yo trataba a cada cliente con paciencia.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ de resolver las quejas en la recepción.",
+    "english": "You used to try to resolve complaints at the front desk.",
+    "full": "Tú tratabas de resolver las quejas en la recepción.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ los asuntos pendientes personalmente.",
+    "english": "He used to deal with the pending matters himself.",
+    "full": "Él trataba los asuntos pendientes personalmente.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ de llegar antes de que cerrara la oficina.",
+    "english": "We used to try to arrive before the office closed.",
+    "full": "Nosotros tratábamos de llegar antes de que cerrara la oficina.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ el tema de la historia local en clase.",
+    "english": "You all used to cover local history in class.",
+    "full": "Uds. trataban el tema de la historia local en clase.",
+    "subject": "Uds."
+  }
+]

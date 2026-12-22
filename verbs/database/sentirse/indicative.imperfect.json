@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ nervioso antes de la entrevista.",
+    "english": "I felt nervous before the interview.",
+    "full": "Yo me sentía nervioso antes de la entrevista.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ físicamente cansado después de la caminata.",
+    "english": "You felt physically tired after the hike.",
+    "full": "Tú te sentías físicamente cansado después de la caminata.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ feliz cada vez que su familia lo visitaba.",
+    "english": "He felt happy whenever his family visited him.",
+    "full": "Él se sentía feliz cada vez que su familia lo visitaba.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ fuera de lugar en la cena formal.",
+    "english": "We felt out of place at the formal dinner.",
+    "full": "Nosotros nos sentíamos fuera de lugar en la cena formal.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ mal durante el viaje en autobús.",
+    "english": "You all felt sick during the bus ride.",
+    "full": "Uds. se sentían mal durante el viaje en autobús.",
+    "subject": "Uds."
+  }
+]

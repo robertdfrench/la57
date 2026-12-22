@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ mis informes antes de la comida.",
+    "english": "I used to finish my reports before lunch.",
+    "full": "Yo terminaba mis informes antes de la comida.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ la tarea después de cenar.",
+    "english": "You used to finish your homework after dinner.",
+    "full": "Tú terminabas la tarea después de cenar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ sus proyectos a tiempo.",
+    "english": "He used to finish his projects on time.",
+    "full": "Él terminaba sus proyectos a tiempo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ nuestras reuniones a las cinco.",
+    "english": "We used to finish our meetings at five.",
+    "full": "Nosotros terminábamos nuestras reuniones a las cinco.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ el trabajo juntos.",
+    "english": "You all used to finish the work together.",
+    "full": "Uds. terminaban el trabajo juntos.",
+    "subject": "Uds."
+  }
+]

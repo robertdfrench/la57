@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ a mi mamá.",
+    "english": "I call my mom.",
+    "full": "Yo llamo a mi mamá.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ a tu amigo.",
+    "english": "You call your friend.",
+    "full": "Tú llamas a tu amigo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ al restaurante.",
+    "english": "He calls the restaurant.",
+    "full": "Él llama al restaurante.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ Luna a nuestro perro.",
+    "english": "We call our dog Luna.",
+    "full": "Nosotros llamamos Luna a nuestro perro.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ al doctor.",
+    "english": "You all call the doctor.",
+    "full": "Uds. llaman al doctor.",
+    "subject": "Uds."
+  }
+]

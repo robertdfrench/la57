@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Ese problema no ____ si revisáramos los datos antes de publicar.",
+    "english": "That problem wouldn't exist if we checked the data before publishing.",
+    "full": "Ese problema no existiría si revisáramos los datos antes de publicar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Tú ____ en un mundo diferente.",
+    "english": "You would exist in a different world.",
+    "full": "Tú existirías en un mundo diferente.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Si nuestros padres no se hubieran conocido, nosotros no ____.",
+    "english": "If our parents hadn't met, we wouldn't exist.",
+    "full": "Si nuestros padres no se hubieran conocido, nosotros no existiríamos.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo ____ solo en tus recuerdos.",
+    "english": "I would exist only in your memories.",
+    "full": "Yo existiría solo en tus recuerdos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ustedes no ____ sin agua.",
+    "english": "You all wouldn't exist without water.",
+    "full": "Ustedes no existirían sin agua.",
+    "subject": "Uds."
+  }
+]

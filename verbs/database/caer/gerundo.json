@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Estoy ____.",
+    "english": "I'm falling.",
+    "full": "Estoy cayendo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Estás ____.",
+    "english": "You're falling.",
+    "full": "Estás cayendo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Está ____.",
+    "english": "He's falling.",
+    "full": "Está cayendo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Estamos ____.",
+    "english": "We're falling.",
+    "full": "Estamos cayendo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Están ____.",
+    "english": "You're all falling.",
+    "full": "Están cayendo.",
+    "subject": "Uds."
+  }
+]

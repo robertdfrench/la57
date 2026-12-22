@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ la canción de memoria, tú puedes cantarla sin mirar la letra.",
+    "english": "Knowing the song by heart, you can sing it without looking at the lyrics.",
+    "full": "Sabiéndote la canción de memoria, tú puedes cantarla sin mirar la letra.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "____ el poema de memoria, yo puedo recitarlo sin el libro.",
+    "english": "Knowing the poem by heart, I can recite it without the book.",
+    "full": "Sabiéndome el poema de memoria, yo puedo recitarlo sin el libro.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ el discurso de memoria, él puede darlo sin consultar sus apuntes.",
+    "english": "Knowing the speech by heart, he can deliver it without looking at his notes.",
+    "full": "Sabiéndose el discurso de memoria, él puede darlo sin consultar sus apuntes.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ la letra de memoria, nosotros podemos cantarla sin leerla.",
+    "english": "Knowing the lyrics by heart, we can sing them without reading them.",
+    "full": "Sabiéndonos la letra de memoria, nosotros podemos cantarla sin leerla.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "____ sus líneas de memoria, Uds. pueden representar la escena sin consultar el guion.",
+    "english": "Knowing your lines by heart, you all can perform the scene without looking at the script.",
+    "full": "Sabiéndose sus líneas de memoria, Uds. pueden representar la escena sin consultar el guion.",
+    "subject": "Uds."
+  }
+]

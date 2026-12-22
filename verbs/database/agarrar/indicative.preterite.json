@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ las llaves de la barra antes de que nos fuéramos.",
+    "english": "I grabbed the keys from the counter before we left.",
+    "full": "Agarré las llaves de la barra antes de que nos fuéramos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ la pelota con una mano.",
+    "english": "You caught the ball with one hand.",
+    "full": "Agarraste la pelota con una mano.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ el camión al centro ayer.",
+    "english": "He took the bus downtown yesterday.",
+    "full": "Él agarró el camión al centro ayer.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ un resfriado después del viaje.",
+    "english": "We caught a cold after the trip.",
+    "full": "Agarramos un resfriado después del viaje.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ la onda de inmediato.",
+    "english": "You all got the idea right away.",
+    "full": "Uds. agarraron la onda de inmediato.",
+    "subject": "Uds."
+  }
+]

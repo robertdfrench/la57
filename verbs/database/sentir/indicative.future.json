@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo me ____ más tranquilo después de hablar con el doctor.",
+    "english": "I will feel calmer after I talk to the doctor.",
+    "full": "Yo me sentiré más tranquilo después de hablar con el doctor.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ un cambio en el aire antes de que llegue la tormenta.",
+    "english": "You will sense a change in the air before the storm arrives.",
+    "full": "Tú sentirás un cambio en el aire antes de que llegue la tormenta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ pena por haberse ido sin despedirse.",
+    "english": "He will feel bad about leaving without saying goodbye.",
+    "full": "Él sentirá pena por haberse ido sin despedirse.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ mucho no poder ir a tu fiesta de cumpleaños.",
+    "english": "We will be very sorry we can't make it to your birthday party.",
+    "full": "Nosotros sentiremos mucho no poder ir a tu fiesta de cumpleaños.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ el frío cuando lleguen a la Ciudad de México.",
+    "english": "You all will feel the cold when you get to Mexico City.",
+    "full": "Uds. sentirán el frío cuando lleguen a la Ciudad de México.",
+    "subject": "Uds."
+  }
+]
