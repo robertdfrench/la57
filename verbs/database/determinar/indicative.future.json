@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo determinaré el horario de la reunión mañana.",
+    "full": "Yo determinaré la fecha de la reunión mañana.",
     "subject": "yo",
-    "english": "I will determine the meeting time tomorrow.",
-    "blanked": "Yo ____ el horario de la reunión mañana."
+    "english": "I will determine the meeting date tomorrow.",
+    "blanked": "Yo ____ la fecha de la reunión mañana."
   },
   {
-    "full": "Tú determinarás qué ruta conviene más.",
+    "full": "Tú determinarás cuánto dinero necesitamos.",
     "subject": "tú",
-    "english": "You will determine which route works best.",
-    "blanked": "Tú ____ qué ruta conviene más."
+    "english": "You will determine how much money we need.",
+    "blanked": "Tú ____ cuánto dinero necesitamos."
   },
   {
-    "full": "Él determinará el presupuesto con el equipo.",
-    "subject": "él",
-    "english": "He will determine the budget with the team.",
-    "blanked": "Él ____ el presupuesto con el equipo."
+    "full": "Ella determinará si el paquete llega hoy.",
+    "subject": "ella",
+    "english": "She will determine whether the package arrives today.",
+    "blanked": "Ella ____ si el paquete llega hoy."
   },
   {
-    "full": "Nosotros determinaremos los siguientes pasos esta semana.",
+    "full": "Nosotros determinaremos qué ruta tomar.",
     "subject": "nosotros",
-    "english": "We will determine the next steps this week.",
-    "blanked": "Nosotros ____ los siguientes pasos esta semana."
+    "english": "We will determine which route to take.",
+    "blanked": "Nosotros ____ qué ruta tomar."
   },
   {
-    "full": "Uds. determinarán si hace falta cambiar el plan.",
+    "full": "Uds. determinarán quién se queda a cargo.",
     "subject": "Uds.",
-    "english": "You all will determine whether the plan needs to change.",
-    "blanked": "Uds. ____ si hace falta cambiar el plan."
+    "english": "You all will determine who stays in charge.",
+    "blanked": "Uds. ____ quién se queda a cargo."
   }
 ]

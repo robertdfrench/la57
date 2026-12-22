@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ que el autobús llegara tarde.",
+    "english": "I expected the bus to arrive late.",
+    "full": "Yo esperaba que el autobús llegara tarde.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ que hiciera buen tiempo.",
+    "english": "You hoped for good weather.",
+    "full": "Tú esperabas que hiciera buen tiempo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ a su hermana afuera.",
+    "english": "He was waiting for his sister outside.",
+    "full": "Él esperaba a su hermana afuera.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ que la reunión terminara temprano.",
+    "english": "We expected the meeting to end early.",
+    "full": "Nosotros esperábamos que la reunión terminara temprano.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ al doctor.",
+    "english": "You all were waiting for the doctor.",
+    "full": "Uds. esperaban al doctor.",
+    "subject": "Uds."
+  }
+]

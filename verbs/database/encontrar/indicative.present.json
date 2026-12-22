@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "____ las llaves en la barra de la cocina.",
+    "english": "I find the keys on the kitchen counter.",
+    "full": "Encuentro las llaves en la barra de la cocina.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "____ a tu vecino por casualidad en el mercado.",
+    "english": "You meet your neighbor by chance at the market.",
+    "full": "Encuentras a tu vecino por casualidad en el mercado.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ un lugar tranquilo para trabajar.",
+    "english": "He finds a quiet place to work.",
+    "full": "Él encuentra un lugar tranquilo para trabajar.",
+    "subject": "él"
+  },
+  {
+    "blanked": "____ mucho tráfico de camino a casa.",
+    "english": "We encounter heavy traffic on the way home.",
+    "full": "Encontramos mucho tráfico de camino a casa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ la información en el sitio web.",
+    "english": "You all find the information on the website.",
+    "full": "Uds. encuentran la información en el sitio web.",
+    "subject": "Uds."
+  }
+]

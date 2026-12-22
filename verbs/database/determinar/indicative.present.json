@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo determino el horario de la reunión.",
+    "full": "Yo determino el orden de las actividades según el tiempo que tenemos.",
     "subject": "yo",
-    "english": "I determine the meeting time.",
-    "blanked": "Yo ____ el horario de la reunión."
+    "english": "I determine the order of the activities based on how much time we have.",
+    "blanked": "Yo ____ el orden de las actividades según el tiempo que tenemos."
   },
   {
-    "full": "Tú determinas cuánto vamos a gastar.",
+    "full": "Tú determinas cuánto dinero necesitas para el viaje.",
     "subject": "tú",
-    "english": "You determine how much we're going to spend.",
-    "blanked": "Tú ____ cuánto vamos a gastar."
+    "english": "You determine how much money you need for the trip.",
+    "blanked": "Tú ____ cuánto dinero necesitas para el viaje."
   },
   {
-    "full": "Él determina qué ruta tomamos.",
+    "full": "Él determina la fecha de la reunión con el equipo.",
     "subject": "él",
-    "english": "He determines which route we take.",
-    "blanked": "Él ____ qué ruta tomamos."
+    "english": "He determines the date of the meeting with the team.",
+    "blanked": "Él ____ la fecha de la reunión con el equipo."
   },
   {
-    "full": "Nosotros determinamos el presupuesto cada año.",
+    "full": "Nosotros determinamos qué materiales hacen falta para el proyecto.",
     "subject": "nosotros",
-    "english": "We determine the budget every year.",
-    "blanked": "Nosotros ____ el presupuesto cada año."
+    "english": "We determine what materials are needed for the project.",
+    "blanked": "Nosotros ____ qué materiales hacen falta para el proyecto."
   },
   {
-    "full": "Uds. determinan la fecha de entrega.",
+    "full": "Uds. determinan el precio final después de revisar los costos.",
     "subject": "Uds.",
-    "english": "You all determine the delivery date.",
-    "blanked": "Uds. ____ la fecha de entrega."
+    "english": "You all determine the final price after reviewing the costs.",
+    "blanked": "Uds. ____ el precio final después de revisar los costos."
   }
 ]

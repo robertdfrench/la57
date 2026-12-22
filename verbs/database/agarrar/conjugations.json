@@ -1,0 +1,68 @@
+{
+  "conjugations": {
+    "gerund": "agarrando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "agarrarían",
+        "nosotros": "agarraríamos",
+        "tú": "agarrarías",
+        "yo": "agarraría",
+        "él": "agarraría"
+      },
+      "future": {
+        "Uds.": "agarrarán",
+        "nosotros": "agarraremos",
+        "tú": "agarrarás",
+        "yo": "agarraré",
+        "él": "agarrará"
+      },
+      "imperfect": {
+        "Uds.": "agarraban",
+        "nosotros": "agarrábamos",
+        "tú": "agarrabas",
+        "yo": "agarraba",
+        "él": "agarraba"
+      },
+      "present": {
+        "Uds.": "agarran",
+        "nosotros": "agarramos",
+        "tú": "agarras",
+        "yo": "agarro",
+        "él": "agarra"
+      },
+      "preterite": {
+        "Uds.": "agarraron",
+        "nosotros": "agarramos",
+        "tú": "agarraste",
+        "yo": "agarré",
+        "él": "agarró"
+      }
+    },
+    "participle": "agarrado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "agarraran",
+        "nosotros": "agarráramos",
+        "tú": "agarraras",
+        "yo": "agarrara",
+        "él": "agarrara"
+      },
+      "present": {
+        "Uds.": "agarren",
+        "nosotros": "agarremos",
+        "tú": "agarres",
+        "yo": "agarre",
+        "él": "agarre"
+      }
+    }
+  },
+  "english": [
+    "to grab",
+    "to grab hold of",
+    "to catch",
+    "to take",
+    "to get (colloquial; e.g., agarrar un resfriado, to catch a cold)",
+    "to understand (informal; Mexican Spanish, agarrar la onda)"
+  ],
+  "infinitive": "agarrar"
+}

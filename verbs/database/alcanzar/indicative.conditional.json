@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo alcanzaría el camión si saliera ahora.",
+    "full": "Yo alcanzaría el autobús si saliera ahora.",
     "subject": "yo",
     "english": "I would catch the bus if I left now.",
-    "blanked": "Yo ____ el camión si saliera ahora."
+    "blanked": "Yo ____ el autobús si saliera ahora."
   },
   {
-    "full": "Tú alcanzarías a llegar antes de que cierre la tienda.",
+    "full": "Tú alcanzarías a ver el final si te quedaras despierto.",
     "subject": "tú",
-    "english": "You would make it before the store closes.",
-    "blanked": "Tú ____ a llegar antes de que cierre la tienda."
+    "english": "You would manage to see the end if you stayed awake.",
+    "blanked": "Tú ____ a ver el final si te quedaras despierto."
   },
   {
-    "full": "Él alcanzaría el nivel necesario con un poco más de práctica.",
+    "full": "Él alcanzaría la meta con más entrenamiento.",
     "subject": "él",
-    "english": "He would reach the required level with a little more practice.",
-    "blanked": "Él ____ el nivel necesario con un poco más de práctica."
+    "english": "He would reach the goal with more training.",
+    "blanked": "Él ____ la meta con más entrenamiento."
   },
   {
-    "full": "Nosotros alcanzaríamos a ver el partido si terminamos temprano.",
+    "full": "Nosotros alcanzaríamos a llegar antes del cierre.",
     "subject": "nosotros",
-    "english": "We would be able to catch the game if we finish early.",
-    "blanked": "Nosotros ____ a ver el partido si terminamos temprano."
+    "english": "We would manage to arrive before closing.",
+    "blanked": "Nosotros ____ a llegar antes del cierre."
   },
   {
-    "full": "Uds. alcanzarían a comprar los boletos hoy.",
+    "full": "Uds. alcanzarían el último tren si se apuraran.",
     "subject": "Uds.",
-    "english": "You all would be able to buy the tickets today.",
-    "blanked": "Uds. ____ a comprar los boletos hoy."
+    "english": "You all would catch the last train if you hurried.",
+    "blanked": "Uds. ____ el último tren si se apuraran."
   }
 ]

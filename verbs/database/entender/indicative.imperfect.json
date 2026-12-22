@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo entendía la explicación, pero necesitaba más tiempo para responder.",
+    "full": "Yo entendía la explicación, pero no sabía cómo aplicarla.",
     "subject": "yo",
-    "english": "I understood the explanation, but I needed more time to respond.",
-    "blanked": "Yo ____ la explicación, pero necesitaba más tiempo para responder."
+    "english": "I understood the explanation, but I didn’t know how to apply it.",
+    "blanked": "Yo ____ la explicación, pero no sabía cómo aplicarla."
   },
   {
-    "full": "Tú entendías por qué estaba preocupado.",
+    "full": "Tú entendías lo que te decía tu hermana.",
     "subject": "tú",
-    "english": "You understood why I was worried.",
-    "blanked": "Tú ____ por qué estaba preocupado."
+    "english": "You understood what your sister was telling you.",
+    "blanked": "Tú ____ lo que te decía tu hermana."
   },
   {
-    "full": "Él entendía las instrucciones aunque nadie se las repitiera.",
+    "full": "Él entendía por qué teníamos que salir temprano.",
     "subject": "él",
-    "english": "He understood the instructions even though no one repeated them to him.",
-    "blanked": "Él ____ las instrucciones aunque nadie se las repitiera."
+    "english": "He understood why we had to leave early.",
+    "blanked": "Él ____ por qué teníamos que salir temprano."
   },
   {
-    "full": "Nosotros entendíamos que el cambio iba a tomar tiempo.",
+    "full": "Nosotros entendíamos las instrucciones, aunque estaban un poco confusas.",
     "subject": "nosotros",
-    "english": "We understood that the change was going to take time.",
-    "blanked": "Nosotros ____ que el cambio iba a tomar tiempo."
+    "english": "We understood the instructions, even though they were a little confusing.",
+    "blanked": "Nosotros ____ las instrucciones, aunque estaban un poco confusas."
   },
   {
-    "full": "Uds. entendían cómo funcionaba el sistema.",
+    "full": "Uds. entendían que no podían estacionarse ahí.",
     "subject": "Uds.",
-    "english": "You all understood how the system worked.",
-    "blanked": "Uds. ____ cómo funcionaba el sistema."
+    "english": "You understood that you couldn’t park there.",
+    "blanked": "Uds. ____ que no podían estacionarse ahí."
   }
 ]

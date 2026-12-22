@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo he ____ las instrucciones.",
+    "english": "I have understood the instructions.",
+    "full": "Yo he entendido las instrucciones.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "¿Tú has ____ lo que explicó el maestro?",
+    "english": "Have you understood what the teacher explained?",
+    "full": "¿Tú has entendido lo que explicó el maestro?",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ el punto de la conversación.",
+    "english": "He has understood the point of the discussion.",
+    "full": "Él ha entendido el punto de la conversación.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros hemos ____ la idea principal.",
+    "english": "We have understood the main idea.",
+    "full": "Nosotros hemos entendido la idea principal.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "¿Uds. han ____ cómo llegar al museo?",
+    "english": "Have you all understood how to get to the museum?",
+    "full": "¿Uds. han entendido cómo llegar al museo?",
+    "subject": "Uds."
+  }
+]

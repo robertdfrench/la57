@@ -1,6 +1,6 @@
 Write five distinct examples for **@VERB@**, in the **@PART@** exercise group.
 Use the approved English glosses and Spanish forms by grammatical subject
-from drafts/@VERB@/@PART@.context.json.
+in the supplied context.
 
 Use contemporary Mexican Spanish and natural American English. Return the
 complete Spanish sentence, its grammatical subject label, and its complete

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo iniciaría el proyecto mañana si tuviera tiempo.",
+    "subject": "yo",
+    "english": "I would start the project tomorrow if I had time.",
+    "blanked": "Yo ____ el proyecto mañana si tuviera tiempo."
+  },
+  {
+    "full": "Tú iniciarías la conversación con la directora.",
+    "subject": "tú",
+    "english": "You would start the conversation with the principal.",
+    "blanked": "Tú ____ la conversación con la directora."
+  },
+  {
+    "full": "Ella iniciaría el trámite en línea esta tarde.",
+    "subject": "ella",
+    "english": "She would start the process online this afternoon.",
+    "blanked": "Ella ____ el trámite en línea esta tarde."
+  },
+  {
+    "full": "Nosotros iniciaríamos la reunión a las nueve.",
+    "subject": "nosotros",
+    "english": "We would start the meeting at nine.",
+    "blanked": "Nosotros ____ la reunión a las nueve."
+  },
+  {
+    "full": "Uds. iniciarían el curso la próxima semana.",
+    "subject": "Uds.",
+    "english": "You all would start the course next week.",
+    "blanked": "Uds. ____ el curso la próxima semana."
+  }
+]

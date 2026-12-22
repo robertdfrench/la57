@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ antes de cenar.",
+    "english": "I would change clothes before dinner.",
+    "full": "Yo me cambiaría antes de cenar.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ para la fiesta.",
+    "english": "You would change your clothes for the party.",
+    "full": "Tú te cambiarías para la fiesta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ a una casa nueva el próximo año.",
+    "english": "He would move to a new home next year.",
+    "full": "Él se cambiaría a una casa nueva el próximo año.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ después del entrenamiento.",
+    "english": "We would change clothes after practice.",
+    "full": "Nosotros nos cambiaríamos después del entrenamiento.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ en el vestidor.",
+    "english": "You all would change your clothes in the locker room.",
+    "full": "Uds. se cambiarían en el vestidor.",
+    "subject": "Uds."
+  }
+]

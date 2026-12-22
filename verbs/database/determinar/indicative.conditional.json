@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo determinaría el horario mañana.",
+    "full": "Yo determinaría el presupuesto después de revisar las cotizaciones.",
     "subject": "yo",
-    "english": "I would determine the schedule tomorrow.",
-    "blanked": "Yo ____ el horario mañana."
+    "english": "I would determine the budget after reviewing the quotes.",
+    "blanked": "Yo ____ el presupuesto después de revisar las cotizaciones."
   },
   {
-    "full": "Tú determinarías la ruta más rápida.",
+    "full": "Tú determinarías la fecha con el equipo antes de reservar el salón.",
     "subject": "tú",
-    "english": "You would determine the fastest route.",
-    "blanked": "Tú ____ la ruta más rápida."
+    "english": "You would settle on the date with the team before booking the room.",
+    "blanked": "Tú ____ la fecha con el equipo antes de reservar el salón."
   },
   {
-    "full": "Él determinaría el costo del proyecto.",
-    "subject": "él",
-    "english": "He would determine the cost of the project.",
-    "blanked": "Él ____ el costo del proyecto."
+    "full": "La jueza determinaría si las pruebas son suficientes para continuar el juicio.",
+    "subject": "ella",
+    "english": "The judge would determine whether the evidence is sufficient to proceed with the trial.",
+    "blanked": "La jueza ____ si las pruebas son suficientes para continuar el juicio."
   },
   {
-    "full": "Nosotros determinaríamos la fecha esta semana.",
+    "full": "Nosotros determinaríamos el origen del problema si tuviéramos más datos.",
     "subject": "nosotros",
-    "english": "We would determine the date this week.",
-    "blanked": "Nosotros ____ la fecha esta semana."
+    "english": "We would establish the source of the problem if we had more data.",
+    "blanked": "Nosotros ____ el origen del problema si tuviéramos más datos."
   },
   {
-    "full": "Uds. determinarían qué opción conviene más.",
+    "full": "Uds. determinarían el horario de atención según las necesidades de la comunidad.",
     "subject": "Uds.",
-    "english": "You all would determine which option works best.",
-    "blanked": "Uds. ____ qué opción conviene más."
+    "english": "You all would set the service hours according to the community’s needs.",
+    "blanked": "Uds. ____ el horario de atención según las necesidades de la comunidad."
   }
 ]

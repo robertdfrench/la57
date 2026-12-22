@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo me mostraba tranquilo cuando hablaba con el doctor.",
+    "subject": "yo",
+    "english": "I seemed calm when I talked with the doctor.",
+    "blanked": "Yo ____ tranquilo cuando hablaba con el doctor."
+  },
+  {
+    "full": "Tú te mostrabas muy segura en las entrevistas.",
+    "subject": "tú",
+    "english": "You seemed very confident in the interviews.",
+    "blanked": "Tú ____ muy segura en las entrevistas."
+  },
+  {
+    "full": "Él se mostraba amable con los clientes.",
+    "subject": "él",
+    "english": "He came across as friendly with the customers.",
+    "blanked": "Él ____ amable con los clientes."
+  },
+  {
+    "full": "Nosotros nos mostrábamos preocupados por el resultado.",
+    "subject": "nosotros",
+    "english": "We seemed worried about the result.",
+    "blanked": "Nosotros ____ preocupados por el resultado."
+  },
+  {
+    "full": "Uds. se mostraban cansados después del turno.",
+    "subject": "Uds.",
+    "english": "You all seemed tired after the shift.",
+    "blanked": "Uds. ____ cansados después del turno."
+  }
+]

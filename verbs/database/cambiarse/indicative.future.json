@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ de ropa después del trabajo.",
+    "english": "I will change my clothes after work.",
+    "full": "Yo me cambiaré de ropa después del trabajo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ de ropa antes de cenar.",
+    "english": "You will change your clothes before dinner.",
+    "full": "Tú te cambiarás de ropa antes de cenar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ de casa el próximo mes.",
+    "english": "He will move to a new home next month.",
+    "full": "Él se cambiará de casa el próximo mes.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ de ropa después del partido.",
+    "english": "We will change our clothes after the game.",
+    "full": "Nosotros nos cambiaremos de ropa después del partido.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ de ropa en el vestidor.",
+    "english": "You all will change your clothes in the locker room.",
+    "full": "Uds. se cambiarán de ropa en el vestidor.",
+    "subject": "Uds."
+  }
+]

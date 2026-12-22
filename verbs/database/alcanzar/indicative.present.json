@@ -1,32 +1,32 @@
 [
   {
-    "full": "Yo alcanzo el autobús de las ocho casi siempre.",
+    "full": "Yo alcanzo el camión justo a tiempo.",
     "subject": "yo",
-    "english": "I usually catch the eight o’clock bus.",
-    "blanked": "Yo ____ el autobús de las ocho casi siempre."
+    "english": "I catch the bus just in time.",
+    "blanked": "Yo ____ el camión justo a tiempo."
   },
   {
-    "full": "¿Tú alcanzas a ver el letrero desde aquí?",
+    "full": "Tú alcanzas la repisa sin problema.",
     "subject": "tú",
-    "english": "Can you see the sign from here?",
-    "blanked": "¿Tú ____ a ver el letrero desde aquí?"
+    "english": "You reach the shelf without any trouble.",
+    "blanked": "Tú ____ la repisa sin problema."
   },
   {
-    "full": "Ella alcanza la repisa sin usar un banco.",
-    "subject": "ella",
-    "english": "She can reach the shelf without using a stool.",
-    "blanked": "Ella ____ la repisa sin usar un banco."
+    "full": "Él alcanza a ver el letrero desde aquí.",
+    "subject": "él",
+    "english": "He can make out the sign from here.",
+    "blanked": "Él ____ a ver el letrero desde aquí."
   },
   {
-    "full": "Nosotros alcanzamos a llegar antes de que cierre la taquilla.",
+    "full": "Nosotros alcanzamos la meta esta semana.",
     "subject": "nosotros",
-    "english": "We manage to get there before the ticket window closes.",
-    "blanked": "Nosotros ____ a llegar antes de que cierre la taquilla."
+    "english": "We reach the goal this week.",
+    "blanked": "Nosotros ____ la meta esta semana."
   },
   {
-    "full": "Uds. alcanzan a escuchar la música desde la calle.",
+    "full": "Uds. alcanzan a llegar antes del cierre.",
     "subject": "Uds.",
-    "english": "You all can hear the music from the street.",
-    "blanked": "Uds. ____ a escuchar la música desde la calle."
+    "english": "You all manage to arrive before closing.",
+    "blanked": "Uds. ____ a llegar antes del cierre."
   }
 ]

@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Quería que yo alcanzara el estante de arriba sin subirme a la silla.",
+    "subject": "yo",
+    "english": "She wanted me to reach the top shelf without climbing onto the chair.",
+    "blanked": "Quería que yo ____ el estante de arriba sin subirme a la silla."
+  },
+  {
+    "full": "Era importante que tú alcanzaras al grupo antes de que cerraran la puerta.",
+    "subject": "tú",
+    "english": "It was important for you to catch up with the group before they closed the door.",
+    "blanked": "Era importante que tú ____ al grupo antes de que cerraran la puerta."
+  },
+  {
+    "full": "Su jefe esperaba que él alcanzara a terminar el informe ese mismo día.",
+    "subject": "él",
+    "english": "His boss expected him to manage to finish the report that same day.",
+    "blanked": "Su jefe esperaba que él ____ a terminar el informe ese mismo día."
+  },
+  {
+    "full": "La maestra pidió que nosotros alcanzáramos a llegar antes de que empezara la función.",
+    "subject": "nosotros",
+    "english": "The teacher asked us to manage to arrive before the show started.",
+    "blanked": "La maestra pidió que nosotros ____ a llegar antes de que empezara la función."
+  },
+  {
+    "full": "El doctor recomendó que Uds. alcanzaran ocho horas de sueño cada noche.",
+    "subject": "Uds.",
+    "english": "The doctor recommended that you all get eight hours of sleep every night.",
+    "blanked": "El doctor recomendó que Uds. ____ ocho horas de sueño cada noche."
+  }
+]

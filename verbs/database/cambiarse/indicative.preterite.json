@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ de ropa antes de la fiesta.",
+    "english": "I changed my clothes before the party.",
+    "full": "Yo me cambié de ropa antes de la fiesta.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ de ropa después del trabajo.",
+    "english": "You changed your clothes after work.",
+    "full": "Tú te cambiaste de ropa después del trabajo.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ a una casa nueva el mes pasado.",
+    "english": "He moved to a new home last month.",
+    "full": "Él se cambió a una casa nueva el mes pasado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ de ropa en el gimnasio.",
+    "english": "We changed clothes at the gym.",
+    "full": "Nosotros nos cambiamos de ropa en el gimnasio.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ de ropa antes de la cena.",
+    "english": "You all changed your clothes before dinner.",
+    "full": "Uds. se cambiaron de ropa antes de la cena.",
+    "subject": "Uds."
+  }
+]

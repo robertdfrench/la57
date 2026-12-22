@@ -90,7 +90,10 @@ fn bundle_clauses(database: &Path, out: &Path) -> io::Result<()> {
         );
         let split_table = database.join(verb).join("conjugations.json");
         let legacy_table = database.join(format!("{verb}.json"));
-        let (simple, participle) = if split_table.exists() || legacy_table.exists() {
+        // Personal tables have no impersonal subject. Keep using the authored
+        // hay/hubo/... series even after the personal haber table is installed.
+        let use_table = subject != "impersonal" && (split_table.exists() || legacy_table.exists());
+        let (simple, participle) = if use_table {
             let path = if split_table.exists() {
                 split_table
             } else {

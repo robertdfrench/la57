@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ en efectivo al cajero.",
+    "english": "I pay the cashier in cash.",
+    "full": "Yo pago en efectivo al cajero.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ la cuenta en línea.",
+    "english": "You pay the bill online.",
+    "full": "Tú pagas la cuenta en línea.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ el almuerzo.",
+    "english": "He pays for lunch.",
+    "full": "Él paga el almuerzo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ la renta el primero del mes.",
+    "english": "We pay the rent on the first of the month.",
+    "full": "Nosotros pagamos la renta el primero del mes.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ la entrada en la puerta.",
+    "english": "You all pay the entrance fee at the door.",
+    "full": "Uds. pagan la entrada en la puerta.",
+    "subject": "Uds."
+  }
+]

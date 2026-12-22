@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ la manija.",
+    "english": "I grab the handle.",
+    "full": "Yo agarro la manija.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ la barandilla.",
+    "english": "You grab hold of the railing.",
+    "full": "Tú agarras la barandilla.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ la pelota.",
+    "english": "He catches the ball.",
+    "full": "Él agarra la pelota.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el autobús para ir al trabajo.",
+    "english": "We take the bus to work.",
+    "full": "Nosotros agarramos el autobús para ir al trabajo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ un resfriado cuando salen bajo la lluvia.",
+    "english": "You all catch a cold when you go out in the rain.",
+    "full": "Uds. agarran un resfriado cuando salen bajo la lluvia.",
+    "subject": "Uds."
+  }
+]

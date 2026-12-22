@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ llamar al médico.",
+    "english": "I needed to call the doctor.",
+    "full": "Yo necesité llamar al médico.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ más tiempo para terminar el informe.",
+    "english": "You needed more time to finish the report.",
+    "full": "Tú necesitaste más tiempo para terminar el informe.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ ayuda con su tarea.",
+    "english": "He needed help with his homework.",
+    "full": "Él necesitó ayuda con su tarea.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ comprar comida después del trabajo.",
+    "english": "We needed to buy groceries after work.",
+    "full": "Nosotros necesitamos comprar comida después del trabajo.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ llegar antes del mediodía.",
+    "english": "You all needed to arrive before noon.",
+    "full": "Uds. necesitaron llegar antes del mediodía.",
+    "subject": "Uds."
+  }
+]

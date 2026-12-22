@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo estoy ____ de ropa.",
+    "english": "I’m changing my clothes.",
+    "full": "Yo estoy cambiándome de ropa.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú estás ____ de ropa.",
+    "english": "You’re changing your clothes.",
+    "full": "Tú estás cambiándote de ropa.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él está ____ de ropa.",
+    "english": "He’s changing his clothes.",
+    "full": "Él está cambiándose de ropa.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros estamos ____ de ropa.",
+    "english": "We’re changing our clothes.",
+    "full": "Nosotros estamos cambiándonos de ropa.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. están ____ de ropa.",
+    "english": "You all are changing your clothes.",
+    "full": "Uds. están cambiándose de ropa.",
+    "subject": "Uds."
+  }
+]

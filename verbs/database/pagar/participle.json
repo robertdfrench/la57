@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "He ____ la cuenta por internet.",
+    "english": "I have paid the bill online.",
+    "full": "He pagado la cuenta por internet.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Ya has ____ los boletos.",
+    "english": "You have paid for the tickets already.",
+    "full": "Ya has pagado los boletos.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ al mecánico en efectivo.",
+    "english": "He has paid the mechanic in cash.",
+    "full": "Él ha pagado al mecánico en efectivo.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Hemos ____ nuestra parte de la renta.",
+    "english": "We have paid our share of the rent.",
+    "full": "Hemos pagado nuestra parte de la renta.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. han ____ la cuenta del restaurante.",
+    "english": "You all have paid the restaurant bill.",
+    "full": "Uds. han pagado la cuenta del restaurante.",
+    "subject": "Uds."
+  }
+]

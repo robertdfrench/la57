@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Tú estás ____ la manija mientras yo abro la puerta.",
+    "english": "You're grabbing the handle while I open the door.",
+    "full": "Tú estás agarrando la manija mientras yo abro la puerta.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Nosotros estamos ____ la cuerda antes de que el bote se aleje.",
+    "english": "We're getting hold of the rope before the boat drifts away.",
+    "full": "Nosotros estamos agarrando la cuerda antes de que el bote se aleje.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Yo estoy ____ la pelota en el parque.",
+    "english": "I'm catching the ball in the park.",
+    "full": "Yo estoy agarrando la pelota en el parque.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Él está ____ el último asiento del autobús.",
+    "english": "He's taking the last seat on the bus.",
+    "full": "Él está agarrando el último asiento del autobús.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Uds. están ____ un resfriado porque están saliendo bajo la lluvia.",
+    "english": "You're catching a cold because you're going out in the rain.",
+    "full": "Uds. están agarrando un resfriado porque están saliendo bajo la lluvia.",
+    "subject": "Uds."
+  }
+]

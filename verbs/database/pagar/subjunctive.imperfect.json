@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Quería que ____ la cuenta antes de que te fueras.",
+    "english": "I wanted you to pay the bill before you left.",
+    "full": "Quería que pagaras la cuenta antes de que te fueras.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Ella pidió que yo ____ en efectivo.",
+    "english": "She asked that I pay in cash.",
+    "full": "Ella pidió que yo pagara en efectivo.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Esperaban que él ____ la cena.",
+    "english": "They hoped he would pay for dinner.",
+    "full": "Esperaban que él pagara la cena.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Insistimos en que Uds. ____ el monto completo.",
+    "english": "We insisted that you all pay the full amount.",
+    "full": "Insistimos en que Uds. pagaran el monto completo.",
+    "subject": "Uds."
+  },
+  {
+    "blanked": "Era importante que nosotros ____ a tiempo.",
+    "english": "It was important that we pay on time.",
+    "full": "Era importante que nosotros pagáramos a tiempo.",
+    "subject": "nosotros"
+  }
+]

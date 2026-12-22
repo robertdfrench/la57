@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo ____ la reunión a las nueve.",
+    "english": "I used to start the meeting at nine.",
+    "full": "Yo iniciaba la reunión a las nueve.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú ____ tu tarea después de cenar.",
+    "english": "You used to begin your homework after dinner.",
+    "full": "Tú iniciabas tu tarea después de cenar.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ____ el proceso con una llamada telefónica.",
+    "english": "He used to initiate the process with a phone call.",
+    "full": "Él iniciaba el proceso con una llamada telefónica.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros ____ el día con café.",
+    "english": "We used to start the day with coffee.",
+    "full": "Nosotros iniciábamos el día con café.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. ____ las clases a tiempo.",
+    "english": "You all used to begin the classes on time.",
+    "full": "Uds. iniciaban las clases a tiempo.",
+    "subject": "Uds."
+  }
+]

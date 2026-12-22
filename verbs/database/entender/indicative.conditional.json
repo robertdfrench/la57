@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo entendería mejor la explicación con un ejemplo.",
+    "subject": "yo",
+    "english": "I would understand the explanation better with an example.",
+    "blanked": "Yo ____ mejor la explicación con un ejemplo."
+  },
+  {
+    "full": "Tú entenderías el mensaje si lo leyeras con calma.",
+    "subject": "tú",
+    "english": "You would understand the message if you read it carefully.",
+    "blanked": "Tú ____ el mensaje si lo leyeras con calma."
+  },
+  {
+    "full": "Ella entendería las instrucciones después de que se las explicaran.",
+    "subject": "ella",
+    "english": "She would understand the instructions after they explained them to her.",
+    "blanked": "Ella ____ las instrucciones después de que se las explicaran."
+  },
+  {
+    "full": "Nosotros entenderíamos el problema si revisáramos los datos.",
+    "subject": "nosotros",
+    "english": "We would understand the problem if we reviewed the data.",
+    "blanked": "Nosotros ____ el problema si revisáramos los datos."
+  },
+  {
+    "full": "Uds. entenderían por qué cambiaron el horario.",
+    "subject": "Uds.",
+    "english": "You would understand why they changed the schedule.",
+    "blanked": "Uds. ____ por qué cambiaron el horario."
+  }
+]

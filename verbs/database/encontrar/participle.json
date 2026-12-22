@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Yo he ____ las llaves que dejaste en la barra de la cocina.",
+    "english": "I’ve found the keys you left on the kitchen counter.",
+    "full": "Yo he encontrado las llaves que dejaste en la barra de la cocina.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Tú has ____ el mismo problema dos veces esta semana.",
+    "english": "You’ve encountered the same problem twice this week.",
+    "full": "Tú has encontrado el mismo problema dos veces esta semana.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Él ha ____ a los nuevos vecinos por casualidad en el mercado.",
+    "english": "He has met the new neighbors by chance at the market.",
+    "full": "Él ha encontrado a los nuevos vecinos por casualidad en el mercado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Nosotros hemos ____ un lugar tranquilo para platicar.",
+    "english": "We’ve found a quiet place to talk.",
+    "full": "Nosotros hemos encontrado un lugar tranquilo para platicar.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Uds. han ____ los documentos que necesitamos.",
+    "english": "You all have found the documents we need.",
+    "full": "Uds. han encontrado los documentos que necesitamos.",
+    "subject": "Uds."
+  }
+]

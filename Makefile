@@ -1,7 +1,10 @@
 .PHONY: install verbs trim
 
+run: install
+	srmeeseeks
+
 install: verbs
-	cargo install --path .
+	cargo install --locked --path .
 
 verbs:
 	$(MAKE) -C verbs all

@@ -1,0 +1,73 @@
+{
+  "conjugations": {
+    "gerund": "cambiando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "se cambiarían",
+        "nosotros": "nos cambiaríamos",
+        "tú": "te cambiarías",
+        "yo": "me cambiaría",
+        "él": "se cambiaría"
+      },
+      "future": {
+        "Uds.": "se cambiarán",
+        "nosotros": "nos cambiaremos",
+        "tú": "te cambiarás",
+        "yo": "me cambiaré",
+        "él": "se cambiará"
+      },
+      "imperfect": {
+        "Uds.": "se cambiaban",
+        "nosotros": "nos cambiábamos",
+        "tú": "te cambiabas",
+        "yo": "me cambiaba",
+        "él": "se cambiaba"
+      },
+      "present": {
+        "Uds.": "se cambian",
+        "nosotros": "nos cambiamos",
+        "tú": "te cambias",
+        "yo": "me cambio",
+        "él": "se cambia"
+      },
+      "preterite": {
+        "Uds.": "se cambiaron",
+        "nosotros": "nos cambiamos",
+        "tú": "te cambiaste",
+        "yo": "me cambié",
+        "él": "se cambió"
+      }
+    },
+    "participle": "cambiado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "se cambiaran",
+        "nosotros": "nos cambiáramos",
+        "tú": "te cambiaras",
+        "yo": "me cambiara",
+        "él": "se cambiara"
+      },
+      "present": {
+        "Uds.": "se cambien",
+        "nosotros": "nos cambiemos",
+        "tú": "te cambies",
+        "yo": "me cambie",
+        "él": "se cambie"
+      }
+    }
+  },
+  "english": [
+    "to change (clothes)",
+    "to change (one's clothes)",
+    "to move (to a new home)"
+  ],
+  "infinitive": "cambiarse",
+  "kind": "pronominal",
+  "pronominal_gerunds": {
+    "Uds.": "cambiándose",
+    "nosotros": "cambiándonos",
+    "tú": "cambiándote",
+    "yo": "cambiándome",
+    "él": "cambiándose"
+  }
+}

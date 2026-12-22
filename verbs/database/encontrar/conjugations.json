@@ -1,0 +1,65 @@
+{
+  "conjugations": {
+    "gerund": "encontrando",
+    "indicative": {
+      "conditional": {
+        "Uds.": "encontrarían",
+        "nosotros": "encontraríamos",
+        "tú": "encontrarías",
+        "yo": "encontraría",
+        "él": "encontraría"
+      },
+      "future": {
+        "Uds.": "encontrarán",
+        "nosotros": "encontraremos",
+        "tú": "encontrarás",
+        "yo": "encontraré",
+        "él": "encontrará"
+      },
+      "imperfect": {
+        "Uds.": "encontraban",
+        "nosotros": "encontrábamos",
+        "tú": "encontrabas",
+        "yo": "encontraba",
+        "él": "encontraba"
+      },
+      "present": {
+        "Uds.": "encuentran",
+        "nosotros": "encontramos",
+        "tú": "encuentras",
+        "yo": "encuentro",
+        "él": "encuentra"
+      },
+      "preterite": {
+        "Uds.": "encontraron",
+        "nosotros": "encontramos",
+        "tú": "encontraste",
+        "yo": "encontré",
+        "él": "encontró"
+      }
+    },
+    "participle": "encontrado",
+    "subjunctive": {
+      "imperfect": {
+        "Uds.": "encontraran",
+        "nosotros": "encontráramos",
+        "tú": "encontraras",
+        "yo": "encontrara",
+        "él": "encontrara"
+      },
+      "present": {
+        "Uds.": "encuentren",
+        "nosotros": "encontremos",
+        "tú": "encuentres",
+        "yo": "encuentre",
+        "él": "encuentre"
+      }
+    }
+  },
+  "english": [
+    "to find",
+    "to encounter",
+    "to meet (by chance)"
+  ],
+  "infinitive": "encontrar"
+}

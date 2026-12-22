@@ -1,0 +1,32 @@
+[
+  {
+    "full": "Yo he iniciado el trámite esta mañana.",
+    "subject": "yo",
+    "english": "I started the process this morning.",
+    "blanked": "Yo he ____ el trámite esta mañana."
+  },
+  {
+    "full": "Tú has iniciado la conversación con el equipo.",
+    "subject": "tú",
+    "english": "You started the conversation with the team.",
+    "blanked": "Tú has ____ la conversación con el equipo."
+  },
+  {
+    "full": "Él ha iniciado la sesión desde su computadora.",
+    "subject": "él",
+    "english": "He started the session from his computer.",
+    "blanked": "Él ha ____ la sesión desde su computadora."
+  },
+  {
+    "full": "Nosotros hemos iniciado el proyecto con una reunión breve.",
+    "subject": "nosotros",
+    "english": "We started the project with a short meeting.",
+    "blanked": "Nosotros hemos ____ el proyecto con una reunión breve."
+  },
+  {
+    "full": "Uds. han iniciado el proceso de inscripción en línea.",
+    "subject": "Uds.",
+    "english": "You started the registration process online.",
+    "blanked": "Uds. han ____ el proceso de inscripción en línea."
+  }
+]

@@ -1,9 +1,9 @@
 [
   {
-    "full": "Ayer inicié el trámite en línea.",
+    "full": "Inicié el curso el lunes.",
     "subject": "yo",
-    "english": "Yesterday, I started the application process online.",
-    "blanked": "Ayer ____ el trámite en línea."
+    "english": "I started the course on Monday.",
+    "blanked": "____ el curso el lunes."
   },
   {
     "full": "Iniciaste la reunión a tiempo.",
@@ -12,21 +12,21 @@
     "blanked": "____ la reunión a tiempo."
   },
   {
-    "full": "El curso inició el lunes pasado.",
+    "full": "Inició el proyecto con una junta breve.",
     "subject": "él",
-    "english": "The course started last Monday.",
-    "blanked": "El curso ____ el lunes pasado."
+    "english": "He started the project with a brief meeting.",
+    "blanked": "____ el proyecto con una junta breve."
   },
   {
-    "full": "Iniciamos la mudanza temprano.",
+    "full": "Iniciamos la capacitación en enero.",
     "subject": "nosotros",
-    "english": "We started moving early.",
-    "blanked": "____ la mudanza temprano."
+    "english": "We started the training in January.",
+    "blanked": "____ la capacitación en enero."
   },
   {
-    "full": "Uds. iniciaron la búsqueda desde la mañana.",
+    "full": "Iniciaron la obra la semana pasada.",
     "subject": "Uds.",
-    "english": "You all started the search in the morning.",
-    "blanked": "Uds. ____ la búsqueda desde la mañana."
+    "english": "You all started construction last week.",
+    "blanked": "____ la obra la semana pasada."
   }
 ]

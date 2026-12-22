@@ -1,0 +1,32 @@
+[
+  {
+    "blanked": "Espero que ____ las llaves antes de que nos vayamos.",
+    "english": "I hope I find the keys before we leave.",
+    "full": "Espero que encuentre las llaves antes de que nos vayamos.",
+    "subject": "yo"
+  },
+  {
+    "blanked": "Espero que ____ un buen lugar para comer.",
+    "english": "I hope you find a good place to eat.",
+    "full": "Espero que encuentres un buen lugar para comer.",
+    "subject": "tú"
+  },
+  {
+    "blanked": "Espero que él se ____ con Ana por casualidad en el mercado.",
+    "english": "I hope he meets Ana by chance at the market.",
+    "full": "Espero que él se encuentre con Ana por casualidad en el mercado.",
+    "subject": "él"
+  },
+  {
+    "blanked": "Espero que ____ una solución hoy.",
+    "english": "I hope we find a solution today.",
+    "full": "Espero que encontremos una solución hoy.",
+    "subject": "nosotros"
+  },
+  {
+    "blanked": "Espero que ____ la dirección sin problema.",
+    "english": "I hope you all find the address without trouble.",
+    "full": "Espero que encuentren la dirección sin problema.",
+    "subject": "Uds."
+  }
+]
