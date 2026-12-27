@@ -86,6 +86,33 @@ fn reveals_answer(prompt: &str, answer: &str) -> bool {
 }
 
 impl Exercise {
+    pub(super) fn route_translation(&self) -> Self {
+        let word = headword(&self.prompt);
+        let rows = &AUTHORED[&word];
+        // Prefer a cue authored for this headword over a row that merely accepts it as a synonym.
+        let mut matching = rows
+            .iter()
+            .rev()
+            .filter(|row| row.glosses.iter().any(|g| self.accepts(g)));
+        let row = matching
+            .clone()
+            .find(|row| normalized(row.answers[0]) == word)
+            .or_else(|| matching.next())
+            .unwrap_or_else(|| panic!("missing production cue for {word}"));
+        let mut pair = Pair::default();
+        pair.add(
+            row.prompt,
+            &row.answers,
+            Recognition {
+                word,
+                glosses: row.glosses.iter().map(|g| g.to_string()).collect(),
+                contexts: Vec::new(),
+                single_reading: false,
+            },
+        );
+        pair.exercise(normalized(row.prompt))
+    }
+
     /// Tutor-created topic words must be usable in both directions on arrival.
     pub(crate) fn new_topic_word(word: String, answers: Vec<String>) -> Result<Self> {
         let word = Self::meaning(word, answers)?;

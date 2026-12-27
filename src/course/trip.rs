@@ -94,6 +94,7 @@ struct Term {
     context: String,
 }
 
+#[derive(Default)]
 pub struct Scene {
     pub description: String,
     pub question: String,
@@ -141,7 +142,7 @@ impl Scene {
 
     // Brackets teach an expression alongside its components. Braces group a name
     // or lexical unit. A marked pronominal verb has a single conjugation slot.
-    fn parse_line(&mut self, marked: &str) -> String {
+    pub(super) fn parse_line(&mut self, marked: &str) -> String {
         let plain = marked.replace(['[', ']', '{', '}'], "");
         let mut chars = marked.chars().peekable();
         let mut pos = 0;
@@ -348,7 +349,7 @@ impl Course {
         };
         // Keep the learning-set cap. A displaced review retains its history and
         // is eligible for readmission through the usual postponed queue.
-        let replace = if self.needed() == 0 {
+        let replace = if self.mode != super::StudyMode::Route && self.needed() == 0 {
             let slot = self.active.iter().rposition(|e| {
                 e.review.correct == 0
                     && !e
@@ -431,9 +432,12 @@ pub enum TripTurn {
 }
 
 impl Store {
-    pub fn prepare_trip(&mut self, step: usize, now: u64) -> Result<TripTurn> {
-        let first = !self.course.trip_requested;
-        self.course.trip_requested = true;
+    pub fn prepare_trip(&mut self, step: usize, now: u64, requested: bool) -> Result<TripTurn> {
+        // An automatic route turn can teach one scene prerequisite, then return
+        // to the city reading. An explicit writing request follows the scene through.
+        let first = !self.course.trip_requested
+            && (requested || self.course.mode != super::StudyMode::Route);
+        self.course.trip_requested |= first;
         let (turn, changed) = self.course.trip_review(&scenes()[step], now);
         if matches!(turn, TripTurn::Review(_)) {
             self.course.review_source = super::ReviewSource::ScenePrerequisite;
@@ -630,7 +634,7 @@ mod tests {
         let mut store = Store::open_at(&legacy, &[], &[], &[]).unwrap();
         store.course.finish_writing(submission(None)); // Older work and explicit readings.
         let now = 100;
-        let TripTurn::Review(first) = store.prepare_trip(0, now).unwrap() else {
+        let TripTurn::Review(first) = store.prepare_trip(0, now, true).unwrap() else {
             panic!()
         };
         let key = store.course.active[first].exercise.identity();
@@ -642,7 +646,7 @@ mod tests {
         assert!(store.course.trip_requested);
         let mut time = now;
         for _ in 0..100 {
-            match store.prepare_trip(0, time).unwrap() {
+            match store.prepare_trip(0, time, true).unwrap() {
                 TripTurn::Ready => break,
                 TripTurn::Waiting => time += 60,
                 TripTurn::Review(i) => {
@@ -670,12 +674,12 @@ mod tests {
                 }
             }
         }
-        assert_eq!(store.prepare_trip(0, time).unwrap(), TripTurn::Ready);
+        assert_eq!(store.prepare_trip(0, time, true).unwrap(), TripTurn::Ready);
         assert_eq!(store.course.active.len(), 100);
         store.save().unwrap();
         drop(store);
         let mut store = Store::open_at(&legacy, &[], &[], &[]).unwrap();
-        assert_eq!(store.prepare_trip(0, time).unwrap(), TripTurn::Ready);
+        assert_eq!(store.prepare_trip(0, time, true).unwrap(), TripTurn::Ready);
         store.course.finish_writing(submission(Some(0)));
         store.save().unwrap();
         drop(store);

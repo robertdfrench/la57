@@ -18,6 +18,13 @@ pub(super) fn draw(frame: &mut Frame, level: usize, bonus: bool) {
             .height
             .saturating_sub(height + 1 + gap + 2 * u16::from(show_level))
             / 2;
+    if y >= area.y + 5 {
+        super::masthead::draw(
+            frame,
+            Rect::new(area.x, area.y, area.width, (y - area.y - 1).min(9)),
+            level,
+        );
+    }
     let row = |y| Rect::new(area.x, y, area.width, 1);
     if show_level {
         let label = if mx {

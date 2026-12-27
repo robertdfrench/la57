@@ -101,6 +101,9 @@ impl Course {
                 "country": if self.in_mexico() { "Mexico" } else { "United States" },
             },
             "needed_for_story":missing_story,"upcoming":upcoming,"already_queued":recent});
+        if self.mode == super::StudyMode::Route {
+            context["current_reading"] = json!(self.reading_passage());
+        }
         if puzzle {
             let missing_puzzle = state
                 .puzzles

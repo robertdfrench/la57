@@ -9,17 +9,36 @@ pub(super) const WRITING: Color = Color::Rgb(253, 227, 166);
 pub(super) const READING: Color = Color::Rgb(235, 208, 228);
 pub(super) const NEUTRAL: Color = Color::Rgb(219, 222, 231);
 const CHOICES: Color = Color::Rgb(252, 208, 177);
+const MEANING: Color = Color::Rgb(190, 222, 247);
+const SENSE: Color = Color::Rgb(218, 201, 246);
+const CONJUGATION: Color = Color::Rgb(194, 229, 223);
+const TRANSLATION: Color = Color::Rgb(246, 219, 180);
+const BLANK: Color = Color::Rgb(244, 208, 225);
+pub(super) const PALETTE: [Color; 9] = [
+    MEANING,
+    SENSE,
+    CONJUGATION,
+    TRANSLATION,
+    BLANK,
+    CHOICES,
+    WRITING,
+    READING,
+    NEUTRAL,
+];
 pub(super) const INK: Color = Color::Rgb(36, 40, 55);
+pub(super) const DIRECTION: Color = Color::Rgb(64, 62, 83);
+pub(super) const ERROR: Color = Color::Rgb(137, 34, 44);
+pub(super) const DEBUG_NOTICE: Color = Color::Rgb(110, 64, 10);
 
 pub(super) fn exercise_color(card: &Exercise) -> Color {
     match card.kind {
         Kind::MultipleChoice => CHOICES,
         Kind::Sense if !card.choices.is_empty() => CHOICES,
-        Kind::Meaning | Kind::Introduction => Color::Rgb(190, 222, 247),
-        Kind::Sense => Color::Rgb(218, 201, 246),
-        Kind::Conjugation(_) => Color::Rgb(194, 229, 223),
-        Kind::Translation => Color::Rgb(246, 219, 180),
-        Kind::Blank => Color::Rgb(244, 208, 225),
+        Kind::Meaning | Kind::Introduction => MEANING,
+        Kind::Sense => SENSE,
+        Kind::Conjugation(_) => CONJUGATION,
+        Kind::Translation => TRANSLATION,
+        Kind::Blank => BLANK,
     }
 }
 
@@ -28,8 +47,11 @@ pub(super) fn heading() -> Line<'static> {
 }
 
 pub(super) struct CardView<'a> {
+    pub title: String,
     pub face: Vec<Line<'a>>,
     pub response: Vec<Line<'a>>,
+    // Where the browser inserts its native answer field among the response lines.
+    pub answer_row: Option<usize>,
     pub color: Color,
     // Logical response line and text up to the editing cursor (or chosen option).
     pub focus: Option<(usize, String)>,
@@ -51,10 +73,12 @@ fn visible(column: Rect, scroll: u16, start: u16, height: u16) -> (Rect, u16) {
 }
 
 impl CardView<'_> {
-    pub fn draw(self, frame: &mut Frame, area: Rect, scroll: &mut u16) {
+    pub fn draw(mut self, frame: &mut Frame, area: Rect, scroll: &mut u16) {
         if area.is_empty() {
             return;
         }
+        self.face.insert(0, Line::default());
+        self.face.insert(0, Line::from(self.title));
         let available = area
             .width
             .saturating_sub(if area.width >= 30 { 4 } else { 0 })
@@ -190,9 +214,11 @@ mod tests {
             terminal
                 .draw(|frame| {
                     CardView {
-                        face: vec!["#315 · Choose an answer".into(), "¿Quién firma?".into()],
+                        title: "#315 · Choose an answer".into(),
+                        face: vec!["¿Quién firma?".into()],
                         response: vec!["1. La gerente".into(), "2. La cajera".into()],
                         color: CHOICES,
+                        answer_row: None,
                         focus: None,
                     }
                     .draw(frame, frame.area(), &mut scroll);
@@ -234,9 +260,11 @@ mod tests {
                     let mut response = vec![Line::from("una respuesta larga"); 20];
                     response.push("fin▏".into());
                     CardView {
+                        title: "Escritura".into(),
                         face: vec!["Escribe dos frases.".into()],
                         color: WRITING,
                         response,
+                        answer_row: None,
                         focus: editing.then(|| (20, "fin▏".into())),
                     }
                     .draw(frame, frame.area(), &mut scroll);

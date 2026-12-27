@@ -25,6 +25,60 @@ fn height(levels: &[&str]) -> usize {
         - usize::from(levels.last() == Some(&FRONTERA))
 }
 
+pub(super) fn earned(level: usize) -> Vec<Line<'static>> {
+    badge_lines(&ROUTE[..level], false, false)
+}
+
+fn badge_lines(visible: &[&str], clipped_above: bool, clipped_below: bool) -> Vec<Line<'static>> {
+    let mut lines = Vec::new();
+    for (i, &code) in visible.iter().enumerate() {
+        if code == FRONTERA {
+            lines.push(Line::from(FRONTERA).centered());
+            continue;
+        }
+        let (left, right) = if code.starts_with("US-") {
+            (Color::Red, Color::Blue)
+        } else {
+            (Color::Green, Color::Red)
+        };
+        let edge = |start: &'static str, middle: &'static str, end: &'static str| {
+            Line::from(vec![start.fg(left), middle.white(), end.fg(right)])
+        };
+        if i == 0 || visible[i - 1] == FRONTERA {
+            let above = clipped_above && lines.len() <= 1;
+            lines.push(edge(
+                "╭──",
+                if above {
+                    "─▲──"
+                } else {
+                    "────"
+                },
+                "──╮",
+            ));
+        } else {
+            lines.push(edge("├──", "────", "──┤"));
+        }
+        lines.push(Line::from(vec![
+            "│".fg(left),
+            Span::raw(format!("{code:^8}")),
+            "│".fg(right),
+        ]));
+        if i + 1 == visible.len() || visible[i + 1] == FRONTERA {
+            let below = clipped_below && i + 2 >= visible.len();
+            lines.push(edge(
+                "╰──",
+                if below {
+                    "─▼──"
+                } else {
+                    "────"
+                },
+                "──╯",
+            ));
+        }
+    }
+    lines
+}
+
 #[derive(Default)]
 pub(super) struct Badges {
     area: Rect,
@@ -51,52 +105,7 @@ impl Badges {
             visible = &visible[..visible.len() - 1];
         }
 
-        let mut lines = Vec::new();
-        for (i, &code) in visible.iter().enumerate() {
-            if code == FRONTERA {
-                lines.push(Line::from(FRONTERA).centered());
-                continue;
-            }
-            let (left, right) = if code.starts_with("US-") {
-                (Color::Red, Color::Blue)
-            } else {
-                (Color::Green, Color::Red)
-            };
-            let edge = |start: &'static str, middle: &'static str, end: &'static str| {
-                Line::from(vec![start.fg(left), middle.white(), end.fg(right)])
-            };
-            if i == 0 || visible[i - 1] == FRONTERA {
-                let above = self.offset > 0 && lines.len() <= 1;
-                lines.push(edge(
-                    "╭──",
-                    if above {
-                        "─▲──"
-                    } else {
-                        "────"
-                    },
-                    "──╮",
-                ));
-            } else {
-                lines.push(edge("├──", "────", "──┤"));
-            }
-            lines.push(Line::from(vec![
-                "│".fg(left),
-                Span::raw(format!("{code:^8}")),
-                "│".fg(right),
-            ]));
-            if i + 1 == visible.len() || visible[i + 1] == FRONTERA {
-                let below = self.offset < self.max_offset && i + 2 >= visible.len();
-                lines.push(edge(
-                    "╰──",
-                    if below {
-                        "─▼──"
-                    } else {
-                        "────"
-                    },
-                    "──╯",
-                ));
-            }
-        }
+        let lines = badge_lines(visible, self.offset > 0, self.offset < self.max_offset);
         self.area = Rect::new(area.right() - WIDTH, area.y, WIDTH, lines.len() as u16);
         frame.render_widget(Paragraph::new(lines), self.area);
         Rect {

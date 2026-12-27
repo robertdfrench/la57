@@ -10,11 +10,11 @@ use std::time::{Duration, Instant};
 const FLASH: Duration = Duration::from_millis(240);
 
 #[derive(Clone, Copy, PartialEq, Eq)]
-struct Shortcut {
-    key: &'static str,
-    label: &'static str,
-    event: KeyEvent,
-    available: bool,
+pub(super) struct Shortcut {
+    pub(super) key: &'static str,
+    pub(super) label: &'static str,
+    pub(super) event: KeyEvent,
+    pub(super) available: bool,
 }
 
 fn shortcut(key: &'static str, label: &'static str, code: KeyCode) -> Shortcut {
@@ -45,8 +45,11 @@ impl Shortcut {
 }
 
 impl Study {
-    fn shortcuts(&self) -> Vec<Shortcut> {
+    pub(super) fn shortcuts(&self) -> Vec<Shortcut> {
         let mut keys = self.actions();
+        if self.store.course.mode == crate::course::StudyMode::Drills {
+            keys.retain(|s| !matches!(s.event.code, KeyCode::F(1..=6 | 8) | KeyCode::Char('d')));
+        }
         if self.store.course.in_mexico() {
             for button in &mut keys {
                 if button.key == "Space" {

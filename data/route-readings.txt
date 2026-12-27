@@ -1,0 +1,121 @@
+# Knoxville | Packing the car | La cajuela
+Kevin busca las llaves. | las llaves | Kevin is looking for the keys.
+Las llaves están en la cajuela. | están | The keys are in the trunk.
+? What is Kevin looking for? | The keys | A suitcase | A book | His car
+? Where will he find them? | In the trunk | Under the seat | In his pocket | At the door
+
+# Tuscaloosa | Dinner at the inn | La cena en la posada
+En la posada, la dueña prepara la cena. | la dueña | At the inn, the owner makes dinner.
+Kevin bate los huevos y tú picas la cebolla. | picas | Kevin beats the eggs and you chop the onion.
+La dueña calienta las tortillas en el comal. | en el comal | The owner heats the tortillas on the griddle.
+? Which part of dinner do you prepare? | The onion | The eggs | The tortillas | The beans
+? What does the owner use the griddle for? | Warming tortillas | Beating eggs | Chopping an onion | Serving dinner
+
+# New Orleans | A sketch from the conference | Un dibujo del congreso
+En {Nueva Orleans}, una geóloga muestra dos piedras casi iguales. | casi iguales | In New Orleans, a geologist shows two nearly identical rocks.
+Kevin mira las piedras. | las piedras | Kevin looks at the rocks.
+Un científico dibuja un río en una servilleta. | en una servilleta | A scientist draws a river on a napkin.
+Guardas la servilleta [junto al] mapa. | junto al | You put the napkin away next to the map.
+? What makes the two rocks hard to tell apart? | They look nearly alike | They are under the map | They are in a river | Someone wrapped them up
+? What do you keep from the meeting? | A sketch of a river | Both rocks | The scientist’s map | A picture of the geologist
+
+# San Antonio | A map under the books | Un mapa bajo los libros
+En {San Antonio}, Kevin busca el hotel. | busca | In San Antonio, Kevin looks for the hotel.
+El mapa está en la cajuela, bajo una caja de libros. | bajo | The map is in the trunk, under a box of books.
+Kevin apenas puede levantar la caja. | apenas puede | Kevin can barely lift the box.
+Tú sacas el mapa mientras Kevin sostiene la caja. | mientras | You pull out the map while Kevin holds the box.
+? Why is getting the map a two-person job? | A heavy box is on top of it | The trunk has two locks | The map is torn in half | Neither person can find the car
+? Who actually takes out the map? | You do | Kevin does | The hotel owner does | A passerby does
+
+# Laredo | The missing passport | El pasaporte perdido
+En Laredo, Kevin firma la póliza y pide una copia. | pide | In Laredo, Kevin signs the policy and asks for a copy.
+En el hotel, abre la bolsa de los documentos. | de los documentos | At the hotel, he opens the bag holding the documents.
+La copia está en la bolsa, pero su pasaporte no aparece. | no aparece | The copy is in the bag, but his passport is nowhere to be found.
+
+Tú revisas la cajuela. | revisas | You check the trunk.
+Kevin revisa los bolsillos y luego mira debajo del asiento. | debajo del | Kevin checks his pockets and then looks under the seat.
+Una esquina del pasaporte asoma debajo del asiento. | asoma | A corner of the passport sticks out from under the seat.
+? Which document is already in the bag? | A copy of the policy | Kevin’s passport | His driver’s license | The vehicle registration
+? Which observation ends the search? | Kevin can see a corner of the passport | The hotel returns the bag | You find the passport in the trunk | The agent brings another copy
+
+# Frontera | Crossing the bridge | El cruce del puente
+En [la fila del puente], Kevin practica su respuesta [en voz baja]. | en voz baja | In line on the bridge, Kevin practices his answer quietly.
+Un [agente de aduana] pregunta cuál es el destino de Kevin. | cuál es | A customs officer asks where Kevin is headed.
+Kevin explica que lleva sus cosas a la {Ciudad de México}. | que lleva | Kevin explains that he is taking his belongings to Mexico City.
+
+Por la ventana [se ven] libros y papeles [hasta el techo]. | se ven | Books and papers can be seen through the window, piled up to the roof.
+Con tantos libros [a la vista], los agentes deciden que no [hace falta] revisar el coche. | hace falta | With so many books in plain sight, the officers decide there is no need to search the car.
+Ya en {Nuevo Laredo}, Kevin [por fin] respira tranquilo. | por fin | Once in Nuevo Laredo, Kevin finally breathes easy.
+? What does Kevin rehearse on the bridge? | His answer to the officer | A request for insurance | Directions to the hotel | A question about the books
+? Why do the officers let the car through? | The visible load fits Kevin’s explanation | They have already unloaded the boxes | Kevin is returning home empty-handed | The papers are hidden from view
+
+# Monterrey | A night out | Una noche en Monterrey
+Desde el cuarto, Monterrey parece un mar de luces. | Desde el cuarto | From the room, Monterrey looks like a sea of lights.
+Kevin encuentra un antro cerca del hotel. | cerca del | Kevin finds a nightclub near the hotel.
+En la entrada, el encargado mira sus tenis. | sus tenis | At the entrance, the man in charge looks at Kevin’s sneakers.
+
+El encargado explica que [hace falta] [ropa más elegante]. | más elegante | The man in charge explains that dressier clothes are required.
+Kevin tiene una [camisa de vestir], pero está [al fondo] de la cajuela. | al fondo | Kevin has a dress shirt, but it is at the back of the trunk.
+Para sacar la camisa, necesita sacar las cajas de libros. | Para sacar | To get the shirt out, he needs to take out the boxes of books.
+[De regreso] al hotel, Kevin anota la expresión [de punta en blanco]. | de punta en blanco | On the way back to the hotel, Kevin writes down the expression “dressed to the nines.”
+? What does the man at the entrance notice? | Kevin’s footwear | Kevin’s hotel key | The shirt in the trunk | A box of books
+? Why would changing clothes take some work? | Boxes block access to the shirt | The hotel is across the city | The shirt belongs to the doorman | Kevin has to buy a new suitcase
+
+# San Luis Potosí | A Christmas photo | Una foto de Navidad
+En {San Luis Potosí}, las luces de Navidad iluminan la {Plaza de Armas}. | iluminan | In San Luis Potosí, the Christmas lights light up the Plaza de Armas.
+Una familia canta [junto al] [árbol de Navidad]. | junto al | A family sings beside the Christmas tree.
+Kevin quiere [tomar una foto], pero un puesto tapa el árbol. | pero | Kevin wants to take a picture, but a stand blocks his view of the tree.
+
+Desde la puerta del hotel [se ven] el árbol y la familia. | se ven | Both the tree and the family are visible from the hotel door.
+Kevin toma la foto desde la puerta. | desde | Kevin takes the picture from the doorway.
+[Antes de] salir, muestra la foto al conserje. | Antes de | Before leaving, he shows the photo to the concierge.
+El conserje señala el puesto y explica que la señora vende tacos [al caer la tarde]. | al caer la tarde | The concierge points to the stand and explains that the woman sells tacos at dusk.
+? Why does Kevin change where he stands? | He wants a clear view of the tree | The family asks him to leave | The lights have gone out | He needs to buy tacos
+? What does the concierge add to Kevin’s understanding of the photo? | What the stand sells and when | Who put up the tree | Where the family lives | How to reach the plaza
+
+# Querétaro | The missing address number | El número que falta
+En Querétaro paran a [estirar las piernas]. | a estirar | In Querétaro they stop to stretch their legs.
+En una banca, Kevin repasa la libreta del viaje mientras tú miras el mapa. | mientras | On a bench, Kevin reviews the trip notebook while you look at the map.
+La libreta tiene la [dirección del departamento], pero no tiene el número. | no tiene | The notebook has the apartment address, but it is missing the number.
+
+Kevin manda una foto de la página a Paul. | a Paul | Kevin sends Paul a photo of the page.
+Paul contesta con el número y una indicación para llegar al departamento. | para llegar | Paul replies with the number and directions for getting to the apartment.
+Kevin anota el número [para que] tú también puedas encontrar la entrada. | puedas | Kevin writes down the number so that you too can find the entrance.
+
+[Antes de] salir hacia la capital, tú revisas la página. | hacia | Before leaving for the capital, you check the page.
+Ya pueden guardar el mapa sin perder la dirección. | sin perder | Now you can put the map away without losing the address.
+? Why does Kevin send a photograph? | To show Paul which detail is missing | To show Paul a view of the city | To ask Paul to return the notebook | To tell Paul the car has broken down
+? What has changed by the time you leave the bench? | The notebook has the missing number | Paul has moved to another apartment | The map has been left behind | You have booked a hotel in Querétaro
+
+# Ciudad de México | Moving day | La mudanza
+Al entrar a la capital, los letreros indican varias salidas [a la vez]. | Al entrar | As you enter the capital, the signs show several exits at once.
+El [carril de cuota] que necesitan pide un [dispositivo de pago]. | que necesitan | The toll lane you need requires a payment device.
+Kevin no lo tiene. | lo | Kevin does not have it.
+Un trabajador señala una ruta que acepta efectivo. | que acepta | A worker points out a route where you can pay in cash.
+
+La nueva ruta pasa por una calle estrecha. | por una calle | The new route goes down a narrow street.
+Paul ya aguarda en la puerta del departamento cuando llega el coche. | cuando | Paul is already waiting at the apartment door when the car arrives.
+Las cajas de libros apenas caben por la puerta. | caben | The boxes of books barely fit through the doorway.
+
+Paul arma un librero mientras Kevin separa sus apuntes para la UNAM. | mientras | Paul assembles a bookcase while Kevin sorts his notes for UNAM.
+En la primera cena del departamento, Kevin prepara los huevos que aprendió a cocinar en la posada. | aprendió | For the first dinner in the apartment, Kevin makes the eggs he learned to cook at the inn.
+Esta vez cocina [sin ayuda]. | sin ayuda | This time he cooks without help.
+? Why do you take the worker’s route? | Kevin can pay cash there | It has wider streets | It goes around the apartment | Kevin already has a payment device
+? Which detail connects dinner in the apartment to Tuscaloosa? | Kevin cooks the eggs he learned to make at the inn | Paul brings the innkeeper’s comal | The innkeeper helps unpack | Kevin buys the same bookcase
+
+# Cuernavaca | The last page of the notebook | La última página de la libreta
+El veintitrés de diciembre salen hacia Cuernavaca. | hacia | On December twenty-third they leave for Cuernavaca.
+Paul quiere visitar la unidad del {Instituto de Matemáticas} de la UNAM en Cuernavaca. | quiere visitar | Paul wants to visit the Cuernavaca branch of UNAM’s Institute of Mathematics.
+En el instituto, una investigadora dibuja un problema en el pizarrón mientras Kevin anota una pregunta en la libreta. | mientras | At the institute, a researcher draws a problem on the board while Kevin writes a question in the notebook.
+
+[De regreso] al departamento, Paul busca los datos de los dos vuelos. | De regreso | On the way back to the apartment, Paul looks up the details of the two flights.
+Es veinticuatro de diciembre cuando tú y Paul salen hacia el aeropuerto. | cuando | It is December twenty-fourth when you and Paul leave for the airport.
+Kevin [se queda] en su nuevo hogar. | se queda | Kevin stays in his new home.
+Los vuelos salen de salas distintas. | distintas | The flights leave from different gates.
+
+Ya estás en la [sala de espera] cuando Kevin te manda una foto del librero que Paul [había armado]. | había armado | You are already in the waiting area when Kevin sends you a photo of the bookcase Paul had assembled.
+Ya está lleno de libros. | de libros | It is full of books now.
+Abres la libreta por [última vez] y miras el dibujo del río [junto al] mapa. | por última vez | You open the notebook one last time and look at the drawing of the river beside the map.
+Paul toma su vuelo y tú tomas el tuyo [de regreso] a casa. | el tuyo | Paul takes his flight and you take yours back home.
+? What happens between the institute visit and the trip to the airport? | Paul checks the details of both flights | Kevin boards his flight | The researcher visits the apartment | You return the notebook to the geologist
+? What does the last photo tell you about Kevin? | He has settled in with the books he brought | He is on the same flight as Paul | He left his books at the institute | He is waiting for you at the gate

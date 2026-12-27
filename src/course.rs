@@ -1,6 +1,7 @@
 pub(crate) mod adaptive;
 mod corrections;
 mod custom;
+mod route;
 mod sentence_cues;
 pub use corrections::ReviewSource;
 pub mod senses;
@@ -357,8 +358,18 @@ pub fn level_at(km: f64) -> usize {
     ROUTE_KM.partition_point(|&stop| stop <= km)
 }
 
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub enum StudyMode {
+    Route,
+    Drills,
+    #[default]
+    Tutor,
+}
+
 #[derive(Clone, Default, Debug, Deserialize, Serialize)]
 pub struct Course {
+    #[serde(skip)]
+    pub(crate) mode: StudyMode,
     #[serde(flatten)]
     pub points: Points,
     #[serde(default)]
@@ -496,24 +507,41 @@ pub struct Store {
 }
 
 impl Store {
-    pub fn open(verbs: &[String], forms: &[deck::Form], types: &[deck::Exercise]) -> Result<Self> {
-        Self::open_at(&state_path()?, verbs, forms, types)
+    pub fn open(
+        verbs: &[String],
+        forms: &[deck::Form],
+        types: &[deck::Exercise],
+        mode: StudyMode,
+    ) -> Result<Self> {
+        Self::open_mode(&state_path()?, verbs, forms, types, mode)
     }
 
+    #[cfg(test)]
     pub(crate) fn open_at(
         legacy: &Path,
         verbs: &[String],
         forms: &[deck::Form],
         types: &[deck::Exercise],
     ) -> Result<Self> {
+        Self::open_mode(legacy, verbs, forms, types, StudyMode::Tutor)
+    }
+
+    pub(crate) fn open_mode(
+        legacy: &Path,
+        verbs: &[String],
+        forms: &[deck::Form],
+        types: &[deck::Exercise],
+        mode: StudyMode,
+    ) -> Result<Self> {
         let path = course_path(legacy);
         let lock = lock_state(&path)?;
-        let course: Course = match File::open(&path) {
+        let mut course: Course = match File::open(&path) {
             Ok(file) => serde_json::from_reader(io::BufReader::new(file))
                 .with_context(|| format!("Reading {}", path.display()))?,
-            Err(err) if err.kind() == io::ErrorKind::NotFound => Course::starter(),
+            Err(err) if err.kind() == io::ErrorKind::NotFound => Course::new_game(mode),
             Err(err) => return Err(err.into()),
         };
+        course.mode = mode;
         let mut store = Self {
             course,
             path,
@@ -530,6 +558,7 @@ impl Store {
     fn prepare(&mut self) -> Result<()> {
         let course = &mut self.course;
         let legacy = &self.legacy;
+        let mode = course.mode;
         let catalog = deck::load(&self.verbs, &self.forms, &self.types)?;
         let filtered = !(self.verbs.is_empty() && self.forms.is_empty() && self.types.is_empty());
         let capped_health = course.points.remove_excess();
@@ -541,8 +570,9 @@ impl Store {
                 *course = (*checkpoint).clone();
                 course.checkpoint = Some(checkpoint);
             } else {
-                *course = Course::starter();
+                *course = Course::new_game(mode);
             }
+            course.mode = mode;
             course.drills_imported = true;
         }
         let migrating = !course.drills_imported;
@@ -587,7 +617,9 @@ impl Store {
         let restored = missing_subjects && course.restore_subjects(originals);
         let restored_english = course.restore_sentence_cues(originals);
         let initial = course.active.len();
-        course.prepare_reserve(catalog);
+        if mode != StudyMode::Route {
+            course.prepare_reserve(catalog);
+        }
         let cleaned_definitions = course.clean_definition_labels();
         let restored_senses = course.restore_sense_inventory();
         let added_senses = course.upgrade_definitions();
@@ -595,9 +627,9 @@ impl Store {
         let repaired_text = course.repair_text_cues();
         let restored_corrections = course.restore_corrections();
         let removed_suffix = course.retire_plural_suffix();
-        let staged = course.stage_prerequisites(None);
+        let staged = mode != StudyMode::Route && course.stage_prerequisites(None);
         let translations = course.sync_translations();
-        let orphaned = course.postpone_orphaned_translations();
+        let orphaned = mode != StudyMode::Route && course.postpone_orphaned_translations();
         course.admit();
         // Older saves have no historical snapshot. Keep the player's known
         // reviews and place their first fallback at the latest route stop.
@@ -653,6 +685,12 @@ impl Store {
                 self.save()?;
             }
             return Ok(Some(i));
+        }
+        if self.course.mode == StudyMode::Route {
+            if changed {
+                self.save()?;
+            }
+            return self.next_route_card(now);
         }
         if self.course.stage_prerequisites(None) || changed {
             self.course.admit();
@@ -735,6 +773,21 @@ impl Course {
         }
     }
 
+    fn new_game(mode: StudyMode) -> Self {
+        if mode == StudyMode::Route {
+            Self {
+                mode,
+                bare_cards: true,
+                ..Self::default()
+            }
+        } else {
+            Self {
+                mode,
+                ..Self::starter()
+            }
+        }
+    }
+
     pub fn starter() -> Self {
         let mut course = Course {
             bare_cards: true,
@@ -746,6 +799,14 @@ impl Course {
             course.active.push(entry);
         }
         course
+    }
+
+    pub(crate) fn automatic_writing_due(&self, reviewed: bool) -> bool {
+        if self.mode == StudyMode::Route {
+            reviewed && self.adaptive.turns.is_multiple_of(20)
+        } else {
+            self.needed() > 0
+        }
     }
 
     fn answered_correctly(&self) -> usize {
@@ -1046,6 +1107,17 @@ impl Course {
         {
             self.queue_related(&word);
         }
+        if self.mode == StudyMode::Route
+            && right
+            && let Some(&next_stop) = ROUTE_KM.get(previous_level)
+        {
+            let arrival = next_stop.ceil() as u64;
+            self.earned_km = if self.reading_passed(previous_level) {
+                arrival
+            } else {
+                self.earned_km.min(arrival - 1)
+            };
+        }
         self.admit();
         self.finish_review(previous_level);
     }
@@ -1086,7 +1158,9 @@ impl Course {
         let known = self.practiced_skills(true);
         let active: HashSet<_> = self.active.iter().map(|e| e.exercise.identity()).collect();
         let ready = |card: &Exercise| {
-            !active.contains(&card.identity()) && self.ready_for_review(card, &known)
+            !self.is_route_card(card)
+                && !active.contains(&card.identity())
+                && self.ready_for_review(card, &known)
         };
         let entry = if let Some(i) = self
             .postponed
@@ -1213,6 +1287,15 @@ impl Course {
             }
         }
         self.withdrawn.push(previous);
+        let level = self.level();
+        if self.mode == StudyMode::Route
+            && let Some(&next) = ROUTE_KM.get(level)
+            && self.reading_passed(level)
+        {
+            self.earned_km = next.ceil() as u64;
+            self.points.refill();
+            self.checkpoint_at(self.earned_km, self.points);
+        }
         self.admit();
         Ok(())
     }

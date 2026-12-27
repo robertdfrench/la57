@@ -1,11 +1,13 @@
 mod badges;
 mod card;
 mod level_up;
+mod masthead;
 mod puzzle;
 mod sentence_diff;
 mod shortcuts;
+pub mod web;
 use crate::{
-    course::{Course, Exercise, Kind, ReviewSource, Store},
+    course::{Course, Exercise, Kind, ReviewSource, Store, StudyMode},
     digraph::Digraph,
     reading::Reading,
     review::{Points, Review, now, wait_label},
@@ -137,6 +139,9 @@ fn choice_direction(card: &Exercise) -> bool {
 fn prompt_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> {
     let mx = course.in_mexico();
     let parts = match (&exercise.kind, &exercise.instructions) {
+        (Kind::MultipleChoice, _) if course.is_route_quiz(exercise) => {
+            ("", exercise.prompt.as_str(), "")
+        }
         (_, Some(instructions)) => (instructions.as_str(), exercise.prompt.as_str(), ""),
         (Kind::Conjugation(_), _) => {
             let (sentence, cues) = exercise
@@ -186,7 +191,7 @@ fn prompt_lines<'a>(exercise: &'a Exercise, course: &Course) -> Vec<Line<'a>> {
         {
             mark_target = false;
             Line::from(vec![before.into(), target.underlined(), after.into()])
-        } else if mx && choice_direction(exercise) {
+        } else if mx && choice_direction(exercise) && !course.is_route_quiz(exercise) {
             Line::from(course.direction(line))
         } else if mx
             && let Some(c) = exercise.conjugation()
@@ -551,6 +556,9 @@ impl Study {
     }
 
     fn begin(&mut self) -> Result<()> {
+        if self.store.course.mode == StudyMode::Drills {
+            return self.next();
+        }
         if let Some(draft) = self.store.course.draft.clone() {
             self.prompt = draft.prompt;
             self.trip_step = draft.trip_step;
@@ -563,6 +571,48 @@ impl Study {
         } else {
             self.next()
         }
+    }
+
+    fn tick(&mut self) -> Result<()> {
+        if self.store.course.mode == StudyMode::Drills {
+            if matches!(self.screen, Screen::Review) && self.current.is_none() {
+                self.current = self.store.next_review(now())?;
+            }
+            return Ok(());
+        }
+        self.poll_vocabulary()?;
+        self.poll_senses()?;
+        self.poll_sentence_cues()?;
+        self.poll_expansion()?;
+        self.poll_reply()?;
+        self.poll_practice()?;
+        self.poll_directions()?;
+        if matches!(self.screen, Screen::Review)
+            && self.current.is_none()
+            && self.store.course.trip_requested
+            && self.store.course.corrections_remaining() == 0
+        {
+            self.write(PromptRequest::Automatic)?;
+        }
+        if matches!(self.screen, Screen::Review) && self.current.is_none() {
+            self.current = self.store.next_review(now())?;
+            if self.current.is_none()
+                && self.sense_job.is_none()
+                && self.sense_error.is_none()
+                && self.vocabulary_job.is_none()
+            {
+                let known = self.store.course.word_list();
+                self.sense_job = Some(Pending::start(
+                    "Finding a new Mexican Spanish word",
+                    move |cancel| {
+                        tutor::next_common_word(known, cancel)
+                            .map(Box::new)
+                            .map(SenseBatch::NewWord)
+                    },
+                ));
+            }
+        }
+        Ok(())
     }
 
     fn save_draft(&mut self) -> Result<()> {
@@ -585,6 +635,14 @@ impl Study {
     }
 
     fn next(&mut self) -> Result<()> {
+        if self.store.course.mode == StudyMode::Drills {
+            self.screen = Screen::Review;
+            self.current = self.store.next_review(now())?;
+            self.attempt = None;
+            self.reset_input();
+            return Ok(());
+        }
+        let reviewed = self.attempt.is_some();
         self.review()?;
         let course = &self.store.course;
         if !course.trip_requested
@@ -601,7 +659,7 @@ impl Study {
             )
             && (self.store.course.trip_requested
                 || self.current.is_none()
-                || self.store.course.needed() > 0)
+                || course.automatic_writing_due(reviewed))
         {
             self.write(PromptRequest::Automatic)?;
         }
@@ -681,7 +739,10 @@ impl Study {
                 .current
                 .filter(|_| matches!(self.screen, Screen::Review | Screen::Explanation { .. }))
                 .map(|i| course.card_id(&course.active[i].exercise));
-            match self.store.prepare_trip(step, now())? {
+            match self
+                .store
+                .prepare_trip(step, now(), request == PromptRequest::Write)?
+            {
                 TripTurn::Ready => {
                     self.trip_step = Some(step);
                     self.prompt = scenes()[step].prompt();
@@ -845,6 +906,9 @@ impl Study {
     }
 
     fn expand_saved(&mut self) {
+        if self.store.course.mode == StudyMode::Drills {
+            return;
+        }
         let missing = self
             .store
             .course
@@ -957,6 +1021,9 @@ impl Study {
             .map(|entry| &entry.exercise)
             .chain(&course.waiting)
         {
+            if course.is_route_quiz(card) {
+                continue;
+            }
             if choice_direction(card) {
                 for line in card.prompt.trim().lines() {
                     add(line);
@@ -1029,6 +1096,12 @@ impl Study {
         let entry = &course.active[index];
         let id = course.card_id(&entry.exercise);
         let review = self.attempt.as_ref().map_or(&entry.review, |a| &a.before);
+        if course.mode == StudyMode::Route
+            && matches!(course.review_source, ReviewSource::Regular)
+            && course.is_route_card(&entry.exercise)
+        {
+            return vec![course.route_goal(), tr(mx, "Practice the words and sentences, then answer both questions about the passage to finish this stop.", "Practica las palabras y oraciones. Para terminar la parada, contesta bien las dos preguntas de la lectura.").into()];
+        }
         let mut lines = vec![match course.review_source {
             ReviewSource::Regular if review.correct == 0 && review.incorrect == 0 => {
                 tr(mx,"This card is in your learning set and ready for its first review.","Esta tarjeta está lista para tu primer repaso.").into()
@@ -1296,10 +1369,17 @@ impl Study {
             }
             (code, Some(Proposal::Retire)) if code == accept('r') => {
                 let index = self.current.unwrap();
+                let previous_level = self.store.course.level();
                 self.store.course.revise(index, None)?;
                 self.debug_action = Some("card_retired");
                 self.store.save()?;
-                self.next()?;
+                if self.store.course.level() > previous_level {
+                    self.current = None;
+                    self.attempt = None;
+                    self.screen = Screen::LevelUp(previous_level + 1);
+                } else {
+                    self.next()?;
+                }
             }
             (KeyCode::Enter, Some(_)) => self.close_card_feedback(),
             (_, None) => self.edit(key),
@@ -1553,6 +1633,12 @@ impl Study {
                     self.next()?;
                 }
             }
+            return Ok(true);
+        }
+        if self.store.course.mode == StudyMode::Drills
+            && (matches!(key.code, KeyCode::F(1..=6 | 8))
+                || (key.code == KeyCode::Char('d') && self.attempt.is_some()))
+        {
             return Ok(true);
         }
         self.flash_shortcut(key);
@@ -1891,82 +1977,39 @@ impl Study {
                 self.attempt.as_ref().is_some_and(Attempt::earned_bonus),
             );
         }
-        let expansion_status = self
-            .expansion
-            .as_ref()
-            .map(|job| {
-                format!(
-                    "{} · {}s elapsed",
-                    job.label,
-                    job.started.elapsed().as_secs()
-                )
-            })
-            .or_else(|| self.expansion_error.clone());
         let footer_height = self.draw_shortcuts(frame);
-        let vocabulary_status = self
-            .cue_job
-            .as_ref()
-            .map(|j| j.label.as_str())
-            .or_else(|| self.vocabulary_job.as_ref().map(|j| j.label.as_str()))
-            .or_else(|| self.sense_job.as_ref().map(|j| j.label.as_str()));
         let [study_area, background, _footer] = Layout::vertical([
             Constraint::Min(0),
             Constraint::Length(1),
             Constraint::Length(footer_height),
         ])
         .areas(frame.area());
-        let background_status = self
-            .pending
-            .as_ref()
-            .map(|job| job.label.as_str())
-            .into_iter()
-            .chain(vocabulary_status)
-            .chain(self.directions_job.as_ref().map(|j| j.label.as_str()))
-            .chain(self.practice_job.as_ref().map(|j| j.label.as_str()))
-            .chain(expansion_status.as_deref())
-            .collect::<Vec<_>>()
-            .join(" · ");
         frame.render_widget(
-            Paragraph::new(if mx && !background_status.is_empty() {
-                if self.pending.is_some() {
-                    match &self.screen {
-                        Screen::Writing => "Revisando tu texto…",
-                        Screen::CardFeedback {
-                            kind: CardInquiry::Clarify,
-                            ..
-                        } => "Consultando al tutor…",
-                        Screen::CardFeedback { .. } => "Revisando la tarjeta…",
-                        Screen::Review => "Revisando tu respuesta…",
-                        _ => "Preparando tu práctica…",
-                    }
-                } else if self.expansion_error.is_some() {
-                    "No se pudieron preparar las correcciones. Presiona F4 para reintentar."
-                } else if self.cue_job.is_some() {
-                    "Traduciendo oraciones…"
-                } else if self.vocabulary_job.is_some() {
-                    "Preparando vocabulario…"
-                } else if self.sense_job.is_some() {
-                    "Preparando significados en contexto…"
-                } else if self.practice_job.is_some() {
-                    "Preparando tu práctica personalizada…"
-                } else {
-                    "Preparando ejercicios…"
-                }
-            } else {
-                &background_status
-            })
-            .style(direction_style()),
+            Paragraph::new(self.background_status()).style(direction_style()),
             background,
         );
         let course = &self.store.course;
         let content = self.badges.draw(frame, study_area, course.level());
-        let [heading, score, body] = Layout::vertical([
+        let banner_height = if course.mode == StudyMode::Route && content.height >= 17 {
+            (content.height / 5).min(8)
+        } else {
+            0
+        };
+        let [banner_area, heading, score, body] = Layout::vertical([
+            Constraint::Length(banner_height),
             Constraint::Length(1),
             Constraint::Length(1),
             Constraint::Min(0),
         ])
         .areas(content);
-        if mx {
+        masthead::draw(frame, banner_area, course.level());
+        if course.mode == StudyMode::Route {
+            let stop = level_up::banner(course.level()).0;
+            frame.render_widget(
+                Line::from(format!("{stop} · {}", course.route_goal())).bold(),
+                heading,
+            );
+        } else if mx {
             frame.render_widget(
                 Line::from(vec!["Españ".green(), "ol de ".white(), "México".red()]).bold(),
                 heading,
@@ -1993,15 +2036,86 @@ impl Study {
             ]),
             score,
         );
-        let mut response = Vec::new();
-        let mut focus = None;
         let following = std::mem::take(&mut self.follow_cursor);
+        let mut scroll = self.scroll;
+        self.card_view(body.width, following, false)
+            .draw(frame, body, &mut scroll);
+        self.scroll = scroll;
+    }
+
+    fn background_status(&self) -> String {
+        let mx = self.store.course.in_mexico();
+        let expansion_status = self
+            .expansion
+            .as_ref()
+            .map(|job| {
+                format!(
+                    "{} · {}s elapsed",
+                    job.label,
+                    job.started.elapsed().as_secs()
+                )
+            })
+            .or_else(|| self.expansion_error.clone());
+        let vocabulary_status = self
+            .cue_job
+            .as_ref()
+            .map(|j| j.label.as_str())
+            .or_else(|| self.vocabulary_job.as_ref().map(|j| j.label.as_str()))
+            .or_else(|| self.sense_job.as_ref().map(|j| j.label.as_str()));
+        let background_status = self
+            .pending
+            .as_ref()
+            .map(|job| job.label.as_str())
+            .into_iter()
+            .chain(vocabulary_status)
+            .chain(self.directions_job.as_ref().map(|j| j.label.as_str()))
+            .chain(self.practice_job.as_ref().map(|j| j.label.as_str()))
+            .chain(expansion_status.as_deref())
+            .collect::<Vec<_>>()
+            .join(" · ");
+        if mx && !background_status.is_empty() {
+            if self.pending.is_some() {
+                match &self.screen {
+                    Screen::Writing => "Revisando tu texto…",
+                    Screen::CardFeedback {
+                        kind: CardInquiry::Clarify,
+                        ..
+                    } => "Consultando al tutor…",
+                    Screen::CardFeedback { .. } => "Revisando la tarjeta…",
+                    Screen::Review => "Revisando tu respuesta…",
+                    _ => "Preparando tu práctica…",
+                }
+            } else if self.expansion_error.is_some() {
+                "No se pudieron preparar las correcciones. Presiona F4 para reintentar."
+            } else if self.cue_job.is_some() {
+                "Traduciendo oraciones…"
+            } else if self.vocabulary_job.is_some() {
+                "Preparando vocabulario…"
+            } else if self.sense_job.is_some() {
+                "Preparando significados en contexto…"
+            } else if self.practice_job.is_some() {
+                "Preparando tu práctica personalizada…"
+            } else {
+                "Preparando ejercicios…"
+            }
+            .to_owned()
+        } else {
+            background_status
+        }
+    }
+
+    fn card_view(&self, width: u16, following: bool, native_input: bool) -> card::CardView<'_> {
+        let course = &self.store.course;
+        let mx = course.in_mexico();
+        let mut response = Vec::new();
+        let mut answer_row = None;
+        let mut focus = None;
         let mut color = card::NEUTRAL;
         let (title, mut lines) = match &self.screen {
             Screen::LevelUp(_) => unreachable!("level-up screens have no card"),
             Screen::Puzzle(board) => {
                 color = card::READING;
-                let (face, grid, row) = board.lines(self.attempt.as_ref(), body.width, mx);
+                let (face, grid, row) = board.lines(self.attempt.as_ref(), width, mx);
                 response = grid;
                 if following {
                     focus = Some((row, String::new()));
@@ -2070,6 +2184,10 @@ impl Study {
                             "¿Qué significa aquí el texto subrayado? Contesta en inglés",
                         ),
                         Kind::Blank => tr(mx, "Fill in the blank", "Completa el espacio en blanco"),
+                        Kind::MultipleChoice if course.is_route_quiz(&e.exercise) => {
+                            color = card::READING;
+                            tr(mx, "Reading comprehension", "Comprensión de lectura")
+                        }
                         Kind::MultipleChoice => tr(mx, "Choose an answer", "Elige una respuesta"),
                     };
                     let mut lines = exercise_lines(&e.exercise, course);
@@ -2086,31 +2204,38 @@ impl Study {
                         .as_ref()
                         .filter(|a| !a.right)
                         .and_then(|a| a.diff.as_ref());
-                    if e.exercise.choices.is_empty() && diff.is_none() {
-                        if following {
-                            focus = Some((
-                                response.len(),
-                                format!("> {}▏", &self.input[..self.cursor]),
-                            ));
-                        }
-                        response.push(Line::from(vec![
-                            Span::styled("> ", direction_style()),
-                            Span::raw(self.input_line()),
-                        ]));
-                    } else {
-                        for (n, choice) in e.exercise.choices.iter().enumerate() {
-                            let selected = self.input == *choice;
-                            if following && selected {
-                                focus = Some((response.len(), String::new()));
+                    if native_input && e.exercise.choices.is_empty() {
+                        answer_row = Some(response.len());
+                    }
+                    if !native_input {
+                        if e.exercise.choices.is_empty() && diff.is_none() {
+                            if following {
+                                focus = Some((
+                                    response.len(),
+                                    format!("> {}▏", &self.input[..self.cursor]),
+                                ));
                             }
-                            let marker = if selected { "›" } else { " " };
-                            let style = if selected {
-                                Style::new().fg(Color::Black).bg(color).bold()
-                            } else {
-                                Style::new()
-                            };
-                            response
-                                .push(Line::styled(format!("{marker} {}. {choice}", n + 1), style));
+                            response.push(Line::from(vec![
+                                Span::styled("> ", direction_style()),
+                                Span::raw(self.input_line()),
+                            ]));
+                        } else {
+                            for (n, choice) in e.exercise.choices.iter().enumerate() {
+                                let selected = self.input == *choice;
+                                if following && selected {
+                                    focus = Some((response.len(), String::new()));
+                                }
+                                let marker = if selected { "›" } else { " " };
+                                let style = if selected {
+                                    Style::new().fg(Color::Black).bg(color).bold()
+                                } else {
+                                    Style::new()
+                                };
+                                response.push(Line::styled(
+                                    format!("{marker} {}. {choice}", n + 1),
+                                    style,
+                                ));
+                            }
                         }
                     }
                     if let Some(a) = &self.attempt {
@@ -2194,6 +2319,8 @@ impl Study {
                             "Preparing contextual meaning cards.",
                             "Preparando tarjetas de significado en contexto.",
                         )
+                    } else if course.mode == StudyMode::Route && course.route_complete() {
+                        "Terminaste las lecturas del viaje. Aquí podrás repasar cuando te toque."
                     } else {
                         tr(mx, "No cards due.", "No hay tarjetas pendientes.")
                     })];
@@ -2223,11 +2350,15 @@ impl Study {
                         format!("{}▏", before.rsplit('\n').next().unwrap_or("")),
                     ));
                 }
-                response.extend(
-                    self.input_line()
-                        .split('\n')
-                        .map(|s| Line::from(s.to_owned())),
-                );
+                if native_input {
+                    answer_row = Some(response.len());
+                } else {
+                    response.extend(
+                        self.input_line()
+                            .split('\n')
+                            .map(|s| Line::from(s.to_owned())),
+                    );
+                }
                 (
                     tr(mx, "Custom practice", "Práctica personalizada"),
                     vec![
@@ -2315,11 +2446,15 @@ impl Study {
                         format!("{}▏", before.rsplit('\n').next().unwrap_or("")),
                     ));
                 }
-                response.extend(
-                    self.input_line()
-                        .split('\n')
-                        .map(|s| Line::from(s.to_owned())),
-                );
+                if native_input {
+                    answer_row = Some(response.len());
+                } else {
+                    response.extend(
+                        self.input_line()
+                            .split('\n')
+                            .map(|s| Line::from(s.to_owned())),
+                    );
+                }
                 (
                     if self.reading.is_some() {
                         tr(
@@ -2370,11 +2505,15 @@ impl Study {
                         format!("{}▏", before.rsplit('\n').next().unwrap_or("")),
                     ));
                 }
-                response.extend(
-                    self.input_line()
-                        .split('\n')
-                        .map(|s| Line::from(s.to_owned())),
-                );
+                if native_input {
+                    answer_row = Some(response.len());
+                } else {
+                    response.extend(
+                        self.input_line()
+                            .split('\n')
+                            .map(|s| Line::from(s.to_owned())),
+                    );
+                }
                 if let Some(result) = reply {
                     response.push(Line::default());
                     if dispute && following {
@@ -2490,17 +2629,14 @@ impl Study {
                     } else {
                         message.as_str()
                     },
-                    Style::new().fg(Color::Rgb(110, 64, 10)),
+                    Style::new().fg(card::DEBUG_NOTICE),
                 ),
             );
         }
         if !self.error.is_empty() {
             lines.insert(
                 0,
-                Line::styled(
-                    self.error.as_str(),
-                    Style::new().fg(Color::Rgb(137, 34, 44)),
-                ),
+                Line::styled(self.error.as_str(), Style::new().fg(card::ERROR)),
             );
         }
         let title = match (&self.screen, self.current) {
@@ -2513,21 +2649,20 @@ impl Study {
         // Use dark ink on the pastel face. Emphasis still distinguishes the exercise from its directions.
         for line in &mut lines {
             if line.style.fg == Some(Color::Cyan) {
-                line.style.fg = Some(Color::Rgb(64, 62, 83));
+                line.style.fg = Some(card::DIRECTION);
             }
         }
         while lines.last().is_some_and(|line| line.width() == 0) {
             lines.pop();
         }
-        lines.insert(0, Line::default());
-        lines.insert(0, Line::from(title));
         card::CardView {
+            title,
             face: lines,
             response,
+            answer_row,
             color,
             focus,
         }
-        .draw(frame, body, &mut self.scroll);
     }
 }
 
@@ -2542,38 +2677,7 @@ pub fn run(terminal: &mut DefaultTerminal, store: Store) -> Result<()> {
     app.begin()?;
     app.expand_saved();
     loop {
-        app.poll_vocabulary()?;
-        app.poll_senses()?;
-        app.poll_sentence_cues()?;
-        app.poll_expansion()?;
-        app.poll_reply()?;
-        app.poll_practice()?;
-        app.poll_directions()?;
-        if matches!(app.screen, Screen::Review)
-            && app.current.is_none()
-            && app.store.course.trip_requested
-            && app.store.course.corrections_remaining() == 0
-        {
-            app.write(PromptRequest::Automatic)?;
-        }
-        if matches!(app.screen, Screen::Review) && app.current.is_none() {
-            app.current = app.store.next_review(now())?;
-            if app.current.is_none()
-                && app.sense_job.is_none()
-                && app.sense_error.is_none()
-                && app.vocabulary_job.is_none()
-            {
-                let known = app.store.course.word_list();
-                app.sense_job = Some(Pending::start(
-                    "Finding a new Mexican Spanish word",
-                    move |cancel| {
-                        tutor::next_common_word(known, cancel)
-                            .map(Box::new)
-                            .map(SenseBatch::NewWord)
-                    },
-                ));
-            }
-        }
+        app.tick()?;
         #[cfg(unix)]
         if let Some(server) = debug.as_mut() {
             let action = app.debug_action.take();
@@ -2657,6 +2761,54 @@ mod tests {
             x += Span::raw(symbol).width().max(1) as u16;
         }
         line.trim().to_owned()
+    }
+
+    #[test]
+    fn route_resumes_drafts_and_offers_tutor_actions_at_the_saved_stop() {
+        let dir = tempfile::tempdir().unwrap();
+        let path = dir.path().join("progress.json");
+        let open = || Study::new(Store::open_mode(&path, &[], &[], &[], StudyMode::Route).unwrap());
+        let mut app = open();
+        app.store.course.earned_km = 974;
+        app.store.course.draft = Some(crate::course::WritingDraft {
+            prompt: "Tu viaje".into(),
+            original: "Mi borrador".into(),
+            trip_step: None,
+            reading: None,
+        });
+        app.store.save().unwrap();
+        drop(app);
+        let mut app = open();
+        app.begin().unwrap();
+        assert!(matches!(app.screen, Screen::Writing));
+        assert_eq!(app.input, "Mi borrador");
+        let press = |app: &mut Study, key| app.key(KeyEvent::new(key, KeyModifiers::NONE)).unwrap();
+        press(&mut app, KeyCode::Esc);
+        assert_eq!(app.store.course.level(), 3);
+        let i = app.current.unwrap();
+        assert!(
+            app.store
+                .course
+                .is_route_card(&app.store.course.active[i].exercise)
+        );
+        for key in [1, 2, 3, 6, 8] {
+            assert!(
+                app.shortcuts()
+                    .iter()
+                    .any(|s| s.event.code == KeyCode::F(key) && s.available)
+            );
+        }
+        press(&mut app, KeyCode::F(1));
+        assert!(matches!(
+            app.screen,
+            Screen::CardFeedback {
+                kind: CardInquiry::Clarify,
+                ..
+            }
+        ));
+        press(&mut app, KeyCode::Esc);
+        press(&mut app, KeyCode::F(8));
+        assert!(matches!(app.screen, Screen::Custom { .. }));
     }
 
     #[test]

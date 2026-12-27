@@ -179,7 +179,7 @@ impl Course {
             Place::Active(i) => return (Some(i), false),
             Place::Postponed(i) => i,
         };
-        if self.needed() > 0 {
+        if self.mode == super::StudyMode::Route || self.needed() > 0 {
             self.active.push(self.postponed.remove(i).unwrap());
             return (Some(self.active.len() - 1), true);
         }

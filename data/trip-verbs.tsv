@@ -3,10 +3,10 @@ aceptar	to accept	acepta aceptas:tú
 acompañar	to accompany|to go with	acompañas:tú
 acordar	to agree on|to arrange	acuerdas:tú
 agradecer	to thank|to be grateful for	agradeces:tú
-anotar	to write down|to note	anotan:ellos anotas:tú
+anotar	to write down|to note	anota anotan:ellos anotas:tú
 anunciar	to announce	anuncia
 aparecer	to appear	aparece aparecen:ellos
-armar	to assemble|to put together	arma
+armar	to assemble|to put together	arma había_armado:él:past_perfect
 asomar	to peek out|to stick out	asoma
 avisar	to let someone know|to warn	avisas:tú
 bastar	to be enough	basta
@@ -64,7 +64,7 @@ mandar	to send	manda mandas:tú
 manejar	to drive	maneja maneje:él:present_subjunctive
 marcar	to mark	marca
 merecer	to deserve	merece
-mirar	to look at	mira
+mirar	to look at	mira miras:tú
 mostrar	to show	muestra
 necesitar	to need	necesita necesitan:ellos necesitas:tú
 notar	to notice	notas:tú
@@ -81,7 +81,7 @@ pensar	to think	piensa
 pesar	to weigh	pesan:ellos
 picar	to chop	picas:tú
 plantear	to raise|to pose	planteas:tú
-poder	to be able to|can	puede pueden:ellos puedes:tú
+poder	to be able to|can	puede pueden:ellos puedes:tú puedas:tú:present_subjunctive
 poner	to put	pone
 practicar	to practice	practica
 preguntar	to ask	pregunta preguntan:ellos preguntas:tú
@@ -124,3 +124,6 @@ aguardar	to wait	aguarda
 acercarse	to approach|to come closer	se_acercan:ellos
 detenerse	to stop|to pause	se_detiene
 quedarse	to stay	se_queda
+cocinar	to cook	cocina
+sacar	to take out|to remove	sacas:tú
+aprender	to learn	aprendió:él:preterite

@@ -39,7 +39,7 @@ pub fn client(command: Command) -> Result<()> {
     let path = socket_path()?;
     let mut stream = UnixStream::connect(&path).with_context(|| {
         format!(
-            "Could not connect to {}. Start the updated la57 study session.",
+            "Could not connect to {}. Start the updated La 57 study session.",
             path.display()
         )
     })?;
