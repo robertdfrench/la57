@@ -132,7 +132,7 @@ Give 2–4 vocabulary entries (dictionary headwords or useful expressions) with 
 Write instructions in {language}. Give a single-blank exercise (____, all accepted answers, no choices, complete natural English translation of the filled sentence) and a multiple-choice exercise (four distinct choices, one exact correct answer, null English cue). target_verbs lists only tested verbs. Add two complete-sentence exercises, one with one verb blank and one with two, one ____ per slot in order, full natural English translation.
 Give 2–3 standalone drills, including a finite form and a gerund or participle. Include useful NEW verbs or person/tense combinations even outside the catalog. For all slots use lowercase infinitives and only correct forms as answers. Include accents and legitimate alternatives. Finite subjects are yo, tú, él, ella, usted, nosotros, nosotras, ellos, ellas, ustedes or impersonal. Use null for gerunds and participles. Avoid archaic forms.
 {activity}
-Use introduced surface words for the reading including the title, questions, names, labels and clues. Cover any missing words with this lesson's vocabulary, verb forms or complete sentences. Work the exact surface forms from needed_for_story and needed_for_puzzle into the sentences to unlock previously generated readings too. Favor short accessible texts.
+Use introduced surface words for the reading including the title, questions and names. Cover any missing words with this lesson's vocabulary, verb forms or complete sentences. Work the exact surface forms from needed_for_story into the sentences to unlock previously generated readings too. Favor short accessible texts.
 {}"#,
         request.context
     );
@@ -247,6 +247,7 @@ mod tests {
     fn history_clean_writing_and_unvisited_prompts_survive_a_slow_request() {
         let mut c = crate::course::Course::starter();
         let first = c.practice_request().unwrap();
+        assert!(!first.puzzle);
         c.record(2, false, 5);
         let writing:Submission=serde_json::from_value(json!({
             "trip_step":0,"prompt":trip::scenes()[0].prompt(),"original":"Guardo mi mochila.","corrected":"Guardo mi mochila.",
@@ -259,7 +260,8 @@ mod tests {
             .unwrap();
         c.finish_practice(first, batch);
         let next = c.practice_request().unwrap();
-        assert!(next.puzzle);
+        assert!(!next.puzzle);
+        assert!(next.context.get("needed_for_puzzle").is_none());
         assert_eq!(
             next.context["recent_writing"][0]["original"],
             "Guardo mi mochila."

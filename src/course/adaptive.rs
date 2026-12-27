@@ -1,6 +1,9 @@
 use super::{Course, Exercise, Kind, Slot, trip, vocabulary::Skill};
 use crate::{
-    reading::{Reading, STORIES, puzzles::Puzzle},
+    reading::{
+        Reading, STORIES,
+        puzzles::{self, Puzzle},
+    },
     tutor::adaptive::{Batch, Request},
 };
 use serde::{Deserialize, Serialize};
@@ -72,21 +75,6 @@ impl Course {
             .map(|s| s.missing(&introduced))
             .filter(|m| !m.is_empty())
             .min_by_key(|m| m.len());
-        let missing_puzzle = state
-            .puzzles
-            .iter()
-            .chain(super::PUZZLES.iter())
-            .filter(|p| !self.puzzle_reviews.contains_key(&p.id))
-            .map(|p| p.missing(&introduced))
-            .filter(|m| !m.is_empty())
-            .min_by_key(|m| m.len());
-        let mut introduced: Vec<_> = introduced.into_iter().collect();
-        introduced.sort();
-        let reading: Vec<_> = self
-            .puzzle_reviews
-            .iter()
-            .map(|(id, r)| (id, r.correct, r.incorrect))
-            .collect();
         let recent: Vec<_> = state
             .pending
             .iter()
@@ -98,20 +86,49 @@ impl Course {
             })
             .take(20)
             .collect();
+        let puzzle = puzzles::ENABLED && state.batches % 2 == 1;
+        let mut titles: Vec<_> = state
+            .stories
+            .iter()
+            .rev()
+            .take(6)
+            .map(|s| &s.title)
+            .collect();
+        let mut context = json!({"recent_writing":writing, "review_history":performance,
+            "route": {
+                "current_stop": trip::route_stop(self.level()).0,
+                "next_stop": (self.level() < super::ROUTE_KM.len()).then(|| trip::route_stop(self.level()+1).0),
+                "country": if self.in_mexico() { "Mexico" } else { "United States" },
+            },
+            "needed_for_story":missing_story,"upcoming":upcoming,"already_queued":recent});
+        if puzzle {
+            let missing_puzzle = state
+                .puzzles
+                .iter()
+                .chain(super::PUZZLES.iter())
+                .filter(|p| !self.puzzle_reviews.contains_key(&p.id))
+                .map(|p| p.missing(&introduced))
+                .filter(|m| !m.is_empty())
+                .min_by_key(|m| m.len());
+            let reading: Vec<_> = self
+                .puzzle_reviews
+                .iter()
+                .map(|(id, r)| (id, r.correct, r.incorrect))
+                .collect();
+            context["needed_for_puzzle"] = json!(missing_puzzle);
+            context["reading_results"] = json!(reading);
+            titles.extend(state.puzzles.iter().rev().take(6).map(|p| &p.title));
+        }
+        let mut introduced: Vec<_> = introduced.into_iter().collect();
+        introduced.sort();
+        context["introduced"] = json!(introduced);
+        context["recent_titles"] = json!(titles);
         Some(Request {
             mx: self.in_mexico(),
             turns: state.turns,
             writing: self.writing.len(),
-            puzzle: state.batches % 2 == 1,
-            context: json!({"recent_writing":writing, "review_history":performance,
-                "route": {
-                    "current_stop": trip::route_stop(self.level()).0,
-                    "next_stop": (self.level() < super::ROUTE_KM.len()).then(|| trip::route_stop(self.level()+1).0),
-                    "country": if self.in_mexico() { "Mexico" } else { "United States" },
-                },
-                "reading_results":reading,"needed_for_story":missing_story,"needed_for_puzzle":missing_puzzle,"upcoming":upcoming,"introduced":introduced,"already_queued":recent,
-                "recent_titles":state.stories.iter().rev().take(6).map(|s|&s.title)
-                    .chain(state.puzzles.iter().rev().take(6).map(|p|&p.title)).collect::<Vec<_>>()}),
+            puzzle,
+            context,
         })
     }
 

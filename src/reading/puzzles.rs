@@ -4,6 +4,9 @@ use anyhow::{Result, ensure};
 use serde::{Deserialize, Serialize};
 use std::{collections::HashSet, sync::LazyLock};
 
+// Pause puzzle selection and generation while retaining puzzles in saved courses.
+pub(crate) const ENABLED: bool = false;
+
 // There is no answer matrix in the file. Every candidate is a permutation
 // of the columns, and the clues must leave exactly one candidate.
 #[derive(Clone, Debug, Serialize, Deserialize)]

@@ -1,7 +1,7 @@
 .PHONY: run install verbs trim clean audit
 
 run: install
-	srmeeseeks
+	la57
 
 install:
 	cargo install --locked --path .

@@ -308,7 +308,7 @@ mod tests {
     }
 
     #[test]
-    fn read_shortcut_and_study_stream_both_wait_for_the_vocabulary() {
+    fn read_shortcut_and_study_stream_skip_unlocked_puzzles() {
         use crate::course::Exercise;
         let dir = tempfile::tempdir().unwrap();
         let mut app =
@@ -322,9 +322,11 @@ mod tests {
             Exercise::meaning(text.into(), vec!["test".into()]).unwrap();
         app.store.course.active[0].review.grade(true, now());
         app.key(read).unwrap();
-        assert!(matches!(&app.screen, Screen::Puzzle(board) if board.puzzle.id=="viaje"));
+        assert!(matches!(app.screen, Screen::Review));
+        assert!(app.error.contains("closest unread story"));
         app.next().unwrap();
-        assert!(matches!(&app.screen, Screen::Puzzle(board) if board.puzzle.id=="viaje"));
+        assert!(matches!(app.screen, Screen::Review));
+        assert!(app.current.is_some());
     }
 
     #[test]

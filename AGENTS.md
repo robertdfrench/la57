@@ -4,4 +4,4 @@ Create both directions for applicable vocabulary. The Spanish definition card sh
 
 For sentence blanks, supply a complete, natural English translation of the filled sentence. Keep the Spanish scaffold, the number and order of its blanks, its answer key and the existing response format. An existing bilingual exercise already serves this direction. Keep bare conjugation, multiple-choice, reading and writing formats as they are. English-to-Spanish exercises use the normal study stream and prerequisites.
 
-Whenever a change to the on-disk card format breaks backward compatibility, bump the minor version of srmeeseeks in Cargo.toml, reset the patch version to zero, and update the srmeeseeks entry in Cargo.lock.
+Whenever a change to the on-disk card format breaks backward compatibility, bump the minor version of la57 in Cargo.toml, reset the patch version to zero, and update the la57 entry in Cargo.lock.

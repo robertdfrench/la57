@@ -25,7 +25,7 @@ pub fn ask(
         ("GENERATION_MODEL", "gpt-6-luna")
     };
     let model = env::var(key).unwrap_or_else(|_| default.into());
-    let mut cmd = Command::new(env::var_os("SRMEESEEKS_CODEX").unwrap_or_else(|| "codex".into()));
+    let mut cmd = Command::new(env::var_os("LA57_CODEX").unwrap_or_else(|| "codex".into()));
     cmd.args([
         "exec",
         "--ignore-user-config",

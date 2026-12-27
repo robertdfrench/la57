@@ -10,7 +10,7 @@ pub mod trip;
 pub mod vocabulary;
 use crate::{
     deck::{self, Card, HEADWORDS, Slot},
-    reading::puzzles::{PUZZLES, Puzzle},
+    reading::puzzles::{self, PUZZLES, Puzzle},
     review::{Points, Review, course_path, lock_state, save_state, state_path},
 };
 use anyhow::{Context, Result, ensure};
@@ -836,7 +836,7 @@ impl Course {
     }
 
     pub fn next_puzzle(&self, when: u64, requested: bool) -> Option<Puzzle> {
-        if self.corrections_remaining() > 0 {
+        if !puzzles::ENABLED || self.corrections_remaining() > 0 {
             return None;
         }
         let allow_new = requested
@@ -2030,24 +2030,19 @@ mod tests {
     }
 
     #[test]
-    fn puzzle_selection_requires_reviewed_vocabulary_and_respects_due_times() {
+    fn paused_puzzles_stay_out_of_automatic_and_requested_reading() {
         let mut c = Course::starter();
         let text = "el viaje ana luis kevin tren bici camión no va en";
         c.active[0].exercise = Exercise::meaning(text.into(), vec!["test".into()]).unwrap();
-        assert!(c.next_puzzle(100, true).is_none());
         c.active[0].review.grade(true, 100);
-        let puzzle = c.next_puzzle(101, false).unwrap();
-        assert_eq!(puzzle.id, "viaje");
-        c.record_puzzle(&puzzle, false, 101);
-        assert!(c.next_puzzle(160, true).is_none());
-        assert_eq!(c.next_puzzle(161, false).unwrap().id, "viaje");
-        c.pending_corrections = Some(vec![1]);
-        assert!(c.next_puzzle(161, true).is_none());
-        c.pending_corrections = None;
-        c.record_puzzle(&puzzle, true, 161);
-        c.record_puzzle(&puzzle, true, 161 + 86400);
-        assert_eq!(c.earned_km, 3);
-        assert_eq!(c.puzzle_reviews["viaje"].due, 161 + 4 * 86400);
+        let mut saved = PUZZLES.iter().find(|p| p.id == "viaje").unwrap().clone();
+        assert!(saved.ready(&c.introduced_spanish()));
+        saved.id = "generated/viaje".into();
+        c.record_puzzle(&saved, false, 101);
+        c.adaptive.puzzles.push(saved);
+        for requested in [false, true] {
+            assert!(c.next_puzzle(161, requested).is_none());
+        }
     }
 
     #[test]

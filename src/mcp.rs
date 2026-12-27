@@ -53,7 +53,7 @@ fn dispatch(request: Value) -> Option<Value> {
                 _ => "2025-11-25",
             };
             json!({"protocolVersion":version, "capabilities":{"tools":{}},
-                "serverInfo":{"name":"srmeeseeks","version":env!("CARGO_PKG_VERSION")}})
+                "serverInfo":{"name":env!("CARGO_PKG_NAME"),"version":env!("CARGO_PKG_VERSION")}})
         }
         "ping" => json!({}),
         "tools/list" => tools(),

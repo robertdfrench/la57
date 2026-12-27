@@ -64,7 +64,7 @@ fn main() -> Result<()> {
         Some(Command::Debug { command }) => return debug::client(*command),
         Some(Command::Clear) => {
             review::clear_progress(&review::state_path()?)?;
-            println!("Progress cleared. Run srmeeseeks to start a fresh course.");
+            println!("Progress cleared. Run la57 to start a fresh course.");
             return Ok(());
         }
         Some(Command::TutorMcp { directory }) => return tutor_mcp::serve(directory),

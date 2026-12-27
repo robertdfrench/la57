@@ -17,7 +17,7 @@ fn generator(root: &Path, args: &[&str], mode: &str) -> Command {
         .args(args)
         .current_dir(root)
         .env(
-            "SRMEESEEKS_CODEX",
+            "LA57_CODEX",
             concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fake-codex.py"),
         )
         .env("SCENARIO", mode);

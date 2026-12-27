@@ -96,7 +96,7 @@ pub fn request(
     write!(
         prompt,
         "Selecciona de 4 a 8 ejercicios de español mexicano para esta persona. {} \
-        Usa las herramientas del servidor srmeeseeks para consultar el catálogo y obtener los identificadores exactos. \
+        Usa las herramientas del servidor la57 para consultar el catálogo y obtener los identificadores exactos. \
         Da prioridad a los errores recurrentes y a los repasos pendientes. Varía el tipo de práctica según los intentos. \
         En lectura, anotación y referentes, pide respuestas breves y enumera variantes válidas. \
         En respuesta libre, incluye un ejemplo y criterios claros de autoevaluación. \
@@ -110,7 +110,7 @@ pub fn request(
     prompt.seek(SeekFrom::Start(0))?;
     let executable = serde_json::to_string(&env::current_exe()?)?;
     let log = tempfile::tempfile()?;
-    let codex = env::var_os("SRMEESEEKS_CODEX").unwrap_or_else(|| "codex".into());
+    let codex = env::var_os("LA57_CODEX").unwrap_or_else(|| "codex".into());
     let mut child = Command::new(codex)
         .args([
             "--ask-for-approval",
@@ -125,8 +125,8 @@ pub fn request(
         .arg("--cd")
         .arg(work.path())
         .arg("-c")
-        .arg(format!("mcp_servers.srmeeseeks.command={executable}"))
-        .args(["-c", "mcp_servers.srmeeseeks.args=[\"mcp\"]"])
+        .arg(format!("mcp_servers.la57.command={executable}"))
+        .args(["-c", "mcp_servers.la57.args=[\"mcp\"]"])
         .arg("--output-schema")
         .arg(&schema)
         .arg("--output-last-message")

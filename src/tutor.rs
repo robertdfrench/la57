@@ -38,7 +38,7 @@ fn run(
 ) -> Result<Value> {
     let schema = json!({"type":"object","required":properties.as_object().unwrap().keys().collect::<Vec<_>>(),"properties":properties,"additionalProperties":false});
     fs::write(dir.join("schema.json"), serde_json::to_vec(&schema)?)?;
-    let mut cmd = Command::new(env::var_os("SRMEESEEKS_CODEX").unwrap_or_else(|| "codex".into()));
+    let mut cmd = Command::new(env::var_os("LA57_CODEX").unwrap_or_else(|| "codex".into()));
     if matches!(tools, Tools::Dictionary) {
         cmd.arg("--search");
     }

@@ -221,7 +221,7 @@ pub fn state_path() -> Result<PathBuf> {
                 .map(|home| home.join(".local/state"))
         })
         .context("cannot locate a state directory; set XDG_STATE_HOME to an absolute path")?;
-    Ok(state_home.join("srmeeseeks/progress.json"))
+    Ok(state_home.join("la57/progress.json"))
 }
 
 pub fn course_path(legacy: &Path) -> PathBuf {
