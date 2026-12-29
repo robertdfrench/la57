@@ -10,10 +10,60 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  test:
     if: github.repository_id == '1513283110' && github.ref == 'refs/heads/trunk'
-    runs-on: repaso-deploy
-    timeout-minutes: 45
+    permissions:
+      contents: read
+    uses: ./.github/workflows/test.yml
+
+  build:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    outputs:
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - name: Deploy the current trunk from GitHub
-        run: sudo -n -u repaso -- /usr/local/libexec/repaso-deploy
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build and smoke-test the Linux release
+        run: |
+          cargo build --locked --release --bin base
+          export BASE_ROOT="$RUNNER_TEMP/release" BASE_DB="$RUNNER_TEMP/smoke.sqlite"
+          mkdir "$BASE_ROOT"
+          cp target/release/base "$BASE_ROOT/"
+          cp -R web "$BASE_ROOT/"
+          "$BASE_ROOT/base" &
+          pid=$!
+          trap 'kill "$pid"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:4317/ -o "$RUNNER_TEMP/index.html"
+          grep -Fq "Build ${GITHUB_SHA:0:6}" "$RUNNER_TEMP/index.html"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        id: upload
+        with:
+          name: repaso-${{ github.sha }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release/
+          if-no-files-found: error
+          retention-days: 7
+
+  deploy:
+    needs: build
+    runs-on: repaso-deploy
+    timeout-minutes: 8
+    permissions:
+      actions: read
+    steps:
+      - name: Download and install the tested release
+        shell: bash
+        env:
+          ARTIFACT: ${{ needs.build.outputs.artifact }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          archive=$(mktemp "$RUNNER_TEMP/repaso.XXXXXXXX")
+          trap 'rm -f "$archive"' EXIT
+          curl --fail --silent --show-error --location --proto '=https' --retry 3 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT/zip" -o "$archive"
+          { printf '%s\n' "$ARTIFACT"; cat "$archive"; } | sudo -n -u repaso -- /usr/local/libexec/repaso-deploy

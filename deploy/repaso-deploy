@@ -1,5 +1,5 @@
 #!/usr/bin/python3 -I
-"""The sole command available to the runner as repaso. No input or arguments."""
+"""The sole command available to the runner as repaso. Forward the artifact to the isolated installer."""
 import os
 import socket
 import sys
@@ -8,8 +8,10 @@ if len(sys.argv) != 1:
     sys.exit("No arguments allowed")
 os.chdir("/")
 with socket.socket(socket.AF_UNIX) as channel:
-    channel.settimeout(2500)
+    channel.settimeout(300)
     channel.connect("/run/repaso-deploy.sock")
+    while chunk := sys.stdin.buffer.read(65536):
+        channel.sendall(chunk)
     channel.shutdown(socket.SHUT_WR)
     with channel.makefile() as lines:
         for line in lines:
