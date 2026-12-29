@@ -1,5 +1,5 @@
 [Unit]
-Description=Repository deployment runner for robertdfrench/la57
+Description=Repository deployment runner for robertdfrench/repaso
 After=network-online.target
 Wants=network-online.target
 

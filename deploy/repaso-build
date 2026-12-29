@@ -11,7 +11,7 @@ import tempfile
 import time
 import urllib.request
 
-REMOTE = "https://github.com/robertdfrench/la57.git"
+REMOTE = "https://github.com/robertdfrench/repaso.git"
 REF = "refs/heads/trunk"
 RELEASES = Path("/opt/repaso/releases")
 CURRENT = RELEASES / "current"
