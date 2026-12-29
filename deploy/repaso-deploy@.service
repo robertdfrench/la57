@@ -1,26 +1,21 @@
 [Unit]
-Description=Build and publish the current Repaso trunk
+Description=Verify and install the Repaso release from GitHub Actions
 After=network-online.target
 
 [Service]
 User=repaso-build
 Group=repaso-build
-WorkingDirectory=/var/lib/repaso-build
-Environment=PATH=/var/lib/repaso-build/.cargo/bin:/usr/bin:/bin
-Environment=CARGO_TARGET_DIR=/opt/repaso/target
-Environment=CARGO_BUILD_JOBS=2
-Environment=GIT_TERMINAL_PROMPT=0
-ExecStart=/usr/local/libexec/repaso-build
+ExecStart=/usr/local/libexec/repaso-install
 StandardInput=socket
 StandardOutput=socket
 StandardError=journal
-SyslogIdentifier=repaso-build
-RuntimeMaxSec=40min
+SyslogIdentifier=repaso-install
+RuntimeMaxSec=5min
 Nice=10
 NoNewPrivileges=yes
 ProtectHome=yes
 ProtectSystem=strict
-ReadWritePaths=/var/lib/repaso-build /opt/repaso/target /opt/repaso/releases
-InaccessiblePaths=/var/lib/repaso /opt/actions-runner
+ReadWritePaths=/opt/repaso/releases
+InaccessiblePaths=-/var/lib/repaso-build -/opt/repaso/target /var/lib/repaso /opt/actions-runner
 PrivateTmp=yes
 PrivateDevices=yes

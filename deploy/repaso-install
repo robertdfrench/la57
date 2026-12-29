@@ -1,0 +1,143 @@
+#!/usr/bin/python3 -I
+"""Verify a hosted build independently of the runner before installing it."""
+import hashlib
+import io
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import sys
+import tempfile
+import time
+import urllib.request
+import zipfile
+
+REPO = "https://api.github.com/repos/robertdfrench/repaso"
+REPO_ID = 1513283110
+RELEASES = Path("/opt/repaso/releases")
+CURRENT = RELEASES / "current"
+MAX_BYTES = 64 * 1024 * 1024
+
+
+def github(path):
+    with urllib.request.urlopen(f"{REPO}/{path}", timeout=15) as response:
+        return json.load(response)
+
+
+def verified_release(stream):
+    # The runner can request a deployment, but cannot choose the trusted
+    # checksum, workflow, or revision. Never unpack an unverified archive.
+    header = stream.readline(22)
+    if not re.fullmatch(rb"[0-9]{1,20}\n", header):
+        raise ValueError("Expected a GitHub artifact ID")
+    data = stream.read(MAX_BYTES + 1)
+    if len(data) > MAX_BYTES:
+        raise ValueError("Release exceeds size limit")
+    artifact = github(f"actions/artifacts/{int(header)}")
+    if artifact["expired"] or artifact["digest"] != "sha256:" + hashlib.sha256(data).hexdigest():
+        raise ValueError("Expired artifact or checksum mismatch")
+    run = github(f"actions/runs/{artifact['workflow_run']['id']}")
+    revision = run["head_sha"]
+    if not (
+        run["repository"]["id"] == run["head_repository"]["id"] == REPO_ID
+        and run["path"] == ".github/workflows/deploy.yml"
+        and run["event"] in ("push", "workflow_dispatch")
+        and run["head_branch"] == "trunk"
+        and re.fullmatch("[0-9a-f]{40}", revision)
+        and re.fullmatch(f"repaso-{revision}-[0-9]+", artifact["name"])
+    ):
+        raise ValueError("Expected a trunk release from Deploy Repaso")
+    return revision, data
+
+
+def unpack(data, stage):
+    # Materialize only regular files, even if an entry claims to be a link.
+    with zipfile.ZipFile(io.BytesIO(data)) as archive:
+        if sum(item.file_size for item in archive.infolist()) > MAX_BYTES * 2:
+            raise ValueError("Unpacked release exceeds size limit")
+        for item in archive.infolist():
+            path = Path(item.filename)
+            if ".." in path.parts or not (path == Path("base") or path.parts[:1] == ("web",)):
+                raise ValueError("Unexpected release path")
+            if item.is_dir():
+                continue
+            target = stage / path
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with archive.open(item) as source, target.open("xb") as destination:
+                shutil.copyfileobj(source, destination)
+            target.chmod(0o755 if item.filename == "base" else 0o644)
+    for name in ("base", "web/index.html", "web/repaso.html"):
+        if not (stage / name).is_file():
+            raise ValueError(f"Missing {name}")
+    stage.chmod(0o755)
+
+
+def report(message):
+    print(message, file=sys.stderr, flush=True)
+    try:
+        os.write(1, (message + "\n").encode())
+    except BrokenPipeError:
+        pass  # Complete the switch or rollback even after a runner disconnect.
+
+
+def switch(revision):
+    if revision:
+        link = RELEASES / ".next"
+        link.unlink(missing_ok=True)
+        link.symlink_to(revision)
+        link.replace(CURRENT)
+    else:
+        CURRENT.unlink(missing_ok=True)
+    # A systemd path unit can restart only repaso.service.
+    (RELEASES / "restart").write_text(revision or "initial")
+
+
+def healthy(revision):
+    try:
+        with urllib.request.urlopen("http://127.0.0.1:4317/api/config", timeout=2) as response:
+            return json.load(response).get("release") == revision
+    except (OSError, ValueError):
+        return False
+
+
+def wait_for(revision):
+    for _ in range(60):
+        time.sleep(1)
+        if healthy(revision):
+            return True
+    return False
+
+
+def deploy():
+    revision, data = verified_release(sys.stdin.buffer)
+    report("Verified GitHub Actions artifact for " + revision)
+    previous = os.readlink(CURRENT) if CURRENT.is_symlink() else None
+    release = RELEASES / revision
+    with tempfile.TemporaryDirectory(dir=RELEASES) as temp:
+        stage = Path(temp)
+        if not release.exists():
+            unpack(data, stage)
+        if github("git/ref/heads/trunk")["object"]["sha"] != revision:
+            sys.exit("Trunk advanced. Refusing to install an obsolete release.")
+        if not release.exists():
+            stage.rename(release)
+    if previous == revision and healthy(revision):
+        report("Live: " + revision)
+        return
+    report("Switching release and checking the running service")
+    switch(revision)
+    if not wait_for(revision):
+        report("Health check failed. Restoring the previous application.")
+        switch(previous)
+        if not wait_for(previous):
+            report("Rollback health check failed. Inspect repaso.service.")
+        sys.exit("Health check failed. Restored the previous application.")
+    report("Live: " + revision)
+    for path in RELEASES.iterdir():
+        if re.fullmatch("[0-9a-f]{40}", path.name) and path.name not in (previous, revision):
+            shutil.rmtree(path)
+
+
+if __name__ == "__main__":
+    deploy()
