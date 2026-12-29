@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   deploy:
-    if: github.repository == 'robertdfrench/la57' && github.ref == 'refs/heads/trunk'
+    if: github.repository_id == '1513283110' && github.ref == 'refs/heads/trunk'
     runs-on: repaso-deploy
     timeout-minutes: 45
     steps:

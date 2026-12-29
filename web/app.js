@@ -346,10 +346,10 @@ function slots(item) {
 function attribution(item) {
   if (!item.attribution) return ''
   const word = encodeURIComponent(item.text.toLowerCase().replaceAll(' ', '_'))
-  return `<footer class="attribution">Definition from
+  return `Definition from
     <a href="https://en.wiktionary.org/wiki/${word}#Spanish" rel="noreferrer">English Wiktionary contributors</a>
     via <a href="https://kaikki.org/dictionary/rawdata.html" rel="noreferrer">Kaikki.org</a> ·
-    <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a></footer>`
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noreferrer">CC BY-SA 4.0</a>`
 }
 function translation(item) {
   const prompts = item.english || []
@@ -489,6 +489,7 @@ function flagSource(id, source, initial, editId) {
 
 function render() {
   const it = page
+  $('.attribution').innerHTML = attribution(it)
   if (it.kind === 'english') {
     $('#detail').innerHTML = `<div class="hero"><div>
       <div class="eyebrow">${icon('languages')}American English</div>
@@ -531,8 +532,7 @@ function render() {
     ${slots(it)}
     ${section('Grammar', grammar)}
     ${section('Same construction', it.examples || [])}
-    ${section('Appears in', appearances)}
-    ${attribution(it)}`
+    ${section('Appears in', appearances)}`
   highlight()
 }
 async function load() {
@@ -580,6 +580,7 @@ async function load() {
       if (selected) selected.scrollIntoView({ block: 'nearest', inline: 'center' })
     }
   } catch (e) {
+    $('.attribution').replaceChildren()
     $('#detail').innerHTML = '<p>' + esc(e.message) + '</p><a href="/">Return to library</a>'
   }
 }

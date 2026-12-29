@@ -1,5 +1,5 @@
 [Unit]
-Description=Build and publish the current la57 trunk
+Description=Build and publish the current Repaso trunk
 After=network-online.target
 
 [Service]

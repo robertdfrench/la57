@@ -8,15 +8,17 @@ use pulldown_cmark::{Options, Parser, html};
 
 const REFERENCE: &str = include_str!("../docs/api.md");
 
-fn page() -> String {
+fn page(build: &str) -> String {
     let options = Options::ENABLE_TABLES | Options::ENABLE_HEADING_ATTRIBUTES;
     let mut body = String::new();
     html::push_html(&mut body, Parser::new_ext(REFERENCE, options));
-    include_str!("../docs/api.html").replace("{{reference}}", &body)
+    include_str!("../docs/api.html")
+        .replace("{{build}}", build)
+        .replace("{{reference}}", &body)
 }
 
-pub fn routes() -> Router<crate::Store> {
-    let rendered = page();
+pub fn routes(build: &str) -> Router<crate::Store> {
+    let rendered = page(build);
     Router::new()
         .route(
             "/api/docs",
@@ -42,7 +44,8 @@ mod tests {
 
     #[test]
     fn rendered_reference_preserves_api_paths_and_navigation() {
-        let html = page();
+        let html = page("abc123");
+        assert!(html.contains("Build abc123"));
         // Braced parameters at the end of a heading can be parsed as attributes.
         for path in [
             "/api/entries/{id}",
