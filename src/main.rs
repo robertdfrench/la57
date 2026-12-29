@@ -118,12 +118,21 @@ async fn insert(State(store): State<Store>, Json(e): Json<db::Entry>) -> Respons
     activity!("Saved entry #{}", result["ids"][0]);
     Ok(Json(result))
 }
+fn build_label(commit: Option<&str>) -> &str {
+    commit
+        .filter(|sha| sha.bytes().all(|b| b.is_ascii_hexdigit()))
+        .and_then(|sha| sha.get(..6))
+        .unwrap_or("local")
+}
+
 // Use one revision for the page and its assets.
-fn web_page(dir: &str) -> Result<(String, String)> {
-    let html = std::fs::read_to_string(format!("{dir}/web/index.html"))?.replace(
-        "{{repaso}}",
-        &std::fs::read_to_string(format!("{dir}/web/repaso.html"))?,
-    );
+fn web_page(dir: &str, build: &str) -> Result<(String, String)> {
+    let html = std::fs::read_to_string(format!("{dir}/web/index.html"))?
+        .replace(
+            "{{repaso}}",
+            &std::fs::read_to_string(format!("{dir}/web/repaso.html"))?,
+        )
+        .replace("{{build}}", build);
     let mut hash = DefaultHasher::new();
     html.hash(&mut hash);
     for name in [
@@ -182,10 +191,11 @@ async fn main() -> Result<()> {
     let root = std::env::var("BASE_ROOT").unwrap_or_else(|_| dir.to_owned());
     let release = std::env::var("BASE_RELEASE").ok();
     let practice = std::env::var("BASE_START_MODE").as_deref() == Ok("repaso");
-    let (html, revision) = web_page(&root)?;
+    let build = build_label(release.as_deref().or(option_env!("BASE_BUILD_COMMIT")));
+    let (html, revision) = web_page(&root, build)?;
     let index = get(move || async move { ([(CACHE_CONTROL, "no-store")], Html(html)) });
     let app = Router::new()
-        .merge(docs::routes())
+        .merge(docs::routes(build))
         .merge(repaso::routes(store.clone()))
         .route("/", index.clone())
         .route("/index.html", index)

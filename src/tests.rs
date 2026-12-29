@@ -1895,3 +1895,16 @@ fn explicit_import_errors_stay_out_of_grammar_and_respect_removals() -> anyhow::
     assert_eq!(db::detail(&db, id)?["issues"], json!([]));
     Ok(())
 }
+
+#[test]
+fn both_modes_show_the_commit_that_produced_the_page() -> anyhow::Result<()> {
+    assert_eq!(crate::build_label(None), "local");
+    assert_eq!(crate::build_label(Some("abc123<script>")), "local");
+    let dir = env!("CARGO_MANIFEST_DIR");
+    let build = crate::build_label(Some("abc123456789abcdef0123456789abcdef012345"));
+    let (page, revision) = crate::web_page(dir, build)?;
+    assert_eq!(page.matches("Build abc123").count(), 2);
+    assert!(!page.contains("{{build}}"));
+    assert_ne!(revision, crate::web_page(dir, "000000")?.1);
+    Ok(())
+}

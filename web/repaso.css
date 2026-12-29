@@ -668,10 +668,12 @@ main:has(.lengthy) {
 }
 .references {
   display: flex;
+  align-items: center;
   flex-wrap: wrap;
   justify-content: center;
   margin-top: 10px;
 }
+.build,
 #standalone,
 #flagSource,
 #cardId,
@@ -681,6 +683,7 @@ main:has(.lengthy) {
   font-weight: 500;
   font-variant-numeric: tabular-nums;
 }
+.build,
 #flagSource,
 #cardId {
   gap: 6px;

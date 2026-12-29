@@ -358,7 +358,7 @@ button[aria-expanded='true'] > .icon:last-child {
   align-items: center;
 }
 #status,
-.attribution {
+.pageFooter {
   font-size: 12px;
   color: #65726d;
 }
@@ -379,7 +379,10 @@ main {
   max-width: 1080px;
   width: 89%;
   margin: auto;
-  padding: 25px 0 70px;
+  padding: 25px 0 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
 }
 nav {
   display: flex;
@@ -606,22 +609,20 @@ strong {
 .related strong {
   font-size: 14.5px;
 }
-.content:has(.attribution),
-#detail:has(.attribution) {
-  display: flex;
-  flex-direction: column;
-}
-.content:has(.attribution) {
-  min-height: 100%;
-  padding-bottom: 0;
-}
-#detail:has(.attribution) {
-  flex: 1;
-}
-.attribution {
+.pageFooter {
   margin-top: auto;
   padding: 32px 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
   line-height: 18px;
+}
+.pageFooter .build {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.attribution {
   white-space: nowrap;
   overflow-x: auto;
 }
