@@ -1,0 +1,5 @@
+[Path]
+PathChanged=/opt/repaso/releases/restart
+
+[Install]
+WantedBy=multi-user.target

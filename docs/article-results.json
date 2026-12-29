@@ -1,0 +1,1339 @@
+{
+  "article": "article_1.md",
+  "seed_entries": 9168,
+  "pilot": {
+    "astra": {
+      "quality": {
+        "phrases": {
+          "passed": 19,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 141.18,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 11708,
+      "cached_input_tokens": 0,
+      "output_tokens": 6832,
+      "total_tokens": 18540,
+      "estimated_credits": 9.1736,
+      "by_model": {
+        "gpt-6.3-astra": {
+          "turns": 1,
+          "input_tokens": 11708,
+          "cached_input_tokens": 0,
+          "output_tokens": 6832,
+          "estimated_credits": 9.1736
+        }
+      },
+      "grammar": 99,
+      "expressions": 190,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "local": {
+      "quality": {
+        "phrases": {
+          "passed": 14,
+          "total": 20,
+          "misses": [
+            "1 intervención militar",
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "6 sin injerencias externas",
+            "20 romper relaciones diplomáticas",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 19,
+          "total": 24,
+          "misses": [
+            "6 impersonal obligation or responsibility",
+            "10 participial modifier",
+            "14 compound subject",
+            "26 indirect yes/no question",
+            "29 impersonal haber"
+          ]
+        },
+        "senses": {
+          "passed": 7,
+          "total": 16,
+          "misses": [
+            "1 rechazo",
+            "3 controversias",
+            "3 brindando",
+            "5 fuerza",
+            "7 bienes",
+            "10 vías",
+            "10 proclama",
+            "11 postura",
+            "26 armada"
+          ]
+        },
+        "translations": {
+          "passed": 0,
+          "total": 10,
+          "misses": [
+            "1 military intervention",
+            "3 continued aid",
+            "5 use of force",
+            "8 well-being",
+            "14 continuing peace",
+            "19 lifting the blockade",
+            "20 refusal",
+            "26 armed operation",
+            "27 aerial refueling",
+            "29 no surrender"
+          ]
+        }
+      },
+      "seconds": 1.14,
+      "segments": 30,
+      "translated": 0,
+      "model_calls": 0,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "estimated_credits": 0,
+      "by_model": {},
+      "grammar": 22,
+      "expressions": 61,
+      "missing_phrases": [
+        "intervención militar",
+        "asistencia humanitaria"
+      ],
+      "vocabulary": 384,
+      "defined": 229,
+      "missing_words": [
+        "reitera",
+        "rechazo",
+        "diálogo",
+        "cancillería",
+        "refrendó",
+        "injerencias",
+        "externas",
+        "reiteró",
+        "cualquier",
+        "llamó",
+        "diplomacia",
+        "controversias",
+        "anunció",
+        "brindando",
+        "asistencia",
+        "humanitaria",
+        "tensiones",
+        "comunicado",
+        "secretaría",
+        "relaciones",
+        "exteriores",
+        "sre",
+        "compromiso",
+        "pueblos",
+        "jurídica",
+        "reafirma",
+        "paz",
+        "américa",
+        "latina",
+        "275/2026",
+        "amenaza",
+        "fuerza",
+        "incluida",
+        "mexicano",
+        "destino",
+        "respaldo",
+        "81/7",
+        "asamblea",
+        "general",
+        "naciones",
+        "unidas",
+        "asimismo",
+        "subrayó",
+        "acceso",
+        "bienes",
+        "esenciales",
+        "debe",
+        "diferencias",
+        "gobiernos",
+        "espíritu",
+        "nuestro",
+        "indicó",
+        "defendió",
+        "mecanismos",
+        "multilaterales",
+        "vías",
+        "proclama",
+        "adoptada",
+        "comunidad",
+        "latinoamericanos",
+        "caribeños",
+        "celac",
+        "2014",
+        "roberto",
+        "velasco",
+        "postura",
+        "reiteramos",
+        "firme",
+        "nuestra",
+        "seguir",
+        "siendo",
+        "escribió",
+        "álvarez",
+        "december",
+        "pronunciamiento",
+        "produjo",
+        "día",
+        "expresara",
+        "exigiera",
+        "levantamiento",
+        "económico",
+        "libre",
+        "combustibles",
+        "alimentos",
+        "medicamentos",
+        "equipo",
+        "respaldó",
+        "claudia",
+        "sheinbaum",
+        "recordó",
+        "negó",
+        "romper",
+        "relaciones",
+        "diplomáticas",
+        "1964",
+        "agradeció",
+        "partido",
+        "agradecemos",
+        "comité",
+        "ejecutivo",
+        "@partidomorenamx",
+        "recrudecimiento",
+        "cerco",
+        "x",
+        "#cubanoestásola",
+        "bermúdez",
+        "@diazcanelb",
+        "26",
+        "da",
+        "afirmara",
+        "decidirá",
+        "autoriza",
+        "armada",
+        "abc",
+        "news",
+        "realiza",
+        "marítimos",
+        "anfibios",
+        "incluidas",
+        "naval",
+        "prepara",
+        "atraviesa",
+        "insumos",
+        "básicos",
+        "reiterar",
+        "político",
+        "cualquiera",
+        "anunciar",
+        "brindar",
+        "creciente",
+        "tensión",
+        "pueblo",
+        "conforme",
+        "subrayar",
+        "bien",
+        "diferencia",
+        "indicar",
+        "vía",
+        "adoptado",
+        "escribir",
+        "exigir",
+        "alimento",
+        "respaldar",
+        "recordar",
+        "relación",
+        "agradecer",
+        "reto",
+        "básico",
+        "encima",
+        "torno",
+        "avión",
+        "inmediación",
+        "consciente",
+        "sorpresa",
+        "próximo"
+      ]
+    },
+    "luna": {
+      "quality": {
+        "phrases": {
+          "passed": 14,
+          "total": 20,
+          "misses": [
+            "1 intervención militar",
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "6 sin injerencias externas",
+            "20 romper relaciones diplomáticas",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 19,
+          "total": 24,
+          "misses": [
+            "6 impersonal obligation or responsibility",
+            "10 participial modifier",
+            "14 compound subject",
+            "26 indirect yes/no question",
+            "29 impersonal haber"
+          ]
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 42.21,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 11547,
+      "cached_input_tokens": 0,
+      "output_tokens": 2158,
+      "total_tokens": 13705,
+      "estimated_credits": 0.0558425,
+      "by_model": {
+        "gpt-6-luna": {
+          "turns": 1,
+          "input_tokens": 11547,
+          "cached_input_tokens": 0,
+          "output_tokens": 2158,
+          "estimated_credits": 0.0558425
+        }
+      },
+      "grammar": 22,
+      "expressions": 61,
+      "missing_phrases": [
+        "intervención militar",
+        "asistencia humanitaria"
+      ],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "sol": {
+      "quality": {
+        "phrases": {
+          "passed": 16,
+          "total": 20,
+          "misses": [
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "20 romper relaciones diplomáticas",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 23,
+          "total": 24,
+          "misses": [
+            "14 compound subject"
+          ]
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 107.06,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 14380,
+      "cached_input_tokens": 0,
+      "output_tokens": 5176,
+      "total_tokens": 19556,
+      "estimated_credits": 2.013,
+      "by_model": {
+        "gpt-6.2-sol": {
+          "turns": 1,
+          "input_tokens": 14380,
+          "cached_input_tokens": 0,
+          "output_tokens": 5176,
+          "estimated_credits": 2.013
+        }
+      },
+      "grammar": 73,
+      "expressions": 142,
+      "missing_phrases": [
+        "asistencia humanitaria"
+      ],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "terra": {
+      "quality": {
+        "phrases": {
+          "passed": 15,
+          "total": 20,
+          "misses": [
+            "1 intervención militar",
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "19 después de que",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 20,
+          "total": 24,
+          "misses": [
+            "10 participial modifier",
+            "14 compound subject",
+            "26 indirect yes/no question",
+            "29 impersonal haber"
+          ]
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 68.17,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 12176,
+      "cached_input_tokens": 0,
+      "output_tokens": 3608,
+      "total_tokens": 15784,
+      "estimated_credits": 0.7554,
+      "by_model": {
+        "gpt-6.1-terra": {
+          "turns": 1,
+          "input_tokens": 12176,
+          "cached_input_tokens": 0,
+          "output_tokens": 3608,
+          "estimated_credits": 0.7554
+        }
+      },
+      "grammar": 32,
+      "expressions": 127,
+      "missing_phrases": [
+        "asistencia humanitaria"
+      ],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    }
+  },
+  "compact": {
+    "astra": {
+      "quality": {
+        "phrases": {
+          "passed": 18,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza",
+            "19 después de que"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 150.46,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 12097,
+      "cached_input_tokens": 0,
+      "output_tokens": 7304,
+      "total_tokens": 19401,
+      "estimated_credits": 9.7234,
+      "by_model": {
+        "gpt-6.3-astra": {
+          "turns": 1,
+          "input_tokens": 12097,
+          "cached_input_tokens": 0,
+          "output_tokens": 7304,
+          "estimated_credits": 9.7234
+        }
+      },
+      "grammar": 128,
+      "expressions": 187,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "local": {
+      "quality": {
+        "phrases": {
+          "passed": 14,
+          "total": 20,
+          "misses": [
+            "1 intervención militar",
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "6 sin injerencias externas",
+            "20 romper relaciones diplomáticas",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 7,
+          "total": 16,
+          "misses": [
+            "1 rechazo",
+            "3 controversias",
+            "3 brindando",
+            "5 fuerza",
+            "7 bienes",
+            "10 vías",
+            "10 proclama",
+            "11 postura",
+            "26 armada"
+          ]
+        },
+        "translations": {
+          "passed": 0,
+          "total": 10,
+          "misses": [
+            "1 military intervention",
+            "3 continued aid",
+            "5 use of force",
+            "8 well-being",
+            "14 continuing peace",
+            "19 lifting the blockade",
+            "20 refusal",
+            "26 armed operation",
+            "27 aerial refueling",
+            "29 no surrender"
+          ]
+        }
+      },
+      "seconds": 1.55,
+      "segments": 30,
+      "translated": 0,
+      "model_calls": 0,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "estimated_credits": 0,
+      "by_model": {},
+      "grammar": 26,
+      "expressions": 61,
+      "missing_phrases": [
+        "intervención militar",
+        "asistencia humanitaria"
+      ],
+      "vocabulary": 384,
+      "defined": 236,
+      "missing_words": [
+        "reitera",
+        "rechazo",
+        "diálogo",
+        "cancillería",
+        "refrendó",
+        "injerencias",
+        "externas",
+        "reiteró",
+        "cualquier",
+        "llamó",
+        "diplomacia",
+        "controversias",
+        "anunció",
+        "brindando",
+        "asistencia",
+        "humanitaria",
+        "tensiones",
+        "comunicado",
+        "secretaría",
+        "relaciones",
+        "exteriores",
+        "sre",
+        "compromiso",
+        "pueblos",
+        "jurídica",
+        "reafirma",
+        "paz",
+        "américa",
+        "latina",
+        "amenaza",
+        "fuerza",
+        "incluida",
+        "mexicano",
+        "destino",
+        "respaldo",
+        "asamblea",
+        "general",
+        "naciones",
+        "unidas",
+        "asimismo",
+        "subrayó",
+        "acceso",
+        "bienes",
+        "esenciales",
+        "debe",
+        "diferencias",
+        "gobiernos",
+        "espíritu",
+        "nuestro",
+        "indicó",
+        "defendió",
+        "mecanismos",
+        "multilaterales",
+        "vías",
+        "proclama",
+        "adoptada",
+        "comunidad",
+        "latinoamericanos",
+        "caribeños",
+        "celac",
+        "roberto",
+        "velasco",
+        "postura",
+        "reiteramos",
+        "firme",
+        "nuestra",
+        "seguir",
+        "siendo",
+        "escribió",
+        "álvarez",
+        "december",
+        "pronunciamiento",
+        "produjo",
+        "día",
+        "expresara",
+        "exigiera",
+        "levantamiento",
+        "económico",
+        "libre",
+        "combustibles",
+        "alimentos",
+        "medicamentos",
+        "equipo",
+        "respaldó",
+        "claudia",
+        "sheinbaum",
+        "recordó",
+        "negó",
+        "romper",
+        "relaciones",
+        "diplomáticas",
+        "agradeció",
+        "partido",
+        "agradecemos",
+        "comité",
+        "ejecutivo",
+        "recrudecimiento",
+        "cerco",
+        "x",
+        "#cubanoestásola",
+        "bermúdez",
+        "da",
+        "afirmara",
+        "decidirá",
+        "autoriza",
+        "armada",
+        "abc",
+        "news",
+        "realiza",
+        "marítimos",
+        "anfibios",
+        "incluidas",
+        "naval",
+        "prepara",
+        "atraviesa",
+        "insumos",
+        "básicos",
+        "reiterar",
+        "político",
+        "cualquiera",
+        "anunciar",
+        "brindar",
+        "creciente",
+        "tensión",
+        "pueblo",
+        "conforme",
+        "subrayar",
+        "bien",
+        "diferencia",
+        "indicar",
+        "vía",
+        "adoptado",
+        "escribir",
+        "exigir",
+        "alimento",
+        "respaldar",
+        "recordar",
+        "relación",
+        "agradecer",
+        "reto",
+        "básico",
+        "encima",
+        "torno",
+        "avión",
+        "inmediación",
+        "consciente",
+        "sorpresa",
+        "próximo"
+      ]
+    },
+    "luna": {
+      "quality": {
+        "phrases": {
+          "passed": 19,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 82.15,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 11938,
+      "cached_input_tokens": 0,
+      "output_tokens": 4363,
+      "total_tokens": 16301,
+      "estimated_credits": 0.0843825,
+      "by_model": {
+        "gpt-6-luna": {
+          "turns": 1,
+          "input_tokens": 11938,
+          "cached_input_tokens": 0,
+          "output_tokens": 4363,
+          "estimated_credits": 0.0843825
+        }
+      },
+      "grammar": 27,
+      "expressions": 122,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "selective": {
+      "quality": {
+        "phrases": {
+          "passed": 18,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza",
+            "6 sin injerencias externas"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 74.46,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 2,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 20250,
+      "cached_input_tokens": 0,
+      "output_tokens": 3604,
+      "total_tokens": 23854,
+      "estimated_credits": 2.284765,
+      "by_model": {
+        "gpt-6-luna": {
+          "turns": 1,
+          "input_tokens": 11936,
+          "cached_input_tokens": 0,
+          "output_tokens": 3050,
+          "estimated_credits": 0.067965
+        },
+        "gpt-6.3-astra": {
+          "turns": 1,
+          "input_tokens": 8314,
+          "cached_input_tokens": 0,
+          "output_tokens": 554,
+          "estimated_credits": 2.2168
+        }
+      },
+      "grammar": 56,
+      "expressions": 114,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "sol": {
+      "quality": {
+        "phrases": {
+          "passed": 19,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 116.41,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 14979,
+      "cached_input_tokens": 0,
+      "output_tokens": 5610,
+      "total_tokens": 20589,
+      "estimated_credits": 2.15145,
+      "by_model": {
+        "gpt-6.2-sol": {
+          "turns": 1,
+          "input_tokens": 14979,
+          "cached_input_tokens": 0,
+          "output_tokens": 5610,
+          "estimated_credits": 2.15145
+        }
+      },
+      "grammar": 93,
+      "expressions": 155,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    },
+    "terra": {
+      "quality": {
+        "phrases": {
+          "passed": 17,
+          "total": 20,
+          "misses": [
+            "5 uso de la fuerza",
+            "6 sin injerencias externas",
+            "19 después de que"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "seconds": 75.61,
+      "segments": 30,
+      "translated": 29,
+      "model_calls": 1,
+      "mcp": 0,
+      "web": 0,
+      "input_tokens": 12561,
+      "cached_input_tokens": 0,
+      "output_tokens": 3988,
+      "total_tokens": 16549,
+      "estimated_credits": 0.812525,
+      "by_model": {
+        "gpt-6.1-terra": {
+          "turns": 1,
+          "input_tokens": 12561,
+          "cached_input_tokens": 0,
+          "output_tokens": 3988,
+          "estimated_credits": 0.812525
+        }
+      },
+      "grammar": 57,
+      "expressions": 133,
+      "missing_phrases": [],
+      "vocabulary": 384,
+      "defined": 384,
+      "missing_words": []
+    }
+  },
+  "after_phrase_fix": {
+    "astra": {
+      "quality": {
+        "phrases": {
+          "passed": 20,
+          "total": 20,
+          "misses": []
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "translated": 29,
+      "grammar": 128,
+      "expressions": 187,
+      "defined": 384,
+      "vocabulary": 384,
+      "missing_words": []
+    },
+    "local": {
+      "quality": {
+        "phrases": {
+          "passed": 14,
+          "total": 20,
+          "misses": [
+            "1 intervención militar",
+            "3 asistencia humanitaria",
+            "5 uso de la fuerza",
+            "6 sin injerencias externas",
+            "20 romper relaciones diplomáticas",
+            "26 operación armada"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 7,
+          "total": 16,
+          "misses": [
+            "1 rechazo",
+            "3 controversias",
+            "3 brindando",
+            "5 fuerza",
+            "7 bienes",
+            "10 vías",
+            "10 proclama",
+            "11 postura",
+            "26 armada"
+          ]
+        },
+        "translations": {
+          "passed": 0,
+          "total": 10,
+          "misses": [
+            "1 military intervention",
+            "3 continued aid",
+            "5 use of force",
+            "8 well-being",
+            "14 continuing peace",
+            "19 lifting the blockade",
+            "20 refusal",
+            "26 armed operation",
+            "27 aerial refueling",
+            "29 no surrender"
+          ]
+        }
+      },
+      "translated": 0,
+      "grammar": 26,
+      "expressions": 61,
+      "defined": 236,
+      "vocabulary": 384,
+      "missing_words": [
+        "reitera",
+        "rechazo",
+        "diálogo",
+        "cancillería",
+        "refrendó",
+        "injerencias",
+        "externas",
+        "reiteró",
+        "cualquier",
+        "llamó",
+        "diplomacia",
+        "controversias",
+        "anunció",
+        "brindando",
+        "asistencia",
+        "humanitaria",
+        "tensiones",
+        "comunicado",
+        "secretaría",
+        "relaciones",
+        "exteriores",
+        "sre",
+        "compromiso",
+        "pueblos",
+        "jurídica",
+        "reafirma",
+        "paz",
+        "américa",
+        "latina",
+        "amenaza",
+        "fuerza",
+        "incluida",
+        "mexicano",
+        "destino",
+        "respaldo",
+        "asamblea",
+        "general",
+        "naciones",
+        "unidas",
+        "asimismo",
+        "subrayó",
+        "acceso",
+        "bienes",
+        "esenciales",
+        "debe",
+        "diferencias",
+        "gobiernos",
+        "espíritu",
+        "nuestro",
+        "indicó",
+        "defendió",
+        "mecanismos",
+        "multilaterales",
+        "vías",
+        "proclama",
+        "adoptada",
+        "comunidad",
+        "latinoamericanos",
+        "caribeños",
+        "celac",
+        "roberto",
+        "velasco",
+        "postura",
+        "reiteramos",
+        "firme",
+        "nuestra",
+        "seguir",
+        "siendo",
+        "escribió",
+        "álvarez",
+        "december",
+        "pronunciamiento",
+        "produjo",
+        "día",
+        "expresara",
+        "exigiera",
+        "levantamiento",
+        "económico",
+        "libre",
+        "combustibles",
+        "alimentos",
+        "medicamentos",
+        "equipo",
+        "respaldó",
+        "claudia",
+        "sheinbaum",
+        "recordó",
+        "negó",
+        "romper",
+        "relaciones",
+        "diplomáticas",
+        "agradeció",
+        "partido",
+        "agradecemos",
+        "comité",
+        "ejecutivo",
+        "recrudecimiento",
+        "cerco",
+        "x",
+        "#cubanoestásola",
+        "bermúdez",
+        "da",
+        "afirmara",
+        "decidirá",
+        "autoriza",
+        "armada",
+        "abc",
+        "news",
+        "realiza",
+        "marítimos",
+        "anfibios",
+        "incluidas",
+        "naval",
+        "prepara",
+        "atraviesa",
+        "insumos",
+        "básicos",
+        "reiterar",
+        "político",
+        "cualquiera",
+        "anunciar",
+        "brindar",
+        "creciente",
+        "tensión",
+        "pueblo",
+        "conforme",
+        "subrayar",
+        "bien",
+        "diferencia",
+        "indicar",
+        "vía",
+        "adoptado",
+        "escribir",
+        "exigir",
+        "alimento",
+        "respaldar",
+        "recordar",
+        "relación",
+        "agradecer",
+        "reto",
+        "básico",
+        "encima",
+        "torno",
+        "avión",
+        "inmediación",
+        "consciente",
+        "sorpresa",
+        "próximo"
+      ]
+    },
+    "luna": {
+      "quality": {
+        "phrases": {
+          "passed": 20,
+          "total": 20,
+          "misses": []
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "translated": 29,
+      "grammar": 27,
+      "expressions": 121,
+      "defined": 384,
+      "vocabulary": 384,
+      "missing_words": []
+    },
+    "selective": {
+      "quality": {
+        "phrases": {
+          "passed": 19,
+          "total": 20,
+          "misses": [
+            "6 sin injerencias externas"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "translated": 29,
+      "grammar": 56,
+      "expressions": 113,
+      "defined": 384,
+      "vocabulary": 384,
+      "missing_words": []
+    },
+    "sol": {
+      "quality": {
+        "phrases": {
+          "passed": 20,
+          "total": 20,
+          "misses": []
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "translated": 29,
+      "grammar": 93,
+      "expressions": 154,
+      "defined": 384,
+      "vocabulary": 384,
+      "missing_words": []
+    },
+    "terra": {
+      "quality": {
+        "phrases": {
+          "passed": 19,
+          "total": 20,
+          "misses": [
+            "6 sin injerencias externas"
+          ]
+        },
+        "grammar": {
+          "passed": 24,
+          "total": 24,
+          "misses": []
+        },
+        "senses": {
+          "passed": 16,
+          "total": 16,
+          "misses": []
+        },
+        "translations": {
+          "passed": 10,
+          "total": 10,
+          "misses": []
+        }
+      },
+      "translated": 29,
+      "grammar": 57,
+      "expressions": 132,
+      "defined": 384,
+      "vocabulary": 384,
+      "missing_words": []
+    }
+  }
+}

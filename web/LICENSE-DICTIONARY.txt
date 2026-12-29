@@ -1,0 +1,28 @@
+The dictionary of esMorph (es.dict) is built from:
+
+- the Spanish entries of the English Wiktionary (https://en.wiktionary.org), by the Wiktionary
+  contributors, from the dump of 2026-10-01 as extracted by wiktextract (https://kaikki.org;
+  snapshot: https://huggingface.co/datasets/SergeyShk/esmorph-wiktionary), licensed under the
+  Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0);
+- the words and forms that only the Spanish Wiktionary (https://es.wiktionary.org) has, by the
+  Wiktionary contributors, from the dump of 2026-11-01 as extracted by wiktextract
+  (https://kaikki.org; snapshot: https://huggingface.co/datasets/SergeyShk/esmorph-wiktionary),
+  licensed under the Creative Commons Attribution-ShareAlike 4.0 International License
+  (CC BY-SA 4.0);
+- the table of closed classes (data/closed-classes.tsv), reviewed after UD Spanish AnCora, and the
+  counts of analyses from its training part (https://github.com/UniversalDependencies/UD_Spanish-AnCora),
+  release 2.19, licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0);
+- the counts of parts of speech from the training part of UD Spanish GSD
+  (https://github.com/UniversalDependencies/UD_Spanish-GSD), release 2.19, licensed under the Creative
+  Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0);
+- the context model (data/es-context.bin), trained on the training parts of UD Spanish AnCora and
+  UD Spanish GSD, release 2.19, and chosen by the development part of UD Spanish AnCora;
+- the paradigm model of unknown words (data/es-paradigms.bin), trained on the words of the
+  dictionary itself with the frequencies of the tags of the words of the training parts of these
+  treebanks that the dictionary has not.
+
+The esMorph dictionary is an adaptation of these data and is distributed under the Creative Commons
+Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The esMorph code is distributed under the MIT License (LICENSE.txt).

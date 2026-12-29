@@ -1,0 +1,2 @@
+Defaults:la57-runner env_reset, !setenv, secure_path="/usr/sbin:/usr/bin:/sbin:/bin"
+la57-runner ALL=(repaso) NOPASSWD: NOSETENV: /usr/local/libexec/repaso-deploy ""

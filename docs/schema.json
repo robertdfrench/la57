@@ -1,0 +1,95 @@
+{
+  "$defs": {
+    "sentence": {
+      "additionalProperties": false,
+      "properties": {
+        "grammar": {
+          "items": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 3,
+            "minItems": 2,
+            "type": "array"
+          },
+          "type": "array"
+        },
+        "meaning": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "terms": {
+          "items": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "maxItems": 3,
+            "minItems": 2,
+            "type": "array"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "meaning",
+        "terms",
+        "grammar"
+      ],
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "glossary": {
+      "additionalProperties": false,
+      "properties": {
+        "cafés": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "pedir": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "trae": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "traer": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "cafés",
+        "pedir",
+        "trae",
+        "traer"
+      ],
+      "type": "object"
+    },
+    "sentences": {
+      "additionalProperties": false,
+      "properties": {
+        "s01": {
+          "$ref": "#/$defs/sentence"
+        },
+        "s02": {
+          "$ref": "#/$defs/sentence"
+        }
+      },
+      "required": [
+        "s01",
+        "s02"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "glossary",
+    "sentences"
+  ],
+  "type": "object"
+}

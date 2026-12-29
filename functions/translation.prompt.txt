@@ -1,0 +1,1 @@
+What does each exact text say in natural American English? Return translations as [id, translation] pairs, one per input ID. Preserve names, figures, negation, attribution and uncertainty. Translate fragments independently. Never merge rows or leave a blank.

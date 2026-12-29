@@ -1,0 +1,159 @@
+title,luna,terra,sol,astra,exact_local,decision,rationale
+Acceso a + sustantivo,,7,7,7,,local,Check the noun and its governed preposition before the complement.
+Adjetivo antepuesto,,,,3,,local,Require a contiguous noun group with a matching determiner or modifier.
+Adjetivos coordinados con sustantivo común,,,,"19, 30",,review,Useful topic. Determining scope or the referent requires clause-level context.
+Adverbio de grado + adjetivo,,,,29,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Afirmar que + indicativo,,26,,26,,local,Recognize the affirmative reporting verb and an indicative complement.
+Agradecer + complemento directo,,,,21,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Agradecer + sustantivo,,21,21,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Agradecer a alguien algo,,"22, 23",23,"22, 23",,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Agradecer algo a alguien,,,22,,,alias,Same argument roles despite the change in word order.
+Ante + situación,,,28,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Ante + sustantivo,,"12, 15, 28","12, 15","12, 15, 28",,local,Require a contiguous noun group with a matching determiner or modifier.
+Anunciar que + indicativo,,3,3,3,,local,Recognize the affirmative reporting verb and an indicative complement.
+Aposición de nombre propio,,"11, 21",,,,review,"Needs quotation, punctuation or named-entity boundaries."
+Aposición entre comas,,,,"11, 21",,review,"Needs quotation, punctuation or named-entity boundaries."
+Aposición explicativa,,10,,10,,reject,In particular marks an example. It does not simply rename the preceding list.
+Aquí + valor situacional,,,,29,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Artículo definido + día de la semana,,,,28,,local,Identify a weekday or a four-digit calendar year in the correct frame.
+Asegurar que + indicativo,,"28, 30",28,28,,local,Recognize the affirmative reporting verb and an indicative complement.
+Atravesar + situación difícil,,,30,30,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Brindar algo a alguien,,,3,"3, 9",,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Cambio de referente de su,,,,7,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Cantidad de tiempo + después de que,,,19,,,local,Use a narrow time-unit pattern followed by the complete connector.
+Cita directa con verbo de escritura,,,14,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Cita directa seguida de verbo de habla,,,5,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Como + sustantivo,,10,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Como + sustantivo de función,,,10,,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Como + sustantivo sin artículo,,,,10,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Complemento temporal sin preposición,,,,"3, 21",,review,"Useful distinction. Verify the intended time, discourse context or register."
+Compromiso con + sustantivo,,"4, 10",4,"4, 10",,local,Check the noun and its governed preposition before the complement.
+Con + demostrativo + sustantivo,,,9,9,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Con + sustantivo de circunstancia,,,,30,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Con ese + sustantivo,,9,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Concordancia del participio con el núcleo,,,,27,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Concordancia por el sentido,,,,"14, 17",,review,Useful topic. Determining scope or the referent requires clause-level context.
+Confirmar a alguien que + indicativo,,,27,27,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Confirmar a alguien que + oración,,27,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Coordinación de adjetivos,,,,2,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Coordinación de complementos con de,,,,29,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Coordinación de complementos directos,,,,"12, 13, 15, 16",,review,Useful topic. Determining scope or the referent requires clause-level context.
+Coordinación de predicados,,,,3,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Coordinación de predicados con y,,,,1,,alias,Narrower wording of the same construction. Keep the example as usage.
+Coordinación de verbos con sujeto común,,,,6,,alias,Narrower wording of the same construction. Keep the example as usage.
+Coordinación de verbos subordinados,,,,19,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Cualquier + sustantivo singular,,,5,"3, 5",,local,Require a contiguous noun group with a matching determiner or modifier.
+Darse + acontecimiento,,26,26,26,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Decidir + sustantivo,,,6,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Defender algo como + sustantivo,,,,10,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Demostrativo este / esta,,,,11,,alias,Narrower wording of the same construction. Keep the example as usage.
+Derecho a + infinitivo,,2,,,,local,Require a contiguous infinitive complement.
+Discurso directo con verbo de habla pospuesto,,,,5,,alias,Narrower wording of the same construction. Keep the example as usage.
+Discurso directo con verbo pospuesto,,,,"9, 14, 22, 29",,review,"Needs quotation, punctuation or named-entity boundaries."
+Durante + sustantivo,,,,29,,local,Require a contiguous noun group with a matching determiner or modifier.
+El derecho a + infinitivo,,,2,,,alias,Narrower wording of the same construction. Keep the example as usage.
+El derecho de alguien a + infinitivo,,,,2,,local,Require a contiguous infinitive complement.
+El pasado + día de la semana,,,"26, 30","26, 30",,local,Identify a weekday or a four-digit calendar year in the correct frame.
+Embargo contra + sustantivo,,,,6,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+En + año,,,20,20,,local,Identify a weekday or a four-digit calendar year in the correct frame.
+En + lugar / año,,,,10,,alias,Narrower wording of the same construction. Keep the example as usage.
+En + lugar y en + año,,,10,,,review,"Useful distinction. Verify the intended time, discourse context or register."
+En + medio de comunicación,,,,11,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+En + medio de publicación,,11,11,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Entre + sustantivo plural,,,8,8,,local,Require a contiguous noun group with a matching determiner or modifier.
+Escasez de + sustantivo,,30,30,30,,local,Check the noun and its governed preposition before the complement.
+Especulaciones sobre + sustantivo,,,26,26,,local,Check the noun and its governed preposition before the complement.
+Estar + adjetivo de estado,,,,24,,reject,A single hashtag is not a segmented clause in this analysis.
+Estar consciente de + sustantivo,,,29,29,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Estar por encima de + sustantivo,,8,8,8,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+"Este, esta + sustantivo",,,11,,,local,Require a contiguous noun group with a matching determiner or modifier.
+Eventual + sustantivo,,,28,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Exigir + sustantivo,,19,19,19,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Expresar solidaridad con + sustantivo,,7,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Expresión de cantidad temporal + después,,,,19,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Futuro en el discurso indirecto,,,,26,,review,"Useful distinction. Verify the intended time, discourse context or register."
+Hacia + destinatario,,,23,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Importancia de + infinitivo,,7,,,,local,Require a contiguous infinitive complement.
+Incluido + grupo nominal,,,"5, 27",,,local,Require a contiguous noun group with a matching determiner or modifier.
+Incluido + sustantivo,,5,,"5, 27",,alias,Narrower wording of the same construction. Keep the example as usage.
+Incluir en participio,,27,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+La importancia de + infinitivo,,,7,7,,alias,Narrower wording of the same construction. Keep the example as usage.
+La no + sustantivo,,4,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Mantener + sustantivo,,30,30,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Mantener el apoyo a + sustantivo,,,,30,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+No + estar + adjetivo,,,24,,,reject,A single hashtag is not a segmented clause in this analysis.
+No + sustantivo,,,4,4,,local,Require a contiguous noun group with a matching determiner or modifier.
+No + verbo conjugado,,,,24,,reject,A single hashtag is not a segmented clause in this analysis.
+No va a haber + sustantivo,,29,,,,existing,The corresponding local construction already covers this reading.
+Nombre propio en aposición,,,"11, 21",,,alias,Narrower wording of the same construction. Keep the example as usage.
+Omisión del artículo en titulares,,,,1,,review,"Useful distinction. Verify the intended time, discourse context or register."
+Omisión del posesivo en titulares,,,1,,,reject,The headline alone does not establish that a possessive was deleted.
+Por + agente,,,,"10, 27",,alias,Narrower wording of the same construction. Keep the example as usage.
+Por + agente del participio,,,10,,,local,Require a participial modifier with a plausible agent introduced by por.
+Porque + indicativo,,,29,,,local,Check for porque followed by an indicative clause.
+Porque + oración,,29,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Porque + oración causal,,,,29,,alias,Narrower wording of the same construction. Keep the example as usage.
+Posesivo ante sustantivos coordinados,,,"13, 16",,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Posesivo su + sustantivo,,,,2,,local,Require a contiguous noun group with a matching determiner or modifier.
+Posesivo su con antecedente plural,,,,4,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Prepararse frente a + sustantivo,,28,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Prepararse para + situación,,,29,,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Preposición compartida en una enumeración,,,,4,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Presente con referencia futura,,26,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Presente con valor futuro,,,,26,,alias,Narrower wording of the same construction. Keep the example as usage.
+Presente de declaración,,,,"12, 15",,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Presente de indicativo con referencia futura,,,26,,,review,"Useful distinction. Verify the intended time, discourse context or register."
+Presente de titular,,,1,1,,review,"Useful distinction. Verify the intended time, discourse context or register."
+Presente en el discurso indirecto,,,,"6, 27, 28",,review,Useful topic. Determining scope or the referent requires clause-level context.
+Presente y pretérito en -amos,,,,"13, 16",,local,Require first-person plural indicative of an -ar verb and a written -amos ending.
+Primera persona plural institucional,,,,"9, 13, 16, 22, 23",,review,"Useful distinction. Verify the intended time, discourse context or register."
+Primera persona plural sin nosotros,,,"13, 16",,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Producirse + acontecimiento,,,19,19,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Pronombre átono ante el auxiliar,,,29,,,local,Require a clitic followed by a finite auxiliary and nonfinite complement.
+Pronombre átono ante una perífrasis verbal,,,,29,,alias,Narrower wording of the same construction. Keep the example as usage.
+Rechazo a + elementos coordinados,,,22,,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Rechazo a + sustantivo,,"5, 13, 16",3,"1, 5, 13, 16, 22, 23, 30",,local,Check the noun and its governed preposition before the complement.
+Recordar que + indicativo,,20,20,20,,local,Recognize the affirmative reporting verb and an indicative complement.
+Relaciones con + país,,,20,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Relaciones con + sustantivo,,,,20,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Repetición de preposición con o,,,,5,,review,Useful topic. Determining scope or the referent requires clause-level context.
+Respaldo a + sustantivo,,6,6,6,,local,Check the noun and its governed preposition before the complement.
+Respeto a + sustantivo,,4,,4,,local,Check the noun and its governed preposition before the complement.
+Romper relaciones con + país,,20,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Según + fuente,,27,27,27,,local,Recognize a reporting source after según.
+Ser + sustantivo,,"14, 17",,,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Ser + sustantivo sin artículo,,,"14, 17","14, 17",,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Ser consciente de + sustantivo u oración,,29,,,,reject,The source uses estar. A shared ser label would obscure the actual verb.
+Sin + sustantivo,,"2, 6",2,"2, 6",,local,Require a contiguous noun group with a matching determiner or modifier.
+Solidaridad con + persona o grupo,,,7,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Solidaridad con + sustantivo,,"13, 16",,"7, 13, 16, 19",,local,Check the noun and its governed preposition before the complement.
+Solidaridad hacia + grupo,,,22,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Solidaridad hacia + sustantivo,,"22, 23",,"22, 23",,local,Check the noun and its governed preposition before the complement.
+Su + sustantivo,,,"6, 23",,,alias,Narrower wording of the same construction. Keep the example as usage.
+Sujeto tácito,,,,7,,review,Already a named rule in some libraries. Reliable subject recovery needs context.
+Sustantivo + con + sustantivo,,3,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+Sustantivo en aposición especificativa,,,,27,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Titulares sin artículo,,1,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Trasladar algo a + destino,,,27,,,review,Useful pattern. Verify semantic roles or additional examples before automating.
+Trasladar algo a + lugar,,,,27,,alias,Narrower wording of the same construction. Keep the example as usage.
+Título seguido de nombre propio,,,,20,,review,"Needs quotation, punctuation or named-entity boundaries."
+Un día después de que + oración,,19,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Verbo de declaración pospuesto,,"5, 9, 14, 22",,,,alias,Narrower wording of the same construction. Keep the example as usage.
+Verbo de habla con sujeto tácito,,,9,,,review,"Needs quotation, punctuation or named-entity boundaries."
+Y → e ante sonido /i/,,,"4, 30","4, 30",,local,Check the actual conjunction and following sound. Exclude initial hie-.
+continuar + gerund,3,,,,3,existing,The corresponding local construction already covers this reading.
+después de que + imperfect subjunctive,19,,,,,local,Detect the noun or pronoun introducing the imperfect subjunctive after después de que.
+en el que,5,,,,,existing,The corresponding local construction already covers this reading.
+en las próximas semanas,26,,,,,lexical,Preserve the vocabulary or collocation. A separate rule adds little here.
+estar + gerund,29,,,,,existing,The corresponding local construction already covers this reading.
+haber + participle,29,,,,29,existing,The corresponding local construction already covers this reading.
+incluido/a + noun,5,,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+ir a + infinitive,29,,,,,existing,The corresponding local construction already covers this reading.
+mientras que,27,,,,27,existing,The corresponding local construction already covers this reading.
+negarse a + infinitive,20,,,,20,existing,The corresponding local construction already covers this reading.
+no … ni,29,,,,29,existing,The corresponding local construction already covers this reading.
+para + infinitive,3,,,,,existing,The corresponding local construction already covers this reading.
+realizado por,27,,,,,alias,Narrower wording of the same construction. Keep the example as usage.
+seguir + gerund,"14, 17",,,,"14, 17",existing,The corresponding local construction already covers this reading.
+si + present indicative,26,,,,,existing,The corresponding local construction already covers this reading.
+venir + gerund,29,,,,,existing,The corresponding local construction already covers this reading.

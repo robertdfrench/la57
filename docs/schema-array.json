@@ -1,0 +1,75 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "glossary": {
+      "additionalProperties": false,
+      "properties": {
+        "cafés": {
+          "type": "string"
+        },
+        "pedir": {
+          "type": "string"
+        },
+        "trae": {
+          "type": "string"
+        },
+        "traer": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "cafés",
+        "pedir",
+        "trae",
+        "traer"
+      ],
+      "type": "object"
+    },
+    "sentences": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "grammar": {
+            "items": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 3,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": "array"
+          },
+          "meaning": {
+            "type": "string"
+          },
+          "terms": {
+            "items": {
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 3,
+              "minItems": 2,
+              "type": "array"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "meaning",
+          "terms",
+          "grammar"
+        ],
+        "type": "object"
+      },
+      "maxItems": 2,
+      "minItems": 2,
+      "type": "array"
+    }
+  },
+  "required": [
+    "glossary",
+    "sentences"
+  ],
+  "type": "object"
+}

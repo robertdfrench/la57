@@ -1,0 +1,12 @@
+[Unit]
+Description=Local deployment requests from Repaso
+
+[Socket]
+ListenStream=/run/repaso-deploy.sock
+SocketUser=repaso
+SocketMode=0600
+Accept=yes
+MaxConnections=1
+
+[Install]
+WantedBy=sockets.target

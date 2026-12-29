@@ -1,0 +1,155 @@
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></symbol>
+  <symbol id="speaker" viewBox="0 0 24 24">
+    <path d="M3 9h4l5-4v14l-5-4H3zm13-.5c2 2 2 5 0 7M19 5c4 4 4 10 0 14" />
+  </symbol>
+  <symbol id="book" viewBox="0 0 24 24">
+    <path d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14" />
+  </symbol>
+  <symbol id="copy" viewBox="0 0 24 24">
+    <rect x="8" y="8" width="12" height="13" rx="2" />
+    <path d="M15 5V3H4v13h1" />
+  </symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" /></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m3.5 12 6 6 11-12" /></symbol>
+</svg>
+<div id="desk">
+  <main>
+    <section class="toolbar">
+      <div id="direction" hidden>
+        <span id="source"></span>
+        <svg aria-hidden="true"><use href="#arrow" /></svg>
+        <span id="target"></span>
+      </div>
+
+      <span id="status"></span>
+      <div class="progress">
+        <span id="counter"></span>
+        <div id="meter"></div>
+      </div>
+    </section>
+    <div class="stack">
+      <article id="card">
+        <div id="content" aria-live="polite" aria-atomic="true">
+          <div id="label"></div>
+          <h1 id="prompt"></h1>
+
+          <p id="answer"></p>
+          <p id="extra"></p>
+          <div class="cardTools">
+            <button id="listen" aria-label="Listen" title="Listen" hidden>
+              <svg><use href="#speaker" /></svg>
+            </button>
+            <button id="readSource" aria-controls="reader" aria-expanded="false" hidden>
+              <svg aria-hidden="true"><use href="#book" /></svg><span>Read source</span>
+            </button>
+            <span id="standalone" hidden>Standalone sentence</span>
+          </div>
+          <small id="audioError" role="status"></small>
+        </div>
+      </article>
+    </div>
+    <form class="actions" id="practice">
+      <textarea
+        id="attempt"
+        rows="2"
+        required
+        autocomplete="off"
+        autocapitalize="off"
+        autocorrect="off"
+        spellcheck="false"
+        aria-label="Your answer"
+        enterkeyhint="go"
+        hidden
+        disabled
+      ></textarea>
+      <div id="feedback" role="status" hidden>
+        <svg aria-hidden="true"><use href="#check" /></svg>
+        <div><strong id="verdict"></strong><span id="detail"></span></div>
+      </div>
+      <button id="submit" class="primary" disabled><span>Loading…</span><kbd>Enter</kbd></button>
+      <div id="accents" role="group" aria-label="Spanish characters" hidden></div>
+    </form>
+
+    <p id="error" role="alert"></p>
+    <div class="references">
+      <button id="cardId" title="Copy card ID" hidden>
+        <span></span><svg aria-hidden="true"><use href="#copy" /></svg>
+      </button>
+      <button id="flagSource" hidden>Flag source error</button>
+    </div>
+    <small id="copied" role="status"></small>
+  </main>
+  <dialog id="reader" aria-labelledby="readerLabel">
+    <div class="heading">
+      <strong id="readerLabel">Source document</strong>
+      <button type="button" aria-label="Close">
+        <svg><use href="#cross" /></svg>
+      </button>
+    </div>
+    <select id="sourceChoice" aria-label="Choose source document" hidden></select>
+    <h2 id="sourceTitle" lang="es-MX"></h2>
+    <div id="sourceMessage" role="status"></div>
+    <div id="passage" tabindex="0" lang="es-MX" role="region" aria-labelledby="sourceTitle"></div>
+    <button id="locate" hidden>Back to highlighted sentence</button>
+  </dialog>
+</div>
+<dialog id="settingsDialog" aria-labelledby="settingsTitle">
+  <form>
+    <div class="heading">
+      <h2 id="settingsTitle">Repaso settings</h2>
+      <button type="button" aria-label="Close">
+        <svg><use href="#cross" /></svg>
+      </button>
+    </div>
+    <label class="size"
+      >Practice
+      <select id="from">
+        <option value="context">Words in context</option>
+        <option value="">Sentences · Both ways</option>
+        <option value="spanish">Sentences · From Spanish</option>
+        <option value="english">Sentences · From English</option>
+      </select>
+    </label>
+    <label class="size"
+      >Cards per round<select id="size">
+        <option>5</option>
+        <option>10</option>
+        <option>20</option>
+        <option>30</option>
+      </select></label
+    >
+    <p>
+      Due cards come first. Missed cards return after a minute. Correct answers move the next review
+      from one day up to 120 days. Changing settings starts a new round.
+    </p>
+    <h3>Typing answers</h3>
+    <p id="meaningHelp">
+      Type just the English meaning of the underlined word or expression. Match the wording in the
+      saved translation. You’ll see the English meaning and full translation only if you miss the
+      card.
+    </p>
+    <p id="sentenceHelp">
+      Recall the full sentence, including accents and ñ. Capitalization, extra spaces, dialogue
+      dashes, surrounding quotes and final punctuation don’t count.
+    </p>
+    <p>
+      Press <kbd>Enter</kbd> to check your answer and again to continue. Your first submission
+      counts.
+    </p>
+    <button class="primary">Save settings</button>
+  </form>
+</dialog>
+<dialog id="statsDialog" aria-labelledby="statsTitle">
+  <div class="heading">
+    <h2 id="statsTitle">Your stats</h2>
+    <button aria-label="Close">
+      <svg><use href="#cross" /></svg>
+    </button>
+  </div>
+  <p id="summary"></p>
+  <table>
+    <tbody></tbody>
+  </table>
+  <p id="statsNote"></p>
+</dialog>

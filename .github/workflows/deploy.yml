@@ -1,0 +1,19 @@
+name: Deploy Repaso
+on:
+  push:
+    branches: [trunk]
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: repaso-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.repository == 'robertdfrench/la57' && github.ref == 'refs/heads/trunk'
+    runs-on: repaso-deploy
+    timeout-minutes: 45
+    steps:
+      - name: Deploy the current trunk from GitHub
+        run: sudo -n -u repaso -- /usr/local/libexec/repaso-deploy

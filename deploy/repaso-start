@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+if ! timeout 10 codex --no-daemon login status >/dev/null 2>&1; then
+  echo "Codex login unavailable. Using local analysis until the service restarts."
+  export BASE_CODEX_BIN=/dev/null
+fi
+
+# Resolve once so the running process keeps its own assets until it exits.
+if [ -L /opt/repaso/releases/current ]; then
+  BASE_ROOT=$(readlink -e /opt/repaso/releases/current)
+  export BASE_ROOT BASE_RELEASE="${BASE_ROOT##*/}" BASE_START_MODE=repaso
+  exec "$BASE_ROOT/base"
+fi
+# Initial installation, also used if the first rollout fails.
+exec /usr/local/libexec/repaso

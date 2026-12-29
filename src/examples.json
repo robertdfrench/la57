@@ -1,0 +1,178 @@
+[
+  {
+    "kind": "sentence",
+    "text": "Me gustan las papas fritas.",
+    "meaning": "I like French fries.",
+    "parts": [
+      {
+        "kind": "word",
+        "text": "me",
+        "label": "Pronoun",
+        "meaning": "to me",
+        "note": "First-person singular indirect object pronoun. It identifies the person who likes something.",
+        "grammar": [
+          {
+            "kind": "grammar",
+            "text": "Indirect object pronouns",
+            "meaning": "Me, te, le, nos and les indicate who receives or experiences something. Use les for ustedes."
+          }
+        ]
+      },
+      {
+        "kind": "form",
+        "text": "gustan",
+        "sense": "gustar",
+        "meaning": "are pleasing",
+        "note": "Third-person plural, present indicative. The plural subject papas fritas determines the verb form.",
+        "base": [{ "kind": "verb", "text": "gustar", "meaning": "to like, to be pleasing to" }]
+      },
+      {
+        "kind": "word",
+        "text": "las",
+        "label": "Article",
+        "meaning": "the",
+        "note": "Feminine plural definite article. Mexican Spanish uses the definite article when talking about a whole category, such as French fries in general.",
+        "base": [
+          {
+            "kind": "word",
+            "text": "el",
+            "label": "Article",
+            "meaning": "the",
+            "note": "The four definite article forms are el, la, los and las."
+          }
+        ]
+      },
+      {
+        "kind": "expression",
+        "text": "papas fritas",
+        "meaning": "French fries",
+        "note": "Literally “fried potatoes.” In Mexico, papas a la francesa also means French fries.",
+        "parts": [
+          {
+            "kind": "word",
+            "text": "papas",
+            "label": "Noun",
+            "meaning": "potatoes",
+            "note": "Feminine plural. Add -s to the singular noun papa.",
+            "base": [
+              {
+                "kind": "word",
+                "text": "papa",
+                "label": "Noun",
+                "meaning": "potato",
+                "note": "A feminine noun. Use la papa for one potato and las papas for several."
+              }
+            ]
+          },
+          {
+            "kind": "word",
+            "text": "fritas",
+            "label": "Adjective",
+            "meaning": "fried",
+            "note": "Feminine plural, agreeing with papas.",
+            "base": [
+              {
+                "kind": "word",
+                "text": "frito",
+                "label": "Adjective",
+                "meaning": "fried",
+                "note": "The adjective changes its ending to match the noun it describes."
+              }
+            ]
+          }
+        ],
+        "grammar": [
+          {
+            "kind": "grammar",
+            "text": "Noun–adjective agreement",
+            "meaning": "An adjective agrees with its noun in gender and number.",
+            "note": "Both papas and fritas are feminine and plural. The singular is papa frita."
+          }
+        ]
+      }
+    ],
+    "grammar": [
+      {
+        "kind": "grammar",
+        "text": "The gustar construction",
+        "meaning": "Use an indirect object pronoun to say who likes something.",
+        "note": "Think of Me gustan las papas fritas as “French fries are pleasing to me.” The thing you like is the subject.",
+        "parts": [
+          { "kind": "verb", "text": "gustar" },
+          { "kind": "grammar", "text": "Indirect object pronouns" }
+        ]
+      },
+      {
+        "kind": "grammar",
+        "text": "Subject–verb agreement",
+        "meaning": "The verb agrees with its subject in person and number.",
+        "note": "Compare Me gusta la papa and Me gustan las papas. The verb changes with the number of potatoes."
+      }
+    ]
+  },
+  {
+    "kind": "sentence",
+    "text": "Acabo de comer unas papas fritas.",
+    "meaning": "I just ate some French fries.",
+    "parts": [
+      {
+        "kind": "expression",
+        "text": "acabo de comer",
+        "meaning": "I just ate",
+        "parts": [
+          {
+            "kind": "form",
+            "text": "acabo",
+            "sense": "acabar",
+            "meaning": "I finish",
+            "note": "First-person singular, present indicative. With de and an infinitive, it means “I just …”",
+            "base": [{ "kind": "verb", "text": "acabar", "meaning": "to finish" }]
+          },
+          {
+            "kind": "word",
+            "text": "de",
+            "label": "Preposition",
+            "meaning": "of, from",
+            "note": "In acabar de, this preposition connects the conjugated verb to the infinitive."
+          },
+          { "kind": "verb", "text": "comer", "meaning": "to eat" }
+        ],
+        "grammar": [
+          {
+            "kind": "grammar",
+            "text": "Acabar de + infinitive",
+            "meaning": "To have just done something.",
+            "note": "Conjugate acabar to match the subject. Keep the second verb in the infinitive.",
+            "parts": [
+              { "kind": "verb", "text": "acabar" },
+              { "kind": "word", "text": "de" },
+              {
+                "kind": "grammar",
+                "text": "Infinitive",
+                "meaning": "The unconjugated verb form, generally ending in -ar, -er or -ir."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "word",
+        "text": "unas",
+        "label": "Article",
+        "meaning": "some",
+        "note": "Feminine plural indefinite article.",
+        "base": [{ "kind": "word", "text": "un", "label": "Article", "meaning": "a, an" }]
+      },
+      { "kind": "expression", "text": "papas fritas" }
+    ],
+    "grammar": [
+      { "kind": "grammar", "text": "Acabar de + infinitive" },
+      {
+        "kind": "grammar",
+        "text": "Subject pronoun omission",
+        "meaning": "A verb ending can identify the subject without an explicit pronoun.",
+        "note": "Acabo already identifies yo as the subject."
+      }
+    ]
+  }
+]

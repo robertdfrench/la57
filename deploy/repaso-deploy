@@ -1,0 +1,19 @@
+#!/usr/bin/python3 -I
+"""The sole command available to the runner as repaso. No input or arguments."""
+import os
+import socket
+import sys
+
+if len(sys.argv) != 1:
+    sys.exit("No arguments allowed")
+os.chdir("/")
+with socket.socket(socket.AF_UNIX) as channel:
+    channel.settimeout(2500)
+    channel.connect("/run/repaso-deploy.sock")
+    channel.shutdown(socket.SHUT_WR)
+    with channel.makefile() as lines:
+        for line in lines:
+            print(line, end="", flush=True)
+            if line.startswith("Live: "):
+                sys.exit(0)
+sys.exit("Deployment failed. Check the repaso-deploy journal on the host.")

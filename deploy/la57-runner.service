@@ -1,0 +1,27 @@
+[Unit]
+Description=Repository deployment runner for robertdfrench/la57
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=la57-runner
+Group=la57-runner
+WorkingDirectory=/opt/actions-runner
+ExecStart=/opt/actions-runner/bin/runsvc.sh
+Restart=always
+RestartSec=10
+TimeoutStopSec=60
+UMask=0077
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+ReadWritePaths=/opt/actions-runner /var/lib/la57-runner
+InaccessiblePaths=/var/lib/repaso /var/lib/repaso-build /opt/repaso /etc/letsencrypt /etc/nginx
+IPAddressDeny=localhost
+IPAddressDeny=link-local
+IPAddressDeny=10.0.0.0/8 172.16.0.0/12 192.168.0.0/16 fc00::/7
+MemoryMax=700M
+TasksMax=128
+
+[Install]
+WantedBy=multi-user.target

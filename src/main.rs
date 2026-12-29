@@ -1,111 +1,247 @@
-mod course;
-#[cfg(unix)]
-mod debug;
-mod deck;
-mod digraph;
-mod reading;
-mod review;
-mod study_ui;
-mod tutor;
-mod tutor_mcp;
+macro_rules! activity {
+    ($($args:tt)*) => {{
+        let now: chrono::DateTime<chrono::Utc> = std::time::SystemTime::now().into();
+        eprintln!("[{}] {}", now.format("%Y-%m-%d %H:%M:%S UTC"), format_args!($($args)*));
+    }};
+}
 
-use std::io::{self, IsTerminal};
+mod assessment;
+mod audit;
+mod codex;
+mod db;
+mod dictionary;
+mod docs;
+mod english;
+mod import;
+mod issues;
+mod learning;
+mod mcp;
+mod queue;
+mod repaso;
+mod trace;
+mod verbs;
+mod verification;
 
-use anyhow::{Result, ensure};
-use clap::Parser;
-use deck::{Exercise, Form};
-use ratatui::crossterm::{
-    event::{DisableBracketedPaste, DisableMouseCapture, EnableBracketedPaste, EnableMouseCapture},
-    execute,
+use anyhow::Result;
+use axum::{
+    Json, Router,
+    extract::{Path, Query, State},
+    http::{StatusCode, header::CACHE_CONTROL},
+    response::Html,
+    routing::{get, post},
 };
+use rusqlite::{Connection, TransactionBehavior};
+use serde_json::{Value, json};
+use std::hash::{DefaultHasher, Hash, Hasher};
+use tower_http::services::ServeDir;
 
-#[derive(Parser)]
-#[command(
-    display_name = "La 57",
-    version,
-    about = "Learn Mexican Spanish through readings along the route"
-)]
-struct Options {
-    #[command(subcommand)]
-    command: Option<Command>,
-    /// Start the open-ended tutor session instead of the reading route
-    #[arg(long, global = true)]
-    tutor: bool,
-
-    /// Limit new conjugation admissions to these infinitives (comma-separated or repeatable)
-    #[arg(long = "verb", value_delimiter = ',', global = true)]
-    verbs: Vec<String>,
-
-    /// Limit new conjugation admissions to these tenses or nonfinite forms
-    #[arg(long = "tense", value_delimiter = ',', global = true)]
-    forms: Vec<Form>,
-
-    /// Limit new conjugation admissions to these exercise types
-    #[arg(long = "exercise", value_delimiter = ',', global = true)]
-    exercises: Vec<Exercise>,
-}
-
-#[derive(clap::Subcommand)]
-enum Command {
-    /// Study in a web browser on this computer
-    Web {
-        /// Local HTTP port (0 selects an available port)
-        #[arg(long, default_value_t = 5757)]
-        port: u16,
-    },
-    /// Erase all saved study progress, writing submissions, and personalized cards
-    Clear,
-    /// Inspect the running study session over its local socket
-    #[cfg(unix)]
-    Debug {
-        #[command(subcommand)]
-        command: debug::Command,
-    },
-    #[command(hide = true)]
-    TutorMcp { directory: std::path::PathBuf },
-    /// Compatibility alias for the main course
-    #[command(hide = true)]
-    Drills,
-}
-
-fn main() -> Result<()> {
-    let options = Options::parse();
-    let mode = if options.tutor {
-        course::StudyMode::Tutor
-    } else if options.verbs.is_empty() && options.forms.is_empty() && options.exercises.is_empty() {
-        course::StudyMode::Route
-    } else {
-        course::StudyMode::Drills
-    };
-    match &options.command {
-        #[cfg(unix)]
-        Some(Command::Debug { command }) => return debug::client(*command),
-        Some(Command::Web { port }) => {
-            let store =
-                course::Store::open(&options.verbs, &options.forms, &options.exercises, mode)?;
-            return study_ui::web::run(store, *port);
-        }
-        Some(Command::Clear) => {
-            review::clear_progress(&review::state_path()?)?;
-            println!("Progress cleared. Run la57 to start a fresh course.");
-            return Ok(());
-        }
-        Some(Command::TutorMcp { directory }) => return tutor_mcp::serve(directory),
-        Some(Command::Drills) | None => {}
+#[derive(Clone)]
+struct Store(String);
+impl Store {
+    fn read<T>(&self, f: impl FnOnce(&Connection) -> Result<T>) -> Result<T> {
+        let conn =
+            Connection::open_with_flags(&self.0, rusqlite::OpenFlags::SQLITE_OPEN_READ_ONLY)?;
+        f(&conn)
     }
-    ensure!(
-        io::stdin().is_terminal() && io::stdout().is_terminal(),
-        "practice requires an interactive terminal"
+    fn write<T>(&self, f: impl FnOnce(&Connection) -> Result<T>) -> Result<T> {
+        let mut conn = db::open(&self.0)?;
+        let tx = conn.transaction_with_behavior(TransactionBehavior::Immediate)?;
+        let value = f(&tx)?;
+        tx.commit()?;
+        Ok(value)
+    }
+    fn insert(&self, entries: &[db::Entry]) -> Result<Value> {
+        self.write(|db| {
+            let ids = entries
+                .iter()
+                .map(|e| db::add(db, e))
+                .collect::<Result<Vec<_>>>()?;
+            learning::refresh(db)?;
+            Ok(json!({"ids":ids}))
+        })
+    }
+}
+type Response = Result<Json<Value>, (StatusCode, String)>;
+fn respond(data: Result<Value>) -> Response {
+    data.map(Json)
+        .map_err(|e| (StatusCode::BAD_REQUEST, e.to_string()))
+}
+async fn log_request(
+    path: axum::extract::MatchedPath,
+    req: axum::extract::Request,
+    next: axum::middleware::Next,
+) -> axum::response::Response {
+    let start = std::time::Instant::now();
+    let method = req.method().clone();
+    let response = next.run(req).await;
+    if method == axum::http::Method::POST {
+        activity!(
+            "{} {} · {} · {} ms",
+            method,
+            path.as_str(),
+            response.status(),
+            start.elapsed().as_millis()
+        );
+    }
+    response
+}
+async fn search(State(store): State<Store>, Query(q): Query<db::Search>) -> Response {
+    respond(store.read(|c| db::search(c, q)))
+}
+async fn english_search(State(store): State<Store>, Query(q): Query<db::Search>) -> Response {
+    respond(store.read(|c| english::search(c, q)))
+}
+async fn english_detail(State(store): State<Store>, Path(id): Path<i64>) -> Response {
+    respond(store.read(|c| english::detail(c, id)))
+}
+async fn library(State(store): State<Store>, Query(q): Query<db::Search>) -> Response {
+    respond(store.read(|c| db::library(c, q)))
+}
+async fn detail(State(store): State<Store>, Path(id): Path<i64>) -> Response {
+    respond(store.read(|c| db::detail(c, id)))
+}
+async fn edit_issue(
+    State(store): State<Store>,
+    Path(id): Path<i64>,
+    Json(edit): Json<issues::Edit>,
+) -> Response {
+    respond(store.write(|db| issues::edit(db, id, edit)))
+}
+async fn assess(State(store): State<Store>, Json(req): Json<assessment::Request>) -> Response {
+    respond(assessment::schedule(&store, req))
+}
+async fn review(State(store): State<Store>, Json(input): Json<learning::Review>) -> Response {
+    respond(store.write(|db| learning::edit(db, input)))
+}
+async fn insert(State(store): State<Store>, Json(e): Json<db::Entry>) -> Response {
+    let Json(result) = respond(store.insert(&[e]))?;
+    activity!("Saved entry #{}", result["ids"][0]);
+    Ok(Json(result))
+}
+// Use one revision for the page and its assets.
+fn web_page(dir: &str) -> Result<(String, String)> {
+    let html = std::fs::read_to_string(format!("{dir}/web/index.html"))?.replace(
+        "{{repaso}}",
+        &std::fs::read_to_string(format!("{dir}/web/repaso.html"))?,
     );
-    let mut terminal = ratatui::try_init()?;
-    let result = (|| -> Result<()> {
-        execute!(io::stdout(), EnableBracketedPaste, EnableMouseCapture)?;
-        let store = course::Store::open(&options.verbs, &options.forms, &options.exercises, mode)?;
-        study_ui::run(&mut terminal, store)
-    })();
-    let paste_result = execute!(io::stdout(), DisableMouseCapture, DisableBracketedPaste);
-    ratatui::restore();
-    result?;
-    paste_result?;
+    let mut hash = DefaultHasher::new();
+    html.hash(&mut hash);
+    for name in [
+        "app.js",
+        "learning.js",
+        "style.css",
+        "repaso.js",
+        "repaso.css",
+    ] {
+        std::fs::read(format!("{dir}/web/{name}"))?.hash(&mut hash);
+    }
+    let revision = format!("{:016x}", hash.finish());
+    Ok((html.replace("{{revision}}", &revision), revision))
+}
+
+#[tokio::main]
+async fn main() -> Result<()> {
+    let dir = env!("CARGO_MANIFEST_DIR");
+    let path = std::env::var("BASE_DB").unwrap_or_else(|_| format!("{dir}/data/base.sqlite"));
+    let mode = std::env::args().nth(1);
+    if mode.as_deref() == Some("rate") {
+        return assessment::cli(&path).await;
+    }
+    if mode.as_deref() == Some("schema") {
+        let name = std::env::args().nth(2).unwrap_or_else(|| "import".into());
+        let schema = match assessment::contract(&name) {
+            Ok((_, schema)) => schema,
+            Err(_) => codex::Question::named(&name)?.schema(),
+        };
+        anyhow::ensure!(
+            std::env::args().nth(3).is_none(),
+            "Usage: base schema [FUNCTION]"
+        );
+        println!("{}", serde_json::to_string_pretty(&schema)?);
+        return Ok(());
+    }
+    if mode.as_deref() == Some("ask") {
+        return queue::ask(Store(path), std::env::args().skip(2)).await;
+    }
+    if let Some(name @ ("audit" | "repair")) = mode.as_deref() {
+        return audit::run(Store(path), name, std::env::args().skip(2).collect()).await;
+    }
+    if mode.as_deref() == Some("mcp-read") {
+        return mcp::serve(Store(path), true).await;
+    }
+    if let Some(parent) = std::path::Path::new(&path).parent() {
+        std::fs::create_dir_all(parent)?;
+    }
+    db::init(&path)?;
+    let store = Store(path);
+    if mode.as_deref() == Some("mcp") {
+        return mcp::serve(store, false).await;
+    }
+    let configured = std::env::var("BASE_MODEL").is_ok() && std::env::var("BASE_CHAT_URL").is_ok();
+    let codex = codex::binary().is_some();
+    let root = std::env::var("BASE_ROOT").unwrap_or_else(|_| dir.to_owned());
+    let release = std::env::var("BASE_RELEASE").ok();
+    let practice = std::env::var("BASE_START_MODE").as_deref() == Ok("repaso");
+    let (html, revision) = web_page(&root)?;
+    let index = get(move || async move { ([(CACHE_CONTROL, "no-store")], Html(html)) });
+    let app = Router::new()
+        .merge(docs::routes())
+        .merge(repaso::routes(store.clone()))
+        .route("/", index.clone())
+        .route("/index.html", index)
+        .route("/api/search", get(search))
+        .route("/api/english", get(english_search))
+        .route("/api/english/{id}", get(english_detail))
+        .route("/api/library", get(library))
+        .route("/api/entries/{id}", get(detail))
+        .route("/api/entries", post(insert))
+        .route("/api/entries/{id}/issues", post(edit_issue))
+        .route("/api/review", post(review))
+        .route("/api/assess", post(assess))
+        .route("/api/import", post(queue::submit))
+        .route("/api/imports", get(queue::list))
+        .route("/api/imports/{id}/retry", post(queue::retry))
+        .route(
+            "/api/config",
+            get(move || async move {
+                (
+                    [(CACHE_CONTROL, "no-store")],
+                    Json(json!({"model":configured,"codex":codex,"revision":revision,
+                        "release":release,"practice":practice})),
+                )
+            }),
+        )
+        .route_layer(axum::middleware::from_fn(log_request))
+        .fallback_service(ServeDir::new(format!("{root}/web")))
+        .with_state(store.clone());
+    let port = std::env::var("BASE_PORT").unwrap_or_else(|_| "4317".into());
+    let listener = tokio::net::TcpListener::bind(format!("127.0.0.1:{port}")).await?;
+    queue::start(store.clone())?;
+    assessment::start(store);
+    activity!(
+        "Base is running at http://{} · import worker ready",
+        listener.local_addr()?
+    );
+    axum::serve(listener, app)
+        .with_graceful_shutdown(shutdown())
+        .await?;
     Ok(())
 }
+
+async fn shutdown() {
+    #[cfg(unix)]
+    {
+        use tokio::signal::unix::{SignalKind, signal};
+        let mut terminate = signal(SignalKind::terminate()).expect("SIGTERM handler");
+        tokio::select! {
+            _ = terminate.recv() => {},
+            _ = tokio::signal::ctrl_c() => {},
+        }
+    }
+    #[cfg(not(unix))]
+    let _ = tokio::signal::ctrl_c().await;
+    activity!("Stopping Base. Unfinished imports will restart on startup.");
+}
+
+#[cfg(test)]
+mod tests;
