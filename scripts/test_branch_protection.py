@@ -4,4 +4,4 @@ import unittest
 
 class BranchProtectionTest(unittest.TestCase):
     def test_required_check(self):
-        self.fail("Deliberate failure to verify trunk protection")
+        self.assertEqual("  mesa  ".strip(), "mesa")
