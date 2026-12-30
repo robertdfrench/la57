@@ -10,45 +10,47 @@
     <rect x="8" y="8" width="12" height="13" rx="2" />
     <path d="M15 5V3H4v13h1" />
   </symbol>
+  <symbol id="flag" viewBox="0 0 24 24">
+    <path d="M5 21V4c5-4 9 4 15 0v10c-6 4-10-4-15 0" />
+  </symbol>
   <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5" /></symbol>
   <symbol id="check" viewBox="0 0 24 24"><path d="m3.5 12 6 6 11-12" /></symbol>
 </svg>
-<div id="desk">
-  <main>
-    <section class="toolbar">
-      <div id="direction" hidden>
-        <span id="source"></span>
-        <svg aria-hidden="true"><use href="#arrow" /></svg>
-        <span id="target"></span>
-      </div>
-
-      <span id="status"></span>
-      <div class="progress">
-        <span id="counter"></span>
-        <div id="meter"></div>
-      </div>
-    </section>
-    <div class="stack">
-      <article id="card">
-        <div id="content" aria-live="polite" aria-atomic="true">
-          <div id="label"></div>
-          <h1 id="prompt"></h1>
-
-          <p id="answer"></p>
-          <p id="extra"></p>
-          <div class="cardTools">
-            <button id="listen" aria-label="Listen" title="Listen" hidden>
-              <svg><use href="#speaker" /></svg>
-            </button>
-            <button id="readSource" aria-controls="reader" aria-expanded="false" hidden>
-              <svg aria-hidden="true"><use href="#book" /></svg><span>Read source</span>
-            </button>
-            <span id="standalone" hidden>Standalone sentence</span>
-          </div>
-          <small id="audioError" role="status"></small>
-        </div>
-      </article>
+<main id="desk">
+  <section class="toolbar">
+    <div id="direction" hidden>
+      <span id="source"></span>
+      <svg aria-hidden="true"><use href="#arrow" /></svg>
+      <span id="target"></span>
     </div>
+
+    <span id="status"></span>
+    <div class="progress">
+      <span id="counter"></span>
+      <div id="meter"></div>
+    </div>
+  </section>
+  <div class="stack">
+    <article id="card">
+      <div id="content" aria-live="polite" aria-atomic="true">
+        <div id="label"></div>
+        <div id="question">
+          <h1 id="prompt"></h1>
+          <p id="roundNote"></p>
+        </div>
+      </div>
+      <div class="cardTools">
+        <button id="listen" aria-label="Listen" title="Listen" hidden>
+          <svg><use href="#speaker" /></svg>
+        </button>
+        <button id="readSource" aria-controls="reader" aria-expanded="false" hidden>
+          <svg aria-hidden="true"><use href="#book" /></svg><span>Read source</span>
+        </button>
+      </div>
+      <small id="audioError" role="status"></small>
+    </article>
+  </div>
+  <section id="response" aria-label="Answer">
     <form class="actions" id="practice">
       <textarea
         id="attempt"
@@ -72,15 +74,19 @@
     </form>
 
     <p id="error" role="alert"></p>
-    <div class="references">
-      <button id="cardId" title="Copy card ID" hidden>
-        <span></span><svg aria-hidden="true"><use href="#copy" /></svg>
-      </button>
-      <button id="flagSource" hidden>Flag source error</button>
-      <span class="build">Build {{build}}</span>
-    </div>
+    <section id="translation" aria-live="polite" hidden>
+      <h2 id="answerLabel"></h2>
+      <p id="answer"></p>
+      <p id="extra" lang="en-US"></p>
+    </section>
+  </section>
+  <div class="references">
+    <button id="cardId" title="Copy card ID" hidden>
+      <span></span><svg aria-hidden="true"><use href="#copy" /></svg>
+    </button>
     <small id="copied" role="status"></small>
-  </main>
+    <span class="build">Build {{build}}</span>
+  </div>
   <dialog id="reader" aria-labelledby="readerLabel">
     <div class="heading">
       <strong id="readerLabel">Source document</strong>
@@ -92,9 +98,14 @@
     <h2 id="sourceTitle" lang="es-MX"></h2>
     <div id="sourceMessage" role="status"></div>
     <div id="passage" tabindex="0" lang="es-MX" role="region" aria-labelledby="sourceTitle"></div>
-    <button id="locate" hidden>Back to highlighted sentence</button>
+    <div class="readerTools">
+      <button id="locate" hidden>Find sentence</button>
+      <button id="flagSource">
+        <svg aria-hidden="true"><use href="#flag" /></svg>Flag source error
+      </button>
+    </div>
   </dialog>
-</div>
+</main>
 <dialog id="settingsDialog" aria-labelledby="settingsTitle">
   <form>
     <div class="heading">
