@@ -20,7 +20,7 @@ export function show(first, flagSource) {
     const card = cards[index]
     if (!card || saving) return
     const id = card.context?.sentence ?? card.key.entry
-    const source = card.key.from === 'english' ? feedback.answer : card.front
+    const source = sourceSentence(card)
     flagSource(id, source, card.context ?? { before: '', text: source })
   }
   if (!started) {
@@ -72,7 +72,7 @@ function soundOff() {
 }
 
 function focusAction() {
-  if (!panel.hidden && !root.querySelector('dialog:modal')) {
+  if (!panel.hidden && !reader.open && !root.querySelector('dialog:modal')) {
     const action = $('attempt').hidden ? $('submit') : $('attempt')
     action.focus({ preventScroll: true })
   }
@@ -138,15 +138,19 @@ function compare(expected, typed) {
 }
 
 const reader = $('reader')
-const wide = matchMedia('(min-width: 1000px)')
+const wide = matchMedia('(min-width: 900px)')
 let sourceRequest, displayedId, copyTimer
 
+// A Spanish source would give away an unanswered English-to-Spanish card.
+function sourceSentence(card) {
+  return card.key.from === 'english' ? feedback?.answer : card.front
+}
+
 function cardTools(card) {
+  $('readSource').hidden = !card || !sourceSentence(card)
   if (displayedId === card?.id) return
   displayedId = card?.id
   reader.close()
-  $('readSource').hidden = !card?.context?.documents.length
-  $('standalone').hidden = card?.context?.documents.length !== 0
   $('cardId').hidden = !card
   $('copied').textContent = ''
   if (!card) return
@@ -174,14 +178,16 @@ $('cardId').onclick = async () => {
   focusAction()
 }
 
+// Scroll only the text pane. Keep the controls and the page stationary.
+function centerText(pane, target) {
+  if (!target || pane.scrollHeight <= pane.clientHeight) return
+  const box = target.getBoundingClientRect()
+  const space = Math.max(0, (pane.clientHeight - box.height) / 2)
+  pane.scrollTop += box.top - pane.getBoundingClientRect().top - space
+}
+
 function locateSentence() {
-  const passage = $('passage')
-  const mark = passage.querySelector('mark')
-  if (!mark) return
-  // Only move the reading pane. The card and its input stay in place.
-  const box = mark.getBoundingClientRect()
-  const space = Math.max(0, (passage.clientHeight - box.height) / 2)
-  passage.scrollTop += box.top - passage.getBoundingClientRect().top - space
+  centerText($('passage'), $('passage').querySelector('mark'))
 }
 
 async function loadSource() {
@@ -213,26 +219,26 @@ async function loadSource() {
 }
 
 function showReader() {
-  if (wide.matches) {
-    reader.show()
-    focusAction()
-  } else reader.showModal()
+  if (wide.matches) reader.show()
+  else reader.showModal()
   $('readSource').setAttribute('aria-expanded', 'true')
 }
 
 $('readSource').onclick = () => {
   if (reader.open) return reader.close()
-  const docs = cards[index].context.documents
+  const card = cards[index]
+  const docs = card.context?.documents ?? []
   $('sourceChoice').replaceChildren(...docs.map((d) => new Option('#' + d.id + ' · ' + d.title)))
   $('sourceChoice').hidden = docs.length < 2
   showReader()
-  loadSource()
+  if (docs.length) return loadSource()
+  $('sourceTitle').textContent = card.context ? 'Standalone sentence' : 'Source sentence'
+  $('sourceMessage').textContent = ''
+  $('locate').hidden = true
+  $('passage').textContent = sourceSentence(card)
 }
 $('sourceChoice').onchange = loadSource
-$('locate').onclick = () => {
-  locateSentence()
-  focusAction()
-}
+$('locate').onclick = locateSentence
 wide.onchange = () => {
   if (!reader.open) return
   reader.close()
@@ -252,8 +258,9 @@ reader.addEventListener('close', () => {
 function display({ label, prompt, answer = '', extra, action, spoken }) {
   soundOff()
   const card = cards[index]
+  const newCard = displayedId !== card?.id
   cardTools(card)
-  $('flagSource').hidden = !card || (card.key.from === 'english' && !feedback)
+  $('desk').classList.toggle('studying', Boolean(card))
   const target = card?.context
   const spanish = card?.key.from === 'spanish' || Boolean(target)
   $('card').classList.toggle('context', Boolean(target))
@@ -279,13 +286,20 @@ function display({ label, prompt, answer = '', extra, action, spoken }) {
   $('answer').classList.toggle('very-long', answer.length > 85)
   $('answer').textContent = answer
   $('answer').lang = spanish ? 'en-US' : 'es-MX'
-  $('extra').textContent = extra || ''
+  $('roundNote').textContent = card ? '' : extra || ''
+  $('extra').textContent = card ? extra || '' : ''
+  $('translation').hidden = !answer
+  $('translation').scrollTop = 0
+  $('answerLabel').textContent = target ? 'Meaning in this sentence' : 'Translation'
   $('error').textContent = ''
   $('listen').hidden = !spoken || !speech
   $('listen').dataset.text = spoken || ''
   const typing = Boolean(card && action) && !feedback
-  $('card').classList.toggle('revealed', Boolean(answer))
-  $('card').classList.toggle('lengthy', prompt.length + answer.length > 220)
+  if (newCard) {
+    $('question').scrollTop = 0
+    centerText($('question'), $('prompt').querySelector('a'))
+  }
+  $('feedback').scrollTop = 0
   $('attempt').hidden = $('attempt').disabled = !typing
   $('attempt').lang = $('answer').lang
   $('attempt').placeholder = target
@@ -338,14 +352,10 @@ function render() {
   const reveal = feedback?.correct && card.key.from !== 'english' ? null : feedback
   display({
     label: card.context
-      ? reveal
-        ? 'Meaning in this sentence'
-        : 'What does the underlined ' +
-          (card.context.expression ? 'expression' : 'word') +
-          ' mean here?'
-      : reveal
-        ? 'Sentence pair'
-        : 'Translate from memory',
+      ? 'What does the underlined ' +
+        (card.context.expression ? 'expression' : 'word') +
+        ' mean here?'
+      : 'Translate from memory',
     answer: reveal?.answer,
     extra: reveal?.translation,
     prompt: card.front,
@@ -426,7 +436,7 @@ $('practice').onsubmit = async (event) => {
 
   settingsButton.disabled = true
   saving = true
-  const controls = ['submit', 'attempt']
+  const controls = ['submit', 'attempt', 'readSource']
   controls.forEach((id) => ($(id).disabled = true))
   $('error').textContent = ''
   try {

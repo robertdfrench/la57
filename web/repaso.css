@@ -218,29 +218,33 @@ h1 {
   width: 23px;
   height: 23px;
 }
-.revealed h1 {
-  font-size: clamp(24px, 5vw, 36px);
-  margin-top: 11px;
+#translation {
+  margin-top: 24px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 20px 24px;
+  overflow-wrap: anywhere;
+}
+#answerLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
 }
 #answer {
   color: var(--blue);
-  font-size: clamp(36px, 7vw, 58px);
-  margin-top: 13px;
+  font-size: clamp(28px, 3vw, 36px);
+  margin-top: 8px;
+  line-height: 1.25;
 }
-#extra {
+#extra,
+#roundNote {
   margin-top: 12px;
   line-height: 1.5;
   color: #58637a;
 }
-.revealed #listen {
-  width: 40px;
-  height: 40px;
-}
-.revealed #extra {
-  margin-top: 6px;
-}
-#card.revealed {
-  padding-block: 22px;
+#extra {
+  font-size: 18px;
 }
 .actions {
   margin-top: 39px;
@@ -282,7 +286,7 @@ h1 {
   gap: 12px;
   background: #e0f3ea;
   color: #12614a;
-  padding-block: 8px;
+  padding: 12px 16px;
   overflow-wrap: anywhere;
 }
 #feedback.missed {
@@ -429,13 +433,6 @@ td:first-child {
   .actions {
     margin-top: 33px;
   }
-  .revealed #answer {
-    font-size: clamp(32px, 6vw, 48px);
-  }
-  .revealed #listen {
-    width: 36px;
-    height: 36px;
-  }
 }
 @media (max-height: 710px) {
   main {
@@ -536,23 +533,18 @@ td:first-child {
   letter-spacing: -0.025em;
 }
 #prompt.very-long,
-.revealed #prompt.long,
-.revealed #answer.long {
+#answer.long {
   font-size: clamp(21px, 3vw, 30px);
   line-height: 1.33;
   letter-spacing: -0.015em;
 }
 #prompt.extended,
-.revealed #prompt.very-long,
-.revealed #answer.very-long {
+#answer.very-long {
   font-size: clamp(18px, 2.3vw, 23px);
   line-height: 1.4;
 }
 #detail {
   white-space: pre-wrap;
-}
-#feedback {
-  padding: 12px 16px;
 }
 mark {
   color: inherit;
@@ -571,25 +563,16 @@ mark {
   #prompt.long {
     font-size: 25px;
   }
-  .revealed #prompt.long,
-  .revealed #answer.long,
+  #answer.long,
   #prompt.very-long {
     font-size: 21px;
   }
   #prompt.extended,
-  .revealed #prompt.very-long,
-  .revealed #answer.very-long {
+  #answer.very-long {
     font-size: 18px;
   }
 }
 
-/* Leave room for the comparison and next action on long sentence pairs. */
-main:has(.lengthy) {
-  margin-top: 12px;
-}
-#card.lengthy {
-  padding-block: 20px;
-}
 .context #label {
   font-size: 16px;
   font-weight: 650;
@@ -616,14 +599,6 @@ main:has(.lengthy) {
   background: #edf2ff;
   text-decoration-color: currentColor;
 }
-.context #answer {
-  font-size: clamp(26px, 4.5vw, 38px);
-  line-height: 1.18;
-}
-.context #extra {
-  font-size: 16px;
-  margin-top: 10px;
-}
 #settingsDialog select {
   max-width: 68%;
 }
@@ -645,10 +620,6 @@ main:has(.lengthy) {
 }
 .cardTools:not(:has(> :not([hidden]))) {
   display: none;
-}
-.revealed .cardTools,
-.lengthy .cardTools {
-  margin-top: 12px;
 }
 #readSource {
   min-height: 42px;
@@ -674,8 +645,6 @@ main:has(.lengthy) {
   margin-top: 10px;
 }
 .build,
-#standalone,
-#flagSource,
 #cardId,
 #copied {
   font-size: 13px;
@@ -684,12 +653,10 @@ main:has(.lengthy) {
   font-variant-numeric: tabular-nums;
 }
 .build,
-#flagSource,
 #cardId {
   gap: 6px;
   padding: 8px;
 }
-#flagSource:hover,
 #cardId:hover {
   color: var(--blue);
 }
@@ -768,31 +735,41 @@ main:has(.lengthy) {
   padding-block: 2px;
   background: #ffe8a0;
 }
+.readerTools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  padding: 10px var(--pad);
+  gap: 8px;
+}
 #locate {
   color: var(--blue);
   font-size: 14px;
-  padding: 14px;
-  border-top: 1px solid var(--line);
+  min-height: 36px;
 }
-#desk:has(#reader[open]:not(:modal)) {
-  display: grid;
-  width: min(1280px, calc(100% - 60px));
-  margin: 0 auto;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-  column-gap: clamp(24px, 3vw, 48px);
-  align-items: start;
-  min-height: 100%;
+#locate:hover {
+  text-decoration: underline;
 }
-#desk:has(#reader[open]:not(:modal)) main {
-  width: 100%;
+#flagSource {
+  margin-left: auto;
+  gap: 6px;
+  font-size: 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  padding: 9px 12px;
+  font-weight: 600;
 }
-#reader[open]:not(:modal) {
-  position: sticky;
-  top: 24px;
-  margin: 24px 0;
-  width: 100%;
-  height: min(850px, calc(100dvh - 126px));
-  box-shadow: 0 8px 24px #17274409;
+#flagSource svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+#flagSource:hover {
+  color: var(--blue);
+  background: #edf2ff;
+  border-color: #c7d7ff;
 }
 @media (max-width: 600px) {
   .cardTools {
@@ -800,5 +777,118 @@ main:has(.lengthy) {
   }
   #sourceTitle {
     font-size: 20px;
+  }
+}
+
+/* Fixed tracks keep the controls in the same place throughout a round.
+   Long text scrolls inside its own pane, independently of the other column. */
+@media (min-width: 900px) {
+  main.studying {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-rows: 48px minmax(0, 1fr) 68px;
+    grid-template-areas:
+      'toolbar toolbar'
+      'card response'
+      'references references';
+    column-gap: clamp(28px, 3.5vw, 54px);
+    width: min(1250px, 92%);
+    height: min(100%, 680px);
+    min-height: 350px;
+    margin: 0 auto;
+    padding-block: clamp(8px, 5dvh - 20px, 38px);
+  }
+  .studying .toolbar {
+    grid-area: toolbar;
+    margin: 0 2px;
+  }
+  .studying .stack {
+    grid-area: card;
+  }
+  .studying #card {
+    height: 100%;
+    min-height: 0;
+    grid-template-rows: minmax(0, 1fr) 46px;
+    place-items: stretch;
+    padding: clamp(16px, 3.5dvh, 32px) 5%;
+  }
+  .studying #content {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    min-height: 0;
+    row-gap: 10px;
+    padding-bottom: 14px;
+  }
+  .studying #question {
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    padding: 10px 6px;
+  }
+  .studying #prompt {
+    margin: auto;
+  }
+  #prompt.long {
+    font-size: clamp(26px, 2.65vw, 36px);
+  }
+  #prompt.very-long {
+    font-size: clamp(21px, 2.1vw, 28px);
+  }
+  #prompt.extended {
+    font-size: clamp(18px, 1.65vw, 22px);
+  }
+  .cardTools {
+    margin: 0;
+  }
+  #audioError {
+    position: absolute;
+    bottom: 3px;
+    inset-inline: 0;
+  }
+  #response {
+    grid-area: response;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .studying .actions {
+    margin: 0;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: clamp(84px, 14dvh, 124px) auto;
+    gap: 14px;
+  }
+  .studying #submit {
+    height: clamp(50px, 7.5dvh, 62px);
+  }
+  #feedback,
+  #attempt {
+    min-height: 0;
+    height: 100%;
+    resize: none;
+    overflow: auto;
+    align-items: safe center;
+  }
+  #translation,
+  #error {
+    overflow: auto;
+  }
+  .studying .references {
+    grid-area: references;
+    margin-top: 22px;
+    justify-content: start;
+  }
+  .studying .build {
+    margin-left: auto;
+  }
+  .studying:has(#reader[open]) #response {
+    display: none;
+  }
+  #reader[open]:not(:modal) {
+    grid-area: response;
+    position: static;
+    margin: 0;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 4px 10px #22365a08;
   }
 }
