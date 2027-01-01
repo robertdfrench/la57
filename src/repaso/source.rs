@@ -13,8 +13,33 @@ use std::ops::Range;
 
 #[derive(Clone, Serialize)]
 pub(super) struct Document {
-    id: i64,
+    pub(super) id: i64,
     title: String,
+}
+
+// A sentence may appear multiple times or belong to several documents.
+pub(super) const FOCUSED: &str = "id IN (
+    SELECT l.child FROM links l JOIN entries d ON d.id=l.parent
+    WHERE l.role='part' AND d.kind='document' AND l.parent IN (SELECT value FROM json_each(?1))
+)";
+
+pub(super) async fn list(State(app): State<Repaso>) -> Result<Json<Vec<Document>>, ApiError> {
+    app.library
+        .read(|db| {
+            let mut stmt = db.prepare(
+                "SELECT id,text FROM entries WHERE kind='document' ORDER BY normalized,id",
+            )?;
+            Ok(stmt
+                .query_map([], |row| {
+                    Ok(Document {
+                        id: row.get(0)?,
+                        title: row.get(1)?,
+                    })
+                })?
+                .collect::<rusqlite::Result<Vec<_>>>()?)
+        })
+        .map(Json)
+        .map_err(storage_error)
 }
 
 pub(super) fn documents(db: &Connection, sentence: i64) -> Result<Vec<Document>> {

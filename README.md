@@ -8,6 +8,17 @@ Use the **Base / Repaso** switch or open [Repaso](http://127.0.0.1:4317/#repaso)
 
 On desktop the card stays on the left. Type your answer at the top right. After a miss, the translation appears below the button. Long passages scroll independently so the controls stay in place.
 
+In **Repaso settings → Focus documents**, search by title or ID and check one or more documents. Save to start a new round. Repaso introduces new cards from the selected documents first, then fills remaining slots from the rest of the library. Once you’ve answered a card, its review schedule and choice of example are independent of document focus. **Clear all** restores ordinary practice. Your selection stays in this browser.
+
+Choose **Dispute card** before or after answering. There are two choices.
+
+- **Answer is incorrect** asks the LLM to check the saved answer and use a better one if needed.
+- **Question is ill-posed** asks it to check the question. For example, it can expand an underline to cover the expression that matches the answer.
+
+Both choices pause the disputed card until the LLM decides to keep or revise it. Repaso skips an unanswered card without grading it. Previous grades and the review schedule stay intact. When the decision arrives, the card becomes eligible again on that schedule. Repaso uses any revised wording and grades against the updated answer. Changes are specific to the disputed example or translation direction. Original source text and other cards stay intact.
+
+Base appends a dated note with the original card, review and any changes to the underlined entry or, for sentence recall, the sentence. Your typed response stays out of the request. If Codex is unavailable, the review waits in the queue. If a call fails, the card stays paused. Open **Stats** for that exercise and choose **Retry failed reviews**.
+
 Choose **Read source** to replace the answer panel with the Spanish document and its highlighted sentence. On smaller screens the reader opens in a dialog. Press Escape to return to your draft or feedback. When several documents contain the same sentence, choose one at the top of the reader. For standalone sentences and whole-sentence practice the reader shows the Spanish sentence. In English-to-Spanish practice it becomes available after you answer.
 
 Click the card ID below the answer area to copy it for a problem report. For example, **Card #41910-6980-12563** identifies the sentence, the underlined Spanish entry and the English meaning. In sentence recall, the ID ends in the prompt language, ES or EN.
@@ -20,13 +31,13 @@ Repaso works offline with saved sentence pairs and their constituent links. It l
 
 Choose **Sentences** in settings for full translation recall in either or both directions. Both exercises check the saved wording. Capitalization, extra spaces, straight versus curly apostrophes, leading Spanish question and exclamation marks, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Accents, ñ, word choice and order count.
 
-Rounds default to ten cards. On first switching from a sentence, Repaso prefers it for the first new card if eligible. Due cards take priority, oldest first. Misses return after one minute. Correct answers advance the interval to 1, 3, 7, 14, 30, 60 and then 120 days. Each sentence direction has its own interval, separate from context practice. The speaker requests a Mexican Spanish voice from the browser.
+Rounds default to ten cards. On first switching from a sentence, Repaso prefers it for the first new card if eligible. Reviews run before new cards, oldest due first across the whole library. Misses return after one minute. Correct answers advance the interval to 1, 3, 7, 14, 30, 60 and then 120 days. Each sentence direction has its own interval, separate from context practice. The speaker requests a Mexican Spanish voice from the browser.
 
-Repaso reads translated sentences from the current library. It creates a separate file by appending `.repaso.sqlite3` to the library path on the first graded answer. The default is `data/base.sqlite.repaso.sqlite3`. One learner's progress is shared by browsers using that library. Scores, streaks and due times stay out of the library and never affect learning values. Typed answers are not saved. The standalone flashcard app's history remains separate. Browser preferences control round size and exercise. Reloading starts a new round.
+Repaso reads translated sentences from the current library. It creates a separate file by appending `.repaso.sqlite3` to the library path on the first graded answer. The default is `data/base.sqlite.repaso.sqlite3`. One learner's progress is shared by browsers using that library. Scores, streaks and due times stay out of the library and never affect learning values. Typed answers are not saved. The standalone flashcard app's history remains separate. Browser preferences control round size, exercise and document focus. Reloading starts a new round.
 
 ### Proposed reading goals
 
-A future reading list could prioritize new vocabulary and expressions from the next article while keeping due reviews across the whole library. After reading the article, the learner would answer comprehension questions. Correct answers would complete the article for that learner. Completion belongs in Repaso, independent of the shared document and vocabulary ratings.
+A future reading list could build on document focus by asking comprehension questions after each article. Correct answers would complete the article for that learner. Completion belongs in Repaso, independent of the shared document and vocabulary ratings.
 
 ## Mexican Spanish
 

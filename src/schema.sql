@@ -203,3 +203,26 @@ CREATE TABLE IF NOT EXISTS source_issues (
     automatic INTEGER NOT NULL DEFAULT 0,
     UNIQUE(sentence,start_byte)
 );
+
+-- Frozen answer challenges. A single web worker appends the result to the
+-- disputed entry's notes, independently of grading and learning values.
+CREATE TABLE IF NOT EXISTS answer_disputes (
+    attempt TEXT PRIMARY KEY,
+    entry INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    input TEXT NOT NULL,
+    created TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    judgment TEXT,
+    error TEXT
+);
+
+CREATE INDEX IF NOT EXISTS pending_disputes ON answer_disputes(entry) WHERE judgment IS NULL;
+
+-- Practice wording is scoped to a single sentence and scheduling key.
+-- Keep the source snapshot so later library edits can invalidate a correction.
+CREATE TABLE IF NOT EXISTS repaso_edits (
+    key TEXT NOT NULL,
+    sentence INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    original TEXT NOT NULL,
+    updated TEXT NOT NULL,
+    PRIMARY KEY(key,sentence)
+);

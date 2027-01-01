@@ -166,9 +166,15 @@ Use `score` on a list result or `learning.score` on entry detail. Scores range f
 
 These endpoints serve the built-in practice modes for one learner. Its scores are independent of library learning values. Clients with their own scheduling can use the ordinary content endpoints above.
 
+### `GET /api/repaso/documents`
+
+Returns an array of document objects with `id` and `title`, ordered by normalized title. Document bodies are omitted.
+
 ### `GET /api/repaso/session`
 
-Supply `size` (1–50). Optional `first` is a preferred sentence ID for new material. Due reviews take priority. Returns `cards` and `next_due` (Unix seconds for the next future review, or null). Each card contains an opaque attempt `id`, a scheduling `key`, the prompt `front` and prior `reviews`. Only translated sentences are eligible. Context prompts skip targets overlapping a flagged passage, including any article in the underline. Whole-sentence recall excludes flagged sentences in both directions.
+Supply `size` (1–50). Optional `first` is a preferred sentence ID for new material. Optional `focus` accepts comma-separated document IDs, for example `focus=7,12`. Omit it for ordinary practice. Due reviews run first, oldest due first across the library. Focus affects only new cards. Selected sources take precedence over `first` for new material, including the initial example of a meaning. Other documents and standalone sentences can still fill remaining slots. Changing focus leaves review timing, order and example selection alone.
+
+Returns `cards` and `next_due` (Unix seconds for the next future review, or null). Each card contains an opaque attempt `id`, a scheduling `key`, the prompt `front` and prior `reviews`. Only translated sentences are eligible. Context prompts skip targets overlapping a flagged passage, including any article in the underline. Whole-sentence recall excludes flagged sentences in both directions.
 
 - Use [`from=context`](/api/repaso/session?size=5&from=context) for words in context. Display `context.before`, underline `context.text` and append `context.after` to reproduce `front`. Render these as plain text. The sentence ID is `context.sentence`. Each item in `context.documents` has a document `id` and `title`. Standalone sentences have an empty list. The boolean `context.expression` identifies phrases. Ask for the English meaning of the underlined span. The pair of Spanish target ID `key.entry` and English term ID `key.prompt` shares one schedule across examples.
 - For sentence recall, use `from=spanish` or `from=english`. Omitting `from` enables both directions. Here `key.entry` is the sentence ID and `key.from` is the prompt language.
@@ -181,11 +187,24 @@ Supply `sentence` and `document` from the card. The response contains the Spanis
 
 ### `POST /api/repaso/review`
 
-Send `{"id":"<attempt ID>","answer":"I like French fries."}`. The first nonblank submission records a grade and returns `correct`, the expected `answer` and `next_days` (0 for a miss, due in one minute). For context cards, send only the English meaning, such as `"French fries"`. The response also contains the full sentence `translation` for these cards. Match the saved wording exactly, including accents. Case, extra whitespace, apostrophe style, opening inverted punctuation, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. An expired, repeated or newly flagged attempt returns 409 without recording a grade. This operation updates Repaso progress only.
+Send `{"id":"<attempt ID>","answer":"I like French fries."}`. The first nonblank submission records a grade and returns `correct`, the expected `answer` and `next_days` (0 for a miss, due in one minute). For context cards, send only the English meaning, such as `"French fries"`. The response also contains the full sentence `translation` for these cards. Match the saved wording exactly, including accents. Case, extra whitespace, apostrophe style, opening inverted punctuation, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Expired, repeated and newly flagged attempts return 409 without recording a grade. The same applies to attempts for a card awaiting a dispute decision, including those opened in another tab. This operation updates Repaso progress only.
+
+### `POST /api/repaso/dispute`
+
+Send the issued attempt ID and exactly one reason, before or after grading. No additional fields are accepted. An expired attempt returns 409.
+
+- `{"id":"<attempt ID>","reason":"answer_incorrect"}` requests a check of the saved answer.
+- `{"id":"<attempt ID>","reason":"ill_posed"}` requests a check of the question.
+
+Both requests return `queued` and `available` (whether the Codex CLI is available). The worker appends a dated judgment to the Base entry identified by `key.entry`. If the LLM decides to revise the card, future sessions use the revised question and answer for this sentence and scheduling key. A context revision can change the underlined span and the English translation shown with feedback. For revised sentence recall, use the optional `original_front` on Spanish prompts or `original_answer` in English-prompt feedback to read and flag the original Spanish source. Both reasons pause the disputed example and direction for new cards and scheduled reviews until the worker saves a keep or revise decision. Other examples and directions remain eligible. A failed call leaves the hold in place. Neither the hold nor the decision changes grades or resets scheduling.
+
+### `POST /api/repaso/dispute/retry`
+
+Send `{"context":true}` for words in context or `{"context":false}` for sentence recall. Returns the number of failed reviews requeued in `queued`. Cards stay paused during retries.
 
 ### `GET /api/repaso/stats`
 
-Use `?context=true` for words in context. Omit it for sentence recall. Returns `cards` (distinct target and meaning pairs or sentence and direction pairs studied), `correct` and `missed` (attempt counts), and `due` (cards currently due).
+Use `?context=true` for words in context. Omit it for sentence recall. Returns `cards` (distinct target and meaning pairs or sentence and direction pairs studied), `correct` and `missed` (attempt counts), `due` (eligible cards currently due), `awaiting_review` (paused cards including failed calls) and `failed_reviews` (reviews available to retry).
 
 ## Add an entry {#insert}
 

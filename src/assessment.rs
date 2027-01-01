@@ -199,7 +199,7 @@ fn enqueue(db: &Connection, request: &Request) -> Result<usize> {
 pub fn schedule(store: &Store, request: Request) -> Result<Value> {
     ensure!(codex::binary().is_some(), "Codex is unavailable");
     let count = store.write(|db| enqueue(db, &request))?;
-    WAKE.notify_one();
+    wake();
     Ok(json!({"queued":count}))
 }
 // Automatic assessments are opt-in. Local imports and old entries never
@@ -260,7 +260,12 @@ fn finish(
     Ok(())
 }
 
+pub(crate) fn wake() {
+    WAKE.notify_one();
+}
+
 async fn drain(store: &Store) -> Result<()> {
+    crate::repaso::dispute::drain(store).await?;
     store.write(|db| {
         Ok(db.execute(
             "UPDATE assessments SET state='queued' WHERE state='running'",
