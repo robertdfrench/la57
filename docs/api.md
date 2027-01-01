@@ -164,22 +164,23 @@ Use `score` on a list result or `learning.score` on entry detail. Scores range f
 
 ## Repaso practice {#repaso}
 
-These endpoints serve the built-in practice modes for one learner. Its scores are independent of library learning values. Clients with their own scheduling can use the ordinary content endpoints above.
+These endpoints serve Words in Context for one learner. Practice scores are independent of library learning values. Clients with their own scheduling can use the ordinary content endpoints above.
 
 ### `GET /api/repaso/documents`
 
-Returns an array of document objects with `id` and `title`, ordered by normalized title. Document bodies are omitted.
+Returns an array of document objects ordered by normalized title. Each includes `id`, `title`, `total` (distinct eligible meanings), `completed` (meanings answered correctly at least once) and `percent` (completion rounded down to a whole percent, zero for empty documents). A shared meaning counts toward every document where it occurs. Pending disputes stay in the totals. Document bodies are omitted.
 
 ### `GET /api/repaso/session`
 
-Supply `size` (1–50). Optional `first` is a preferred sentence ID for new material. Optional `focus` accepts comma-separated document IDs, for example `focus=7,12`. Omit it for ordinary practice. Due reviews run first, oldest due first across the library. Focus affects only new cards. Selected sources take precedence over `first` for new material, including the initial example of a meaning. Other documents and standalone sentences can still fill remaining slots. Changing focus leaves review timing, order and example selection alone.
+Supply `size` (1–50). Optional `first` is a preferred sentence ID for new material if eligible. Due reviews always run first, oldest due first across the whole library.
 
-Returns `cards` and `next_due` (Unix seconds for the next future review, or null). Each card contains an opaque attempt `id`, a scheduling `key`, the prompt `front` and prior `reviews`. Only translated sentences are eligible. Context prompts skip targets overlapping a flagged passage, including any article in the underline. Whole-sentence recall excludes flagged sentences in both directions.
+Optional `queue` takes comma-separated document IDs in study order, for example `queue=7,12,9`. The browser sends its saved queue with each session. Omit it to allow new cards from the entire library. With a queue, only unlocked documents supply new cards. These include all documents up to and including the first one below 95% completion. Empty or missing documents are skipped. A queue can produce a short round. Scheduled reviews remain independent of the queue.
 
-- Use [`from=context`](/api/repaso/session?size=5&from=context) for words in context. Display `context.before`, underline `context.text` and append `context.after` to reproduce `front`. Render these as plain text. The sentence ID is `context.sentence`. Each item in `context.documents` has a document `id` and `title`. Standalone sentences have an empty list. The boolean `context.expression` identifies phrases. Ask for the English meaning of the underlined span. The pair of Spanish target ID `key.entry` and English term ID `key.prompt` shares one schedule across examples.
-- For sentence recall, use `from=spanish` or `from=english`. Omitting `from` enables both directions. Here `key.entry` is the sentence ID and `key.from` is the prompt language.
+Returns `cards` and `next_due` (Unix seconds for the next future review, or null). Each card contains an opaque attempt `id`, a scheduling `key`, the prompt `front` and prior `reviews`. Only translated sentences are eligible. One sentence can supply several cards in a round, including nested expressions and their individual words or verb forms. Each distinct scheduling key appears at most once per round. Cards require a matching English gloss. Targets overlapping a flagged passage are skipped, including any article in the underline.
 
-The displayed context card reference combines the sentence, Spanish entry and English term IDs, for example `Card #41910-6980-12563`. Sentence recall combines the sentence ID with `ES` or `EN` for the prompt language. Use the opaque attempt `id` when submitting an answer.
+Each [practice session](/api/repaso/session?size=5) uses `key.from="context"`. Display `context.before`, underline `context.text` and append `context.after` to reproduce `front`. Render these as plain text. The sentence ID is `context.sentence`. Each item in `context.documents` has a document `id` and `title`. Standalone sentences have an empty list. The boolean `context.expression` identifies phrases. Ask for the English meaning of the underlined span. The pair of Spanish target ID `key.entry` and English term ID `key.prompt` shares one schedule across examples.
+
+The displayed context card reference combines the sentence, Spanish entry and English term IDs, for example `Card #41910-6980-12563`. Use the opaque attempt `id` when submitting an answer.
 
 ### `GET /api/repaso/source`
 
@@ -187,7 +188,7 @@ Supply `sentence` and `document` from the card. The response contains the Spanis
 
 ### `POST /api/repaso/review`
 
-Send `{"id":"<attempt ID>","answer":"I like French fries."}`. The first nonblank submission records a grade and returns `correct`, the expected `answer` and `next_days` (0 for a miss, due in one minute). For context cards, send only the English meaning, such as `"French fries"`. The response also contains the full sentence `translation` for these cards. Match the saved wording exactly, including accents. Case, extra whitespace, apostrophe style, opening inverted punctuation, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Expired, repeated and newly flagged attempts return 409 without recording a grade. The same applies to attempts for a card awaiting a dispute decision, including those opened in another tab. This operation updates Repaso progress only.
+Send the English meaning alone, for example `{"id":"<attempt ID>","answer":"French fries"}`. The first nonblank submission records a grade and returns `correct`, the expected `answer`, the full sentence `translation`, the new cumulative `score` as a signed decimal string and `next_days` (0 for a miss, due in one minute). Match the saved wording exactly, including accents. Case, extra whitespace, apostrophe style, opening inverted punctuation, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Expired, repeated and newly flagged attempts return 409 without recording a grade. The same applies to attempts for a card awaiting a dispute decision, including those opened in another tab. This operation updates Repaso progress only.
 
 ### `POST /api/repaso/dispute`
 
@@ -196,15 +197,33 @@ Send the issued attempt ID and exactly one reason, before or after grading. No a
 - `{"id":"<attempt ID>","reason":"answer_incorrect"}` requests a check of the saved answer.
 - `{"id":"<attempt ID>","reason":"ill_posed"}` requests a check of the question.
 
-Both requests return `queued` and `available` (whether the Codex CLI is available). The worker appends a dated judgment to the Base entry identified by `key.entry`. If the LLM decides to revise the card, future sessions use the revised question and answer for this sentence and scheduling key. A context revision can change the underlined span and the English translation shown with feedback. For revised sentence recall, use the optional `original_front` on Spanish prompts or `original_answer` in English-prompt feedback to read and flag the original Spanish source. Both reasons pause the disputed example and direction for new cards and scheduled reviews until the worker saves a keep or revise decision. Other examples and directions remain eligible. A failed call leaves the hold in place. Neither the hold nor the decision changes grades or resets scheduling.
+Both requests return `queued` and `available` (whether the Codex CLI is available). The worker appends a dated judgment to the Base entry identified by `key.entry`. If the LLM decides to revise the card, future sessions use the revised question and answer for this sentence and scheduling key. A revision can change the underlined span and the English translation shown with feedback. A keep or revise decision releases the disputed example. An ambiguous judgment keeps the example paused until a person reviews it in Base. Other examples remain eligible. A failed call leaves the hold in place. Neither the hold nor the decision changes grades or resets scheduling.
 
 ### `POST /api/repaso/dispute/retry`
 
-Send `{"context":true}` for words in context or `{"context":false}` for sentence recall. Returns the number of failed reviews requeued in `queued`. Cards stay paused during retries.
+Send a POST with no body. Returns the number of failed reviews requeued in `queued`. Cards stay paused during retries.
+
+### `GET /api/repaso/ambiguous`
+
+Returns `total` and up to 30 `items`. Optional `sentence` limits the list to one sentence ID. Use `q` for text or ID search and `offset` for pagination. Items with an LLM escalation appear first. Base also checks the current sentence links for ambiguous or missing matches. Reading this list runs local checks only. A separate [Codex pass](../README.md#resolve-ambiguous-cards-with-codex) can resolve eligible meanings in the background. Uncertain results stay on this list. Explicit dispute escalations require a human decision.
+
+### `POST /api/repaso/ambiguous`
+
+This shared Base operation accepts the unmodified `item` from the list and an `action`. Use `approve` with the exact Spanish `before` and `target` strings plus the contextual English `answer`. Use `exclude` with just the item to remove this example from practice. Returns `{"resolved":true}`. Invalid wording returns 400. A stale or already resolved item returns 409. Decisions are scoped to the sentence and term. They do not edit the source, other examples or student scores.
 
 ### `GET /api/repaso/stats`
 
-Use `?context=true` for words in context. Omit it for sentence recall. Returns `cards` (distinct target and meaning pairs or sentence and direction pairs studied), `correct` and `missed` (attempt counts), `due` (eligible cards currently due), `awaiting_review` (paused cards including failed calls) and `failed_reviews` (reviews available to retry).
+| Field | Meaning |
+|---|---|
+| `score` | Cumulative points as a decimal string to preserve large values. For consecutive correct answers to the same meaning, add 2 raised to the streak length. For consecutive misses, subtract 3 raised to the streak length. Each streak starts at one. |
+| `available` | Distinct meanings answered correctly at least once. |
+| `mastered` | Distinct meanings currently answered correctly at least three times in a row. |
+| `active_days` | Distinct days in the window with a graded answer, in server local time. |
+| `window_days` | Calendar days since the first tracked answer, including today, capped at 30. Zero before the first tracked answer. |
+| `awaiting_review` | Paused disputes including failed calls and human escalations. |
+| `failed_reviews` | Reviews available to retry. |
+
+Scoring and activity start with the first grade recorded after the upgrade. Vocabulary counts include earlier practice. Compute the activity percentage as `100 * active_days / window_days` when the window is nonzero.
 
 ## Add an entry {#insert}
 

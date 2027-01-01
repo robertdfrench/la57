@@ -302,21 +302,6 @@ h1 {
   font-size: 14px;
   margin-top: 2px;
 }
-#accents {
-  display: flex;
-  justify-content: center;
-  gap: 7px;
-}
-#accents button {
-  border-radius: 8px;
-  border: 1px solid var(--line);
-  background: var(--paper);
-  width: 37px;
-  height: 36px;
-}
-#accents button:hover {
-  border-color: #a4b7ec;
-}
 #attempt[hidden] + #feedback[hidden] + #submit {
   grid-column: 1/-1;
 }
@@ -410,6 +395,23 @@ dialog .primary {
   margin-top: 25px;
   font-size: 16px;
 }
+#summary {
+  color: var(--blue);
+  font-size: 26px;
+  font-weight: 650;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+#reviewNote:empty {
+  display: none;
+}
+#statsDialog {
+  font-variant-numeric: tabular-nums;
+}
+#statsDialog td:last-child {
+  font-weight: 600;
+  padding-left: 8px;
+}
 table {
   width: 100%;
   border-collapse: collapse;
@@ -488,13 +490,6 @@ td:first-child {
   #feedback {
     min-height: 65px;
     padding-inline: 14px;
-  }
-  #accents {
-    grid-row: 2;
-  }
-  #accents button {
-    width: min(11vw, 42px);
-    height: 36px;
   }
   .primary {
     height: 56px;
@@ -893,26 +888,44 @@ mark {
   }
 }
 
-#focusSection .heading {
+#settingsDialog {
+  width: min(calc(100% - 24px), 540px);
+  --padding: clamp(16px, 4vw, 26px);
+  padding: var(--padding);
+}
+#settingsDialog form {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(92dvh - 2 * var(--padding));
+}
+#settingsBody {
+  overflow-y: auto;
+  margin-inline: -5px;
+  padding: 0 5px 6px;
+}
+#settingsDialog .primary {
+  margin-top: 14px;
+  flex-shrink: 0;
+}
+#queueSection .heading {
   margin: 20px 0 5px;
 }
-#focusTitle,
-#focusSection p,
+#queueTitle,
+#queueSection p,
 #disputeDialog button + p {
   margin: 0;
 }
-#focusCount,
-#clearFocus,
+#clearQueue,
 #disputeStatus {
   color: var(--blue);
   font-size: 13px;
 }
-#focusSection #clearFocus {
+#queueSection #clearQueue {
   width: auto;
   height: auto;
 }
 #findDocument,
-#focusDocuments:not(:empty),
+#documentList:not(:empty),
 #disputeDialog > button {
   width: 100%;
   border: 1px solid var(--line);
@@ -924,31 +937,83 @@ mark {
   font: inherit;
   color: inherit;
 }
-#focusDocuments {
-  max-height: 22dvh;
+#documentList,
+#documentQueue {
   overflow: auto;
   overscroll-behavior: contain;
+  max-height: clamp(125px, 22dvh, 240px);
 }
-#focusDocuments label {
+#documentQueue {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  max-height: clamp(125px, 19dvh, 220px);
+}
+#documentList > *,
+#documentQueue li {
   display: flex;
-  align-items: start;
+  align-items: center;
   gap: 9px;
   padding: 9px 10px;
   font-size: 14px;
-  cursor: pointer;
-  overflow-wrap: anywhere;
 }
-#focusDocuments label:hover,
-#focusDocuments label:has(:checked),
+#documentQueue li {
+  padding: 8px;
+  border-radius: 9px;
+  gap: 4px;
+}
+#documentQueue li > span:first-child {
+  text-align: center;
+  width: 22px;
+  color: var(--muted);
+}
+#documentQueue .current,
 #disputeDialog > button:hover {
   background: #edf2ff;
 }
-#focusDocuments input {
-  margin: 2px 0;
-  width: 16px;
-  height: 16px;
-  flex: none;
-  accent-color: var(--blue);
+#documentQueue .current small {
+  color: var(--blue);
+}
+.documentText {
+  min-width: 0;
+  flex: 1;
+  font-weight: 600;
+}
+.documentText span {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow-wrap: anywhere;
+  overflow: hidden;
+}
+.documentText small {
+  display: block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #556581;
+  margin-top: 3px;
+  font-variant-numeric: tabular-nums;
+}
+#documentQueue button,
+#documentList button {
+  color: var(--blue);
+  border: 1px solid #d8e1f7;
+  border-radius: 8px;
+  background: var(--paper);
+  height: 34px;
+  width: 32px;
+  font-size: 18px;
+}
+#documentList button {
+  width: 62px;
+  font-size: 13px;
+}
+#documentQueue button:disabled,
+#documentList button:disabled {
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+  cursor: default;
 }
 #settingsDialog summary {
   font-weight: 600;

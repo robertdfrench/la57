@@ -1,7 +1,7 @@
 {
   "type": "object",
   "properties": {
-    "decision": { "type": "string", "enum": ["keep", "revise"] },
+    "decision": { "type": "string", "enum": ["keep", "revise", "ambiguous"] },
     "explanation": { "type": "string" },
     "question": { "type": "string" },
     "answer": { "type": "string" },

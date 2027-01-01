@@ -1,5 +1,5 @@
 // Keep document bodies out of the round and English answers out of the reader.
-use super::{ApiError, Repaso, storage_error};
+use super::{ApiError, Repaso, context, dispute, storage_error};
 use crate::db::normalize;
 use anyhow::Result;
 use axum::{
@@ -17,29 +17,43 @@ pub(super) struct Document {
     title: String,
 }
 
-// A sentence may appear multiple times or belong to several documents.
-pub(super) const FOCUSED: &str = "id IN (
-    SELECT l.child FROM links l JOIN entries d ON d.id=l.parent
-    WHERE l.role='part' AND d.kind='document' AND l.parent IN (SELECT value FROM json_each(?1))
-)";
+#[derive(Serialize)]
+pub(super) struct DocumentProgress {
+    #[serde(flatten)]
+    document: Document,
+    #[serde(flatten)]
+    progress: context::Completion,
+}
 
-pub(super) async fn list(State(app): State<Repaso>) -> Result<Json<Vec<Document>>, ApiError> {
-    app.library
-        .read(|db| {
+pub(super) async fn list(
+    State(app): State<Repaso>,
+) -> Result<Json<Vec<DocumentProgress>>, ApiError> {
+    tokio::task::spawn_blocking(move || {
+        let history = app.history()?;
+        app.library.read(|db| {
+            let reviews = dispute::reviews(db)?;
             let mut stmt = db.prepare(
                 "SELECT id,text FROM entries WHERE kind='document' ORDER BY normalized,id",
             )?;
-            Ok(stmt
-                .query_map([], |row| {
-                    Ok(Document {
-                        id: row.get(0)?,
+            let mut docs = Vec::new();
+            let mut rows = stmt.query([])?;
+            while let Some(row) = rows.next()? {
+                let id = row.get(0)?;
+                docs.push(DocumentProgress {
+                    document: Document {
+                        id,
                         title: row.get(1)?,
-                    })
-                })?
-                .collect::<rusqlite::Result<Vec<_>>>()?)
+                    },
+                    progress: context::completion(db, id, &history, &reviews)?,
+                });
+            }
+            Ok(docs)
         })
-        .map(Json)
-        .map_err(storage_error)
+    })
+    .await
+    .map_err(|e| storage_error(e.into()))?
+    .map(Json)
+    .map_err(storage_error)
 }
 
 pub(super) fn documents(db: &Connection, sentence: i64) -> Result<Vec<Document>> {

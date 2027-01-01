@@ -1,4 +1,5 @@
 const study = await import('./learning.js' + new URL(import.meta.url).search)
+const reviewCards = await import('./ambiguous.js' + new URL(import.meta.url).search)
 const $ = (sel) => document.querySelector(sel)
 const esc = (s) =>
   String(s ?? '')
@@ -182,7 +183,7 @@ $('#search').oninput = () => {
   typing = setTimeout(() => library().catch((e) => toast(e.message)), 120)
 }
 document.addEventListener('keydown', (e) => {
-  if ($('#modal').open || !$('#repaso').hidden) return
+  if ($('dialog[open]') || !$('#repaso').hidden) return
   if (e.key === 'Escape') {
     mobile(false)
     $('#search').blur()
@@ -433,7 +434,7 @@ function flagSource(id, source, initial, editId) {
     <div id="selection" lang="es-MX"></div>
     <label>Suggested wording <small>Optional</small><input id="correction" lang="es-MX" placeholder="Replacement for the selected text"></label>
     <label>What’s wrong?<textarea id="reason" required rows="2" placeholder="Explain the typo or missing words"></textarea></label>
-    <p>Base keeps the original text. Repaso skips the marked passage and whole-sentence recall for everyone. Existing scores stay the same.</p>`
+    <p>Base keeps the original text. Repaso skips words and expressions that overlap the marked passage for everyone. Existing scores stay the same.</p>`
   const area = $('#issueSource')
   area.value = source
   $('#reason').value = initial?.reason || ''
@@ -516,6 +517,7 @@ function render() {
     ${translation(it)}
     ${it.kind === 'sentence' ? '<button class="fill" id="flagSource">Flag source error</button>' : ''}
     </div>${participles(it)}${art ? '<img src="/fries.svg" alt="">' : ''}</div>
+    ${it.kind === 'sentence' ? '<button class="fill" id="reviewSentence" hidden></button>' : ''}
     ${sourceIssues(it)}
     ${it.note ? '<p class="note">' + esc(it.note) + '</p>' : ''}
     ${annotations ? '<p class="note"><strong>' + esc(selected.text) + '</strong> · ' + annotations + '</p>' : ''}
@@ -533,6 +535,7 @@ function render() {
     ${section('Grammar', grammar)}
     ${section('Same construction', it.examples || [])}
     ${section('Appears in', appearances)}`
+  if (it.kind === 'sentence') reviewCards.markSentence($('#reviewSentence'), it.id)
   highlight()
 }
 async function load() {
@@ -682,6 +685,11 @@ function watchAssessment(id) {
   clearTimeout(assessmentTimer)
   assessmentTimer = setTimeout(() => refreshAssessment(id).catch((e) => toast(e.message)), 3000)
 }
+reviewCards.setup(api, () => {
+  if (page?.kind === 'sentence' && $('#reviewSentence'))
+    reviewCards.markSentence($('#reviewSentence'), page.id)
+  refreshLibrary().catch((error) => toast(error.message))
+})
 const modal = $('#modal')
 $('#add').onclick = () => form('add')
 $('#import').onclick = () => form('import')
@@ -804,7 +812,7 @@ library().catch((e) => toast(e.message))
 
 // Another process can insert through MCP while this tab is in the background.
 window.addEventListener('focus', async () => {
-  if (modal.open || !page) return
+  if ($('dialog[open]') || !page) return
   try {
     if (await checkVersion()) return
     await refreshLibrary()

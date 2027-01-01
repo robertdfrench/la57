@@ -1397,6 +1397,23 @@ body:not(.practicing) .practiceTools,
   overscroll-behavior: contain;
   background: #f8f8f4;
 }
+.practiceTools {
+  min-width: 0;
+  align-items: center;
+  padding-left: 6px;
+}
+#repasoScore {
+  color: #2854d5;
+  font-size: 15px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.practiceTools .btn {
+  flex: none;
+}
 #repasoSettings {
   padding-inline: 11px;
 }
@@ -1452,6 +1469,18 @@ body:not(.practicing) .practiceTools,
     padding-left: 12px;
   }
 }
+@media (max-width: 440px) {
+  .practicing .brand {
+    display: none;
+  }
+  #repasoScore {
+    font-size: 13px;
+  }
+  header #repasoStats {
+    font-size: 0;
+    gap: 0;
+  }
+}
 @media (max-width: 370px) {
   body:not(.practicing) .brand {
     display: none;
@@ -1461,10 +1490,6 @@ body:not(.practicing) .practiceTools,
   }
   .modes {
     margin-left: 0;
-  }
-  header #repasoStats {
-    font-size: 0;
-    gap: 0;
   }
 }
 
@@ -1501,4 +1526,96 @@ body:not(.practicing) .practiceTools,
 #issueSource::selection {
   color: #402803;
   background: #ffe5a5;
+}
+
+#ambiguousCards {
+  margin: 0 22px 12px;
+  padding: 9px;
+  border-radius: 8px;
+  background: #e8f1ed;
+  color: var(--green);
+  font-size: 13px;
+}
+#ambiguousCards:hover {
+  background: #dcebe5;
+}
+#cardReview {
+  width: min(590px, 95vw);
+  padding: clamp(16px, 4vw, 26px);
+  max-height: 92dvh;
+  overflow-wrap: anywhere;
+}
+#cardReview [hidden],
+#cardReview p:empty,
+#reviewChoices:empty,
+#reviewSentence[hidden] {
+  display: none;
+}
+#reviewSearch {
+  display: flex;
+  gap: 6px;
+  margin: 15px 0 8px;
+}
+#reviewSearch input {
+  margin: 0;
+}
+#reviewPosition,
+#reviewSentenceLink {
+  font-size: 13px;
+  color: var(--muted);
+}
+#reviewSentenceLink {
+  color: var(--green);
+  flex-shrink: 0;
+  text-decoration: underline;
+}
+#humanDecision {
+  margin-top: 8px;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+}
+#reviewTerm {
+  font-size: 20px;
+}
+#reviewReason {
+  padding-top: 6px;
+}
+.reviewExample {
+  background: #f5f7f5;
+  padding: 16px;
+  border-radius: 12px;
+  font: 500 21px/1.4 'Source Serif', serif;
+}
+.reviewExample mark {
+  background: #ffe5a5;
+  border-radius: 3px;
+}
+.reviewExample p {
+  padding: 6px 0 0;
+  font: 400 15px/1.5 'DM Sans', sans-serif;
+}
+#reviewSpan {
+  margin-top: 12px;
+  color: var(--green);
+  font-size: 13px;
+}
+#reviewChoices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0;
+}
+#reviewChoices button {
+  background: #e8f1ed;
+  padding: 7px 12px;
+  border-radius: 15px;
+  color: var(--green);
+  font-size: 14px;
+}
+#reviewChoices button:hover {
+  background: #d4e9dd;
+}
+#reviewError {
+  color: #a73720;
+  padding-bottom: 0;
 }

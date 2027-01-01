@@ -4,40 +4,74 @@ Base is a local Mexican Spanish–American English database. The Rust web app an
 
 ## Repaso
 
-Use the **Base / Repaso** switch or open [Repaso](http://127.0.0.1:4317/#repaso). **Words in context** is the default exercise. Type the English meaning of the underlined Spanish word or expression. For *¡Ahora sí <u>me caes bien</u>, americano!*, type *I like you*. Press **Enter** to check, then **Enter** again to continue. Repaso shows the English meaning and sentence translation only on a miss. The first nonblank submission counts. Click the underlined word or expression to open its Base entry at any time. Switch back to Repaso to resume the same card with your draft or feedback intact.
+Use the **Base / Repaso** switch or open [Repaso](http://127.0.0.1:4317/#repaso). Repaso practices **Words in context**. Type the English meaning of the underlined Spanish word or expression. For *¡Ahora sí <u>me caes bien</u>, americano!*, type *I like you*. Press **Enter** to check, then **Enter** again to continue. Repaso shows the English meaning and sentence translation only on a miss. The first nonblank submission counts. Click the underlined word or expression to open its Base entry at any time. Switch back to Repaso to resume the same card with your draft or feedback intact.
 
 On desktop the card stays on the left. Type your answer at the top right. After a miss, the translation appears below the button. Long passages scroll independently so the controls stay in place.
 
-In **Repaso settings → Focus documents**, search by title or ID and check one or more documents. Save to start a new round. Repaso introduces new cards from the selected documents first, then fills remaining slots from the rest of the library. Once you’ve answered a card, its review schedule and choice of example are independent of document focus. **Clear all** restores ordinary practice. Your selection stays in this browser.
+Open **Repaso settings → Document queue** to choose where new cards come from. Search by title or ID, click **+ Add**, use the arrows to set the order, and choose **Save settings**. Use × to remove one document or **Clear all** to open the whole library. Neither action changes your progress. Repaso saves the queue in this browser.
+
+Each document shows the number of distinct cards answered correctly at least once and the percentage complete. Repeated examples of the same meaning count once per document. A correct answer counts toward every document containing that meaning, even after later misses.
+
+The queue introduces new cards only from unlocked documents. When you reach 95% on the current document, the next document opens for the next round. The remaining cards from earlier documents stay available. Empty documents are skipped, and an empty queue allows the whole library. Due reviews always come first across the library.
+
+Your score appears beside **Stats**. Each meaning has its own streak across examples. Consecutive correct answers earn 2, 4, 8, 16, 32 points and so on. Consecutive misses cost 3, 9, 27, 81 points and so on. A change in outcome starts a new streak for that meaning. The running total can go below zero.
+
+Open **Stats** to see your score and three measures of progress.
+
+- **Available vocabulary** counts meanings you’ve answered correctly at least once. Later misses leave this count intact.
+- **Mastered vocabulary** counts meanings with a current streak of at least three correct answers. A miss removes a meaning from this count until you rebuild the streak.
+- **Activity rate** shows how many of the last 30 calendar days included at least one graded answer, including today. The window starts on your first tracked day if you started more recently. Days follow the Base server’s local time.
+
+After an upgrade, scoring and activity start with your first new grade. Existing vocabulary counts and review schedules carry over. Earlier whole-sentence grades stay in the database and are excluded from practice and Stats.
 
 Choose **Dispute card** before or after answering. There are two choices.
 
 - **Answer is incorrect** asks the LLM to check the saved answer and use a better one if needed.
 - **Question is ill-posed** asks it to check the question. For example, it can expand an underline to cover the expression that matches the answer.
 
-Both choices pause the disputed card until the LLM decides to keep or revise it. Repaso skips an unanswered card without grading it. Previous grades and the review schedule stay intact. When the decision arrives, the card becomes eligible again on that schedule. Repaso uses any revised wording and grades against the updated answer. Changes are specific to the disputed example or translation direction. Original source text and other cards stay intact.
+Both choices pause the disputed card. Repaso skips an unanswered card without grading it. A keep or revise decision returns the card to its schedule. Repaso uses any revised wording and grades against the updated answer. If the LLM cannot reliably decide, the example stays paused for human review in Base.
 
-Base appends a dated note with the original card, review and any changes to the underlined entry or, for sentence recall, the sentence. Your typed response stays out of the request. If Codex is unavailable, the review waits in the queue. If a call fails, the card stays paused. Open **Stats** for that exercise and choose **Retry failed reviews**.
+Base appends a dated note with the original card, review and any changes to the underlined entry. Your typed response stays out of the request. If Codex is unavailable, the review waits in the queue. If a call fails, the card stays paused. Open **Stats** and choose **Retry failed reviews**.
 
-Choose **Read source** to replace the answer panel with the Spanish document and its highlighted sentence. On smaller screens the reader opens in a dialog. Press Escape to return to your draft or feedback. When several documents contain the same sentence, choose one at the top of the reader. For standalone sentences and whole-sentence practice the reader shows the Spanish sentence. In English-to-Spanish practice it becomes available after you answer.
+In Base, open **Library → Ambiguous cards** to resolve uncertain meanings. You can also open **Ambiguous cards** on a sentence to review only its terms. The list puts LLM escalations first, followed by linked terms whose wording or English meaning cannot be matched reliably. Search by term, sentence or ID. Use the arrows to leave an item for later.
 
-Click the card ID below the answer area to copy it for a problem report. For example, **Card #41910-6980-12563** identifies the sentence, the underlined Spanish entry and the English meaning. In sentence recall, the ID ends in the prompt language, ES or EN.
+Check the highlighted Spanish against the English sentence. Choose a suggested meaning or enter a correction. Use **Change underline** to select the exact passage, then **Approve answer**. **Exclude example** keeps that use out of practice. Both decisions apply only to that entry in that sentence. A change to the source sentence or translation prompts a fresh check. Reviewing a card never records a student grade.
 
-Use **Flag source error** on a sentence in Base or at the bottom right of the Repaso source reader. Select the affected wording, explain the error and optionally suggest a correction. Repaso preselects the underline. Saving skips an affected unanswered card without a grade. Base preserves the original wording and shares the flag across the library. Repaso excludes overlapping targets and whole-sentence recall in both directions. The same word remains eligible in other sentences. Use **Library filters → Only sentences with source errors** to find, edit or remove flags.
+Base and Repaso currently share one workspace. Anyone using it can review cards in Base. There are no separate student or teacher permissions.
+
+Choose **Read source** to replace the answer panel with the Spanish document and its highlighted sentence. On smaller screens the reader opens in a dialog. Press Escape to return to your draft or feedback. When several documents contain the same sentence, choose one at the top of the reader. For standalone sentences the reader shows the Spanish sentence.
+
+Click the card ID below the answer area to copy it for a problem report. For example, **Card #41910-6980-12563** identifies the sentence, the underlined Spanish entry and the English meaning.
+
+Use **Flag source error** on a sentence in Base or at the bottom right of the Repaso source reader. Select the affected wording, explain the error and optionally suggest a correction. Repaso preselects the underline. Saving skips an affected unanswered card without a grade. Base preserves the original wording and shares the flag across the library. Repaso excludes overlapping targets. The same word remains eligible in other sentences. Use **Library filters → Only sentences with source errors** to find, edit or remove flags.
 
 The grammar analysis for new imports can report an explicit `Source error:` with a unique verbatim excerpt. Base displays these as possible errors. This uses the existing grammar call. Local-only imports do not detect errors, and reimporting an existing sentence preserves editorial decisions.
 
-Repaso works offline with saved sentence pairs and their constituent links. It looks for one occurrence of a linked term and one matching English gloss in the translation. It skips repeated and ambiguous matches and favors keeping idioms with a learning value of 70 or more together. This matching can miss paraphrases or select a coincidental match. Each Spanish entry and English term pair has a separate schedule shared across examples.
+Repaso uses saved sentence pairs and their constituent links. A sentence can fill a round with separate cards for its words, verbs, conjugated forms and expressions, including words inside expressions. If the round fills up, the other meanings remain available for later rounds. Repeated examples of a Spanish entry and English meaning share a single review schedule.
 
-Choose **Sentences** in settings for full translation recall in either or both directions. Both exercises check the saved wording. Capitalization, extra spaces, straight versus curly apostrophes, leading Spanish question and exclamation marks, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Accents, ñ, word choice and order count.
+Repaso checks that the linked English meaning occurs in the sentence translation. It sends missing or ambiguous matches to the Base review list. Human approvals can supply a contextual paraphrase. If the same word occurs several times and its translation repeats the same number of times, any unflagged occurrence can supply the card. Matching can still miss paraphrases or select a coincidental match.
 
-Rounds default to ten cards. On first switching from a sentence, Repaso prefers it for the first new card if eligible. Reviews run before new cards, oldest due first across the whole library. Misses return after one minute. Correct answers advance the interval to 1, 3, 7, 14, 30, 60 and then 120 days. Each sentence direction has its own interval, separate from context practice. The speaker requests a Mexican Spanish voice from the browser.
+Repaso checks the saved wording. Capitalization, extra spaces, straight versus curly apostrophes, leading Spanish question and exclamation marks, dialogue dashes, surrounding quotation marks and final sentence punctuation are ignored. Accents, ñ, word choice and order count.
 
-Repaso reads translated sentences from the current library. It creates a separate file by appending `.repaso.sqlite3` to the library path on the first graded answer. The default is `data/base.sqlite.repaso.sqlite3`. One learner's progress is shared by browsers using that library. Scores, streaks and due times stay out of the library and never affect learning values. Typed answers are not saved. The standalone flashcard app's history remains separate. Browser preferences control round size, exercise and document focus. Reloading starts a new round.
+Rounds default to ten cards. On first switching from a sentence, Repaso prefers it for the first new card if eligible. Reviews run before new cards, oldest due first across the whole library. Misses return after one minute. Correct answers advance the interval to 1, 3, 7, 14, 30, 60 and then 120 days. The speaker requests a Mexican Spanish voice from the browser.
+
+Repaso reads translated sentences from the current library. It creates a separate file by appending `.repaso.sqlite3` to the library path on the first graded answer. The default is `data/base.sqlite.repaso.sqlite3`. One learner's progress is shared by browsers using that library. Scores, streaks and due times stay out of the library and never affect learning values. Typed answers are not saved. The standalone flashcard app's history remains separate. Browser preferences control round size and queue order. Reloading starts a new round.
+
+### Resolve ambiguous cards with Codex
+
+Run `scripts/resolve-ambiguities --dry-run` to count eligible cards and estimate the maximum number of calls on a temporary copy of the library. A dry run needs no Codex login. Set `BASE_DB` to choose a different SQLite library.
+
+Run `scripts/resolve-ambiguities --limit 24` for one batch or omit the limit to process the backlog. The script uses Cargo unless you set `BASE_BIN` to a compiled Base executable. A live pass uses the signed-in Codex account and can consume substantial credits. It sends Luna the Spanish sentences, marked occurrences, English translations and proposed meanings in batches of up to 24. Set `BASE_LOG_TERMS=0` to omit this content from logs.
+
+The resolver accepts a single English answer for that occurrence, including a paraphrase when the saved definitions do not fit. For example, *tomó café* can use *drank* even if Base only has *took*. The result applies to that sentence alone. Model judgments are saved separately from human decisions and student progress.
+
+Uncertain cases stay under **Library → Ambiguous cards**. Later runs skip unchanged judgments, missing Spanish targets and disputes awaiting review. Changes to the source or its candidate meanings can make a card eligible again. An invalid batch is left for a later run. Three consecutive failures stop the pass. Each completed batch is saved before the next call.
+
+Deployed releases run the same pass in the background on startup. See the [deployment guide](deploy/README.md) for controls.
 
 ### Proposed reading goals
 
-A future reading list could build on document focus by asking comprehension questions after each article. Correct answers would complete the article for that learner. Completion belongs in Repaso, independent of the shared document and vocabulary ratings.
+A future reading list could build on the document queue by asking comprehension questions after each article. Correct answers would complete the article for that learner. Completion belongs in Repaso, independent of the shared document and vocabulary ratings.
 
 ## Mexican Spanish
 
