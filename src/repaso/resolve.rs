@@ -102,7 +102,7 @@ fn parse(items: &[Item], output: &str) -> Result<Vec<Verdict>> {
     let Output { mut results } = serde_json::from_str(output)?;
     ensure!(results.len() == items.len(), "Incomplete model batch");
     results.sort_by_key(|v| v.index);
-    for (i, v) in results.iter().enumerate() {
+    for (i, v) in results.iter_mut().enumerate() {
         ensure!(
             v.index == i && v.target == items[i].target,
             "Mismatched model result"
@@ -113,7 +113,9 @@ fn parse(items: &[Item], output: &str) -> Result<Vec<Verdict>> {
         );
         let answer = v.answer.trim();
         match v.decision {
-            Decision::Ambiguous => ensure!(answer.is_empty(), "Unexpected answer"),
+            // Luna sometimes suggests a gloss even when deferring. Discard
+            // that guess without losing the other decisions in this batch.
+            Decision::Ambiguous => v.answer.clear(),
             Decision::Resolve => ensure!(
                 !super::normalize(answer).is_empty()
                     && !db::normalize(answer).is_empty()
@@ -349,10 +351,17 @@ mod tests {
         let db = db::open(&app.library.0)?;
         sentence(&db)?;
         let items = backlog(&db, 10)?;
-        let mut results = verdict(&items)?;
-        results[0].decision = Decision::Ambiguous;
-        results[0].answer.clear();
-        assert_eq!(apply(&db, &items, &results)?, (0, 1));
+        db.execute("UPDATE entries SET meaning='The azure house.' WHERE kind='sentence' AND text='La casa azul.'", [])?;
+        let batch = backlog(&db, 10)?;
+        let results = parse(
+            &batch,
+            r#"{"results":[
+            {"index":0,"target":"Tomó","decision":"ambiguous","answer":"took","explanation":"Check the verb."},
+            {"index":1,"target":"azul","decision":"resolve","answer":"azure","explanation":"The house color."}
+        ]}"#,
+        )?;
+        assert!(results[0].answer.is_empty());
+        assert_eq!(apply(&db, &batch, &results)?, (1, 1));
         assert!(backlog(&db, 10)?.is_empty());
         let mut inbox = vec![];
         human::visit(&db, None, |item, _| {
