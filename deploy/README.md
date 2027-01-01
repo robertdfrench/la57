@@ -17,3 +17,11 @@ The files here are administrator-installed templates. Install updates separately
 - The installer verifies the running release through the local config endpoint. On startup failure it restores the previous application. The original standalone installation is the fallback for the first rollout. The active and preceding releases are retained. Rollback does not revert database migrations. Back up both SQLite files before incompatible changes.
 
 For troubleshooting, check the hosted test and build logs in Actions. Use `journalctl -t repaso-install` for the installer, `journalctl -u repaso` for the app and `journalctl -u la57-runner` for the runner. To rebuild the current head, run **Deploy Repaso** on trunk.
+
+## Repaso ambiguity resolution
+
+`repaso-start` sets `BASE_START_MODE=repaso` and `BASE_RELEASE` for installed releases. With both present, Base launches a single background pass over previously unprocessed ambiguous cards. It starts after binding the HTTP listener, so the health check and installer can finish while work continues. The resolver is compiled into the release binary. The installer, artifact allowlist and host scripts need no changes.
+
+The pass uses the service account's Codex login and can consume credits across many batches. Set `BASE_RESOLVE_AMBIGUITIES=0` in the service environment to disable automatic passes. Set `BASE_LOG_TERMS=0` to suppress sentence and response content in logs. Check `journalctl -u repaso` for eligible, resolved, deferred and stale counts. If login is unavailable, the service skips the pass. After restoring login, restart the service or run the installed binary with the service account's environment and `base resolve-ambiguities`. Use `--dry-run` to preview volume or `--limit N` to cap the number of cards for a manual pass.
+
+A file lock beside the library prevents overlapping passes. An interrupted batch may be retried on restart. Completed judgments survive restarts. See [the review rules](../README.md#resolve-ambiguous-cards-with-codex) for what remains in the human inbox.

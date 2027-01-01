@@ -17,6 +17,7 @@
         <a id="repasoMode" href="#repaso">Repaso</a>
       </div>
       <div class="actions practiceTools">
+        <output id="repasoScore" aria-label="Score"></output>
         <button id="repasoStats" class="btn" aria-label="Repaso stats">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M5 20v-7m7 7V4m7 16V9" stroke-width="2.6" />
@@ -108,6 +109,9 @@
           <button id="reset-filters" type="button">Reset filters</button>
         </form>
       </details>
+      <button type="button" id="ambiguousCards" data-icon="puzzle" aria-haspopup="dialog">
+        Ambiguous cards
+      </button>
       <div id="library"></div>
       <div id="status"></div>
     </aside>
@@ -121,6 +125,51 @@
         </footer>
       </div>
     </main>
+    <dialog id="cardReview" aria-labelledby="cardReviewTitle">
+      <div class="bar">
+        <h2 id="cardReviewTitle">Ambiguous cards</h2>
+        <button id="closeReview" aria-label="Close" class="iconBtn" data-icon="x"></button>
+      </div>
+      <form id="reviewSearch">
+        <input type="search" id="reviewQuery" aria-label="Search cards" placeholder="Search by term, sentence or ID" />
+        <button class="btn" aria-label="Search cards" data-icon="search"></button>
+      </form>
+      <div class="bar">
+        <span id="reviewPosition" role="status"></span>
+        <div>
+          <button class="iconBtn" id="reviewBack" aria-label="Previous card" data-icon="chevron-left"></button>
+          <button class="iconBtn" id="reviewNext" aria-label="Next card" data-icon="chevron-right"></button>
+        </div>
+      </div>
+      <form id="humanDecision" hidden>
+        <div class="bar">
+          <strong lang="es-MX" id="reviewTerm"></strong>
+          <a id="reviewSentenceLink"></a>
+        </div>
+        <p id="reviewReason"></p>
+        <div class="reviewExample">
+          <div id="reviewFront" lang="es-MX"></div>
+          <p id="reviewTranslation" lang="en-US"></p>
+        </div>
+        <details id="reviewSpan">
+          <summary>Change underline</summary>
+          <label>Select the Spanish wording for this card
+            <textarea id="reviewSource" readonly rows="3" lang="es-MX"></textarea>
+          </label>
+          <button type="button" id="useSelection" class="fill">Use selection</button>
+        </details>
+        <p id="disputedAnswer"></p>
+        <label for="contextAnswer">English meaning in this sentence</label>
+        <div id="reviewChoices"></div>
+        <input id="contextAnswer" required maxlength="16000" autocomplete="off" placeholder="Choose a meaning or type a correction" />
+        <p>Changes apply only to this example. Excluding it keeps the source and review history.</p>
+        <div class="bar">
+          <button type="button" id="excludeExample" class="btn">Exclude example</button>
+          <button class="btn primary" id="approveExample">Approve answer</button>
+        </div>
+      </form>
+      <p id="reviewError" role="alert"></p>
+    </dialog>
     <dialog id="modal">
       <form id="form">
         <div id="fields"></div>

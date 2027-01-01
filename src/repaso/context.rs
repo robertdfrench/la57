@@ -1,6 +1,6 @@
 // Context cards use an attested pairing of a Spanish entry and an English
 // prompt. Different examples of that pairing share one review schedule.
-use super::{Card, Direction, History, Key, Round, Session, dispute};
+use super::{Card, History, Key, Round, Session, dispute, human};
 use anyhow::Result;
 use rusqlite::Connection;
 use serde::Serialize;
@@ -80,19 +80,27 @@ impl<'a> Words<'a> {
         }
     }
 
-    fn unique_span(&self, term: &str) -> Option<Range<usize>> {
+    fn spans(&self, term: &str) -> Vec<Range<usize>> {
         let needle = folded(term);
         let words = Words::new(&needle);
-        let (first, rest) = words.tokens.split_first()?;
-        let mut spans = self.tokens.windows(rest.len() + 1).filter_map(|group| {
-            if group[0].1 != first.1 {
-                return None;
-            }
-            let span = group[0].0.start..group[rest.len()].0.end;
-            (folded(&self.source[span.clone()]) == needle).then_some(span)
-        });
-        let span = spans.next()?;
-        spans.next().is_none().then_some(span)
+        let Some((first, rest)) = words.tokens.split_first() else {
+            return vec![];
+        };
+        self.tokens
+            .windows(rest.len() + 1)
+            .filter_map(|group| {
+                if group[0].1 != first.1 {
+                    return None;
+                }
+                let span = group[0].0.start..group[rest.len()].0.end;
+                (folded(&self.source[span.clone()]) == needle).then_some(span)
+            })
+            .collect()
+    }
+
+    fn unique_span(&self, term: &str) -> Option<Range<usize>> {
+        let mut spans = self.spans(term);
+        if spans.len() == 1 { spans.pop() } else { None }
     }
 }
 
@@ -101,13 +109,12 @@ struct Example {
     span: Range<usize>,
     answer: String,
     expression: bool,
-    opaque: bool,
     translation: Option<String>,
 }
 
 // Traverse only constituent links, including words nested inside expressions.
 // Never borrow a translation from another entry with the same spelling.
-const TERMS: &str = "WITH RECURSIVE parts(id) AS (
+pub(super) const TERMS: &str = "WITH RECURSIVE parts(id) AS (
     SELECT child FROM links WHERE parent=? AND role='part'
     UNION
     SELECT child FROM parts JOIN entries e USING(id) JOIN links ON parent=parts.id
@@ -115,121 +122,252 @@ const TERMS: &str = "WITH RECURSIVE parts(id) AS (
 )
 SELECT e.id,e.text,e.kind,t.id,t.text
 FROM parts CROSS JOIN entries e USING(id)
-JOIN translations tr ON tr.entry_id=e.id JOIN english_terms t ON t.id=tr.english_id
+LEFT JOIN translations tr ON tr.entry_id=e.id LEFT JOIN english_terms t ON t.id=tr.english_id
 LEFT JOIN learning v ON v.id=e.id
-WHERE v.merged IS NULL AND coalesce(v.class,'')=''
-  AND (e.kind IN ('verb','form','expression') OR
-       (e.kind='word' AND e.label IN ('','Word','Noun','Adjective','Adverb','Interjection')))
-  AND e.normalized<>t.normalized";
+WHERE v.merged IS NULL AND e.kind IN ('verb','form','expression','word')";
 
 fn examples(
     terms: &mut rusqlite::Statement<'_>,
-    opaque: &HashSet<i64>,
     reviews: &dispute::Reviews,
     sentence: i64,
     es: &str,
     en: &str,
 ) -> Result<Vec<Example>> {
+    analyze(terms, reviews, sentence, es, en, None)
+}
+
+struct Term {
+    text: String,
+    expression: bool,
+    glosses: Vec<(i64, String)>,
+}
+
+// Both the study scheduler and the Base inbox use this classification.
+// Reading either view never changes the library.
+fn analyze(
+    terms: &mut rusqlite::Statement<'_>,
+    reviews: &dispute::Reviews,
+    sentence: i64,
+    es: &str,
+    en: &str,
+    mut inbox: Option<&mut Vec<human::Item>>,
+) -> Result<Vec<Example>> {
     let es = Words::new(es);
     let en = Words::new(en);
-    if es.tokens.len() < 2 {
-        return Ok(vec![]);
-    }
     let mut rows = terms.query([sentence])?;
+    let mut linked = std::collections::BTreeMap::new();
+    while let Some(row) = rows.next()? {
+        let entry: i64 = row.get(0)?;
+        if let std::collections::btree_map::Entry::Vacant(slot) = linked.entry(entry) {
+            slot.insert(Term {
+                text: row.get(1)?,
+                expression: row.get_ref(2)?.as_str()? == "expression",
+                glosses: vec![],
+            });
+        }
+        if let Some(id) = row.get::<_, Option<i64>>(3)? {
+            linked
+                .get_mut(&entry)
+                .unwrap()
+                .glosses
+                .push((id, row.get(4)?));
+        }
+    }
     let mut matches = vec![];
     let mut targets = HashMap::new();
-    let mut prompts = HashMap::new();
-    while let Some(row) = rows.next()? {
-        let entry = row.get(0)?;
-        let text = row.get_ref(1)?.as_str()?;
-        let expression = row.get_ref(2)?.as_str()? == "expression";
-        let prompt = row.get(3)?;
-        let answer = row.get_ref(4)?.as_str()?;
-        if answer.split_whitespace().count() > 5
-            || text.split_whitespace().count() > 5
-            || matches!(
-                answer.to_ascii_lowercase().as_str(),
-                "a" | "the"
-                    | "is"
-                    | "are"
-                    | "be"
-                    | "was"
-                    | "were"
-                    | "to"
-                    | "in"
-                    | "of"
-                    | "it"
-                    | "or"
-                    | "and"
-            )
-        {
-            continue;
+    for (&entry, term) in &linked {
+        let spans = es.spans(&term.text);
+        for (prompt, answer) in &term.glosses {
+            let meanings = en.spans(answer);
+            if meanings.is_empty() || (spans.len() > 1 && spans.len() != meanings.len()) {
+                continue;
+            }
+            for (span, meaning) in spans.iter().cloned().zip(meanings) {
+                *targets.entry(span.clone()).or_insert(0) += 1;
+                matches.push(Example {
+                    key: Key::new(entry, *prompt),
+                    span,
+                    answer: en.source[meaning].into(),
+                    expression: term.expression,
+                    translation: None,
+                });
+            }
         }
-        let Some(span) = es.unique_span(text) else {
-            continue;
-        };
-        let Some(meaning) = en.unique_span(answer) else {
-            continue;
-        };
-        *targets.entry(span.clone()).or_insert(0) += 1;
-        *prompts.entry(prompt).or_insert(0) += 1;
-        matches.push(Example {
-            key: Key {
-                entry,
-                from: Direction::Context,
-                prompt: Some(prompt),
-            },
-            span,
-            answer: en.source[meaning].into(),
-            expression,
-            opaque: expression && opaque.contains(&entry),
-            translation: None,
-        });
     }
-    matches.retain(|m| targets[&m.span] == 1 && prompts[&m.key.prompt.unwrap()] == 1);
-    // Keep idioms intact. Prefer individual words over transparent phrases.
-    let idioms: Vec<_> = matches
-        .iter()
-        .filter(|m| m.opaque)
-        .map(|m| m.span.clone())
-        .collect();
-    let has_word = matches.iter().any(|m| !m.expression);
-    matches.retain(|m| {
-        m.opaque
-            || (!m.expression || !has_word)
-                && !idioms
-                    .iter()
-                    .any(|span| span.start <= m.span.start && span.end >= m.span.end)
-    });
-    matches.retain(|m| !reviews.held.contains(&(m.key, sentence)));
-    // Expand only the displayed span after choosing the vocabulary item.
-    // Its entry, English prompt and review schedule stay the same.
+    // An expression and each of its constituent words are separate cards.
+    // Only competing readings of the very same span are ambiguous.
+    matches.retain(|m| targets[&m.span] == 1);
     for m in &mut matches {
         if let Some(start) = es.matching_article(m.span.start, &m.answer) {
             m.span.start = start;
             m.expression = true;
         }
+    }
+    for (entry, term) in linked {
+        let id = (sentence, entry);
+        let decision = reviews
+            .human
+            .decided
+            .get(&id)
+            .filter(|d| d.front == es.source && d.translation == en.source);
+        if let Some(d) = decision {
+            matches.retain(|m| m.key.entry != entry);
+            if let Some(prompt) = d.prompt {
+                matches.push(Example {
+                    key: Key::new(entry, prompt),
+                    span: d.start..d.start + d.target.len(),
+                    answer: d.answer.clone(),
+                    expression: term.expression || d.target.split_whitespace().count() > 1,
+                    translation: None,
+                });
+            }
+        }
+        let model = reviews.human.model.get(&id).filter(|r| r.prompt.is_some());
+        if inbox.is_none() && model.is_none() {
+            continue;
+        }
+        // Escalations change the human inbox. In the study view, the
+        // dispute hold pauses the example without changing its meaning.
+        let escalation = inbox
+            .as_ref()
+            .and_then(|_| reviews.human.escalated.get(&id));
+        if escalation.is_none()
+            && (decision.is_some() || matches.iter().any(|m| m.key.entry == entry))
+        {
+            continue;
+        }
+        let spans = es.spans(&term.text);
+        let reason = if let Some(flag) = escalation {
+            flag.explanation.clone()
+        } else if spans.is_empty() {
+            "The linked term does not match the Spanish wording.".into()
+        } else if term.glosses.is_empty() {
+            "This term has no saved English meaning.".into()
+        } else if spans.iter().any(|s| targets.get(s).is_some_and(|n| *n > 1)) {
+            "More than one reading matches this passage.".into()
+        } else if spans.len() > 1 {
+            "The term repeats and its use is unclear.".into()
+        } else {
+            "No saved meaning matches the English sentence.".into()
+        };
+        let mut choices: Vec<_> = term.glosses.into_iter().map(|(_, text)| text).collect();
+        choices.sort();
+        let span = escalation
+            .and_then(|flag| es.spans(&flag.target).into_iter().next())
+            .or_else(|| spans.first().cloned())
+            .unwrap_or(0..0);
+        let item = human::Item {
+            sentence,
+            entry,
+            term: term.text,
+            reason,
+            choices,
+            front: es.source.to_owned(),
+            translation: en.source.to_owned(),
+            before: es.source[..span.start].to_owned(),
+            target: es.source[span].to_owned(),
+            escalation: escalation.cloned(),
+        };
+        // A model answer only fills a gap for this exact source and set of
+        // glosses. Human decisions and new dictionary matches take priority.
+        if escalation.is_none()
+            && let Some(review) = model
+            && let Some(prompt) = review.prompt
+            && review.input == super::resolve::snapshot(&item)?
+        {
+            let start = item.before.len();
+            matches.push(Example {
+                key: Key::new(entry, prompt),
+                span: start..start + item.target.len(),
+                answer: review.answer.clone(),
+                expression: term.expression,
+                translation: None,
+            });
+        } else if let Some(items) = inbox.as_deref_mut() {
+            items.push(item);
+        }
+    }
+    for m in &mut matches {
         // Apply only after matching the original linked gloss. A reviewed
         // answer need not be a literal substring of the saved translation.
         if let Some(edit) = reviews.edits.get(&(m.key, sentence))
             && edit.original.front == es.source
             && edit.original.answer == m.answer
-            && edit.original.translation.as_deref() == Some(en.source)
-            && edit.original.target.as_deref() == Some(&es.source[m.span.clone()])
-            && let Some(text) = &edit.updated.target
-            && let Some(span) = es.unique_span(text)
+            && edit.original.translation == en.source
+            && edit.original.target == es.source[m.span.clone()]
         {
-            m.span = span;
-            m.expression = text.split_whitespace().count() > 1;
+            if edit.updated.target != edit.original.target {
+                let Some(span) = es.unique_span(&edit.updated.target) else {
+                    continue;
+                };
+                m.span = span;
+            }
+            m.expression = edit.updated.target.split_whitespace().count() > 1;
             m.answer = edit.updated.answer.clone();
-            m.translation = edit.updated.translation.clone();
+            m.translation = Some(edit.updated.translation.clone());
         }
     }
     Ok(matches)
 }
 
+pub(super) fn ambiguous(
+    terms: &mut rusqlite::Statement<'_>,
+    reviews: &dispute::Reviews,
+    sentence: i64,
+    es: &str,
+    en: &str,
+) -> Result<Vec<human::Item>> {
+    let mut items = vec![];
+    analyze(terms, reviews, sentence, es, en, Some(&mut items))?;
+    Ok(items)
+}
+
+// A previously issued attempt may have become ambiguous, or a human may
+// have changed the answer while the student still had the old card open.
+pub(super) fn current(db: &Connection, card: &Card, reviews: &dispute::Reviews) -> Result<bool> {
+    let mut stmt = db.prepare(
+        "SELECT text,meaning FROM entries WHERE id=? AND kind='sentence' AND trim(meaning)<>''",
+    )?;
+    let mut rows = stmt.query([card.sentence()])?;
+    let Some(row) = rows.next()? else {
+        return Ok(false);
+    };
+    let front = row.get_ref(0)?.as_str()?;
+    let en = row.get_ref(1)?.as_str()?;
+    if front != card.front {
+        return Ok(false);
+    }
+    let matches = examples(&mut db.prepare(TERMS)?, reviews, card.sentence(), front, en)?;
+    Ok(matches.into_iter().any(|m| {
+        m.key == card.key
+            && m.span == card.context.span()
+            && m.answer == card.answer
+            && m.translation.as_deref().unwrap_or(en) == card.context.translation
+    }))
+}
+
+pub(super) fn valid_selection(front: &str, term: &str, before: &str, target: &str) -> bool {
+    let Some(tail) = front.strip_prefix(before) else {
+        return false;
+    };
+    if target.is_empty() || !tail.starts_with(target) {
+        return false;
+    }
+    let words = Words::new(front);
+    let span = before.len()..before.len() + target.len();
+    let originals = words.spans(term);
+    words.spans(target).contains(&span)
+        && (originals.is_empty()
+            || originals
+                .iter()
+                .any(|s| s.start < span.end && span.start < s.end))
+}
+
 pub(super) fn valid_target(sentence: &str, original: &str, proposed: &str) -> bool {
     let words = Words::new(sentence);
+    if original == proposed {
+        return !words.spans(original).is_empty();
+    }
     let (Some(old), Some(new)) = (words.unique_span(original), words.unique_span(proposed)) else {
         return false;
     };
@@ -241,7 +379,6 @@ pub(super) fn valid_target(sentence: &str, original: &str, proposed: &str) -> bo
 pub(super) fn unavailable(
     db: &Connection,
     history: &History,
-    opaque: &HashSet<i64>,
     reviews: &dispute::Reviews,
 ) -> Result<HashSet<Key>> {
     let mut blocked = HashSet::new();
@@ -250,7 +387,7 @@ pub(super) fn unavailable(
     }
     // A held example only blocks the schedule when there is no alternative.
     for &(key, _) in &reviews.held {
-        if key.from == Direction::Context && history.contains_key(&key) {
+        if history.contains_key(&key) {
             blocked.insert(key);
         }
     }
@@ -263,7 +400,6 @@ pub(super) fn unavailable(
         let id = row.get(0)?;
         for m in examples(
             &mut terms,
-            opaque,
             reviews,
             id,
             row.get_ref(1)?.as_str()?,
@@ -289,13 +425,15 @@ pub(super) fn unavailable(
             let id = row.get(0)?;
             for m in examples(
                 &mut terms,
-                opaque,
                 reviews,
                 id,
                 row.get_ref(1)?.as_str()?,
                 row.get_ref(2)?.as_str()?,
             )? {
-                if m.key == key && !crate::issues::overlaps(db, id, m.span)? {
+                if m.key == key
+                    && !reviews.held.contains(&(key, id))
+                    && !crate::issues::overlaps(db, id, m.span)?
+                {
                     blocked.remove(&key);
                     break 'sources;
                 }
@@ -305,11 +443,58 @@ pub(super) fn unavailable(
     Ok(blocked)
 }
 
-pub(super) fn opaque_expressions(db: &Connection) -> Result<HashSet<i64>> {
-    Ok(db
-        .prepare("SELECT id FROM learning_values WHERE expression AND score>=70")?
-        .query_map([], |r| r.get(0))?
-        .collect::<rusqlite::Result<_>>()?)
+#[derive(Serialize)]
+pub(super) struct Completion {
+    completed: usize,
+    total: usize,
+    percent: usize,
+}
+
+// Use exactly the meanings selectable in practice, once per scheduling key.
+// A temporary dispute pauses practice without changing the denominator.
+pub(super) fn completion(
+    db: &Connection,
+    document: i64,
+    history: &History,
+    reviews: &dispute::Reviews,
+) -> Result<Completion> {
+    let mut sentences = db.prepare_cached(
+        "SELECT id,text,meaning,id IN (SELECT sentence FROM source_issues)
+         FROM entries WHERE kind='sentence' AND trim(meaning)<>'' AND id IN (
+           SELECT l.child FROM links l JOIN entries d ON l.parent=d.id
+           WHERE l.parent=? AND d.kind='document' AND l.role='part'
+         )",
+    )?;
+    let mut terms = db.prepare_cached(TERMS)?;
+    let mut keys = HashSet::new();
+    let mut rows = sentences.query([document])?;
+    while let Some(row) = rows.next()? {
+        let id = row.get(0)?;
+        let flagged: bool = row.get(3)?;
+        for m in examples(
+            &mut terms,
+            reviews,
+            id,
+            row.get_ref(1)?.as_str()?,
+            row.get_ref(2)?.as_str()?,
+        )? {
+            if !flagged || !crate::issues::overlaps(db, id, m.span)? {
+                keys.insert(m.key);
+            }
+        }
+    }
+    let total = keys.len();
+    let completed = keys
+        .iter()
+        .filter(|key| history.get(key).is_some_and(|p| p.correct > 0))
+        .count();
+    // Round down so 94.9% never looks unlocked.
+    let percent = (completed * 100).checked_div(total).unwrap_or(0);
+    Ok(Completion {
+        completed,
+        total,
+        percent,
+    })
 }
 
 pub(super) fn prepare(
@@ -318,21 +503,26 @@ pub(super) fn prepare(
     history: &History,
     now: u64,
 ) -> Result<Session> {
-    let mut sentences = db.prepare(&format!(
-        "SELECT id,text,meaning,id IN (SELECT sentence FROM source_issues),{} AS focused
+    // A null filter allows the whole library. An empty list means the
+    // configured queue currently has no eligible documents.
+    let mut sentences = db.prepare(
+        "SELECT id,text,meaning,id IN (SELECT sentence FROM source_issues)
          FROM entries WHERE kind='sentence' AND trim(meaning)<>''
-         ORDER BY focused DESC,(id IS ?2) DESC,random()",
-        super::source::FOCUSED
-    ))?;
-    let opaque = opaque_expressions(db)?;
+         AND (?1 IS NULL OR id IN (
+            SELECT child FROM links WHERE role='part'
+            AND parent IN (SELECT value FROM json_each(?1))
+         ))
+         ORDER BY (id IS ?2) DESC,random()",
+    )?;
     let reviews = dispute::reviews(db)?;
-    let blocked = unavailable(db, history, &opaque, &reviews)?;
+    let blocked = unavailable(db, history, &reviews)?;
     let mut terms = db.prepare(TERMS)?;
+    // Deduplicate by meaning across examples, never by source sentence.
     let mut choices = HashMap::new();
     let mut due = HashSet::new();
     let mut next_due = None;
     for (&key, p) in history {
-        if key.from != Direction::Context || blocked.contains(&key) {
+        if blocked.contains(&key) {
             continue;
         }
         if p.due <= now {
@@ -341,9 +531,8 @@ pub(super) fn prepare(
             next_due = Some(p.due.min(next_due.unwrap_or(p.due)));
         }
     }
-    // Sample due meanings across the whole library. Only the new-card pass
-    // prefers focused examples, before deduplicating by meaning.
-    let mut sources = HashSet::new();
+    // Only new cards are restricted to unlocked documents.
+    let mut unlocked = Vec::new();
     for reviewing in [true, false] {
         if reviewing && due.is_empty() {
             continue;
@@ -351,24 +540,37 @@ pub(super) fn prepare(
         if choices.len() >= round.size {
             break;
         }
-        let focus: &[i64] = if reviewing { &[] } else { &round.focus };
-        let mut rows = sentences.query(rusqlite::params![
-            serde_json::to_string(focus)?,
-            round.first
-        ])?;
+        let filter = if reviewing || round.queue.is_empty() {
+            None
+        } else {
+            for &id in &round.queue {
+                let progress = completion(db, id, history, &reviews)?;
+                if progress.total == 0 {
+                    continue;
+                }
+                unlocked.push(id);
+                if progress.percent < 95 {
+                    break;
+                }
+            }
+            Some(serde_json::to_string(&unlocked)?)
+        };
+        let mut rows = sentences.query(rusqlite::params![filter, round.first])?;
         while let Some(row) = rows.next()? {
             let id = row.get(0)?;
             let es = row.get_ref(1)?.as_str()?;
             let en = row.get_ref(2)?.as_str()?;
             let flagged: bool = row.get(3)?;
-            let focused: bool = row.get(4)?;
-            for m in examples(&mut terms, &opaque, &reviews, id, es, en)? {
+            for m in examples(&mut terms, &reviews, id, es, en)? {
                 let eligible = if reviewing {
                     due.contains(&m.key)
                 } else {
                     !history.contains_key(&m.key)
                 };
-                if !eligible || (flagged && crate::issues::overlaps(db, id, m.span.clone())?) {
+                if !eligible
+                    || reviews.held.contains(&(m.key, id))
+                    || (flagged && crate::issues::overlaps(db, id, m.span.clone())?)
+                {
                     continue;
                 }
                 let std::collections::hash_map::Entry::Vacant(slot) = choices.entry(m.key) else {
@@ -378,9 +580,7 @@ pub(super) fn prepare(
                 let priority = (
                     !reviewing,
                     history.get(&m.key).map_or(0, |p| p.due),
-                    !focused,
                     round.first != Some(id),
-                    round.first == Some(id) && !m.opaque,
                     fastrand::u64(..),
                 );
                 let target = Target {
@@ -392,41 +592,37 @@ pub(super) fn prepare(
                     expression: m.expression,
                     translation: m.translation.unwrap_or_else(|| en.into()),
                 };
-                sources.insert(id);
                 slot.insert((priority, target, m.answer));
             }
-            if (reviewing && due.is_empty()) || (!reviewing && sources.len() >= round.size) {
+            if (reviewing && due.is_empty()) || (!reviewing && choices.len() >= round.size) {
                 break;
             }
         }
     }
     let mut choices: Vec<_> = choices.into_iter().collect();
     choices.sort_unstable_by_key(|(_, (priority, _, _))| *priority);
-    let mut seen = HashSet::new();
     let mut cards = vec![];
     for (key, (_, mut target, answer)) in choices {
         let fresh = super::progress::Progress::default();
         let p = history.get(&key).unwrap_or(&fresh);
-        if !seen.insert(target.sentence) && p.reviews() == 0 {
-            continue;
-        }
         target.documents = super::source::documents(db, target.sentence)?;
-        if p.reviews() == 0 {
-            target
-                .documents
-                .sort_by_key(|d| !round.focus.contains(&d.id));
+        if p.reviews() == 0 && !unlocked.is_empty() {
+            target.documents.sort_by_key(|d| {
+                unlocked
+                    .iter()
+                    .position(|id| *id == d.id)
+                    .unwrap_or(usize::MAX)
+            });
         }
         cards.push(Card {
             id: format!("{:032x}", fastrand::u128(..)),
             key,
             front: format!("{}{}{}", target.before, target.text, target.after),
-            original_front: None,
-            original_answer: None,
             reviews: p.reviews(),
             answer,
             next_days: p.next_days(),
             answered: false,
-            context: Some(target),
+            context: target,
         });
         if cards.len() == round.size {
             break;
@@ -478,8 +674,7 @@ mod tests {
     fn round(first: i64) -> Round {
         Round {
             size: 20,
-            from: Some(Direction::Context),
-            focus: vec![],
+            queue: vec![],
             first: Some(first),
         }
     }
@@ -498,7 +693,7 @@ mod tests {
         );
         let session = prepare(&db, round(id), &History::new(), 100)?;
         let card = &session.cards[0];
-        let target = card.context.as_ref().unwrap();
+        let target = &card.context;
         assert_eq!(target.text, "EL UNDERGROUND");
         assert!(target.expression);
         assert_eq!(
@@ -544,15 +739,7 @@ mod tests {
         assert_eq!(blocked.next_due, None);
         assert_eq!(blocked.cards.len(), 1);
         assert_eq!(blocked.cards[0].answer, "Thursday");
-        assert!(
-            unavailable(
-                &db,
-                &history,
-                &opaque_expressions(&db)?,
-                &dispute::reviews(&db)?
-            )?
-            .contains(&initial.key)
-        );
+        assert!(unavailable(&db, &history, &dispute::reviews(&db)?)?.contains(&initial.key));
         let other = add(
             &db,
             "Notas diplomáticas.",
@@ -563,16 +750,8 @@ mod tests {
         let due = prepare(&db, round(id), &history, 130)?;
         assert_eq!(due.cards[0].key, initial.key);
         assert_eq!(due.cards[0].reviews, 1);
-        assert_eq!(due.cards[0].context.as_ref().unwrap().sentence, other);
-        assert!(
-            unavailable(
-                &db,
-                &history,
-                &opaque_expressions(&db)?,
-                &dispute::reviews(&db)?
-            )?
-            .is_empty()
-        );
+        assert_eq!(due.cards[0].context.sentence, other);
+        assert!(unavailable(&db, &history, &dispute::reviews(&db)?)?.is_empty());
         Ok(())
     }
 
@@ -679,7 +858,7 @@ mod tests {
         assert_eq!(first.cards.len(), 2);
         let card = &first.cards[0];
         assert_eq!(card.answer, "bench");
-        assert_eq!(card.context.as_ref().unwrap().text, "banco");
+        assert_eq!(card.context.text, "banco");
         assert!(!serde_json::to_string(card)?.contains("bench"));
         assert_eq!(first.cards[1].answer, "bank");
         assert_ne!(card.key, first.cards[1].key);
@@ -698,13 +877,13 @@ mod tests {
         assert_eq!(later.next_due, Some(120));
         let due = prepare(&db, round(alternative), &history, 120)?;
         assert_eq!(due.cards[0].key, card.key);
-        assert_eq!(due.cards[0].context.as_ref().unwrap().sentence, alternative);
-        assert_eq!(due.cards[1].context.as_ref().unwrap().sentence, bank);
+        assert_eq!(due.cards[0].context.sentence, alternative);
+        assert_eq!(due.cards[1].context.sentence, bank);
         Ok(())
     }
 
     #[test]
-    fn focus_only_selects_new_examples() -> Result<()> {
+    fn queue_limits_new_examples_but_preserves_due_reviews() -> Result<()> {
         let db = db::open(":memory:")?;
         db.execute_batch(include_str!("../schema.sql"))?;
         let first = add(&db, "El cielo azul.", "The blue sky.", "azul", "blue");
@@ -715,22 +894,25 @@ mod tests {
         for id in [doc, newer] {
             db::link(&db, id, selected, "part", 1)?;
         }
+        let all = prepare(&db, round(first), &History::new(), 50)?;
+        assert_eq!(all.cards.len(), 2);
+        assert_eq!(all.cards[1].sentence(), other);
         let round = || Round {
-            focus: vec![doc],
+            queue: vec![doc],
             ..round(first)
         };
         let mut history = History::new();
         let picks = prepare(&db, round(), &history, 50)?;
         let card = &picks.cards[0];
         assert_eq!(card.sentence(), selected);
-        assert_eq!(card.context.as_ref().unwrap().documents[0].id, doc);
-        assert_eq!(picks.cards[1].sentence(), other);
+        assert_eq!(card.context.documents[0].id, doc);
+        assert_eq!(picks.cards.len(), 1);
         let missed = |due| Progress {
             due,
             missed: 1,
             ..Default::default()
         };
-        history.insert(picks.cards[1].key, missed(10));
+        history.insert(all.cards[1].key, missed(10));
         let mixed = prepare(&db, round(), &history, 50)?;
         assert_eq!(mixed.cards[0].sentence(), other);
         assert_eq!(mixed.cards[1].sentence(), selected);
@@ -747,7 +929,262 @@ mod tests {
     }
 
     #[test]
-    fn opaque_phrases_are_kept_together() -> Result<()> {
+    fn queue_unlocks_at_nineteen_of_twenty_and_never_blocks_reviews() -> Result<()> {
+        let db = db::open(":memory:")?;
+        db.execute_batch(include_str!("../schema.sql"))?;
+        let document = |name: &str| db::ensure_entry(&db, &Entry::new("document", name), name);
+        let first = document("Uno")?;
+        let second = document("Dos")?;
+        let third = document("Tres")?;
+        let empty = document("Vacío")?;
+        for i in 0..20 {
+            let id = add(
+                &db,
+                &format!("La casa{i}."),
+                &format!("The house{i}."),
+                &format!("casa{i}"),
+                &format!("house{i}"),
+            );
+            db::link(&db, first, id, "part", i)?;
+        }
+        let two = add(&db, "Coche rojo.", "Red car.", "rojo", "red");
+        let three = add(&db, "Cielo azul.", "Blue sky.", "azul", "blue");
+        db::link(&db, second, two, "part", 0)?;
+        db::link(&db, third, three, "part", 0)?;
+        let outside = add(&db, "Gato negro.", "Black cat.", "negro", "black");
+        let queued = || Round {
+            queue: vec![empty, first, second, third],
+            ..round(three)
+        };
+        let mut history = History::new();
+        let intro = prepare(&db, queued(), &history, 1)?;
+        assert_eq!(intro.cards.len(), 20);
+        assert!(
+            intro
+                .cards
+                .iter()
+                .all(|c| c.context.documents[0].id == first)
+        );
+        for c in intro.cards.iter().take(18) {
+            history.insert(
+                c.key,
+                Progress {
+                    correct: 1,
+                    missed: 1,
+                    due: 500,
+                    ..Default::default()
+                },
+            );
+        }
+        let missed = intro.cards[18].key;
+        history.insert(
+            missed,
+            Progress {
+                missed: 1,
+                due: 20,
+                ..Default::default()
+            },
+        );
+        let due = prepare(&db, round(three), &History::new(), 1)?
+            .cards
+            .remove(0);
+        assert_eq!(due.sentence(), three);
+        history.insert(
+            due.key,
+            Progress {
+                missed: 1,
+                due: 10,
+                ..Default::default()
+            },
+        );
+        let locked = prepare(&db, queued(), &history, 30)?;
+        assert_eq!(locked.cards.len(), 3);
+        assert_eq!(locked.cards[0].sentence(), three);
+        assert_eq!(locked.cards[1].key, missed);
+        assert_eq!(locked.cards[2].key, intro.cards[19].key);
+        history.get_mut(&missed).unwrap().correct = 1;
+        history.get_mut(&missed).unwrap().due = 500;
+        history.remove(&due.key);
+        let open = prepare(&db, queued(), &history, 30)?;
+        assert_eq!(open.cards.len(), 2);
+        assert!(open.cards.iter().any(|c| c.sentence() == two));
+        assert!(open.cards.iter().any(|c| c.key == intro.cards[19].key));
+        assert!(
+            open.cards
+                .iter()
+                .all(|c| c.sentence() != outside && c.sentence() != three)
+        );
+        let reordered = Round {
+            queue: vec![third, first, second],
+            ..queued()
+        };
+        let picks = prepare(&db, reordered, &history, 30)?;
+        assert_eq!(picks.cards.len(), 1);
+        assert_eq!(picks.cards[0].sentence(), three);
+        Ok(())
+    }
+
+    #[test]
+    fn completion_shares_meanings_and_deduplicates_repeated_examples() -> Result<()> {
+        let db = db::open(":memory:")?;
+        db.execute_batch(include_str!("../schema.sql"))?;
+        let a = add(&db, "El cielo azul.", "The blue sky.", "azul", "blue");
+        let b = add(&db, "La casa azul.", "The blue house.", "azul", "blue");
+        let c = add(&db, "El coche rojo.", "The red car.", "rojo", "red");
+        let first = db::ensure_entry(&db, &Entry::new("document", "Uno"), "uno")?;
+        let second = db::ensure_entry(&db, &Entry::new("document", "Dos"), "dos")?;
+        for (pos, id) in [a, a, b, c].into_iter().enumerate() {
+            db::link(&db, first, id, "part", pos)?;
+        }
+        db::link(&db, second, b, "part", 0)?;
+        let picks = prepare(&db, round(a), &History::new(), 0)?;
+        let blue = picks.cards[0].key;
+        let red = picks.cards[1].key;
+        let history = History::from([
+            (
+                blue,
+                Progress {
+                    correct: 1,
+                    missed: 4,
+                    ..Default::default()
+                },
+            ),
+            (
+                red,
+                Progress {
+                    missed: 2,
+                    ..Default::default()
+                },
+            ),
+        ]);
+        let mut reviews = dispute::reviews(&db)?;
+        reviews.held.insert((red, c));
+        let check = |doc| -> Result<_> {
+            let s = completion(&db, doc, &history, &reviews)?;
+            Ok((s.completed, s.total, s.percent))
+        };
+        assert_eq!(check(first)?, (1, 2, 50));
+        assert_eq!(check(second)?, (1, 1, 100));
+        crate::issues::detected(&db, c, "El coche rojo.", "rojo", "Test flag")?;
+        assert_eq!(check(first)?, (1, 1, 100));
+        Ok(())
+    }
+
+    #[test]
+    fn repeated_words_share_one_card_and_can_use_an_unflagged_occurrence() -> Result<()> {
+        let db = db::open(":memory:")?;
+        db.execute_batch(include_str!("../schema.sql"))?;
+        let sentence = "Pan y más pan.";
+        let id = add(&db, sentence, "Bread and more bread.", "pan", "bread");
+        let picks = prepare(&db, round(id), &History::new(), 0)?;
+        assert_eq!(picks.cards.len(), 1);
+        assert_eq!(picks.cards[0].context.text, "Pan");
+        crate::issues::detected(&db, id, sentence, "Pan y", "Test flag")?;
+        let picks = prepare(&db, round(id), &History::new(), 0)?;
+        assert_eq!(picks.cards.len(), 1);
+        assert_eq!(picks.cards[0].context.before, "Pan y más ");
+        assert!(valid_target(sentence, "pan", "pan"));
+        Ok(())
+    }
+
+    #[test]
+    fn one_sentence_fills_a_round_and_overflow_keeps_its_own_schedule() -> Result<()> {
+        let db = db::open(":memory:")?;
+        db.execute_batch(include_str!("../schema.sql"))?;
+        let term = |kind: &str, text: &str, meaning: &str| {
+            let mut e = Entry::new(kind, text);
+            e.meaning = meaning.into();
+            e
+        };
+        let mut sentence = term(
+            "sentence",
+            "Quiero comer pan fresco con leche y beber agua hoy.",
+            "I want to eat fresh bread with milk and drink water today.",
+        );
+        let mut want = term("form", "quiero", "I want");
+        want.sense = "querer".into();
+        let mut bread = term("expression", "pan fresco", "fresh bread");
+        bread.parts = vec![
+            term("word", "pan", "bread"),
+            term("word", "fresco", "fresh"),
+        ];
+        let mut eat = term("expression", "comer pan fresco", "to eat fresh bread");
+        eat.parts = vec![term("verb", "comer", "to eat"), bread];
+        let mut with = term("word", "con", "with");
+        with.label = "Preposition".into();
+        sentence.parts = vec![
+            want,
+            eat,
+            with,
+            term("word", "leche", "milk"),
+            term("word", "y", "and"),
+            term("verb", "beber", "drink"),
+            term("word", "agua", "water"),
+            term("word", "hoy", "today"),
+        ];
+        let id = db::add(&db, &sentence)?;
+        let doc = db::ensure_entry(&db, &Entry::new("document", "Comida"), &sentence.text)?;
+        db::link(&db, doc, id, "part", 0)?;
+        let ten = || Round {
+            size: 10,
+            queue: vec![doc],
+            ..round(id)
+        };
+        let mut history = History::new();
+        let first = prepare(&db, ten(), &history, 50)?;
+        assert_eq!(first.cards.len(), 10);
+        for card in &first.cards {
+            assert_eq!(card.sentence(), id);
+            history.insert(
+                card.key,
+                Progress {
+                    correct: 1,
+                    streak: 1,
+                    due: 100,
+                    ..Default::default()
+                },
+            );
+        }
+        assert_eq!(history.len(), 10);
+        let counts = completion(&db, doc, &history, &dispute::reviews(&db)?)?;
+        assert_eq!((counts.completed, counts.total), (10, 12));
+        let rest = prepare(&db, ten(), &history, 60)?;
+        assert_eq!(rest.cards.len(), 2);
+        assert!(rest.cards.iter().all(|c| !history.contains_key(&c.key)));
+        let targets: HashSet<_> = first
+            .cards
+            .iter()
+            .chain(&rest.cards)
+            .map(|c| c.context.text.as_str())
+            .collect();
+        assert_eq!(
+            targets,
+            HashSet::from([
+                "Quiero",
+                "comer pan fresco",
+                "comer",
+                "pan fresco",
+                "pan",
+                "fresco",
+                "con",
+                "leche",
+                "y",
+                "beber",
+                "agua",
+                "hoy"
+            ])
+        );
+        let due = first.cards[0].key;
+        history.get_mut(&due).unwrap().due = 70;
+        let mixed = prepare(&db, ten(), &history, 70)?;
+        assert_eq!(mixed.cards.len(), 3);
+        assert_eq!(mixed.cards[0].key, due);
+        assert!(mixed.cards[1..].iter().all(|c| c.reviews == 0));
+        Ok(())
+    }
+
+    #[test]
+    fn idiom_can_be_practiced_as_a_phrase() -> Result<()> {
         let db = db::open(":memory:")?;
         db.execute_batch(include_str!("../schema.sql"))?;
         let id = add(
@@ -760,7 +1197,7 @@ mod tests {
         crate::learning::refresh(&db)?;
         let session = prepare(&db, round(id), &History::new(), 1)?;
         let c = &session.cards[0];
-        let target = c.context.as_ref().unwrap();
+        let target = &c.context;
         assert!(target.expression);
         assert_eq!(target.text, "me caes bien");
         assert_eq!(

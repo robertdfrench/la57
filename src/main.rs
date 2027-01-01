@@ -137,6 +137,7 @@ fn web_page(dir: &str, build: &str) -> Result<(String, String)> {
     html.hash(&mut hash);
     for name in [
         "app.js",
+        "ambiguous.js",
         "learning.js",
         "style.css",
         "repaso.js",
@@ -153,6 +154,9 @@ async fn main() -> Result<()> {
     let dir = env!("CARGO_MANIFEST_DIR");
     let path = std::env::var("BASE_DB").unwrap_or_else(|_| format!("{dir}/data/base.sqlite"));
     let mode = std::env::args().nth(1);
+    if mode.as_deref() == Some("resolve-ambiguities") {
+        return repaso::resolve::cli(Store(path), std::env::args().skip(2)).await;
+    }
     if mode.as_deref() == Some("rate") {
         return assessment::cli(&path).await;
     }
@@ -191,6 +195,7 @@ async fn main() -> Result<()> {
     let root = std::env::var("BASE_ROOT").unwrap_or_else(|_| dir.to_owned());
     let release = std::env::var("BASE_RELEASE").ok();
     let practice = std::env::var("BASE_START_MODE").as_deref() == Ok("repaso");
+    let deployed = practice && release.as_ref().is_some_and(|r| !r.is_empty());
     let build = build_label(release.as_deref().or(option_env!("BASE_BUILD_COMMIT")));
     let (html, revision) = web_page(&root, build)?;
     let index = get(move || async move { ([(CACHE_CONTROL, "no-store")], Html(html)) });
@@ -227,6 +232,9 @@ async fn main() -> Result<()> {
     let port = std::env::var("BASE_PORT").unwrap_or_else(|_| "4317".into());
     let listener = tokio::net::TcpListener::bind(format!("127.0.0.1:{port}")).await?;
     queue::start(store.clone())?;
+    if deployed {
+        repaso::resolve::start(store.clone());
+    }
     assessment::start(store);
     activity!(
         "Base is running at http://{} · import worker ready",

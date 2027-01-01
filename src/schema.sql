@@ -226,3 +226,40 @@ CREATE TABLE IF NOT EXISTS repaso_edits (
     updated TEXT NOT NULL,
     PRIMARY KEY(key,sentence)
 );
+
+-- A dispute can have a model judgment and still need a human decision.
+CREATE TABLE IF NOT EXISTS repaso_escalations (
+    attempt TEXT PRIMARY KEY REFERENCES answer_disputes ON DELETE CASCADE,
+    resolved TEXT
+);
+
+-- A human decision applies only to this entry in this sentence. A null
+-- prompt explicitly excludes the example. Keep the wording for validation.
+CREATE TABLE IF NOT EXISTS repaso_human_reviews (
+    sentence INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    entry INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    front TEXT NOT NULL,
+    translation TEXT NOT NULL,
+    target TEXT NOT NULL,
+    start_byte INTEGER NOT NULL,
+    prompt INTEGER REFERENCES english_terms(id),
+    answer TEXT NOT NULL,
+    reviewed TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(sentence,entry)
+);
+CREATE INDEX IF NOT EXISTS repaso_human_prompts ON repaso_human_reviews(prompt);
+
+-- One model attempt per current sentence/entry snapshot. A null prompt
+-- leaves the item in the human inbox. Never count it as an exclusion.
+CREATE TABLE IF NOT EXISTS repaso_model_reviews (
+    sentence INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    entry INTEGER NOT NULL REFERENCES entries ON DELETE CASCADE,
+    input TEXT NOT NULL,
+    model TEXT NOT NULL,
+    explanation TEXT NOT NULL,
+    prompt INTEGER REFERENCES english_terms(id),
+    answer TEXT NOT NULL,
+    reviewed TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(sentence,entry)
+);
+CREATE INDEX IF NOT EXISTS repaso_model_prompts ON repaso_model_reviews(prompt);

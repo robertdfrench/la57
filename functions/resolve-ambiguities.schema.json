@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["results"],
+  "properties": {
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["index", "target", "decision", "answer", "explanation"],
+        "properties": {
+          "index": {"type": "integer"},
+          "target": {"type": "string"},
+          "decision": {"type": "string", "enum": ["resolve", "ambiguous"]},
+          "answer": {"type": "string"},
+          "explanation": {"type": "string"}
+        }
+      }
+    }
+  }
+}

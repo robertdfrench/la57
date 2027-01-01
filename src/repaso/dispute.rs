@@ -1,4 +1,4 @@
-use super::{ApiError, Card, Direction, Key, Repaso, context, storage_error};
+use super::{ApiError, Card, Key, Repaso, context, human, storage_error};
 use crate::{Store, codex, trace::Batch};
 use anyhow::{Result, ensure};
 use axum::{Json, extract::State, http::StatusCode};
@@ -29,8 +29,8 @@ pub(super) struct Snapshot {
     sentence: i64,
     pub front: String,
     pub answer: String,
-    pub target: Option<String>,
-    pub translation: Option<String>,
+    pub target: String,
+    pub translation: String,
 }
 
 #[derive(Deserialize, Serialize)]
@@ -51,8 +51,8 @@ fn enqueue(db: &Connection, card: &Card, reason: Reason) -> Result<()> {
             sentence: card.sentence(),
             front: card.front.clone(),
             answer: card.answer.clone(),
-            target: card.context.as_ref().map(|t| t.text.clone()),
-            translation: card.context.as_ref().map(|t| t.translation.clone()),
+            target: card.context.text.clone(),
+            translation: card.context.translation.clone(),
         },
     };
     db.execute(
@@ -73,14 +73,25 @@ pub(super) async fn submit(
         .iter()
         .find(|card| card.id == dispute.id)
         .ok_or((StatusCode::CONFLICT, "This card has expired."))?;
-    app.library
+    let accepted = app
+        .library
         .write(|db| {
-            if !holds(db)?.contains(&(card.key, card.sentence())) {
+            let reviews = reviews(db)?;
+            if !reviews.held.contains(&(card.key, card.sentence())) {
+                if !context::current(db, card, &reviews)? {
+                    return Ok(false);
+                }
                 enqueue(db, card, dispute.reason)?;
             }
-            Ok(())
+            Ok(true)
         })
         .map_err(storage_error)?;
+    if !accepted {
+        return Err((
+            StatusCode::CONFLICT,
+            "This card changed in Base. Reload the round.",
+        ));
+    }
     crate::assessment::wake();
     Ok(Json(
         json!({"queued":true, "available":codex::binary().is_some()}),
@@ -94,10 +105,13 @@ pub(super) struct Edit {
 
 type CardId = (Key, i64);
 
-// A missing judgment is the hold, including while offline or after a failed
-// call. The worker commits a decision and any correction in one transaction.
+// Pending calls, failures and explicit escalations all pause this example.
+// The worker commits a decision and any correction in one transaction.
 pub(super) fn holds(db: &Connection) -> Result<HashSet<CardId>> {
-    let mut query = db.prepare("SELECT input FROM answer_disputes WHERE judgment IS NULL")?;
+    let mut query = db.prepare(
+        "SELECT input FROM answer_disputes WHERE json_extract(input,'$.from')='context'
+         AND (judgment IS NULL OR attempt IN (SELECT attempt FROM repaso_escalations WHERE resolved IS NULL))"
+    )?;
     let mut rows = query.query([])?;
     let mut holds = HashSet::new();
     while let Some(row) = rows.next()? {
@@ -110,12 +124,15 @@ pub(super) fn holds(db: &Connection) -> Result<HashSet<CardId>> {
 pub(super) struct Reviews {
     pub held: HashSet<CardId>,
     pub edits: HashMap<CardId, Edit>,
+    pub human: human::Decisions,
 }
 
 pub(super) fn reviews(db: &Connection) -> Result<Reviews> {
     let held = holds(db)?;
     let mut edits = HashMap::new();
-    let mut query = db.prepare("SELECT original,updated FROM repaso_edits")?;
+    let mut query = db.prepare(
+        "SELECT original,updated FROM repaso_edits WHERE json_extract(key,'$.from')='context'",
+    )?;
     let mut rows = query.query([])?;
     while let Some(row) = rows.next()? {
         let original: Snapshot = serde_json::from_str(row.get_ref(0)?.as_str()?)?;
@@ -125,30 +142,31 @@ pub(super) fn reviews(db: &Connection) -> Result<Reviews> {
             Edit { original, updated },
         );
     }
-    Ok(Reviews { held, edits })
+    Ok(Reviews {
+        held,
+        edits,
+        human: human::decisions(db)?,
+    })
 }
 
 const FAILED: &str =
-    "judgment IS NULL AND error IS NOT NULL AND (json_extract(input,'$.from')='context')=?";
+    "judgment IS NULL AND error IS NOT NULL AND json_extract(input,'$.from')='context'";
 
-pub(super) fn failed(db: &Connection, context: bool) -> Result<usize> {
+pub(super) fn failed(db: &Connection) -> Result<usize> {
     Ok(db.query_row(
         &format!("SELECT count(*) FROM answer_disputes WHERE {FAILED}"),
-        [context],
+        [],
         |row| row.get(0),
     )?)
 }
 
-pub(super) async fn retry(
-    State(app): State<Repaso>,
-    Json(scope): Json<super::Scope>,
-) -> Result<Json<Value>, ApiError> {
+pub(super) async fn retry(State(app): State<Repaso>) -> Result<Json<Value>, ApiError> {
     let count = app
         .library
         .write(|db| {
             Ok(db.execute(
                 &format!("UPDATE answer_disputes SET error=NULL WHERE {FAILED}"),
-                [scope.context],
+                [],
             )?)
         })
         .map_err(storage_error)?;
@@ -163,6 +181,7 @@ const MODEL: &str = "gpt-6.2-sol";
 enum Decision {
     Keep,
     Revise,
+    Ambiguous,
 }
 
 #[derive(Deserialize)]
@@ -176,6 +195,7 @@ struct Review {
 }
 
 struct Judgment {
+    ambiguous: bool,
     summary: String,
     replacement: Option<Snapshot>,
 }
@@ -193,6 +213,7 @@ fn judgment(card: &Snapshot, output: &str) -> Result<Judgment> {
     let mut replacement = None;
     let action = match review.decision {
         Decision::Keep => "Keep",
+        Decision::Ambiguous => "Ambiguous",
         Decision::Revise => {
             for text in [question, answer] {
                 ensure!(
@@ -201,21 +222,16 @@ fn judgment(card: &Snapshot, output: &str) -> Result<Judgment> {
                 );
             }
             let mut updated = card.clone();
-            if let Some(target) = &card.target {
-                ensure!(
-                    context::valid_target(&card.front, target, question),
-                    "Invalid target"
-                );
-                ensure!(
-                    !translation.is_empty() && translation.len() <= 16000,
-                    "Invalid translation"
-                );
-                updated.target = Some(question.to_owned());
-                updated.translation = Some(translation.to_owned());
-            } else {
-                ensure!(translation.is_empty(), "Unexpected translation");
-                updated.front = question.to_owned();
-            }
+            ensure!(
+                context::valid_target(&card.front, &card.target, question),
+                "Invalid target"
+            );
+            ensure!(
+                !translation.is_empty() && translation.len() <= 16000,
+                "Invalid translation"
+            );
+            updated.target = question.to_owned();
+            updated.translation = translation.to_owned();
             updated.answer = answer.to_owned();
             ensure!(updated != *card, "Revision contains no changes");
             replacement = Some(updated);
@@ -223,6 +239,7 @@ fn judgment(card: &Snapshot, output: &str) -> Result<Judgment> {
         }
     };
     Ok(Judgment {
+        ambiguous: matches!(review.decision, Decision::Ambiguous),
         summary: format!("{action} — {explanation}"),
         replacement,
     })
@@ -279,27 +296,20 @@ fn finish(db: &Connection, id: &str, result: &Result<Judgment>) -> Result<()> {
     let Some((created, input)) = saved else {
         return Ok(());
     };
+    if matches!(result, Ok(review) if review.ambiguous) {
+        db.execute("INSERT INTO repaso_escalations(attempt) VALUES(?)", [id])?;
+    }
     let Input { reason, card } = serde_json::from_str(&input)?;
     let reason = match reason {
         Reason::AnswerIncorrect => "Answer is incorrect",
         Reason::IllPosed => "Question is ill-posed",
     };
-    let direction = match card.key.from {
-        Direction::Spanish => "Spanish to English",
-        Direction::English => "English to Spanish",
-        Direction::Context => "context",
-    };
-    let target = card
-        .target
-        .as_ref()
-        .map(|t| format!(" [{t}]"))
-        .unwrap_or_default();
     let outcome = judgment
         .map(String::as_str)
         .unwrap_or("Review failed. Card paused. Retry in Repaso stats.");
     let mut note = format!(
-        "Repaso · {created} UTC · Student dispute “{reason}”\nSentence #{} · {direction} · {}{target} → {}\nLLM review ({MODEL}) · {outcome}",
-        card.sentence, card.front, card.answer
+        "Repaso · {created} UTC · Student dispute “{reason}”\nSentence #{} · context · {} [{}] → {}\nLLM review ({MODEL}) · {outcome}",
+        card.sentence, card.front, card.target, card.answer
     );
     if let Ok(Judgment {
         replacement: Some(updated),
@@ -307,11 +317,10 @@ fn finish(db: &Connection, id: &str, result: &Result<Judgment>) -> Result<()> {
     }) = result
     {
         if revise(db, &card, updated)? {
-            let question = updated.target.as_ref().unwrap_or(&updated.front);
-            note.push_str(&format!("\nRevised card: {question} → {}", updated.answer));
-            if let Some(translation) = &updated.translation {
-                note.push_str(&format!("\n{translation}"));
-            }
+            note.push_str(&format!(
+                "\nRevised card: {} → {}\n{}",
+                updated.target, updated.answer, updated.translation
+            ));
         } else {
             note.push_str("\nSkipped because the card has since changed.");
         }
@@ -332,7 +341,7 @@ pub(crate) async fn drain(store: &Store) -> Result<()> {
             Ok(db
                 .query_row(
                     "SELECT attempt,input FROM answer_disputes
-                 WHERE judgment IS NULL AND error IS NULL ORDER BY rowid LIMIT 1",
+                 WHERE judgment IS NULL AND error IS NULL AND json_extract(input,'$.from')='context' ORDER BY rowid LIMIT 1",
                     [],
                     |r| Ok((r.get(0)?, r.get(1)?)),
                 )
@@ -353,7 +362,7 @@ mod tests {
     use super::*;
     use crate::{
         db::{self, Entry},
-        repaso::{self, Round, prepare},
+        repaso::{self, Round, context::prepare},
     };
     use axum::extract::Query;
 
@@ -434,8 +443,7 @@ mod tests {
         )?;
         let round = |id| Round {
             size: 1,
-            from: Some(Direction::Context),
-            focus: vec![],
+            queue: vec![],
             first: Some(id),
         };
         let load = |id| -> Result<Card> {
@@ -479,7 +487,7 @@ mod tests {
         assert_eq!(corrected.key, initial.key);
         assert_eq!(corrected.answer, "estimated incorrectly");
         assert_eq!(corrected.front, initial.front);
-        let target = corrected.context.as_ref().unwrap();
+        let target = &corrected.context;
         assert_eq!(target.text, "calculó mal");
         assert_eq!(
             target.translation,
@@ -504,92 +512,124 @@ mod tests {
     }
 
     #[tokio::test]
-    async fn new_round_grades_the_revised_answer_and_preserves_the_reverse_card() -> Result<()> {
-        let dir = tempfile::tempdir()?;
-        let store = Store(
-            dir.path()
-                .join("library.sqlite")
-                .to_string_lossy()
-                .into_owned(),
-        );
-        let db = db::open(&store.0)?;
-        db.execute_batch(include_str!("../schema.sql"))?;
-        db.execute(
-            "INSERT INTO entries(id,kind,text,normalized,meaning,note)
-              VALUES(1,'sentence','¿Vienes?','vienes','Are you leaving?','Original note')",
-            [],
-        )?;
-        let load = |from| {
-            repaso::session(
-                State(Repaso::new(store.clone())),
-                Query(Round {
-                    size: 1,
-                    from: Some(from),
-                    first: None,
-                    focus: vec![],
-                }),
-            )
-        };
-        let old = load(Direction::Spanish).await.unwrap().0.cards.remove(0);
-        enqueue(&db, &old, Reason::AnswerIncorrect)?;
-        enqueue(&db, &old, Reason::AnswerIncorrect)?;
-        assert!(load(Direction::Spanish).await.unwrap().0.cards.is_empty());
-        assert_eq!(load(Direction::English).await.unwrap().0.cards.len(), 1);
-        finish(&db, &old.id, &Err(anyhow::anyhow!("offline")))?;
-        let state = State(Repaso::new(store.clone()));
-        let totals = repaso::stats(state.clone(), Query(repaso::Scope::default()))
+    async fn ambiguous_model_judgment_stays_on_hold_until_a_person_resolves_it() -> Result<()> {
+        let (_dir, app) = repaso::tests::library()?;
+        let db = db::open(&app.library.0)?;
+        let load = || repaso::session(State(app.clone()), Query(repaso::tests::round()));
+        let card = load().await.unwrap().0.cards.remove(0);
+        enqueue(&db, &card, Reason::IllPosed)?;
+        let output = json!({"decision":"ambiguous","explanation":"Cannot verify the sense.","question":"","answer":"","translation":""});
+        resolve(&db, &card, &output.to_string())?;
+        assert!(load().await.unwrap().cards.is_empty());
+        let totals = repaso::stats(State(app.clone())).await.unwrap();
+        assert_eq!((totals.awaiting_review, totals.failed_reviews), (1, 0));
+        assert_eq!(retry(State(app.clone())).await.unwrap()["queued"], 0);
+        let list = human::list(State(app.clone()), Query(Default::default()))
             .await
             .unwrap();
-        assert_eq!((totals.awaiting_review, totals.failed_reviews), (1, 1));
-        assert!(load(Direction::Spanish).await.unwrap().0.cards.is_empty());
-        assert_eq!(
-            retry(state.clone(), Json(repaso::Scope { context: true }))
-                .await
-                .unwrap()
-                .0["queued"],
-            0
-        );
-        assert_eq!(
-            retry(state, Json(repaso::Scope::default()))
-                .await
-                .unwrap()
-                .0["queued"],
-            1
-        );
-        assert!(load(Direction::Spanish).await.unwrap().0.cards.is_empty());
-        resolve(&db, &old, &revision("¿Vienes?", "Are you coming?", ""))?;
-        let note: String = db.query_row("SELECT note FROM entries WHERE id=1", [], |r| r.get(0))?;
-        assert!(note.starts_with("Original note"));
-        assert!(note.contains("Are you leaving?"));
-        assert_eq!(note.matches("Are you coming?").count(), 1);
-        let reverse = load(Direction::English).await.unwrap().0.cards.remove(0);
-        assert_eq!(reverse.front, "Are you leaving?");
-        let app = Repaso::new(store.clone());
-        let card = repaso::session(
+        assert_eq!(list["total"], 1);
+        let item: human::Item = serde_json::from_value(list["items"][0].clone())?;
+        assert!(item.reason.contains("Cannot verify"));
+        assert!(super::super::resolve::backlog(&db, usize::MAX)?.is_empty());
+        let _ = human::resolve(
             State(app.clone()),
-            Query(Round {
-                size: 1,
-                from: Some(Direction::Spanish),
-                first: None,
-                focus: vec![],
+            Json(human::Resolution::Approve {
+                before: item.before.clone(),
+                target: item.target.clone(),
+                answer: "blue".into(),
+                item,
             }),
         )
         .await
-        .unwrap()
-        .0
-        .cards
-        .remove(0);
+        .unwrap();
+        assert_eq!(load().await.unwrap().cards[0].key, card.key);
+        assert!(holds(&db)?.is_empty());
+        let note: String = db.query_row(
+            "SELECT note FROM entries WHERE id=?",
+            [card.key.entry],
+            |r| r.get(0),
+        )?;
+        assert!(note.contains("Ambiguous") && note.contains("Human review"));
+        assert!(app.history()?.is_empty());
+        Ok(())
+    }
+
+    #[tokio::test]
+    async fn dispute_after_grading_preserves_score_and_due_review() -> Result<()> {
+        let (_dir, app) = repaso::tests::library()?;
+        let card = repaso::session(State(app.clone()), Query(repaso::tests::round()))
+            .await
+            .unwrap()
+            .0
+            .cards
+            .remove(0);
+        let grade = repaso::review(
+            State(app.clone()),
+            Json(repaso::Attempt {
+                id: card.id.clone(),
+                answer: card.answer.clone(),
+            }),
+        )
+        .await
+        .unwrap();
+        assert_eq!(grade.score, "2");
+        let history = app.history()?;
+        let due = history[&card.key].due;
+        let db = db::open(&app.library.0)?;
+        enqueue(&db, &card, Reason::IllPosed)?;
+        assert!(
+            prepare(&db, repaso::tests::round(), &history, due)?
+                .cards
+                .is_empty()
+        );
+        let keep = json!({"decision":"keep","explanation":"Correct in context.","question":"","answer":"","translation":""});
+        resolve(&db, &card, &keep.to_string())?;
+        let resumed = prepare(&db, repaso::tests::round(), &app.history()?, due)?;
+        assert_eq!(resumed.cards[0].key, card.key);
+        assert_eq!(resumed.cards[0].reviews, 1);
+        let stats = repaso::stats(State(app)).await.unwrap();
+        assert_eq!(stats.awaiting_review, 0);
+        assert_eq!(stats.progress.available, 1);
+        assert_eq!(stats.progress.score.to_string(), "2");
+        Ok(())
+    }
+
+    #[tokio::test]
+    async fn failed_review_stays_paused_until_retry_and_revision() -> Result<()> {
+        let (_dir, app) = repaso::tests::library()?;
+        let db = db::open(&app.library.0)?;
+        let load = || repaso::session(State(app.clone()), Query(repaso::tests::round()));
+        let old = load().await.unwrap().0.cards.remove(0);
+        enqueue(&db, &old, Reason::AnswerIncorrect)?;
+        enqueue(&db, &old, Reason::AnswerIncorrect)?;
+        assert!(load().await.unwrap().0.cards.is_empty());
+        finish(&db, &old.id, &Err(anyhow::anyhow!("offline")))?;
+        let totals = repaso::stats(State(app.clone())).await.unwrap();
+        assert_eq!((totals.awaiting_review, totals.failed_reviews), (1, 1));
+        assert!(load().await.unwrap().0.cards.is_empty());
+        assert_eq!(retry(State(app.clone())).await.unwrap().0["queued"], 1);
+        assert!(load().await.unwrap().0.cards.is_empty());
+        resolve(&db, &old, &revision("azul", "azure", "The azure house."))?;
+        let note: String = db.query_row(
+            "SELECT note FROM entries WHERE id=?",
+            [old.key.entry],
+            |row| row.get(0),
+        )?;
+        assert!(note.contains("Review failed"));
+        assert_eq!(note.matches("Revised card").count(), 1);
+        let card = load().await.unwrap().0.cards.remove(0);
         assert_eq!(card.key, old.key);
         let feedback = repaso::review(
             State(app),
             Json(repaso::Attempt {
                 id: card.id,
-                answer: "Are you coming?".into(),
+                answer: "azure".into(),
             }),
         )
         .await
         .unwrap();
         assert!(feedback.correct);
+        assert_eq!(feedback.score, "2");
         assert_eq!(feedback.next_days, 1);
         Ok(())
     }

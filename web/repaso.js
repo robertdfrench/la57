@@ -5,7 +5,9 @@ const statsButton = document.getElementById('repasoStats')
 const settingsButton = document.getElementById('repasoSettings')
 const speech = window.speechSynthesis
 const preferences = JSON.parse(localStorage.getItem('repaso.settings') || '{}')
-let { size = 10, exercise: from = 'context', focus = [] } = preferences
+let { size = 10, queue = [] } = preferences
+// Migrate active selections once. A saved queue always keeps its order.
+if (!queue.length && !preferences.queued && preferences.focus?.length) queue = preferences.focus
 let started = false
 let nextDue = Infinity
 let cards = [],
@@ -15,13 +17,37 @@ let cards = [],
   saving = false
 let loading
 
+const headerScore = document.getElementById('repasoScore')
+let scoreVersion = 0
+
+function showScore(score) {
+  scoreVersion++
+  const value = BigInt(score).toLocaleString('en-US')
+  headerScore.textContent = value
+  headerScore.title = value + (score === '1' ? ' point' : ' points')
+  return headerScore.title
+}
+
+async function refreshScore() {
+  const version = ++scoreVersion
+  try {
+    const stats = await request('stats')
+    if (version === scoreVersion) showScore(stats.score)
+  } catch {
+    if (version === scoreVersion) headerScore.textContent = '—'
+  }
+}
+
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && !panel.hidden) refreshScore()
+})
+
 export function show(first, flagSource) {
+  refreshScore()
   $('flagSource').onclick = () => {
     const card = cards[index]
     if (!card || saving) return
-    const id = card.context?.sentence ?? card.key.entry
-    const source = sourceSentence(card)
-    flagSource(id, source, card.context ?? { before: '', text: source })
+    flagSource(card.context.sentence, card.front, card.context)
   }
   if (!started) {
     started = true
@@ -37,8 +63,7 @@ export function applyIssues(sentence, issues) {
   cards = cards.filter((card, i) => {
     if (i < index || (i === index && feedback)) return true
     const target = card.context
-    if ((target?.sentence ?? card.key.entry) !== sentence) return true
-    if (!target) return issues.length === 0
+    if (target.sentence !== sentence) return true
     return !issues.some(
       (issue) =>
         issue.before.length < target.before.length + target.text.length &&
@@ -141,20 +166,13 @@ const reader = $('reader')
 const wide = matchMedia('(min-width: 900px)')
 let sourceRequest, displayedId, copyTimer
 
-// A Spanish source would give away an unanswered English-to-Spanish card.
-function sourceSentence(card) {
-  return card.key.from === 'english'
-    ? feedback?.original_answer ?? feedback?.answer
-    : card.original_front ?? card.front
-}
-
 function cardTools(card) {
   $('dispute').hidden = !card || Boolean(card.disputed)
   if (displayedId !== card?.id) {
     $('disputeDialog').close()
     $('disputeStatus').textContent = ''
   }
-  $('readSource').hidden = !card || !sourceSentence(card)
+  $('readSource').hidden = !card
   if (displayedId === card?.id) return
   displayedId = card?.id
   reader.close()
@@ -162,9 +180,7 @@ function cardTools(card) {
   $('copied').textContent = ''
   if (!card) return
   const { key, context } = card
-  const reference = context
-    ? [context.sentence, key.entry, key.prompt]
-    : [key.entry, key.from === 'spanish' ? 'ES' : 'EN']
+  const reference = [context.sentence, key.entry, key.prompt]
   $('cardId').firstElementChild.textContent = 'Card #' + reference.join('-')
 }
 
@@ -234,15 +250,15 @@ function showReader() {
 $('readSource').onclick = () => {
   if (reader.open) return reader.close()
   const card = cards[index]
-  const docs = card.context?.documents ?? []
+  const docs = card.context.documents
   $('sourceChoice').replaceChildren(...docs.map((d) => new Option('#' + d.id + ' · ' + d.title)))
   $('sourceChoice').hidden = docs.length < 2
   showReader()
   if (docs.length) return loadSource()
-  $('sourceTitle').textContent = card.context ? 'Standalone sentence' : 'Source sentence'
+  $('sourceTitle').textContent = 'Standalone sentence'
   $('sourceMessage').textContent = ''
   $('locate').hidden = true
-  $('passage').textContent = sourceSentence(card)
+  $('passage').textContent = card.front
 }
 $('sourceChoice').onchange = loadSource
 $('locate').onclick = locateSentence
@@ -269,11 +285,8 @@ function display({ label, prompt, answer = '', extra, action, spoken }) {
   cardTools(card)
   $('desk').classList.toggle('studying', Boolean(card))
   const target = card?.context
-  const spanish = card?.key.from === 'spanish' || Boolean(target)
   $('card').classList.toggle('context', Boolean(target))
   $('direction').hidden = !card
-  $('source').textContent = spanish ? '🇲🇽  Spanish' : '🇺🇸  English'
-  $('target').textContent = spanish ? '🇺🇸  English' : '🇲🇽  Spanish'
   $('status').textContent = card ? (card.reviews ? 'Review' : 'New') : ''
   $('label').textContent = label || ''
   if (target) {
@@ -285,19 +298,17 @@ function display({ label, prompt, answer = '', extra, action, spoken }) {
   } else {
     $('prompt').textContent = prompt
   }
-  $('prompt').lang = spanish ? 'es-MX' : 'en-US'
+  $('prompt').lang = card ? 'es-MX' : 'en-US'
   $('prompt').classList.toggle('long', prompt.length > 12)
   $('prompt').classList.toggle('very-long', prompt.length > 85)
   $('prompt').classList.toggle('extended', prompt.length > 220)
   $('answer').classList.toggle('long', answer.length > 14)
   $('answer').classList.toggle('very-long', answer.length > 85)
   $('answer').textContent = answer
-  $('answer').lang = spanish ? 'en-US' : 'es-MX'
   $('roundNote').textContent = card ? '' : extra || ''
   $('extra').textContent = card ? extra || '' : ''
   $('translation').hidden = !answer
   $('translation').scrollTop = 0
-  $('answerLabel').textContent = target ? 'Meaning in this sentence' : 'Translation'
   $('error').textContent = ''
   $('listen').hidden = !spoken || !speech
   $('listen').dataset.text = spoken || ''
@@ -308,14 +319,6 @@ function display({ label, prompt, answer = '', extra, action, spoken }) {
   }
   $('feedback').scrollTop = 0
   $('attempt').hidden = $('attempt').disabled = !typing
-  $('attempt').lang = $('answer').lang
-  $('attempt').placeholder = target
-    ? 'Type the meaning in English'
-    : spanish
-      ? 'Type the exact English translation'
-      : 'Type the exact Spanish sentence'
-  $('attempt').setAttribute('aria-label', $('attempt').placeholder)
-  $('accents').hidden = !typing || spanish
   $('feedback').hidden = !feedback
   $('submit').disabled = !action
   $('submit').firstElementChild.textContent = action || 'Loading…'
@@ -352,24 +355,22 @@ function render() {
             prompt: 'All caught up',
             extra: Number.isFinite(nextDue)
               ? 'Next review · ' + new Date(nextDue).toLocaleString()
-              : 'No cards available. Check Stats for pending disputes or import more sentences in Base.',
+              : queue.length
+                ? 'No new cards in unlocked documents. Check your queue in Settings.'
+                : 'No cards available. Check Stats for pending disputes or import more sentences in Base.',
             action: 'Check again',
           },
     )
     return
   }
-  const reveal = feedback?.correct && card.key.from !== 'english' ? null : feedback
+  const reveal = feedback?.correct ? null : feedback
   display({
-    label: card.context
-      ? 'What does the underlined ' +
-        (card.context.expression ? 'expression' : 'word') +
-        ' mean here?'
-      : 'Translate from memory',
+    label: 'What does the underlined ' + (card.context.expression ? 'expression' : 'word') + ' mean here?',
     answer: reveal?.answer,
     extra: reveal?.translation,
     prompt: card.front,
     action: feedback ? (index + 1 === cards.length ? 'See results' : 'Next card') : 'Check answer',
-    spoken: card.key.from === 'english' ? feedback?.answer : card.front,
+    spoken: card.front,
   })
   if (feedback) {
     const { correct, next_days, answer } = feedback
@@ -397,7 +398,7 @@ function render() {
 }
 
 function start(first) {
-  localStorage.setItem('repaso.settings', JSON.stringify({ size, exercise: from, focus }))
+  localStorage.setItem('repaso.settings', JSON.stringify({ size, queue }))
   cards = []
   index = correct = 0
   feedback = null
@@ -414,9 +415,8 @@ async function loadRemaining(first) {
   $('submit').disabled = true
   try {
     const query = new URLSearchParams({ size: remaining })
-    if (from) query.set('from', from)
     if (first) query.set('first', first)
-    if (focus.length) query.set('focus', focus.join(','))
+    if (queue.length) query.set('queue', queue.join(','))
     const result = await request('session?' + query, { signal })
     if (signal.aborted) return
     nextDue = result.next_due ? result.next_due * 1000 : Infinity
@@ -461,6 +461,7 @@ $('practice').onsubmit = async (event) => {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ id: cards[index].id, answer }),
     })
+    showScore(feedback.score)
     if (feedback.correct) correct++
     const interval = feedback.correct ? feedback.next_days * 86400000 : 60000
     nextDue = Math.min(nextDue, Date.now() + interval)
@@ -481,20 +482,6 @@ $('practice').onsubmit = async (event) => {
       focusAction()
     }
   }
-}
-
-for (const letter of 'áéíóúüñ') {
-  const button = document.createElement('button')
-  button.type = 'button'
-  button.textContent = letter
-  button.onmousedown = (event) => event.preventDefault()
-  button.onclick = () => {
-    if (saving) return
-    const input = $('attempt')
-    input.setRangeText(letter, input.selectionStart, input.selectionEnd, 'end')
-    input.focus()
-  }
-  $('accents').append(button)
 }
 
 $('listen').onclick = () => {
@@ -542,14 +529,12 @@ async function dispute(reason) {
     }
     render()
     $('disputeStatus').textContent = result.available
-      ? 'Disputed card paused for LLM review.'
+      ? 'Disputed card paused for review.'
       : 'Disputed card paused. Review will start when Codex is available.'
-    if (sourceSentence(card)) {
-      const link = document.createElement('a')
-      link.href = '#' + card.key.entry
-      link.textContent = 'View Base entry'
-      $('disputeStatus').append(' ', link)
-    }
+    const link = document.createElement('a')
+    link.href = '#' + card.key.entry
+    link.textContent = 'View Base entry'
+    $('disputeStatus').append(' ', link)
   } catch (error) {
     $('disputeError').textContent = error.message
   } finally {
@@ -561,91 +546,157 @@ async function dispute(reason) {
 $('answerIncorrect').onclick = () => dispute('answer_incorrect')
 $('illPosed').onclick = () => dispute('ill_posed')
 
-const documentList = $('focusDocuments')
+const documentList = $('documentList')
 const findDocument = $('findDocument')
-let draftFocus, documentRequest
-function updateFocusCount() {
-  $('focusCount').textContent = draftFocus.size ? '(' + draftFocus.size + ')' : ''
-  $('clearFocus').hidden = !draftFocus.size
+const queueList = $('documentQueue')
+let draftQueue, documentRequest
+const documents = new Map()
+
+function documentText(doc, status = '') {
+  const info = document.createElement('span')
+  info.className = 'documentText'
+  const title = document.createElement('span')
+  title.textContent = doc.title
+  title.title = doc.title
+  const detail = document.createElement('small')
+  const progress = doc.total ? doc.completed + '/' + doc.total + ' correct · ' + doc.percent + '%' : 'No cards'
+  detail.textContent = (status || '#' + doc.id) + ' · ' + progress
+  info.append(title, detail)
+  return info
+}
+
+function documentButton(text, label, action, disabled = false) {
+  const button = document.createElement('button')
+  button.type = 'button'
+  button.textContent = text
+  button.title = label
+  button.setAttribute('aria-label', label)
+  button.disabled = disabled
+  button.onclick = action
+  return button
+}
+
+function updateQueue() {
+  const count = draftQueue.length
+  $('queueCount').textContent = count ? '(' + count + ')' : ''
+  $('clearQueue').hidden = !count
+  $('queueHelp').hidden = !count
+  $('emptyQueue').hidden = count > 0 || !documents.size
+  queueList.hidden = !count
+  const items = []
+  let locked = false
+  draftQueue.forEach((id, i) => {
+    const doc = documents.get(id)
+    if (!doc) return
+    const status = !doc.total ? 'Skipped' : locked ? 'Locked' : doc.percent >= 95 ? 'Unlocked' : 'Current'
+    if (status === 'Current') locked = true
+    const item = document.createElement('li')
+    item.classList.toggle('current', status === 'Current')
+    const number = document.createElement('span')
+    number.textContent = i + 1
+    const move = (offset) => {
+      draftQueue.splice(i, 1)
+      draftQueue.splice(i + offset, 0, id)
+      updateQueue()
+      const row = queueList.children[i + offset]
+      row.querySelector('button:enabled').focus({ preventScroll: true })
+      row.scrollIntoView({ block: 'nearest' })
+    }
+    const remove = () => {
+      draftQueue.splice(i, 1)
+      updateQueue()
+      const next = queueList.children[Math.min(i, draftQueue.length - 1)]
+      if (next) next.lastElementChild.focus()
+      else findDocument.focus()
+    }
+    item.append(
+      number,
+      documentText(doc, status),
+      documentButton('↑', 'Move up · ' + doc.title, () => move(-1), i === 0),
+      documentButton('↓', 'Move down · ' + doc.title, () => move(1), i === count - 1),
+      documentButton('×', 'Remove · ' + doc.title, remove),
+    )
+    items.push(item)
+  })
+  queueList.replaceChildren(...items)
+  for (const button of documentList.querySelectorAll('button')) {
+    const id = Number(button.value)
+    const added = draftQueue.includes(id)
+    button.textContent = added ? 'Added' : '+ Add'
+    button.disabled = added || !documents.get(id).total
+  }
 }
 
 function filterDocuments() {
   const fold = (text) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
   const query = fold(findDocument.value.trim())
   let visible = 0
-  for (const label of documentList.children) {
-    label.hidden = !fold(label.textContent).includes(query)
-    if (!label.hidden) visible++
+  for (const row of documentList.children) {
+    row.hidden = !fold(row.dataset.search).includes(query)
+    if (!row.hidden) visible++
   }
-  $('focusMessage').textContent = visible ? '' : 'No matching documents.'
+  $('documentMessage').textContent = visible ? '' : 'No matching documents.'
 }
 findDocument.oninput = filterDocuments
 findDocument.onkeydown = (event) => {
   if (event.key === 'Enter') event.preventDefault()
 }
-$('clearFocus').onclick = () => {
-  draftFocus.clear()
-  for (const input of documentList.querySelectorAll('input')) input.checked = false
-  updateFocusCount()
+$('clearQueue').onclick = () => {
+  draftQueue = []
+  updateQueue()
 }
 
 async function loadDocuments() {
   documentRequest?.abort()
   documentRequest = new AbortController()
   const { signal } = documentRequest
-  draftFocus = new Set(focus)
-  updateFocusCount()
+  draftQueue = [...queue]
+  documents.clear()
   documentList.replaceChildren()
+  queueList.replaceChildren()
   findDocument.value = ''
   findDocument.hidden = true
-  $('focusMessage').textContent = 'Loading documents…'
+  $('queueCount').textContent = ''
+  $('clearQueue').hidden = $('queueHelp').hidden = $('emptyQueue').hidden = true
+  queueList.hidden = true
+  $('documentMessage').textContent = 'Loading documents…'
   try {
-    const documents = await request('documents', { signal })
+    const docs = await request('documents', { signal })
     if (signal.aborted) return
-    draftFocus = new Set(documents.filter((d) => draftFocus.has(d.id)).map((d) => d.id))
-    updateFocusCount()
-    documents.sort((a, b) => Number(draftFocus.has(b.id)) - Number(draftFocus.has(a.id)))
-    for (const { id, title } of documents) {
-      const label = document.createElement('label')
-      const input = document.createElement('input')
-      input.type = 'checkbox'
-      input.value = id
-      input.checked = draftFocus.has(id)
-      input.onchange = () => {
-        if (input.checked) draftFocus.add(id)
-        else draftFocus.delete(id)
-        updateFocusCount()
-      }
-      label.append(input, '#' + id + ' · ' + title)
-      documentList.append(label)
+    for (const doc of docs) {
+      documents.set(doc.id, doc)
+      const row = document.createElement('div')
+      row.dataset.search = '#' + doc.id + ' ' + doc.title
+      const add = documentButton('+ Add', 'Add to queue · ' + doc.title, () => {
+        draftQueue.push(doc.id)
+        updateQueue()
+        queueList.scrollTop = queueList.scrollHeight
+      })
+      add.value = doc.id
+      row.append(documentText(doc), add)
+      documentList.append(row)
     }
-    findDocument.hidden = !documents.length
-    $('focusMessage').textContent = documents.length ? '' : 'Import a document in Base to focus on it.'
+    draftQueue = draftQueue.filter((id) => documents.has(id))
+    updateQueue()
+    findDocument.hidden = !docs.length
+    $('documentMessage').textContent = docs.length ? '' : 'Import a document in Base to start.'
   } catch (error) {
-    if (!signal.aborted) $('focusMessage').textContent = 'Couldn’t load documents. Reopen settings to retry.'
+    if (!signal.aborted) $('documentMessage').textContent = 'Couldn’t load documents. Reopen settings to retry.'
   }
 }
 
-function showInstructions() {
-  const context = $('from').value === 'context'
-  $('meaningHelp').hidden = !context
-  $('sentenceHelp').hidden = context
-}
-$('from').onchange = showInstructions
 settingsButton.onclick = () => {
-  $('from').value = from
-  showInstructions()
   $('size').value = size
   loadDocuments()
   $('settingsDialog').showModal()
+  $('settingsBody').scrollTop = 0
 }
 $('settingsDialog').querySelector('form').onsubmit = (event) => {
   event.preventDefault()
   $('settingsDialog').close()
-  const changed = focus.length !== draftFocus.size || focus.some((id) => !draftFocus.has(id))
-  if (changed || size !== Number($('size').value) || from !== $('from').value) {
-    focus = [...draftFocus]
-    from = $('from').value
+  const changed = queue.length !== draftQueue.length || queue.some((id, i) => draftQueue[i] !== id)
+  if (changed || size !== Number($('size').value)) {
+    queue = draftQueue
     size = Number($('size').value)
     start()
   }
@@ -655,14 +706,10 @@ const retryReviews = $('retryReviews')
 retryReviews.onclick = async () => {
   retryReviews.disabled = true
   try {
-    const result = await request('dispute/retry', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ context: from === 'context' }),
-    })
+    const result = await request('dispute/retry', { method: 'POST' })
     retryReviews.hidden = true
     $('reviewNote').textContent = result.queued
-      ? 'Reviews queued. Cards stay paused until the LLM decides.'
+      ? 'Reviews queued. Cards stay paused during review.'
       : 'No failed reviews to retry.'
   } catch (error) {
     $('reviewNote').textContent = error.message
@@ -675,44 +722,35 @@ statsButton.onclick = async () => {
   $('reviewNote').textContent = ''
   retryReviews.hidden = true
   const dialog = $('statsDialog')
-  $('statsTitle').textContent = from === 'context' ? 'Words in context' : 'Sentence recall'
-  $('statsNote').textContent =
-    from === 'context'
-      ? 'Each meaning has its own schedule across examples. Sentence recall scores are separate.'
-      : 'Each translation direction has its own schedule. Words in context scores are separate.'
   const table = dialog.querySelector('tbody')
   table.replaceChildren()
   $('summary').textContent = 'Loading…'
   dialog.showModal()
   try {
-    const stats = await request('stats?context=' + (from === 'context'))
+    const stats = await request('stats')
     if (stats.awaiting_review) {
       const count = stats.awaiting_review
       const failed = stats.failed_reviews
       $('reviewNote').textContent =
-        count + (count === 1 ? ' card' : ' cards') + ' paused for LLM review.'
+        count + (count === 1 ? ' card' : ' cards') + ' paused for review.'
       if (failed) {
         $('reviewNote').textContent += ' ' + failed + (failed === 1 ? ' review' : ' reviews') + ' failed.'
         retryReviews.hidden = false
       }
     }
-    const right = stats.correct
-    const total = right + stats.missed
-    $('summary').textContent = total
-      ? Math.round((right * 100) / total) +
-        '% correct across ' +
-        total +
-        (total === 1 ? ' review' : ' reviews')
-      : 'Answer a card to start tracking your progress.'
-    for (const [key, name] of Object.entries({
-      cards: from === 'context' ? 'Meanings studied' : 'Cards studied',
-      correct: 'Correct',
-      missed: 'Missed',
-      due: 'Due now',
-    })) {
+    $('summary').textContent = showScore(stats.score)
+    const { active_days: active, window_days: days } = stats
+    const activity = days
+      ? active + '/' + days + (days === 1 ? ' day' : ' days') + ' (' + Math.round((100 * active) / days) + '%)'
+      : 'No activity yet'
+    for (const [name, value] of [
+      ['Available vocabulary', stats.available.toLocaleString('en-US')],
+      ['Mastered vocabulary', stats.mastered.toLocaleString('en-US')],
+      ['Activity rate', activity],
+    ]) {
       const row = table.insertRow()
       row.insertCell().textContent = name
-      row.insertCell().textContent = stats[key]
+      row.insertCell().textContent = value
     }
   } catch (error) {
     $('summary').textContent = error.message

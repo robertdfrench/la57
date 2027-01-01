@@ -161,6 +161,9 @@ pub fn replace(db: &Connection, id: i64, meaning: &str) -> Result<()> {
     let kind: String = db.query_row("SELECT kind FROM entries WHERE id=?", [id], |r| r.get(0))?;
     db.execute("DELETE FROM translations WHERE entry_id=?", [id])?;
     index(db, id, &kind, meaning, &[])?;
-    db.execute("DELETE FROM english_terms WHERE NOT EXISTS(SELECT 1 FROM translations WHERE english_id=english_terms.id)",[])?;
+    db.execute(
+        "DELETE FROM english_terms WHERE NOT EXISTS(SELECT 1 FROM translations WHERE english_id=english_terms.id)
+         AND NOT EXISTS(SELECT 1 FROM repaso_human_reviews WHERE prompt=english_terms.id)
+         AND NOT EXISTS(SELECT 1 FROM repaso_model_reviews WHERE prompt=english_terms.id)",[]) ?;
     Ok(())
 }
