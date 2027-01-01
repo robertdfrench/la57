@@ -1,0 +1,12 @@
+{
+  "type": "object",
+  "properties": {
+    "decision": { "type": "string", "enum": ["keep", "revise"] },
+    "explanation": { "type": "string" },
+    "question": { "type": "string" },
+    "answer": { "type": "string" },
+    "translation": { "type": "string" }
+  },
+  "required": ["decision", "explanation", "question", "answer", "translation"],
+  "additionalProperties": false
+}

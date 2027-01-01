@@ -85,6 +85,10 @@
       <span></span><svg aria-hidden="true"><use href="#copy" /></svg>
     </button>
     <small id="copied" role="status"></small>
+    <button id="dispute" aria-haspopup="dialog" hidden>
+      <svg aria-hidden="true"><use href="#flag" /></svg>Dispute card
+    </button>
+    <small id="disputeStatus" role="status"></small>
     <span class="build">Build {{build}}</span>
   </div>
   <dialog id="reader" aria-labelledby="readerLabel">
@@ -106,6 +110,26 @@
     </div>
   </dialog>
 </main>
+<dialog id="disputeDialog" aria-labelledby="disputeTitle">
+  <div class="heading">
+    <h2 id="disputeTitle">Dispute card</h2>
+    <button aria-label="Close"><svg><use href="#cross" /></svg></button>
+  </div>
+  <button id="answerIncorrect" aria-describedby="reviewInfo">Answer is incorrect</button>
+  <p id="reviewInfo">
+    Ask the LLM to check the saved answer and replace it if it finds a better one.
+  </p>
+  <button id="illPosed" aria-describedby="questionInfo">Question is ill-posed</button>
+  <p id="questionInfo">
+    Ask the LLM to check the question and revise it if needed.
+  </p>
+  <p>
+    This card pauses until the LLM decides. Unanswered cards are skipped without a grade.
+    Previous grades and the review schedule stay intact.
+    Base records the decision in the entry’s notes.
+  </p>
+  <p id="disputeError" role="alert"></p>
+</dialog>
 <dialog id="settingsDialog" aria-labelledby="settingsTitle">
   <form>
     <div class="heading">
@@ -131,24 +155,39 @@
         <option>30</option>
       </select></label
     >
+    <section id="focusSection" aria-labelledby="focusTitle">
+      <div class="heading">
+        <h3 id="focusTitle">Focus documents <span id="focusCount"></span></h3>
+        <button type="button" id="clearFocus" hidden>Clear all</button>
+      </div>
+      <p>
+        Repaso introduces new cards from these documents first. Reviews follow their
+        usual schedule across the whole library.
+      </p>
+      <input id="findDocument" type="search" aria-label="Find a document" placeholder="Find a document" hidden />
+      <div id="focusDocuments"></div>
+      <p id="focusMessage" role="status"></p>
+    </section>
     <p>
       Due cards come first. Missed cards return after a minute. Correct answers move the next review
       from one day up to 120 days. Changing settings starts a new round.
     </p>
-    <h3>Typing answers</h3>
-    <p id="meaningHelp">
-      Type just the English meaning of the underlined word or expression. Match the wording in the
-      saved translation. You’ll see the English meaning and full translation only if you miss the
-      card.
-    </p>
-    <p id="sentenceHelp">
-      Recall the full sentence, including accents and ñ. Capitalization, extra spaces, dialogue
-      dashes, surrounding quotes and final punctuation don’t count.
-    </p>
-    <p>
-      Press <kbd>Enter</kbd> to check your answer and again to continue. Your first submission
-      counts.
-    </p>
+    <details>
+      <summary>Typing answers</summary>
+      <p id="meaningHelp">
+        Type just the English meaning of the underlined word or expression. Match the wording in the
+        saved translation. You’ll see the English meaning and full translation only if you miss the
+        card.
+      </p>
+      <p id="sentenceHelp">
+        Recall the full sentence, including accents and ñ. Capitalization, extra spaces, dialogue
+        dashes, surrounding quotes and final punctuation don’t count.
+      </p>
+      <p>
+        Press <kbd>Enter</kbd> to check your answer and again to continue. Your first submission
+        counts.
+      </p>
+    </details>
     <button class="primary">Save settings</button>
   </form>
 </dialog>
@@ -163,5 +202,7 @@
   <table>
     <tbody></tbody>
   </table>
+  <p id="reviewNote" role="status"></p>
+  <button type="button" class="primary" id="retryReviews" hidden>Retry failed reviews</button>
   <p id="statsNote"></p>
 </dialog>

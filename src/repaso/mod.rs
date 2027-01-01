@@ -1,4 +1,5 @@
 mod context;
+pub(crate) mod dispute;
 mod progress;
 mod source;
 
@@ -14,7 +15,7 @@ use progress::{Direction, Grade, History, Key, now};
 use rusqlite::Connection;
 use serde::{Deserialize, Serialize};
 use std::{
-    collections::{HashSet, VecDeque},
+    collections::{HashMap, HashSet, VecDeque},
     path::Path,
     sync::{Arc, Mutex},
 };
@@ -48,6 +49,9 @@ pub fn routes(library: Store) -> Router<Store> {
     Router::new()
         .route("/api/repaso/session", get(session))
         .route("/api/repaso/source", get(source::read))
+        .route("/api/repaso/documents", get(source::list))
+        .route("/api/repaso/dispute", post(dispute::submit))
+        .route("/api/repaso/dispute/retry", post(dispute::retry))
         .route("/api/repaso/review", post(review))
         .route("/api/repaso/stats", get(stats))
         .layer(axum::middleware::map_response(
@@ -76,6 +80,15 @@ struct Round {
     size: usize,
     from: Option<Direction>,
     first: Option<i64>,
+    #[serde(default, deserialize_with = "focus_ids")]
+    focus: Vec<i64>,
+}
+
+fn focus_ids<'de, D: serde::Deserializer<'de>>(input: D) -> Result<Vec<i64>, D::Error> {
+    let ids = String::deserialize(input)?;
+    ids.split(',')
+        .map(|s| s.parse().map_err(serde::de::Error::custom))
+        .collect()
 }
 
 #[derive(Clone, Serialize)]
@@ -83,6 +96,11 @@ struct Card {
     id: String,
     key: Key,
     front: String,
+    // Keep the original Spanish available for reading and flagging the source.
+    #[serde(skip_serializing_if = "Option::is_none")]
+    original_front: Option<String>,
+    #[serde(skip)]
+    original_answer: Option<String>,
     #[serde(skip_serializing_if = "Option::is_none")]
     context: Option<context::Target>,
     reviews: u32,
@@ -90,6 +108,17 @@ struct Card {
     answer: String,
     #[serde(skip)]
     next_days: u32,
+    // Retain graded attempts in the bounded queue for disputes after feedback.
+    #[serde(skip)]
+    answered: bool,
+}
+
+impl Card {
+    fn sentence(&self) -> i64 {
+        self.context
+            .as_ref()
+            .map_or(self.key.entry, |target| target.sentence)
+    }
 }
 
 #[derive(Serialize)]
@@ -102,19 +131,21 @@ fn prepare(db: &Connection, round: Round, history: &History, current: u64) -> Re
     if round.from == Some(Direction::Context) {
         return context::prepare(db, round, history, current);
     }
-    let mut ids = db
-        .prepare(
-            "SELECT id FROM entries WHERE kind='sentence' AND trim(text)<>'' AND trim(meaning)<>''
+    let reviews = dispute::reviews(db)?;
+    let eligible: HashMap<i64, bool> = db
+        .prepare(&format!(
+            "SELECT id,{} FROM entries WHERE kind='sentence' AND trim(text)<>'' AND trim(meaning)<>''
                 AND id NOT IN (SELECT sentence FROM source_issues)",
-        )?
-        .query_map([], |row| row.get::<_, i64>(0))?
-        .collect::<rusqlite::Result<Vec<_>>>()?;
-    let eligible: HashSet<_> = ids.iter().copied().collect();
+            source::FOCUSED
+        ))?
+        .query_map([serde_json::to_string(&round.focus)?], |row| Ok((row.get(0)?, row.get(1)?)))?
+        .collect::<rusqlite::Result<_>>()?;
     let mut due = vec![];
     let mut next_due = None;
     for (&key, p) in history {
         if key.from == Direction::Context
-            || !eligible.contains(&key.entry)
+            || !eligible.contains_key(&key.entry)
+            || reviews.held.contains(&(key, key.entry))
             || round.from.is_some_and(|from| from != key.from)
         {
             continue;
@@ -134,9 +165,13 @@ fn prepare(db: &Connection, round: Round, history: &History, current: u64) -> Re
     let seen: HashSet<_> = keys.iter().map(|k| k.entry).collect();
 
     // Alternate new directions without giving away the other side in the same round.
+    let mut ids: Vec<_> = eligible.keys().copied().collect();
     fastrand::shuffle(&mut ids);
     if let Some(index) = ids.iter().position(|&id| Some(id) == round.first) {
         ids.swap(0, index);
+    }
+    if !round.focus.is_empty() {
+        ids.sort_by_key(|id| !eligible[id]);
     }
     let mut directions = [Direction::Spanish, Direction::English];
     for entry in ids {
@@ -152,7 +187,10 @@ fn prepare(db: &Connection, round: Round, history: &History, current: u64) -> Re
                 from,
                 prompt: None,
             };
-            if round.from.is_none_or(|d| d == from) && !history.contains_key(&key) {
+            if round.from.is_none_or(|d| d == from)
+                && !history.contains_key(&key)
+                && !reviews.held.contains(&(key, entry))
+            {
                 keys.push(key);
                 directions = if from == Direction::Spanish {
                     [Direction::English, Direction::Spanish]
@@ -174,16 +212,33 @@ fn prepare(db: &Connection, round: Round, history: &History, current: u64) -> Re
             Direction::English => (en, es),
             Direction::Context => unreachable!(),
         };
+        let edit = reviews
+            .edits
+            .get(&(key, key.entry))
+            .filter(|edit| edit.original.front == front && edit.original.answer == answer);
+        let original_front = edit
+            .filter(|_| key.from == Direction::Spanish)
+            .map(|_| front.clone());
+        let original_answer = edit
+            .filter(|_| key.from == Direction::English)
+            .map(|_| answer.clone());
+        let (front, answer) = match edit {
+            Some(edit) => (edit.updated.front.clone(), edit.updated.answer.clone()),
+            None => (front, answer),
+        };
         let fresh = progress::Progress::default();
         let p = history.get(&key).unwrap_or(&fresh);
         cards.push(Card {
             id: format!("{:032x}", fastrand::u128(..)),
             key,
             front,
+            original_front,
+            original_answer,
             context: None,
             answer,
             reviews: p.reviews(),
             next_days: p.next_days(),
+            answered: false,
         });
     }
     Ok(Session { cards, next_due })
@@ -245,6 +300,8 @@ struct Attempt {
 #[derive(Serialize)]
 struct Feedback {
     #[serde(skip_serializing_if = "Option::is_none")]
+    original_answer: Option<String>,
+    #[serde(skip_serializing_if = "Option::is_none")]
     translation: Option<String>,
     correct: bool,
     answer: String,
@@ -259,28 +316,34 @@ async fn review(
         return Err((StatusCode::BAD_REQUEST, "Type an answer first."));
     }
     let mut pending = app.pending.lock().unwrap();
-    let Some(index) = pending.iter().position(|card| card.id == attempt.id) else {
+    let Some(index) = pending
+        .iter()
+        .position(|card| card.id == attempt.id && !card.answered)
+    else {
         return Err((
             StatusCode::CONFLICT,
             "This card has expired or was already answered.",
         ));
     };
     let card = &pending[index];
-    let flagged = app
+    let blocked = app
         .library
-        .read(|db| match &card.context {
-            Some(target) => crate::issues::overlaps(db, target.sentence, target.span()),
-            None => Ok(db
-                .prepare("SELECT 1 FROM source_issues WHERE sentence=?")?
-                .exists([card.key.entry])?),
+        .read(|db| {
+            if dispute::holds(db)?.contains(&(card.key, card.sentence())) {
+                return Ok(Some("This card is awaiting review. No grade was recorded."));
+            }
+            let flagged = match &card.context {
+                Some(target) => crate::issues::overlaps(db, target.sentence, target.span())?,
+                None => db
+                    .prepare("SELECT 1 FROM source_issues WHERE sentence=?")?
+                    .exists([card.key.entry])?,
+            };
+            Ok(flagged.then_some("This example was flagged in Base. No grade was recorded."))
         })
         .map_err(storage_error)?;
-    if flagged {
+    if let Some(message) = blocked {
         pending.remove(index);
-        return Err((
-            StatusCode::CONFLICT,
-            "This example was flagged in Base. No grade was recorded.",
-        ));
+        return Err((StatusCode::CONFLICT, message));
     }
     let typed = normalize(&attempt.answer);
     let correct = !typed.is_empty() && typed == normalize(&card.answer);
@@ -295,17 +358,22 @@ async fn review(
         progress::record(&mut db, grade, now())
     })()
     .map_err(storage_error)?;
-    let card = pending.remove(index).unwrap();
+    pending[index].answered = true;
+    let card = &pending[index];
     if !saved {
         return Err((
             StatusCode::CONFLICT,
-            "This review was already answered in another round.",
+            "This card was already answered in another round.",
         ));
     }
     Ok(Json(Feedback {
+        original_answer: card.original_answer.clone(),
         correct,
-        answer: card.answer,
-        translation: card.context.map(|target| target.translation),
+        answer: card.answer.clone(),
+        translation: card
+            .context
+            .as_ref()
+            .map(|target| target.translation.clone()),
         next_days: if correct { card.next_days } else { 0 },
     }))
 }
@@ -316,9 +384,12 @@ struct Totals {
     correct: u64,
     missed: u64,
     due: usize,
+    awaiting_review: usize,
+    failed_reviews: usize,
 }
 
 #[derive(Deserialize, Default)]
+#[serde(deny_unknown_fields)]
 struct Scope {
     #[serde(default)]
     context: bool,
@@ -334,8 +405,15 @@ async fn stats(
     let blocked = app
         .library
         .read(|db| {
+            let reviews = dispute::reviews(db)?;
+            totals.awaiting_review = reviews
+                .held
+                .iter()
+                .filter(|(key, _)| (key.from == Direction::Context) == scope.context)
+                .count();
+            totals.failed_reviews = dispute::failed(db, scope.context)?;
             if scope.context {
-                context::unavailable(db, &history, &context::opaque_expressions(db)?)
+                context::unavailable(db, &history, &context::opaque_expressions(db)?, &reviews)
             } else {
                 let mut flagged = db.prepare("SELECT DISTINCT sentence FROM source_issues")?;
                 let ids = flagged
@@ -343,7 +421,9 @@ async fn stats(
                     .collect::<rusqlite::Result<HashSet<i64>>>()?;
                 Ok(history
                     .keys()
-                    .filter(|key| ids.contains(&key.entry))
+                    .filter(|key| {
+                        ids.contains(&key.entry) || reviews.held.contains(&(**key, key.entry))
+                    })
                     .copied()
                     .collect())
             }
@@ -438,6 +518,7 @@ mod tests {
         let round = || Round {
             size: 10,
             from: None,
+            focus: vec![],
             first: Some(1),
         };
         let fresh = app
@@ -483,11 +564,143 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn focus_only_prioritizes_new_sentences_and_disputes_preserve_due_reviews() -> Result<()>
+    {
+        let (_dir, app) = library()?;
+        app.library.write(|db| {
+            db.execute_batch(
+                "INSERT INTO entries(id,kind,text,normalized) VALUES
+                (10,'document','Uno','uno'), (11,'document','Dos','dos');
+                INSERT INTO links VALUES (10,2,'part',0),(10,2,'part',1),(11,5,'part',0);",
+            )?;
+            Ok(())
+        })?;
+        let round = || Round {
+            size: 5,
+            from: Some(Spanish),
+            first: Some(1),
+            focus: vec![10, 11],
+        };
+        let cards = session(State(app.clone()), Query(round()))
+            .await
+            .unwrap()
+            .0
+            .cards;
+        assert_eq!(cards.len(), 3);
+        assert_eq!(cards[2].key.entry, 1);
+        let mut history = History::new();
+        history.insert(
+            cards[2].key,
+            progress::Progress {
+                missed: 1,
+                due: 10,
+                ..Default::default()
+            },
+        );
+        let mixed = app
+            .library
+            .read(|db| prepare(db, Round { size: 2, ..round() }, &history, 10))?;
+        assert_eq!(mixed.cards[0].key.entry, 1);
+        assert_eq!(mixed.cards[1].reviews, 0);
+        assert!(matches!(mixed.cards[1].key.entry, 2 | 5));
+        for card in &cards {
+            let _ = review(
+                State(app.clone()),
+                Json(Attempt {
+                    id: card.id.clone(),
+                    answer: "wrong".into(),
+                }),
+            )
+            .await
+            .unwrap();
+        }
+        app.progress.write(|db| {
+            db.execute("UPDATE cards SET due=json_extract(key,'$.entry')", [])?;
+            Ok(())
+        })?;
+        let due = session(State(app.clone()), Query(round()))
+            .await
+            .unwrap()
+            .0
+            .cards;
+        assert_eq!(
+            due.iter().map(|c| c.key.entry).collect::<Vec<_>>(),
+            [1, 2, 5]
+        );
+        let answered = cards.iter().find(|card| card.key.entry == 5).unwrap();
+        for (card, reason) in [(answered, "answer_incorrect"), (&due[1], "ill_posed")] {
+            let response = dispute::submit(
+                State(app.clone()),
+                Json(serde_json::from_value(
+                    serde_json::json!({"id":card.id,"reason":reason}),
+                )?),
+            )
+            .await
+            .unwrap();
+            assert_eq!(response.0["queued"], true);
+        }
+        let reopened = Repaso::new(app.library.clone());
+        let totals = stats(State(reopened.clone()), Query(Scope::default()))
+            .await
+            .unwrap();
+        assert_eq!((totals.due, totals.missed), (1, 3));
+        assert_eq!((totals.awaiting_review, totals.failed_reviews), (2, 0));
+        let active = session(State(reopened.clone()), Query(round()))
+            .await
+            .unwrap()
+            .0;
+        assert_eq!(active.cards.len(), 1);
+        assert_eq!(active.cards[0].key.entry, 1);
+        let stale = review(
+            State(app.clone()),
+            Json(Attempt {
+                id: due[1].id.clone(),
+                answer: due[1].answer.clone(),
+            }),
+        )
+        .await
+        .err()
+        .unwrap();
+        assert_eq!(stale.0, StatusCode::CONFLICT);
+        let reverse = session(
+            State(reopened),
+            Query(Round {
+                from: Some(English),
+                ..round()
+            }),
+        )
+        .await
+        .unwrap()
+        .0;
+        assert!(reverse.cards.iter().any(|card| card.key.entry == 2));
+        app.library.write(|db| {
+            db.execute("UPDATE answer_disputes SET judgment='Keep'", [])?;
+            Ok(())
+        })?;
+        let resumed = session(State(app.clone()), Query(round())).await.unwrap().0;
+        assert_eq!(
+            resumed
+                .cards
+                .iter()
+                .map(|c| (c.key.entry, c.reviews))
+                .collect::<Vec<_>>(),
+            [(1, 1), (2, 1), (5, 1)]
+        );
+        let totals = stats(State(app), Query(Scope::default())).await.unwrap();
+        assert_eq!(
+            (totals.due, totals.missed, totals.awaiting_review),
+            (3, 3, 0)
+        );
+        Ok(())
+    }
+
+    #[tokio::test]
     async fn flagged_sentences_cannot_be_graded_in_either_direction() -> Result<()> {
         let (_dir, app) = library()?;
         let round = || Round {
             size: 5,
             from: None,
+            focus: vec![],
             first: Some(1),
         };
         let pending = session(State(app.clone()), Query(round())).await.unwrap().0;
@@ -533,6 +746,7 @@ mod tests {
                 Query(Round {
                     size: 1,
                     from: Some(from),
+                    focus: vec![],
                     first: Some(1),
                 }),
             )

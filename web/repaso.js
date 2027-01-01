@@ -5,7 +5,7 @@ const statsButton = document.getElementById('repasoStats')
 const settingsButton = document.getElementById('repasoSettings')
 const speech = window.speechSynthesis
 const preferences = JSON.parse(localStorage.getItem('repaso.settings') || '{}')
-let { size = 10, exercise: from = 'context' } = preferences
+let { size = 10, exercise: from = 'context', focus = [] } = preferences
 let started = false
 let nextDue = Infinity
 let cards = [],
@@ -143,10 +143,17 @@ let sourceRequest, displayedId, copyTimer
 
 // A Spanish source would give away an unanswered English-to-Spanish card.
 function sourceSentence(card) {
-  return card.key.from === 'english' ? feedback?.answer : card.front
+  return card.key.from === 'english'
+    ? feedback?.original_answer ?? feedback?.answer
+    : card.original_front ?? card.front
 }
 
 function cardTools(card) {
+  $('dispute').hidden = !card || Boolean(card.disputed)
+  if (displayedId !== card?.id) {
+    $('disputeDialog').close()
+    $('disputeStatus').textContent = ''
+  }
   $('readSource').hidden = !card || !sourceSentence(card)
   if (displayedId === card?.id) return
   displayedId = card?.id
@@ -336,14 +343,16 @@ function render() {
             extra:
               correct === cards.length
                 ? 'You got every card right!'
-                : 'Missed cards come back after a minute.',
+                : cards.some((item) => item.disputed)
+                  ? 'Disputed cards return to their schedule after LLM review.'
+                  : 'Missed cards come back after a minute.',
             action: 'Next round',
           }
         : {
             prompt: 'All caught up',
             extra: Number.isFinite(nextDue)
               ? 'Next review · ' + new Date(nextDue).toLocaleString()
-              : 'Import a sentence with an English translation in Base to practice.',
+              : 'No cards available. Check Stats for pending disputes or import more sentences in Base.',
             action: 'Check again',
           },
     )
@@ -369,9 +378,15 @@ function render() {
     $('feedback')
       .querySelector('use')
       .setAttribute('href', correct ? '#check' : '#cross')
-    $('verdict').textContent = correct ? 'Correct' : 'Missed · Review in 1 min'
+    $('verdict').textContent = correct
+      ? 'Correct'
+      : card.disputed
+        ? 'Missed'
+        : 'Missed · Review in 1 min'
     $('detail').textContent = correct
-      ? 'Next review in ' + next_days + (next_days === 1 ? ' day' : ' days')
+      ? card.disputed
+        ? 'Grade saved'
+        : 'Next review in ' + next_days + (next_days === 1 ? ' day' : ' days')
       : typed
     if (!correct) {
       compare(answer, typed)
@@ -382,7 +397,7 @@ function render() {
 }
 
 function start(first) {
-  localStorage.setItem('repaso.settings', JSON.stringify({ size, exercise: from }))
+  localStorage.setItem('repaso.settings', JSON.stringify({ size, exercise: from, focus }))
   cards = []
   index = correct = 0
   feedback = null
@@ -401,6 +416,7 @@ async function loadRemaining(first) {
     const query = new URLSearchParams({ size: remaining })
     if (from) query.set('from', from)
     if (first) query.set('first', first)
+    if (focus.length) query.set('focus', focus.join(','))
     const result = await request('session?' + query, { signal })
     if (signal.aborted) return
     nextDue = result.next_due ? result.next_due * 1000 : Infinity
@@ -436,7 +452,7 @@ $('practice').onsubmit = async (event) => {
 
   settingsButton.disabled = true
   saving = true
-  const controls = ['submit', 'attempt', 'readSource']
+  const controls = ['submit', 'attempt', 'readSource', 'dispute']
   controls.forEach((id) => ($(id).disabled = true))
   $('error').textContent = ''
   try {
@@ -497,6 +513,119 @@ $('listen').onclick = () => {
   speech.speak(utterance)
 }
 
+const disputeDialog = $('disputeDialog')
+$('dispute').onclick = () => {
+  if (saving || !cards[index]) return
+  $('disputeError').textContent = ''
+  disputeDialog.showModal()
+}
+
+async function dispute(reason) {
+  const card = cards[index]
+  if (saving || !card || card.disputed) return
+  saving = true
+  const buttons = [...disputeDialog.querySelectorAll('button'), settingsButton, $('dispute')]
+  buttons.forEach((button) => (button.disabled = true))
+  $('disputeError').textContent = ''
+  try {
+    const result = await request('dispute', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: card.id, reason }),
+    })
+    if (card !== cards[index]) return
+    disputeDialog.close()
+    card.disputed = reason
+    if (!feedback) {
+      cards.splice(index, 1)
+      $('attempt').value = ''
+    }
+    render()
+    $('disputeStatus').textContent = result.available
+      ? 'Disputed card paused for LLM review.'
+      : 'Disputed card paused. Review will start when Codex is available.'
+    if (sourceSentence(card)) {
+      const link = document.createElement('a')
+      link.href = '#' + card.key.entry
+      link.textContent = 'View Base entry'
+      $('disputeStatus').append(' ', link)
+    }
+  } catch (error) {
+    $('disputeError').textContent = error.message
+  } finally {
+    saving = false
+    buttons.forEach((button) => (button.disabled = false))
+    focusAction()
+  }
+}
+$('answerIncorrect').onclick = () => dispute('answer_incorrect')
+$('illPosed').onclick = () => dispute('ill_posed')
+
+const documentList = $('focusDocuments')
+const findDocument = $('findDocument')
+let draftFocus, documentRequest
+function updateFocusCount() {
+  $('focusCount').textContent = draftFocus.size ? '(' + draftFocus.size + ')' : ''
+  $('clearFocus').hidden = !draftFocus.size
+}
+
+function filterDocuments() {
+  const fold = (text) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+  const query = fold(findDocument.value.trim())
+  let visible = 0
+  for (const label of documentList.children) {
+    label.hidden = !fold(label.textContent).includes(query)
+    if (!label.hidden) visible++
+  }
+  $('focusMessage').textContent = visible ? '' : 'No matching documents.'
+}
+findDocument.oninput = filterDocuments
+findDocument.onkeydown = (event) => {
+  if (event.key === 'Enter') event.preventDefault()
+}
+$('clearFocus').onclick = () => {
+  draftFocus.clear()
+  for (const input of documentList.querySelectorAll('input')) input.checked = false
+  updateFocusCount()
+}
+
+async function loadDocuments() {
+  documentRequest?.abort()
+  documentRequest = new AbortController()
+  const { signal } = documentRequest
+  draftFocus = new Set(focus)
+  updateFocusCount()
+  documentList.replaceChildren()
+  findDocument.value = ''
+  findDocument.hidden = true
+  $('focusMessage').textContent = 'Loading documents…'
+  try {
+    const documents = await request('documents', { signal })
+    if (signal.aborted) return
+    draftFocus = new Set(documents.filter((d) => draftFocus.has(d.id)).map((d) => d.id))
+    updateFocusCount()
+    documents.sort((a, b) => Number(draftFocus.has(b.id)) - Number(draftFocus.has(a.id)))
+    for (const { id, title } of documents) {
+      const label = document.createElement('label')
+      const input = document.createElement('input')
+      input.type = 'checkbox'
+      input.value = id
+      input.checked = draftFocus.has(id)
+      input.onchange = () => {
+        if (input.checked) draftFocus.add(id)
+        else draftFocus.delete(id)
+        updateFocusCount()
+      }
+      label.append(input, '#' + id + ' · ' + title)
+      documentList.append(label)
+    }
+    findDocument.hidden = !documents.length
+    $('focusMessage').textContent = documents.length ? '' : 'Import a document in Base to focus on it.'
+  } catch (error) {
+    if (!signal.aborted) $('focusMessage').textContent = 'Couldn’t load documents. Reopen settings to retry.'
+  }
+}
+
 function showInstructions() {
   const context = $('from').value === 'context'
   $('meaningHelp').hidden = !context
@@ -507,19 +636,44 @@ settingsButton.onclick = () => {
   $('from').value = from
   showInstructions()
   $('size').value = size
+  loadDocuments()
   $('settingsDialog').showModal()
 }
 $('settingsDialog').querySelector('form').onsubmit = (event) => {
   event.preventDefault()
   $('settingsDialog').close()
-  if (size !== Number($('size').value) || from !== $('from').value) {
+  const changed = focus.length !== draftFocus.size || focus.some((id) => !draftFocus.has(id))
+  if (changed || size !== Number($('size').value) || from !== $('from').value) {
+    focus = [...draftFocus]
     from = $('from').value
     size = Number($('size').value)
     start()
   }
 }
 
+const retryReviews = $('retryReviews')
+retryReviews.onclick = async () => {
+  retryReviews.disabled = true
+  try {
+    const result = await request('dispute/retry', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ context: from === 'context' }),
+    })
+    retryReviews.hidden = true
+    $('reviewNote').textContent = result.queued
+      ? 'Reviews queued. Cards stay paused until the LLM decides.'
+      : 'No failed reviews to retry.'
+  } catch (error) {
+    $('reviewNote').textContent = error.message
+  } finally {
+    retryReviews.disabled = false
+  }
+}
+
 statsButton.onclick = async () => {
+  $('reviewNote').textContent = ''
+  retryReviews.hidden = true
   const dialog = $('statsDialog')
   $('statsTitle').textContent = from === 'context' ? 'Words in context' : 'Sentence recall'
   $('statsNote').textContent =
@@ -532,6 +686,16 @@ statsButton.onclick = async () => {
   dialog.showModal()
   try {
     const stats = await request('stats?context=' + (from === 'context'))
+    if (stats.awaiting_review) {
+      const count = stats.awaiting_review
+      const failed = stats.failed_reviews
+      $('reviewNote').textContent =
+        count + (count === 1 ? ' card' : ' cards') + ' paused for LLM review.'
+      if (failed) {
+        $('reviewNote').textContent += ' ' + failed + (failed === 1 ? ' review' : ' reviews') + ' failed.'
+        retryReviews.hidden = false
+      }
+    }
     const right = stats.correct
     const total = right + stats.missed
     $('summary').textContent = total
